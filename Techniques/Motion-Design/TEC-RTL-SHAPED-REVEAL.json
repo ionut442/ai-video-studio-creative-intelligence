@@ -1,0 +1,74 @@
+{
+  "id": "TEC-RTL-SHAPED-REVEAL",
+  "recordType": "technique",
+  "title": "Reveal shaped RTL text without splitting connected letters",
+  "summary": "Prefer whole phrase, word, or mask movement until per-character motion is proven to preserve shaping and reading order.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "complex scripts",
+    "kinetic typography",
+    "RTL"
+  ],
+  "knowledge": {
+    "tests": [
+      "Connected letters and combining marks",
+      "European/Arabic-script numerals as appropriate to the locale",
+      "Brand name plus adjacent punctuation",
+      "Opposite direction markers and edge alignment"
+    ],
+    "failureModes": [
+      "Animation exposes fragments of joined forms during reading window.",
+      "Manual reversal makes digits or punctuation jump.",
+      "Different font fallback moves the mask and breaks an accent."
+    ],
+    "fallback": "Short fade or position change on a shaped text block; preserve a readable end state."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/alreq/",
+      "medium": "W3C layout requirements",
+      "notes": "Documents contextual Arabic joining and left-to-right runs inside predominantly right-to-left text.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/se/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+      "medium": "official After Effects documentation",
+      "notes": "Documents direction settings and mixed-script editing via the Universal Text Engine.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "W3C documents contextual joining and bidirectional runs; Adobe documents support for editing and animating right-to-left text.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "A block-level reveal is a practical default until the per-character path is tested in the target renderer.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "TEC-TYPE-MASK-REVEAL"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Compare rendered frames with a shaping-aware static reference and a fluent reviewer’s reading, rather than testing only source strings.",
+  "limitations": [
+    "No equivalence claimed between browser and AE text shaping. Mac/Windows renders not checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

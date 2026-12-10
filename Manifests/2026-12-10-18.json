@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-18",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 2,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
+      "type": "reference",
+      "path": "References/REF-DESIGN-DOHA-BILINGUAL-IDENTITY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MULTILINGUAL-TITLE-FIT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MULTILINGUAL-TITLE-FIT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-RTL-SHAPED-REVEAL",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-RTL-SHAPED-REVEAL.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-MIXED-SCRIPT-CHECK",
+      "type": "resource",
+      "path": "Resources/RES-AE-MIXED-SCRIPT-CHECK.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WIDTH-BUDGET-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-WIDTH-BUDGET-TYPE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-18.json",
+  "schema": "Schemas/record.schema.json"
+}

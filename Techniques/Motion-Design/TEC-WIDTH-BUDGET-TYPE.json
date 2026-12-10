@@ -65,7 +65,8 @@
     "TEC-BOUNDED-FONT-AXIS",
     "RES-ROBOTO-FLEX-AXES",
     "STY-PHRASE-RESPONSIVE-TYPE",
-    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-MULTILINGUAL-TITLE-FIT"
   ],
   "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
   "implementation": "Create format-specific width budgets so copy remains identifiable at all stages of expressive type.",
@@ -76,5 +77,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

@@ -1,0 +1,59 @@
+{
+  "id": "RES-AE-MIXED-SCRIPT-CHECK",
+  "recordType": "resource",
+  "title": "After Effects: verify mixed-script output rather than trusting preview",
+  "summary": "Use documented direction controls and evaluate actual output when localized title cards contain English, Arabic and numbers.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "After Effects",
+    "localization QA",
+    "font fallback"
+  ],
+  "knowledge": {
+    "control": "Keep editable logical-order text and record expected language, font, fallback and paragraph direction.",
+    "review": "Compare static text, block-level animation and any character animator against the same exact approved string. Identify any issue as missing glyph, wrong ordering, clipped bounds, or unstable animation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/se/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+      "medium": "official After Effects documentation",
+      "notes": "Documents direction settings and mixed-script editing via the Universal Text Engine.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/alreq/",
+      "medium": "W3C layout requirements",
+      "notes": "Documents contextual Arabic joining and left-to-right runs inside predominantly right-to-left text.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Adobe documents the Universal Text Engine including mixed scripts, while W3C defines joining and bidirectional constraints that are relevant to visual inspection.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "TEC-RTL-SHAPED-REVEAL",
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Render approved text in the delivery codec at the smallest intended viewing size and verify shapes and punctuation with a competent reader.",
+  "limitations": [
+    "Documented capability, not verification of a particular font, animator, or AE version."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -114,3 +114,9 @@
 - Added 3 candidates and improved 0. Library total: 100 unique records.
 - Adds two campaign-owner cases and a proof-oriented travel edit worksheet. Distinguishes a fixed promotional film from a live guided activation. No film playback or campaign metrics asserted.
 - [Batch manifest](Manifests/2026-12-10-17.json) · [Local validation queue](Research-Queue/2026-12-10-17.json)
+
+## CI-20261210-18 · 2026-12-10 · Bilingual motion type without breaking reading order
+
+- Added 4 candidates and improved 1. Library total: 104 unique records.
+- Adds a bilingual identity reference, text-fitting and shaping-aware reveal recipes, and an AE output check. Studio and standards text verified; render and fluent-reader checks queued.
+- [Batch manifest](Manifests/2026-12-10-18.json) · [Local validation queue](Research-Queue/2026-12-10-18.json)

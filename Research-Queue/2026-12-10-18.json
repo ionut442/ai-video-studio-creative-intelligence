@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-18",
+  "queue": [
+    {
+      "id": "Q-20261210-18-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DESIGN-DOHA-BILINGUAL-IDENTITY"
+      ],
+      "reason": "Inspect timing and emphasis only with approved playback.",
+      "completionEvidence": "Versioned notes on inspected title frames and hold lengths."
+    },
+    {
+      "id": "Q-20261210-18-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MULTILINGUAL-TITLE-FIT",
+        "TEC-RTL-SHAPED-REVEAL",
+        "RES-AE-MIXED-SCRIPT-CHECK"
+      ],
+      "reason": "Check fitting, bidirectional order and joined glyphs in a rendered fixture.",
+      "completionEvidence": "Multiple approved locale renders with longest, shortest and mixed-script strings plus reader check."
+    }
+  ]
+}

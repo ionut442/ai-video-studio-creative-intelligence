@@ -1,0 +1,50 @@
+{
+  "id": "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
+  "recordType": "reference",
+  "title": "Design Doha Biennial: parity across scripts in one identity",
+  "summary": "A useful reference for designing Arabic and English as co-owners of a visual system, not one as a reduced caption.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "bilingual identity",
+    "typography",
+    "motion"
+  ],
+  "knowledge": {
+    "transfer": "Decide how each script gets equivalent attention while allowing different widths, baselines and direction-sensitive entry points.",
+    "counterexample": "Equal pixel width can produce unequal reading size and emphasis."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/design-doha-biennial",
+      "medium": "studio case study",
+      "notes": "Samar Maakaroun’s team describes equal presence for Arabic and English and letterform connections.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Pentagram documents a shared composition with parity for Arabic and English and connecting strokes as a design feature.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "TEC-RTL-SHAPED-REVEAL"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Build an original two-language event-card grid; check emphasis at title, subhead and date levels before adding animation.",
+  "limitations": [
+    "Studio text only; no moving type timing, script rendering, or audience response verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

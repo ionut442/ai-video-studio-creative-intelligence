@@ -1,0 +1,70 @@
+{
+  "id": "TEC-MULTILINGUAL-TITLE-FIT",
+  "recordType": "technique",
+  "title": "Stress-test translated titles before fixing the animation",
+  "summary": "Design a bounded range with legitimate reflow rather than progressively shrinking an originally English composition.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "typography",
+    "localization",
+    "responsive composition"
+  ],
+  "knowledge": {
+    "fixtures": [
+      "Shortest approved translation",
+      "Longest approved title",
+      "Mixed numerals and script",
+      "Fallback font with expected marks and punctuation"
+    ],
+    "routing": "Try allowed reflow, adjustable box dimensions and approved editorial shortening before changing size.",
+    "qa": "Check descenders and accent marks at start, full hold and exit; compare reading priority rather than line-count equality."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/International/articles/article-text-size.en?changelang=en",
+      "medium": "W3C internationalization article",
+      "notes": "Describes nonuniform changes in length, character width and spacing after translation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.pentagram.com/work/design-doha-biennial",
+      "medium": "studio case study",
+      "notes": "Samar Maakaroun’s team describes equal presence for Arabic and English and letterform connections.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "W3C describes variable text expansion and differing glyph space; Pentagram documents a bilingual system intentionally designed for parity.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "Test real approved strings rather than setting one fixed expansion percentage.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
+    "TEC-WIDTH-BUDGET-TYPE",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Load each locale into an editable script-specific paragraph layer. Flag clipping, shrink-to-fit and broken placement before locking in masks.",
+  "limitations": [
+    "No universal expansion percentage or fallback font recommendation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
