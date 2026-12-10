@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-193",
+  "queue": [
+    {
+      "id": "Q-20261210-193-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-A-USEFUL-GHOST-CHARACTER-THROUGH-ORDINARY-FUNCTION"
+      ],
+      "reason": "Stills exclude identified prop action and audio.",
+      "completionEvidence": "Authorized source with prop behavior, actor response and audible cues marked independently."
+    },
+    {
+      "id": "Q-20261210-193-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ORDINARY-OBJECT-AS-A-CHARACTER-TEST"
+      ],
+      "reason": "Owned object exercise not made.",
+      "completionEvidence": "Baseline, reaction and sound variant with independent audience descriptions."
+    }
+  ]
+}

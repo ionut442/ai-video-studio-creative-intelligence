@@ -1,0 +1,65 @@
+{
+  "id": "PLB-ORDINARY-OBJECT-AS-A-CHARACTER-TEST",
+  "recordType": "playbook",
+  "title": "Give an ordinary object one meaningful action before adding a personality layer",
+  "summary": "For a character partly carried by an object, the scene should read its baseline function before any effect adds emotion. A small sound/picture matrix tests which layer communicates intent.",
+  "categories": [
+    "motion design",
+    "sound design",
+    "production methodology"
+  ],
+  "dimensions": [
+    "performance transfer",
+    "ordinary function",
+    "responsiveness",
+    "prototype"
+  ],
+  "knowledge": {
+    "fixture": "An inert original tabletop object, for example a paper desk flag that indicates an occupied seat. Shoot or draw a controlled performance; no modification or powered prop needed.",
+    "variants": [
+      "Object alone: audience recognizes what it normally does.",
+      "Actor reaction: add a single person’s eyeline or gesture at the same object action.",
+      "Optional sound: add an owned benign contact or created cue that marks intention, and check the same cut with sound off."
+    ],
+    "criteria": "First viewers can say what happened and why they think the object acted. If people recognize the emotion but not the normal function, strengthen the establishing shot. If they only recognize the function, try a more informative character reaction before adding visual complexity.",
+    "attention": "Strip colour or heavy effects if those changes hide the ordinary physical or graphical function. Sound source should remain licensed and intelligible at a comfortable level."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmint.nu/interview-a-useful-ghost-ratchapoom-boonbunchachoke-yun-hua-chen/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand film development account",
+      "notes": "Story-driven replacement motivates original prototype."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.momofilm.co/features/a-useful-ghost",
+      "accessed": "2026-12-10",
+      "medium": "producer contributor listing",
+      "notes": "Records distinct design, picture and sound roles; no unseen mechanism or audio attributed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the physical behavior fixed while changing reaction or sound isolates which layer confers character.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-A-USEFUL-GHOST-CHARACTER-THROUGH-ORDINARY-FUNCTION",
+    "TEC-INVENTED-MATERIAL-VISUAL-SOUND-TEST",
+    "PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short owned timeline with separate object, reaction, room and cue layers; compare clean and enhanced revisions with no live device or lookalike replication.",
+  "limitations": [
+    "No new scene, Foley or listening panel run. The fixture is independent of the film’s original props and soundtrack."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

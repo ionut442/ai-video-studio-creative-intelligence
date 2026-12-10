@@ -1,0 +1,87 @@
+{
+  "id": "REF-A-USEFUL-GHOST-CHARACTER-THROUGH-ORDINARY-FUNCTION",
+  "recordType": "reference",
+  "title": "A Useful Ghost: make an ordinary function carry an extraordinary character",
+  "summary": "The director says an everyday appliance gave the character both dramatic meaning and physical mobility. Producer gallery stills independently show sharply different staging between an airy exterior and a patterned interior.",
+  "categories": [
+    "production design",
+    "editorial concept",
+    "Thailand",
+    "Singapore"
+  ],
+  "dimensions": [
+    "character-driven prop",
+    "space contrast",
+    "function and meaning",
+    "department roles"
+  ],
+  "knowledge": {
+    "contributors": "Momo Film Co credits Ratchapoom Boonbunchachoke as director, Pasit Tandaechanurak for cinematography, Lou Rasiguet Sookkarn for production design, Sim Hao Jie for product design, Chonlasit Upanigkit for editing and Lim Ting Li for sound design.",
+    "locators": "Producer synopsis → 2×2 image grid. Upper-left riverside still and upper-right blue-jacket still; no appliance shot identified in the observed pictures.",
+    "structure": "The prop premise is supported by creator text, not the inspected stills. The stills can support a separate comparison about how surroundings change figure scale and emphasis.",
+    "boundary": "Do not infer recording, playback or VFX construction from the main prop, its designer’s background, or a wall that visually resembles treatment material."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.momofilm.co/features/a-useful-ghost",
+      "accessed": "2026-12-10",
+      "medium": "co-producer credits and two directly inspected gallery stills",
+      "notes": "Upper-left and upper-right by position; movie/audio not sampled."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmint.nu/interview-a-useful-ghost-ratchapoom-boonbunchachoke-yun-hua-chen/",
+      "accessed": "2026-12-10",
+      "medium": "published first-person director Q&A",
+      "notes": "Director discusses narrative and practical reasons for replacing the original human-figure concept."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2195810&lang=1&reg=1",
+      "accessed": "2026-12-10",
+      "medium": "festival press conference report with firsthand quotations",
+      "notes": "Director and cinematographer explain the bold contrasted stage approach."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Upper-left image has a lone tree and small people near its base, with pale water and a distant industrial horizon. Upper-right image frames a blue-clad figure against dark repeating wedges.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director links the appliance’s everyday job to the story’s theme and describes its mobility as useful on set.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A practical function can cue meaning without asking form, sound and lighting to all overstate the same character claim.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-ORDINARY-OBJECT-AS-A-CHARACTER-TEST",
+    "REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES",
+    "REF-MEMORIA-SOUND-BEFORE-SCRIPT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small scene choose a task-relevant object with one readable action. Evaluate what a person’s reaction and an optional offscreen cue add before designing extra animation.",
+  "limitations": [
+    "Two separate static images; no actual prop visuals, sound sources, VFX construction, runtime comparison or release sequence assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

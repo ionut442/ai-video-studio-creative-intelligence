@@ -1169,3 +1169,9 @@
 - Added 2 candidates and improved 0. Library total: 425 unique records.
 - Compared two published pictures and the maker’s rehearsal approach; queued a benign staged-constraint comparison rather than copying the shoot.
 - [Batch manifest](Manifests/2026-12-10-192.json) · [Local validation queue](Research-Queue/2026-12-10-192.json)
+
+## CI-20261210-193 · 2026-12-10 · A Useful Ghost: make practical function readable before layering character
+
+- Added 2 candidates and improved 0. Library total: 427 unique records.
+- Read firsthand accounts and producer credits; compared two public stills and authored an original character cue proof. No sound or practical prop reconstruction claimed.
+- [Batch manifest](Manifests/2026-12-10-193.json) · [Local validation queue](Research-Queue/2026-12-10-193.json)
