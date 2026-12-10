@@ -16,7 +16,8 @@
   "knowledge": {
     "documented": "Tiryaki told the Istanbul Film Festival that many interiors were staged in studio environments so the team could recreate lighting across a multi-day dialogue scene. Ceylan described an understated style, conventional reverse coverage and some sustained dialogue takes.",
     "transfer": "Naturalistic is a viewer-level result, not a requirement to use uncontrolled natural light. Match the apparent source direction, fill and relative warmth of adjacent faces before attempting to match exact pixel values.",
-    "failure": "A perceptible change across the reverse can suggest a different time of day or emphasis. Excessively enforcing one correction can erase a deliberate contrast between characters."
+    "failure": "A perceptible change across the reverse can suggest a different time of day or emphasis. Excessively enforcing one correction can erase a deliberate contrast between characters.",
+    "directComparison": "The BFI lead image separates warm cheek light from a bright pale window at the edge. A desk image retains localized warm points around a mostly darker room. A third, side-on still makes the window-facing cheek a separate pale anchor and leaves the other person much lower in relative emphasis. These are three nonconsecutive images, not matching coverage or measurements."
   },
   "sources": [
     {
@@ -39,6 +40,27 @@
       "accessed": "2026-12-10",
       "medium": "official festival credit",
       "notes": "Credits Gökhan Tiryaki as director of photography."
+    },
+    {
+      "id": "S4",
+      "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2024-07/winter-sleep-2014-husband-and-wife-in-room-upset.jpg/1300x0/winter-sleep-2014-husband-and-wife-in-room-upset.jpg",
+      "accessed": "2026-12-10",
+      "medium": "BFI published film still directly inspected",
+      "notes": "BFI interview lead image: warm foreground face and bright pale window."
+    },
+    {
+      "id": "S5",
+      "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-08/winter-sleep-2014-haluk-bilginer-at-computer.jpg/600x0/winter-sleep-2014-haluk-bilginer-at-computer.jpg",
+      "accessed": "2026-12-10",
+      "medium": "BFI published film still directly inspected",
+      "notes": "BFI interview still: warm lamp in a layered room and concentrated light at a seated desk subject."
+    },
+    {
+      "id": "S6",
+      "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-05/winter-sleep-2014-melisa-sozen-by-window.jpg/600x0/winter-sleep-2014-melisa-sozen-by-window.jpg",
+      "accessed": "2026-12-10",
+      "medium": "BFI published film still directly inspected",
+      "notes": "BFI interview still: pale window side light against a dark background."
     }
   ],
   "observations": [
@@ -63,6 +85,15 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The three BFI stills show different subject/source hierarchies: a warm foreground face distinct from a pale window, a bright seated desk pool among several warm lamps, and a pale window-lit profile standing apart from a darker background figure.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
@@ -72,11 +103,11 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use a static tabletop scene or consented actors in a safe indoor setup. Record a neutral chip and a reference frame at each angle, and label which visible objects motivate the apparent source. Recreate the setup at a later time and compare alternating cuts judging direction, warmth, background highlights and persistent shadow shape. Separate technical continuity from deliberately unequal face emphasis.",
   "limitations": [
-    "Written sources only; no film playback, fixture replication, exact colour measurement or local validation."
+    "Three independently published BFI stills inspected; no confirmed same-scene sequence or exact gradings, fixtures, color spaces or shot-to-shot continuity measured. No sound or playback checked."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

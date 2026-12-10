@@ -1595,3 +1595,9 @@
 - Added 1 candidate and improved 0. Library total: 536 unique records.
 - Uses independent public heritage and film-archive sources, with a wholly original study queued and no copied assets.
 - [Batch manifest](Manifests/2026-12-10-263.json) · [Local validation queue](Research-Queue/2026-12-10-263.json)
+
+## CI-20261210-264 · 2026-12-10 · Winter Sleep: compare three different face and source relationships in published stills
+
+- Added 0 candidates and improved 1. Library total: 536 unique records.
+- Added directly observed differences with exact public still locations; no inference that the images are adjacent or representative of every interior.
+- [Batch manifest](Manifests/2026-12-10-264.json) · [Local validation queue](Research-Queue/2026-12-10-264.json)

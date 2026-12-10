@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-264",
+  "queue": [
+    {
+      "id": "Q-20261210-264-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY"
+      ],
+      "reason": "Prove reversible continuity checks on original coverage while allowing intentionally unequal face emphasis.",
+      "completionEvidence": "Scope measurements and independent still plus cut review for original angles only."
+    }
+  ]
+}

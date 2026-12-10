@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-264",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+      "type": "reference",
+      "path": "References/REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY"
+  ],
+  "queue": "Research-Queue/2026-12-10-264.json",
+  "schema": "Schemas/record.schema.json"
+}
