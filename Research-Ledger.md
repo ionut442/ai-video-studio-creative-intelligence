@@ -143,3 +143,9 @@
 
 - Logged all 19 requested platforms plus Stash. Includes public discovery, evidence, credits, access, API and licensing fields. SHOT.CAFE is indexed-text-only pending direct recheck. Vimeo provides an official platform API; no video-download or Staff Picks entitlement was inferred. All other unverified APIs are explicitly marked unknown.
 - The [inventory](Research-Sources/index.json) is separate from the counted knowledge records. Next: creator-led motion comparison with directly inspected imagery and a matched-transition taxonomy pass.
+
+## CI-20261210-22 · 2026-12-10 · Modular rhythm: visual still comparison and beat-cue decisions
+
+- Added 3 candidates and improved 1. Library total: 115 unique records.
+- Three directly inspected public PLUS stills plus maker accounts. Contrasts authored beat events with responsive type. No motion sequence, playback timing, or audio claims; no source media stored.
+- [Batch manifest](Manifests/2026-12-10-22.json) · [Local validation queue](Research-Queue/2026-12-10-22.json)

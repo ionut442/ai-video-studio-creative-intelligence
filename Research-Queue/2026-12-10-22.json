@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-22",
+  "queue": [
+    {
+      "id": "Q-20261210-22-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-RENAUD-HALLEE-PLUS"
+      ],
+      "reason": "Separate published process/still compositions from observed moving sections.",
+      "completionEvidence": "Lawful player version, sample times, marked continuity/audio confidence."
+    },
+    {
+      "id": "Q-20261210-22-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MODULAR-DENSITY-STATE",
+        "TEC-CUE-TABLE-VERSUS-ENVELOPE"
+      ],
+      "reason": "Compare stable shape hierarchy and rhythm without copying original design.",
+      "completionEvidence": "Original sparse/dense and event/envelope test exports with mute/readability and alternate-fps checks."
+    }
+  ]
+}

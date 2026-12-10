@@ -72,7 +72,8 @@
   "relatedIds": [
     "REF-SF-SYMPHONY",
     "RES-REMOTION-AUDIO-AXES",
-    "TEC-IDENTITY-STATE-GATES"
+    "TEC-IDENTITY-STATE-GATES",
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE"
   ],
   "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
   "implementation": "Use a smoothed signal during selected musical phrases and reserve stable frames for reading.",
@@ -83,5 +84,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

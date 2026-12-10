@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-22",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 2
+  },
+  "records": [
+    {
+      "id": "REF-RENAUD-HALLEE-PLUS",
+      "type": "reference",
+      "path": "References/REF-RENAUD-HALLEE-PLUS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MODULAR-DENSITY-STATE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MODULAR-DENSITY-STATE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CUE-TABLE-VERSUS-ENVELOPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CUE-TABLE-VERSUS-ENVELOPE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-AUDIO-ENVELOPE-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-AUDIO-ENVELOPE-TYPE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-AUDIO-ENVELOPE-TYPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-22.json",
+  "schema": "Schemas/record.schema.json"
+}

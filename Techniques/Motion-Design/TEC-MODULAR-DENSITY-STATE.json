@@ -1,0 +1,96 @@
+{
+  "id": "TEC-MODULAR-DENSITY-STATE",
+  "recordType": "technique",
+  "title": "Change shape density while keeping the stroke grammar stable",
+  "summary": "Create visual progression by changing how many modules participate, instead of layering unrelated textures and moves.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "motion design",
+    "transition",
+    "shape systems"
+  ],
+  "knowledge": {
+    "controls": [
+      "Fixed stroke width at target output size",
+      "One alignment grid",
+      "Sparse and dense states with the same visual center",
+      "One rotation or grouping driver"
+    ],
+    "variants": [
+      "Sparse row to array through designated anchors",
+      "Dense-to-sparse subtraction revealing the strongest form",
+      "Keep density unchanged as a control"
+    ],
+    "failure": "If the dense state turns into a new texture, enlarge spacing or retire peripheral modules before animating."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/wp-content/uploads/2026/11/plus_renaud_hallee_08.jpg",
+      "medium": "public article still viewed in browser",
+      "notes": "Sample 08; no timecode or chronological position verified.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://directorsnotes.com/wp-content/uploads/2026/11/plus_renaud_hallee_09.jpg",
+      "medium": "public article still viewed in browser",
+      "notes": "Sample 09; no timecode or chronological position verified.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://directorsnotes.com/wp-content/uploads/2026/11/plus_renaud_hallee_06.jpg",
+      "medium": "public article still viewed in browser",
+      "notes": "Sample 06; no timecode or chronological position verified.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://directorsnotes.com/2026/12/08/plus-renaud-hallee/",
+      "medium": "filmmaker interview",
+      "notes": "Hallée describes pen-and-paper sequencing, simultaneous audio/visual prototyping, shared transforms and beat-frame alignment.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The sampled artwork shows both a single row and a four-row array with similar white geometry against dark slate.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Hallée reports planning shape sequences for anticipation, momentum and surprises, and using a shared rotation value.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a change in occupied space as the primary signal and hold color constant in a first experiment.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RENAUD-HALLEE-PLUS",
+    "TEC-IDENTITY-STATE-GATES",
+    "TEC-SHAPE-MORPH"
+  ],
+  "licensing": "Public research links and original analysis. No underlying media, scripts, artwork or fonts recreated or licensed by inclusion.",
+  "implementation": "Animate rail-to-grid and grid-to-rail with original modules. Test the center of attention at small size, with sound off, before adding secondary rhythm.",
+  "limitations": [
+    "Recipe is original; no claim that the three stills are a rail-to-grid transition in the film."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
