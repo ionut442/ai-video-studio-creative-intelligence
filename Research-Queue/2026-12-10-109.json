@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-109",
+  "queue": [
+    {
+      "id": "Q-20261210-109-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+      ],
+      "reason": "No real font handoff or render tested.",
+      "completionEvidence": "Original title, rendered reference, dependency manifest and side-by-side clean-environment fallback review."
+    }
+  ]
+}

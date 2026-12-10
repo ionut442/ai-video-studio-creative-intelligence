@@ -1,0 +1,84 @@
+{
+  "id": "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF",
+  "recordType": "playbook",
+  "title": "Separate rendered typography, editable templates and font-file delivery",
+  "summary": "An approved rendered title does not establish that the editing team can receive or activate its font software. Keep a render and a clearly documented editable version, with a preflight when the project changes hands.",
+  "categories": [
+    "motion design",
+    "typography",
+    "handoff"
+  ],
+  "dimensions": [
+    "font sourcing",
+    "template editability",
+    "localization",
+    "license provenance"
+  ],
+  "knowledge": {
+    "handoff": [
+      "Rendered or flattened reference: verify appearance, aspect and opacity needs. This preserves a picture, not an editable font.",
+      "Editable project: identify family, exact face/version, axis values, language coverage and how a separately authorized recipient can obtain it.",
+      "Font binary or application bundling: review the applicable license separately before sharing any software file; do not attach Adobe activation files or a converter's output by default."
+    ],
+    "preflight": [
+      "Record where permission, supplier terms and license text live, the date checked, what is being delivered and dependencies on account activation.",
+      "Keep an editable master and a documented authorized fallback. Compare actual lines, punctuation and visible bounds in both fonts at the smallest planned crop.",
+      "Test recipient-side access with a clean environment or a collaborator already authorized; missing font links and visual differences are separate failures."
+    ],
+    "acceptance": "The next editor can tell what they may edit, how to source the font, and what the intended static output should look like without relying on an unknown packaged binary."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/fonts/web/font-licensing/font-licensing.html",
+      "medium": "Adobe Fonts licensing FAQ",
+      "notes": "Distinguishes permitted video/graphic output from editable direct font access by a client under Adobe's model.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/in/fonts/web/getting-and-using-fonts/package-font-files.html",
+      "medium": "Adobe packaging guidance",
+      "notes": "States that tooling support for packaging is different from permission to redistribute fonts.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://openfontlicense.org/ofl-faq/",
+      "medium": "SIL Open Font License FAQ",
+      "notes": "Discusses use in video titling and separate obligations for font distribution and modifications.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe and SIL describe font use in visual output separately from actions involving distribution or modification of font software.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean rendered reference and a dependency manifest reduce reflow and prevent the mistaken delivery of a restricted binary.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+    "TEC-BOUNDED-FONT-AXIS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original title and an already-authorized font, then prepare a reference render, editable file and plain dependency list. Dry-run with the preferred font absent and verify the adjusted fallback and current terms before any real handoff.",
+  "limitations": [
+    "Production tracking and source summaries, not legal clearance. License terms depend on the exact supplier, file and requested use; do not pay for or rediscover protected font files as part of this exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

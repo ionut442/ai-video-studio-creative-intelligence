@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-109",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF",
+      "type": "playbook",
+      "path": "Playbooks/PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-109.json",
+  "schema": "Schemas/record.schema.json"
+}

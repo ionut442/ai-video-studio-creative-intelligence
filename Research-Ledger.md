@@ -665,3 +665,9 @@
 - Added 2 candidates and improved 0. Library total: 304 unique records.
 - Compared manufacturer guidance and a crew member’s documented dailies process. Queued isolated original look tests without software purchase.
 - [Batch manifest](Manifests/2026-12-10-108.json) · [Local validation queue](Research-Queue/2026-12-10-108.json)
+
+## CI-20261210-109 · 2026-12-10 · Title handoff: distinguish rendered graphics from editable font access
+
+- Added 1 candidate and improved 0. Library total: 305 unique records.
+- Used provider and license-maintainer guidance to define a no-binary font handoff and fallback preflight.
+- [Batch manifest](Manifests/2026-12-10-109.json) · [Local validation queue](Research-Queue/2026-12-10-109.json)
