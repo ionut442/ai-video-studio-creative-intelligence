@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-20",
+  "queue": [
+    {
+      "id": "Q-20261210-20-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FFMPEG-QC-EVENT-MARKERS",
+        "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+        "PLB-DELIVERY-QC-INTENT-FIXTURE"
+      ],
+      "reason": "Separate intentional silence/black/static holds from actual faults.",
+      "completionEvidence": "Original marked timeline, exported hashes, detector events and manual disposition table."
+    }
+  ]
+}

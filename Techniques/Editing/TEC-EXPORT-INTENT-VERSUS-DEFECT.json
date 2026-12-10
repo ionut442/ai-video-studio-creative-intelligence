@@ -1,0 +1,78 @@
+{
+  "id": "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+  "recordType": "technique",
+  "title": "Log intended black, silence and static holds before scanning",
+  "summary": "Give reviewers a time-aware exception list so genuine defects stand out without masking unrelated events.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "delivery QA",
+    "review",
+    "editorial intent"
+  ],
+  "knowledge": {
+    "exceptionFields": [
+      "locked cut version",
+      "output variant",
+      "time range",
+      "stream or track",
+      "reason"
+    ],
+    "workflow": [
+      "Inspect delivery wrapper and then actual decoded picture and audio.",
+      "Match markers only to an overlapping exception of the same type and variant.",
+      "Review a few seconds either side and log intentional, defect, or unknown."
+    ],
+    "examples": [
+      "Black chapter transition",
+      "Silent title with sound intentionally absent",
+      "Static end card versus a mid-action picture hold"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://qc.ebu.io/help/layers",
+      "medium": "EBU QC official layers documentation",
+      "notes": "Distinguishes wrapper, bitstream, baseband and crosschecks.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Documents threshold- and duration-based black, freeze and silence detection and timestamp metadata.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "EBU separates metadata and encoded/decoded layers; FFmpeg documents candidate detectors at the picture/audio content level.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "An intent marker must be identified by version and location, not treated as a global allowlist.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-FFMPEG-QC-EVENT-MARKERS",
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Have a second reviewer check every unknown and at least one cleared marker. Keep delivery variants distinct.",
+  "limitations": [
+    "Exceptions cannot override a recipient’s required specification. No automated QC approval claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

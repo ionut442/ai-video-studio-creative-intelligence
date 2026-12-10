@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-20",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "technique": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "RES-FFMPEG-QC-EVENT-MARKERS",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-QC-EVENT-MARKERS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-EXPORT-INTENT-VERSUS-DEFECT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DELIVERY-QC-INTENT-FIXTURE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DELIVERY-QC-INTENT-FIXTURE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-FFMPEG-SOUND-QA",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-SOUND-QA.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-FFMPEG-SOUND-QA"
+  ],
+  "queue": "Research-Queue/2026-12-10-20.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -50,7 +50,8 @@
   ],
   "relatedIds": [
     "TEC-SOURCE-ERA-ROOM-BED",
-    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+    "PLB-ARCHIVE-SOUND-VERSUS-POV",
+    "RES-FFMPEG-QC-EVENT-MARKERS"
   ],
   "licensing": "Link and original procedures only; third-party media and software redistribution terms are separate.",
   "implementation": "Measure otherwise identical A/B exports and match perceived level before comparing story clarity or texture; keep delivery normalization separate from creative balances.",
@@ -61,5 +62,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

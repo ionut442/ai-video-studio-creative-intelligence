@@ -126,3 +126,9 @@
 - Added 3 candidates and improved 0. Library total: 107 unique records.
 - Adds a wrong-source tripwire, metadata-reporting guidance and a short conform acceptance fixture. Vendor and project documentation inspected; no local media or command executed.
 - [Batch manifest](Manifests/2026-12-10-19.json) · [Local validation queue](Research-Queue/2026-12-10-19.json)
+
+## CI-20261210-20 · 2026-12-10 · Delivery QC: intentional holds versus export defects
+
+- Added 3 candidates and improved 1. Library total: 110 unique records.
+- Adds non-destructive event triage and a labeled test fixture. Official FFmpeg and EBU text inspected; thresholds and detectors not locally executed.
+- [Batch manifest](Manifests/2026-12-10-20.json) · [Local validation queue](Research-Queue/2026-12-10-20.json)

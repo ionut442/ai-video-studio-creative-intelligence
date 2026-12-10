@@ -1,0 +1,73 @@
+{
+  "id": "PLB-DELIVERY-QC-INTENT-FIXTURE",
+  "recordType": "playbook",
+  "title": "Seed a delivery fixture with both intended holds and defects",
+  "summary": "Verify that the studio can distinguish ordinary editing choices from actual playback faults before relying on QC flags.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "delivery QA",
+    "validation",
+    "audio and video"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Intentional fade to black",
+      "Static legal or information card",
+      "Unintended repeated action frames",
+      "A short lost audio region on one chosen channel"
+    ],
+    "acceptance": [
+      "Log both expected and spurious detections",
+      "Reconcile wrapper claims with visibly/audibly inspected output",
+      "Retain the intentional segments while correctly marking defects for review"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://qc.ebu.io/help/layers",
+      "medium": "EBU QC official layers documentation",
+      "notes": "Distinguishes wrapper, bitstream, baseband and crosschecks.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Documents threshold- and duration-based black, freeze and silence detection and timestamp metadata.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "EBU documents separate QC layers and crosschecks; FFmpeg documents configurable detector behavior.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "Intentional and accidental events with similar signal statistics belong in the same fixture.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+    "RES-FFMPEG-QC-EVENT-MARKERS",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Create a 20–30 second original test export and a labeled reference timeline; compare detector events and a manual review without altering the fixture.",
+  "limitations": [
+    "Proposed validation, not performed. No recipient-specific limits supplied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "id": "RES-FFMPEG-QC-EVENT-MARKERS",
+  "recordType": "resource",
+  "title": "FFmpeg QC: turn black, freeze and silence detections into review markers",
+  "summary": "Detect candidates in the rendered export without letting a threshold erase editorial intent.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "FFmpeg",
+    "quality control",
+    "audio and video"
+  ],
+  "knowledge": {
+    "inputs": [
+      "video and audio stream mapping",
+      "output time base",
+      "threshold and minimum duration recorded per detector"
+    ],
+    "eventFields": [
+      "detector",
+      "stream",
+      "start/end",
+      "parameters",
+      "observed value where available",
+      "intent disposition"
+    ],
+    "guardrail": "Do not trim/remove on a detection alone. Open-ended events near EOF and silence in only one channel require a deliberate test."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Documents threshold- and duration-based black, freeze and silence detection and timestamp metadata.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "FFmpeg documents frame/audio threshold detectors and event metadata for black segments, freezes and silence.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+    "RES-FFMPEG-SOUND-QA",
+    "RES-FFPROBE-CONFORM-REPORT"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Use a small original reference export with an intentional pause and an accidental duplicate segment to tune a review list, not a destructive cleanup.",
+  "limitations": [
+    "No FFmpeg binary or test media run. Detector availability and reporting may differ by build."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
