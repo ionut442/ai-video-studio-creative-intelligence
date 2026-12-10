@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-306",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES",
+      "type": "reference",
+      "path": "References/REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+      "type": "reference",
+      "path": "References/REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "PLB-ROUGH-CUT-FIRST-RESPONSE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ROUGH-CUT-FIRST-RESPONSE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "PLB-ROUGH-CUT-FIRST-RESPONSE"
+  ],
+  "queue": "Research-Queue/2026-12-10-306.json",
+  "schema": "Schemas/record.schema.json"
+}

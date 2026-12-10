@@ -1847,3 +1847,9 @@
 - Added 2 candidates and improved 0. Library total: 574 unique records.
 - Firsthand Waru producers' notes qualify the single-shot premise; a linked original exercise makes concurrent viewpoint knowledge and source takes separately reviewable.
 - [Batch manifest](Manifests/2026-12-10-305.json) · [Local validation queue](Research-Queue/2026-12-10-305.json)
+
+## CI-20261210-306 · 2026-12-10 · Diagnose a picture note before changing the edit
+
+- Added 1 candidate and improved 2. Library total: 575 unique records.
+- Added The Rider's rough sound workflow; enriched The Quiet Girl's room perspective and the rough-cut screening playbook.
+- [Batch manifest](Manifests/2026-12-10-306.json) · [Local validation queue](Research-Queue/2026-12-10-306.json)

@@ -1,0 +1,78 @@
+{
+  "id": "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES",
+  "recordType": "reference",
+  "title": "The Rider: rough sound can prevent a false picture note",
+  "summary": "Alex O’Flinn treated editorial sound as an early blueprint, then pared back excessive wind while keeping a distant-thunder cue as a signature.",
+  "categories": [
+    "sound design",
+    "editing",
+    "screenings"
+  ],
+  "dimensions": [
+    "rough sound blueprint",
+    "ambient hierarchy",
+    "causal diagnosis"
+  ],
+  "knowledge": {
+    "workflow": "O’Flinn shaped the rough scene with sound before turnover, but separated designed intent from what supervising sound editor Paul Knox and his team would build.",
+    "decision": "Persistent naturalistic material is not one fader. Dense wind was reduced when it dominated the material; the intermittent distant storm remained a recurring identity cue.",
+    "proof": "Hold picture fixed, compare provisional production sound with a rights-cleared pass adding one contextual cue. Before discussing the treatment, ask viewers to mark the first flat or confusing beat and describe what on screen felt flat.",
+    "countertest": "If the same note persists when both versions remain dialogue-clear and carry the needed event cues, try the inverse test with picture trim changed and sound timing held fixed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.provideocoalition.com/aotc-the-rider/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand editor interview",
+      "notes": "O’Flinn covers rough cut as handoff concept, opening alternatives, wind versus thunder and misdiagnosed early screening notes."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.eyeforfilm.co.uk/feature/2019-01-02-chloe-zhao-and-brady-jandreau-in-conversation-on-brady-and-lane-scotts-injuries-the-script-sound-design-and-the-horses-eyes-in-the-rider-feature-story-by-anne-katrin-titze",
+      "accessed": "2026-12-10",
+      "medium": "firsthand writer/director interview",
+      "notes": "Zhao identifies persistent wind as an experiential design choice grounded in the plains."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "O’Flinn reports laying in sound early, retaining distant thunder as a signature but reducing excessive wind when it competed with the scene.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director says her persistent-wind idea was driven by the experience of the landscape; the editor's account documents how that idea was moderated in implementation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Temporarily strengthen only the sonic cue that gives a beat purpose before cutting ostensibly slow picture.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "PLB-ROUGH-CUT-FIRST-RESPONSE",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original quiet window scene with an offscreen weather cue and an uninterrupted picture edit. Keep a production-only rough and a sound-proposal rough with the same dialogue levels. Mark cues as essential timing, replaceable reference or temporary asset in the turnover.",
+  "limitations": [
+    "Firsthand testimony, not a listening log. No score, timing, loudness, or stem separations measured on the released film.",
+    "Keep examples safe and original; the workflow does not require recreation of any scene."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -12,13 +12,15 @@
     "character alignment",
     "camera height",
     "blocking",
-    "offscreen space"
+    "offscreen space",
+    "permeability to outside sound"
   ],
   "knowledge": {
     "still": "The girl stands beside an open yellow car door, looking down at a crouching adult who looks up. Open ground and shaded trees leave the pair to read against a distinct location.",
     "dp": "Kate McCullough describes bringing the camera near the character’s physical height and allowing less-understood information to remain outside the frame.",
     "dir": "Colm Bairéad relates the slower presentation to the viewer participating through the character’s perception and suggests inferred dialogue has a role.",
-    "inference": "Cáit can remain visible in an aligned third-person picture. The director's close perspective does not require the camera to occupy the exact position of her eyes."
+    "inference": "Cáit can remain visible in an aligned third-person picture. The director's close perspective does not require the camera to occupy the exact position of her eyes.",
+    "sound": "The director contrasts a home isolated from exterior farm sounds with a second interior where outside activity enters and varies by room. This makes the same narrative point-of-view strategy selectable separately through image omission and sound permeability."
   },
   "sources": [
     {
@@ -48,6 +50,20 @@
       "medium": "directly inspected distributor-published still",
       "notes": "Source image accessible from NEON film page.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://moveablefest.com/colm-bairead-quiet-girl/",
+      "medium": "firsthand director interview",
+      "notes": "Bairéad compares how exterior sounds enter two interiors and describes a subtle Atmos perspective choice.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S6",
+      "url": "https://www.berlinale.de/en/2022/programme/202204521.html",
+      "medium": "official festival credits",
+      "notes": "Spells and credits sound designer Steve Fanagan; the interview transcription differs.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -70,21 +86,31 @@
       "classification": "proposed_interpretation",
       "claim": "Closer height alignment can bring viewers into a character’s experience without giving them a literal optical POV.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Bairéad describes outside sounds as largely absent inside Cáit's family home but present and room-specific inside the other house. He also describes a small spatial change with the father's entrance, without specifying the mix settings.",
+      "sourceIds": [
+        "S5",
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV",
     "REF-MURINA-BLOCKING-AND-PLACE",
-    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY"
+    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
+    "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
-  "implementation": "Use the composition and testimony to design an original exchange where a person of different apparent height or position has the experience priority, without identifying or copying the film setup.",
+  "implementation": "Use the composition and testimony to design an original exchange where a person of different apparent height or position has the experience priority, without identifying or copying the film setup. For a separate stereo proof, keep the same dialogue and edit while trying room-dependent exterior bleed on an independent stem.",
   "limitations": [
-    "One still and maker testimony. No inferred camera height from this image, no measured pacing, no actor recreation and no clip playback."
+    "One still and maker testimony. No inferred camera height from this image, no measured pacing, no actor recreation and no clip playback.",
+    "No direct audio review. No claims about Atmos configuration, channel automation, or playback translation."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

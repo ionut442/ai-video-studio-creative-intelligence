@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-306",
+  "queue": [
+    {
+      "id": "Q-20261210-306-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES",
+        "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+        "PLB-ROUGH-CUT-FIRST-RESPONSE"
+      ],
+      "reason": "Firsthand case evidence, no original audience trials done.",
+      "completionEvidence": "Fixed-picture A/B with sound-only change; identical dialogue levels and independently dated beat notes, then one picture-only countertest if needed."
+    },
+    {
+      "id": "Q-20261210-306-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES",
+        "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION"
+      ],
+      "reason": "Maker descriptions are not a listening log.",
+      "completionEvidence": "Log public authorized excerpts with timestamps and described environmental changes; identify stereo vs spatial format, and leave Atmos behavior unknown without the correct presentation."
+    }
+  ]
+}
