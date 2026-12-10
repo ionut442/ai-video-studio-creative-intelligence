@@ -1,0 +1,167 @@
+{
+  "id": "RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA",
+  "recordType": "resource",
+  "title": "Diagnose screen-capture flicker in rows and across frames separately",
+  "summary": "A fixed camera setting can create visible row bands even when top-row brightness never changes over several frames. Check within-frame brightness and between-frame drift as different signals.",
+  "categories": [
+    "cinematography",
+    "on-set playback",
+    "quality control"
+  ],
+  "dimensions": [
+    "row-correlated brightness",
+    "exposure phase",
+    "screen-versus-camera timing"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Temporal brightness drift is not the same as row banding.",
+      "Moiré is a spatial sampling pattern that should be diagnosed with a separate framing/focus/camera test; display flicker is not established by seeing any stripe.",
+      "The monitor preview is not sufficient. Check an actual recorded sample and the decoded delivery."
+    ],
+    "originalNumericalFixture": {
+      "setup": "No physical flashing source or video generated. Analytic sinusoid level 0.5+0.3sin(2πft), simulated rows with start index i/24+j*(1/120)/200. For exposure T the mean is 0.5+0.3(cos(2πft)−cos(2πf(t+T)))/(2πfT). Sampled three frames and 200 rows per frame.",
+      "measurements": [
+        {
+          "freq": 240,
+          "exposureDen": 240,
+          "rowSpreadPerFrame": [
+            0,
+            0,
+            0
+          ],
+          "topPerFrame": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "freq": 240,
+          "exposureDen": 250,
+          "rowSpreadPerFrame": [
+            0.024934,
+            0.024934,
+            0.024934
+          ],
+          "topPerFrame": [
+            0.501563,
+            0.501563,
+            0.501563
+          ]
+        },
+        {
+          "freq": 240,
+          "exposureDen": 400,
+          "rowSpreadPerFrame": [
+            0.302731,
+            0.302731,
+            0.302731
+          ],
+          "topPerFrame": [
+            0.643957,
+            0.643957,
+            0.643957
+          ]
+        },
+        {
+          "freq": 235,
+          "exposureDen": 240,
+          "rowSpreadPerFrame": [
+            0.012755,
+            0.012757,
+            0.012756
+          ],
+          "topPerFrame": [
+            0.500417,
+            0.506256,
+            0.502821
+          ]
+        },
+        {
+          "freq": 240,
+          "exposureDen": 120,
+          "rowSpreadPerFrame": [
+            0,
+            0,
+            0
+          ],
+          "topPerFrame": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "meaning": "At exact 240 Hz and exposure 1/400 s, a static 0.302731 normalized row spread repeats without top-row drift. At exact full-cycle 1/240 s, spread goes to zero in this ideal model. A nearby off-frequency case drifts. Never copy those parameters to a real device as a guarantee or test people with flashing patterns."
+    },
+    "protocol": "Record a harmless static slate rather than a flashing sequence. Document screen, refresh and processing preset, cameras/shutter family, intended frame rates and display brightness. Include camera movement and planned depth placement; compare guard against moiré, banding, false color, and retention of essential text."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bromptontech.com/recreating-reality-synchronisation-artefacts/",
+      "accessed": "2026-12-10",
+      "medium": "manufacturer technical note",
+      "notes": "Distinguishes camera/display synchronization and horizontal banding."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bromptontech.com/recreating-reality-eliminating-artefacts/",
+      "accessed": "2026-12-10",
+      "medium": "manufacturer technical note",
+      "notes": "Discusses testing actual panels and moves, including factors other than refresh."
+    },
+    {
+      "id": "S3",
+      "url": "https://helpguide.sony.net/ilc/2440/v1/en/contents/201h_anti_flicker_comparison.html",
+      "accessed": "2026-12-10",
+      "medium": "model-specific camera guidance",
+      "notes": "Distinguishes timing functions and notes possible divergence between monitoring and recorded image."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Manufacturers distinguish phase/shutter effects and warn that the camera preview can diverge from captured output; no universal anti-flicker values are asserted.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original code evaluated 200 simulated rows across three frame origins in five conditions. A 240 Hz/1/400 s case had repeatable 0.302731 row spread while top-row brightness stayed constant, and 240 Hz/1/240 s eliminated spread in the ideal calculation.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Place row-variance and between-frame checks alongside separate moiré and text-quality reviews so differing artifacts are not treated with one preset.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE",
+    "TEC-STOPMOTION-STATIC-FLICKER-CONTROL",
+    "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a fixed exposure test of the actual display playing a steady neutral safe image and decode the file. Compare row averages in a screen-only crop across several frames. Repeat with actual framing/movement to catch other patterns. If needed, use professional help and model-specific instructions, or replace the display in post.",
+  "limitations": [
+    "Original numeric sinusoid only, not a sensor simulator or proof of panel PWM, camera menus, studio compatibility or safe flashing thresholds.",
+    "No recorded device sample taken here. Never use these frequencies as general recommendations."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

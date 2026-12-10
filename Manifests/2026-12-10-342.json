@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-342",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA",
+      "type": "resource",
+      "path": "Resources/RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-342.json",
+  "schema": "Schemas/record.schema.json"
+}

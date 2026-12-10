@@ -2063,3 +2063,9 @@
 - Added 1 candidate and improved 1. Library total: 615 unique records.
 - Inspected two static examples directly and linked an actionable style on recurring colour without a uniform scene tint.
 - [Batch manifest](Manifests/2026-12-10-341.json) · [Local validation queue](Research-Queue/2026-12-10-341.json)
+
+## CI-20261210-342 · 2026-12-10 · Separate static screen-row bands from brightness drift over time
+
+- Added 1 candidate and improved 0. Library total: 616 unique records.
+- Added a manufacturer-grounded QA resource and a safe numerical fixture with no generated flashing media.
+- [Batch manifest](Manifests/2026-12-10-342.json) · [Local validation queue](Research-Queue/2026-12-10-342.json)

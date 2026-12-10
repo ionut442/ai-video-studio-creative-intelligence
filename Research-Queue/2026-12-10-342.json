@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-342",
+  "queue": [
+    {
+      "id": "Q-20261210-342-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA"
+      ],
+      "reason": "Model numbers and physical panel behavior remain unverified.",
+      "completionEvidence": "Record and decode a steady original slate on the intended display and camera, and independently log rows, physical move/moire, and temporal drift."
+    }
+  ]
+}
