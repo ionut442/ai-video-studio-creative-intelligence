@@ -1,0 +1,86 @@
+{
+  "id": "PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS",
+  "recordType": "playbook",
+  "title": "Exchange rough picture and material sound before either is frozen",
+  "summary": "For tactile, invented worlds, use one early pass to compare recordings to visual materials. Keep an exception log so a deliberate mismatch or processed cue is not treated as a rule break to erase later.",
+  "categories": [
+    "sound design",
+    "animation",
+    "production methodology"
+  ],
+  "dimensions": [
+    "source palette",
+    "picture-sound iteration",
+    "provenance",
+    "sound exceptions"
+  ],
+  "knowledge": {
+    "brief": "Make an original small object scene with one recurring location rhythm, one physical contact event and an offscreen change. Document a sound direction that can be tried before picture lock: record rather than simulate a small set of safe materials, keep levels comfortable, and add an exception only for a clear narrative job.",
+    "sequence": [
+      "Send a labeled rough visual fragment with one anchor action to sound. Return a recording-led pass and one explicitly different sound hypothesis, without overwriting the working picture.",
+      "Screen muted, audio-only and together. Alter the picture finish or position only if the alternate sound changes which event makes sense; otherwise preserve the picture beat.",
+      "Keep an exception register: cue ID, originally proposed rule, approved change, why, source/permission and release version. A library recording on a previous project must not be copied over without written or licensed clearance."
+    ],
+    "acceptance": "A reviewer can identify the intended material or distinguish intentional ambiguity from a timing error. Compare authorization and provenance for every versioned asset, not just final renders."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://artes.uchile.cl/noticias/189945/claudio-vargas-y-su-experiencia-con-el-sonido-en-creacion-audiovisual",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview in Spanish",
+      "notes": "Vargas describes early-stage thinking, working in fragments, and varied production recordings."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.walkerart.org/reader/ten-rules-animating-the-wolf-house-cristobal-leon-and-joaquin-cocina/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview",
+      "notes": "León describes initial sound rules and acknowledges later selective exceptions."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.revistaceroenconducta.com/escritos/crear-cadaveres-conversacion-con-joaquin-cocina-codirector-de-la-casa-lobo/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview in Spanish",
+      "notes": "Cociña describes exchanging picture fragments and returning sound responses and new proposals."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Vargas describes developing sound on fragments over a lengthy project, and Cociña describes iterative picture/sound exchange.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "León says some library or manipulated sounds were used at the later stage despite earlier constraints.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve creative constraints by recording why specific exceptions serve the piece, not by pretending no exceptions happened.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF",
+    "TEC-FICTION-REPLAY-INFLECTION-SOURCE-TEST",
+    "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short original timeline shared as a low-res reference, with named scratch cues and original material provenance. Compare passage variants at comfortable, matched playback.",
+  "limitations": [
+    "No film audio, source recordings or playback heard; original production test has not been run. Other-project material mentioned by the maker is not a permission claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -34,6 +34,13 @@
       "accessed": "2026-12-10",
       "medium": "festival programme and primary filmmaker interview",
       "notes": "Confirms makers and project; participants describe the range of materials and a sustained sculptural process."
+    },
+    {
+      "id": "S3",
+      "url": "https://artes.uchile.cl/noticias/189945/claudio-vargas-y-su-experiencia-con-el-sonido-en-creacion-audiovisual",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Developing sound on fragments and opportunity for early creative input."
     }
   ],
   "observations": [
@@ -58,12 +65,20 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Vargas describes developing sounds in fragments and drawing on material from varied settings. This evidence concerns workflow, not what is identifiable in the released track.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
     "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS",
-    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH",
+    "PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "For an original tabletop concept prove three states with paper marks and one simple object: drawing carries action, object takes it, drawing returns without erasing the trace. Keep a clean reset and check recognition before adding camera motion.",
@@ -74,5 +89,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

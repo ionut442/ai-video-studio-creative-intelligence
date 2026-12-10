@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-176",
+  "queue": [
+    {
+      "id": "Q-20261210-176-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS"
+      ],
+      "reason": "Audio and picture fixture not created.",
+      "completionEvidence": "Two paired rough-to-finish passes, explicit versions and an exception and provenance register."
+    },
+    {
+      "id": "Q-20261210-176-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+      ],
+      "reason": "No sound heard.",
+      "completionEvidence": "Authorized release locators and separate description of heard signals versus documented capture methods."
+    }
+  ]
+}

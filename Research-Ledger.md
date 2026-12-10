@@ -1067,3 +1067,9 @@
 - Added 1 candidate and improved 1. Library total: 400 unique records.
 - Checked the original Cryptomatte spec and renderer documentation; linked it to existing EXR guidance and queued an overlapping-object proof.
 - [Batch manifest](Manifests/2026-12-10-175.json) · [Local validation queue](Research-Queue/2026-12-10-175.json)
+
+## CI-20261210-176 · 2026-12-10 · The Wolf House: iterate picture and tactile sound, and document exceptions
+
+- Added 1 candidate and improved 1. Library total: 401 unique records.
+- Added an original cross-department playbook grounded in first-person sound and director accounts; the film reference now distinguishes material and auditory workflows.
+- [Batch manifest](Manifests/2026-12-10-176.json) · [Local validation queue](Research-Queue/2026-12-10-176.json)
