@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-255",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+      "type": "resource",
+      "path": "Resources/RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+      "type": "resource",
+      "path": "Resources/RES-AE-ESSENTIAL-TITLE-PROPERTIES.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+  ],
+  "queue": "Research-Queue/2026-12-10-255.json",
+  "schema": "Schemas/record.schema.json"
+}

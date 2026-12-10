@@ -23,7 +23,8 @@
       "Edit a nested Source Text value using the Essential Property menu rather than selecting the text on the parent canvas.",
       "Record for each credit which values must inherit from the source and which are personal to this card. Test controlled Pull and Push on a scratch copy; on the working template do not push a personal name or a per-card line break to the shared default.",
       "On the same temporary composition include one linked card, one intentional override and one stress case with long descenders and stacked role/name. Duplicate or relocate the host, test fit and check the intended shared accent change has not propagated to a deliberately unlinked accent."
-    ]
+    ],
+    "copyLocale": "Keep original editorial copy and a separately approved display string if a template calls for all caps. For Turkish role or location text, associate language with each field rather than with the overall project; check that a shared style revision does not silently re-case a local override."
   },
   "sources": [
     {
@@ -60,7 +61,8 @@
   ],
   "relatedIds": [
     "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
-    "TEC-WIDTH-BUDGET-TYPE"
+    "TEC-WIDTH-BUDGET-TYPE",
+    "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Run an isolated three-card revision rehearsal: one local text revision, one shared style revision, then a deliberate relink on a scratch copy. Inspect line lengths, clipping and layout at the settled and entering poses.",
@@ -71,5 +73,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

@@ -1,0 +1,86 @@
+{
+  "id": "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+  "recordType": "resource",
+  "title": "Turkish title templates: uppercase the display copy in its language",
+  "summary": "Preserve the editable source and use locale-aware display casing so capital dots are correct in Turkish titles and lower thirds.",
+  "categories": [
+    "Typography",
+    "Resources"
+  ],
+  "dimensions": [
+    "locale-aware casing",
+    "template QA",
+    "copy preservation"
+  ],
+  "knowledge": {
+    "unicode": "Unicode distinguishes Turkish i → İ and ı → I under locale-aware uppercasing. The default mapping used for unrelated language strings is not interchangeable.",
+    "runtime": "A JavaScript renderer implementing ECMA-402 can explicitly case Turkish fields with toLocaleUpperCase('tr'). Do not assume the same implementation in a host expression engine, font feature or design application. Approve literal localized display copy where the implementation is not verified.",
+    "fixture": "Test Istanbul vocabulary with correct approved forms: İstanbul → İSTANBUL and ışık → IŞIK. Use a separate English field such as light → LIGHT. Pair examples with an accent-aware name and an unmodified source text field.",
+    "fit": "Proof both metrics and render appearance: dotted uppercase letters need vertical clearance in reveals; fallback font and case changes can alter measured width, line breaks and alignment."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://unicode.org/faq/casemap_charprop.html",
+      "accessed": "2026-12-10",
+      "medium": "official Unicode FAQ",
+      "notes": "Documents language-specific casing and dotted/dotless case pairs."
+    },
+    {
+      "id": "S2",
+      "url": "https://tc39.es/ecma402/#sup-string.prototype.tolocaleuppercase",
+      "accessed": "2026-12-10",
+      "medium": "official web standard",
+      "notes": "Defines locale-sensitive uppercasing; not a guarantee of implementation in a particular authoring host."
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/essential-properties/essential-properties.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe documentation",
+      "notes": "Describes scoped Source Text overrides and linking."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Turkish dotted lowercase i and dotless lowercase ı map to different uppercase characters.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "ECMA-402 specifies a locale input whereas Adobe separately describes nested override behavior.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing approved glyphs before and after the animation catches wrong casing, lost dots and type fallback that text-only proofing can miss.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+    "RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA",
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Populate adjacent English and Turkish cards with editable source and approved display copy. Check known case pairs in the target runtime, inspect the settled frame and first fully readable frame, and compare the highest dot on the revealed title to the mask. Verify that changing one field’s language or local override leaves neighbouring cards intact. If unsupported, use approved literal display copy instead of replacing all i characters.",
+  "limitations": [
+    "Specification-backed expected strings only; host runtimes, fonts, mask timing and local rendering not exercised."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

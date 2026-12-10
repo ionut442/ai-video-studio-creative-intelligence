@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-255",
+  "queue": [
+    {
+      "id": "Q-20261210-255-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+        "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+      ],
+      "reason": "Prove field-scoped case mapping and override isolation in real renders.",
+      "completionEvidence": "Document runtime/version, source/display strings, known pairs, reveal frames and sibling unchanged checks."
+    }
+  ]
+}

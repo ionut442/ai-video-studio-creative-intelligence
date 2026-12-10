@@ -1541,3 +1541,9 @@
 - Added 2 candidates and improved 0. Library total: 528 unique records.
 - Firsthand İstanbul NOW and Informal Project case studies. Playback and original implementation remain unverified.
 - [Batch manifest](Manifests/2026-12-10-254.json) · [Local validation queue](Research-Queue/2026-12-10-254.json)
+
+## CI-20261210-255 · 2026-12-10 · Turkish locale-aware title casing and independent Adobe template overrides
+
+- Added 1 candidate and improved 1. Library total: 529 unique records.
+- Cross-linked Unicode/ECMA guidance and the existing After Effects instance title resource; host checks queued.
+- [Batch manifest](Manifests/2026-12-10-255.json) · [Local validation queue](Research-Queue/2026-12-10-255.json)
