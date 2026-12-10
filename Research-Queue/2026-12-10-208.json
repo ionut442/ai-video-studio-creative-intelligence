@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-208",
+  "queue": [
+    {
+      "id": "Q-20261210-208-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-CANAL-ENCUENTRO-SHARED-FRAME-DIFFERENT-ROLES",
+        "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION"
+      ],
+      "reason": "Check owner, card function and actionable detail independently.",
+      "completionEvidence": "Two original three-card packages, equivalent exports and separate scores."
+    }
+  ]
+}

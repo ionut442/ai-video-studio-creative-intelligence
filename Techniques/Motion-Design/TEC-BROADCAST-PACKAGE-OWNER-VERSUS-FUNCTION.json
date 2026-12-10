@@ -1,0 +1,61 @@
+{
+  "id": "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION",
+  "recordType": "technique",
+  "title": "Score owner recognition and card job separately in broadcast identity",
+  "summary": "Blind-test shuffled ident, schedule and promo cards to catch a family that looks consistent but gives viewers the wrong first reading or no clear next action.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "broadcast editorial hierarchy",
+    "identity consistency",
+    "package testing"
+  ],
+  "knowledge": {
+    "setup": [
+      "Make a thematic ident, a daily menu, and a program promo with the same original organizer token.",
+      "Keep the token familiar, but give each function a dominant cue: thematic image, time-and-title grid or program promise.",
+      "Create a deliberately over-unified control that uses identical title grid and entrance across functions, with the same image and copy pool."
+    ],
+    "check": "After each silent viewing, ask who presented it, what kind of card it was, and whether a time/title was meant to be read. Score each separately before ranking style. Test at the smallest delivery crop and freeze-frame after an early edit.",
+    "failure": "If utility reads as a decorative ident, change hierarchy, information density or the first stable state before amplifying the logo."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://foroalfa.org/articulos/grafica-para-el-canal-encuentro",
+      "accessed": "2026-12-10",
+      "medium": "Steinbranding’s first-person design case",
+      "notes": "Documents the shared mark logic, diverse surface treatments and air/off-air scope."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The same brand assignment covered on-air and off-air communication and presents separate ident and menu roles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Shuffling roles prevents neighboring cards from doing a utility card’s identification work for it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CANAL-ENCUENTRO-SHARED-FRAME-DIFFERENT-ROLES",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build the standard and over-unified variants with original neutral footage. Keep distribution size, exposure duration and copy constant. Record a small test matrix for owner, function and actionable detail; fix the weakest first-use function.",
+  "limitations": [
+    "Original comparison not run and no general benchmark claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

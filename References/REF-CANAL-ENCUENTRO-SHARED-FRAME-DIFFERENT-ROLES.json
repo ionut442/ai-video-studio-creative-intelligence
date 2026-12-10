@@ -1,0 +1,95 @@
+{
+  "id": "REF-CANAL-ENCUENTRO-SHARED-FRAME-DIFFERENT-ROLES",
+  "recordType": "reference",
+  "title": "Canal Encuentro: use a shared symbol while keeping each broadcast card’s job visible",
+  "summary": "Steinbranding describes one civic/educational mark connecting portraits, language-focused idents and schedule formats. A shared graphic family need not force viewers to decode the same thing on every card.",
+  "categories": [
+    "Motion-Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "broadcast graphics",
+    "on-air identity",
+    "function recognition"
+  ],
+  "knowledge": {
+    "mark": "The case describes a hand-drawn equals sign and opposing negative-space E forms inside a TV-proportioned container. It ties promotion entrances and exits to the mark’s shape but gives the palette broader range.",
+    "sample": "The public sample boards labeled ID Gente, ID Lenguas and Menú Día were reviewed individually. They are separate examples, not sequential frames of a single ident.",
+    "crossCheck": "A same-channel design review can ask both who made the card and what the viewer can do with it (recognize a thematic interstitial, read a menu or follow a program announcement)."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://foroalfa.org/articulos/grafica-para-el-canal-encuentro",
+      "accessed": "2026-12-10",
+      "medium": "Steinbranding’s first-person design case",
+      "notes": "Documents the shared mark logic, diverse surface treatments and air/off-air scope."
+    },
+    {
+      "id": "S2",
+      "url": "https://foroalfa.org/imagenes/articulos/Steinbranding/Canal_Encuentro/Canal_Encuentro_ID_Gente.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "Labeled ID Gente in the case."
+    },
+    {
+      "id": "S3",
+      "url": "https://foroalfa.org/imagenes/articulos/Steinbranding/Canal_Encuentro/Canal_Encuentro_ID_Lenguas.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "Labeled ID Lenguas in the case."
+    },
+    {
+      "id": "S4",
+      "url": "https://foroalfa.org/imagenes/articulos/Steinbranding/Canal_Encuentro/Canal_Encuentro_menu_dia.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "Labeled Menú Día in the case."
+    },
+    {
+      "id": "S5",
+      "url": "https://cuadernosinfo.uc.cl/index.php/cdi/article/view/22757",
+      "accessed": "2026-12-10",
+      "medium": "original academic case study",
+      "notes": "Research authors discuss the original identity program and cross-screen brand context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a common mark shape that carries across pieces alongside variation in palette and visual resources.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three separate labeled boards are published for Gente, Lenguas and Menú Día; the menu groups more actionable text than the ident samples.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A shared origination cue is strongest when the functional hierarchy also remains immediately legible.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION",
+    "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+    "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original mark for an invented learning channel. Build a thematic ident and a schedule card using one shared structural cue, then verify both channel recognition and which card contains time information.",
+  "limitations": [
+    "Three public still boards only; no video or rhythmic/sonic comparisons. This record refers to the Steinbranding launch-era case, not subsequent Canal Encuentro refreshes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

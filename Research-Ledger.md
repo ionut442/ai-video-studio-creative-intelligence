@@ -1259,3 +1259,9 @@
 - Added 2 candidates and improved 0. Library total: 449 unique records.
 - Consulted the filmmaker interview, portfolio and one public IFFR image; added a permissioned voice/image comparison without playback claims.
 - [Batch manifest](Manifests/2026-12-10-207.json) · [Local validation queue](Research-Queue/2026-12-10-207.json)
+
+## CI-20261210-208 · 2026-12-10 · Canal Encuentro: separate on-air family recognition from each card’s job
+
+- Added 2 candidates and improved 0. Library total: 451 unique records.
+- Read the studio’s primary case and three public sample boards, distinguished launch-era scope, and designed a shuffled-role comparison.
+- [Batch manifest](Manifests/2026-12-10-208.json) · [Local validation queue](Research-Queue/2026-12-10-208.json)
