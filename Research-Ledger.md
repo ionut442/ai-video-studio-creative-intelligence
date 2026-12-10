@@ -1445,3 +1445,9 @@
 - Added 2 candidates and improved 0. Library total: 503 unique records.
 - Read two credited filmmaker interviews and added an original archival-reading cadence test. No footage or sound inspected.
 - [Batch manifest](Manifests/2026-12-10-238.json) · [Local validation queue](Research-Queue/2026-12-10-238.json)
+
+## CI-20261210-239 · 2026-12-10 · Animest 21: preserve a modular mascot through the animatic handoff
+
+- Added 2 candidates and improved 0. Library total: 505 unique records.
+- Inspected three maker-portfolio images and credited production notes. Added an original fixed-versus-flexible mascot test; no media playback or software use.
+- [Batch manifest](Manifests/2026-12-10-239.json) · [Local validation queue](Research-Queue/2026-12-10-239.json)

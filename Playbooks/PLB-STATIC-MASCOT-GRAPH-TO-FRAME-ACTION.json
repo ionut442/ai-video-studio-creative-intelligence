@@ -1,0 +1,66 @@
+{
+  "id": "PLB-STATIC-MASCOT-GRAPH-TO-FRAME-ACTION",
+  "recordType": "playbook",
+  "title": "Test a modular static mascot before translating the animatic into another tool",
+  "summary": "Keep an identity anchor, motion pose paths and printed fallbacks separately reviewable. Make sure a tool handoff preserves the intended act, not just the apparent geometry.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "character identity",
+    "cross-tool animation",
+    "graphic handoff"
+  ],
+  "knowledge": {
+    "map": [
+      "Draw original neutral, compressed and expanded states; state which part preserves recognition in all three.",
+      "Lock primary contact and change of direction in a small animatic before translating. Export pose references and a simple timing cue list separately.",
+      "Compare animated extremes against a one-colour and reduced-size static application. Where type is required, review it outside the malleable character layer."
+    ],
+    "acceptance": "The next animator can identify the gesture and invariant from the handoff; the character still reads in an isolated frame; text and events do not depend on texture or sound."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://luizstockler.com/work/animest-21",
+      "accessed": "2026-12-10",
+      "medium": "firsthand art and animation director’s portfolio",
+      "notes": "Stockler describes the modular hero, static and physical deliverables, locked 2D animatic, Blender frame tracing and personal sound-design role."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.animest.ro/en/about",
+      "accessed": "2026-12-10",
+      "medium": "festival organizer’s official context",
+      "notes": "Identifies the festival’s Bucharest roots; the motion workflow is from the maker."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Stockler distinguishes a hero design used in physical pieces from its animated treatment and names the animatic as a guide.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Static, silhouette and motion-extreme tests can expose a handoff that preserves the drawing but changes the character.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ANIMEST21-PRINT-MASCOT-TO-MODULAR-ANIMATIC",
+    "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use any existing authorized tool or pencil test. Create new assets, review three selected authored frames and a static layout, and log any deliberate deviation at the motion handoff.",
+  "limitations": [
+    "Original fixture unrun and no actual partner production files or assets inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

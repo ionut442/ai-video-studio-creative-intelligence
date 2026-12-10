@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-239",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-ANIMEST21-PRINT-MASCOT-TO-MODULAR-ANIMATIC",
+      "type": "reference",
+      "path": "References/REF-ANIMEST21-PRINT-MASCOT-TO-MODULAR-ANIMATIC.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-STATIC-MASCOT-GRAPH-TO-FRAME-ACTION",
+      "type": "playbook",
+      "path": "Playbooks/PLB-STATIC-MASCOT-GRAPH-TO-FRAME-ACTION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-239.json",
+  "schema": "Schemas/record.schema.json"
+}

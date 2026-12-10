@@ -1,0 +1,96 @@
+{
+  "id": "REF-ANIMEST21-PRINT-MASCOT-TO-MODULAR-ANIMATIC",
+  "recordType": "reference",
+  "title": "Animest 21: carry a printed mascot into motion through modular parts",
+  "summary": "Luiz Stockler describes making the same hero recognizable on festival print pieces and in an animated trailer by treating its body as a set of independently reconfigurable forms.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "festival identity",
+    "modular mascot",
+    "animatic handoff"
+  ],
+  "knowledge": {
+    "process": "The maker says the simplified hero gave him a set of modular circle-based parts. He roughed out the sequence in Adobe Animate, locked the animatic and used it to guide frame tracing in Blender, then designed sound.",
+    "assets": "The portfolio describes posters, venue graphics, apparel, tickets and digital variants. Preserve information hierarchy where movement is absent, rather than assuming a static pose captures the motion idea by itself.",
+    "scope": "Inspected the public images linked as the case header detail, one poster image and first onsite material photograph (in listed order links 9, 12 and 20 in the artifact’s gallery). No animation or sound played."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://luizstockler.com/work/animest-21",
+      "accessed": "2026-12-10",
+      "medium": "firsthand art and animation director’s portfolio",
+      "notes": "Stockler describes the modular hero, static and physical deliverables, locked 2D animatic, Blender frame tracing and personal sound-design role."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.animest.ro/en/about",
+      "accessed": "2026-12-10",
+      "medium": "festival organizer’s official context",
+      "notes": "Identifies the festival’s Bucharest roots; the motion workflow is from the maker."
+    },
+    {
+      "id": "S3",
+      "url": "https://framerusercontent.com/images/HFTwKt6pjRmwDZj3TXNHN6RQLY.png?height=2813&width=2250",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio still",
+      "notes": "First selected static identity image."
+    },
+    {
+      "id": "S4",
+      "url": "https://framerusercontent.com/images/pafiVX3ytwiNqThq1hglOPqsPWc.png?height=2813&width=2250",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio still",
+      "notes": "Second selected static design image."
+    },
+    {
+      "id": "S5",
+      "url": "https://framerusercontent.com/images/0rcHKpQnzObvxCUR6ig6APQlTM.jpg?height=1365&width=2048",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio photo",
+      "notes": "First selected physical/application image."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker documents a locked 2D animatic-to-Blender handoff and independent sound-design work.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three separate selected stills made the visual materials available for comparison; they are not continuous frames.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A shared construction rule can preserve recognition without making static and animated deliverables identical.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-STATIC-MASCOT-GRAPH-TO-FRAME-ACTION",
+    "TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Invent an unrelated character from a small set of simple forms. Lock a rough animatic and map stable and flexible parts, then proof the same brand on a static badge and at one animated deformation extreme.",
+  "limitations": [
+    "No frame counts, track analysis, audio, moving footage or replication. One maker’s choice is not a requirement for specific apps."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
