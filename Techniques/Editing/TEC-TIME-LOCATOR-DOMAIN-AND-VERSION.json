@@ -1,0 +1,85 @@
+{
+  "id": "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION",
+  "recordType": "technique",
+  "title": "Label which clock a reference or edit note is using",
+  "summary": "A source-media timecode, sequence timecode and elapsed player timestamp can point to different frames. Include the release identity and clock domain with every frame-specific handoff.",
+  "categories": [
+    "editing",
+    "production methodology",
+    "reference QA"
+  ],
+  "dimensions": [
+    "timecode",
+    "version provenance",
+    "local validation",
+    "broadcast"
+  ],
+  "knowledge": {
+    "fields": [
+      "Source URL or internal asset ID and exact visible version, language edit and aspect ratio when relevant.",
+      "Locator domain: gallery item, elapsed player time, source start timecode, editorial sequence timecode, or export frame number.",
+      "Declared frame rate and drop-frame/non-drop-frame convention when known; otherwise mark only an approximate elapsed locator.",
+      "A visual or sound landmark that lets a second reviewer re-find the moment even if a platform inserts preroll.",
+      "Exact head/tail semantics and starting offset when passing a clip range to another tool."
+    ],
+    "distinction": "Changing timecode reporting can change displayed labels without changing frame order or playback rate. Drop-frame naming is a numbering policy; do not promise frames were removed. A player’s elapsed timer is not automatically an embedded source timecode.",
+    "review": [
+      "Verify first frame and a later distinctive event against the exact cut with a second reviewer.",
+      "For transfer or conform, resolve the label against source and sequence independently before moving cues or altering speed.",
+      "Never publish a source timestamp derived only from a gallery number, transcript snippet, or unobserved model guess."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2310/_index.html",
+      "medium": "Apple technical note on timecode metadata",
+      "notes": "Explains association of a timecode sample and frame numbers and distinguishes drop-frame flag from other format data.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/apply-labeling/choose-timecode-display-format.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Describes displaying source timecode or a reset-zero view.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/nl/premiere/desktop/edit-projects/change-clip-sequence/sequence-settings-reference.html",
+      "medium": "Adobe Premiere sequence reference",
+      "notes": "Discusses what changing display format alters versus sequence/clip frame rates.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Apple describes explicit timecode format flags and frame association, and Premiere documents distinct display choices.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pair a verified time locator with the represented release and a content landmark to prevent false precision during handoff.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DESIGN-TALKS-PLUS-TITLE-VERSION",
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original clip with visible countdown and one later marker. Compare an editorial sequence with nonzero start, source-media clock, elapsed player time and a second export including preroll. Ask a second reviewer to find the cue using the recorded locator plus content anchor.",
+  "limitations": [
+    "No timecode conversion code, renderer or local NLE behavior tested. Interpret media-specific timecode with its actual format rather than assuming a universal string convention."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

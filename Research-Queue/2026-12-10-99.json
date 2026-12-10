@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-99",
+  "queue": [
+    {
+      "id": "Q-20261210-99-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+      ],
+      "reason": "No cross-clock handoff tested.",
+      "completionEvidence": "An original clip with start offsets, two exports and matching cue recovery by a second reviewer."
+    }
+  ]
+}

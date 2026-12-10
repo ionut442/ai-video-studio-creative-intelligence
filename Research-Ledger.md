@@ -605,3 +605,9 @@
 - Added 1 candidate and improved 0. Library total: 289 unique records.
 - Compared prepared art planes with documented single-image reconstruction limits. Queued local overscan, cutout-edge and source-integrity checks. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-98.json) · [Local validation queue](Research-Queue/2026-12-10-98.json)
+
+## CI-20261210-99 · 2026-12-10 · Editorial handoff: keep source timecode, sequence clock and player timestamps distinct
+
+- Added 1 candidate and improved 0. Library total: 290 unique records.
+- Used Apple and Adobe documentation to define versioned reference locators and a cue handoff exercise. No real media timing guessed. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-99.json) · [Local validation queue](Research-Queue/2026-12-10-99.json)
