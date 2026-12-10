@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-139",
+  "queue": [
+    {
+      "id": "Q-20261210-139-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-HOUNDS-LIGHT-FOR-UNMARKED-BLOCKING"
+      ],
+      "reason": "No camera movement or sequence inspected.",
+      "completionEvidence": "Permitted version and shot locators distinguishing paths, contrast and focus choices from maker testimony."
+    }
+  ]
+}

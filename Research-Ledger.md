@@ -845,3 +845,9 @@
 - Added 2 candidates and improved 0. Library total: 344 unique records.
 - Used firsthand director/cinematographer materials and one official still, distinguishing the two inspected promotional posters from film evidence. Queued audio and chronology validation.
 - [Batch manifest](Manifests/2026-12-10-138.json) · [Local validation queue](Research-Queue/2026-12-10-138.json)
+
+## CI-20261210-139 · 2026-12-10 · Hounds: give performance room while controlling what the audience can see
+
+- Added 1 candidates and improved 0. Library total: 345 unique records.
+- Inspected three credited festival stills, used one for the visual claim, and added the AFC discovery index with API and reuse unknowns marked explicitly.
+- [Batch manifest](Manifests/2026-12-10-139.json) · [Local validation queue](Research-Queue/2026-12-10-139.json)

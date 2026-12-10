@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 29,
+  "total": 30,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -995,6 +995,41 @@
         "https://www.awn.com/animationworld/jonas-poher-rasmussen-talks-flee",
         "https://www.awn.com/animationworld/scavengers-reign-unpacking-free-spirited-asmr-mind-trip"
       ]
+    },
+    {
+      "id": "afcinema",
+      "name": "AFC cinematography association",
+      "url": "https://www.afcinema.com/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "cinematography",
+        "lighting",
+        "colour workflows",
+        "production stories"
+      ],
+      "contentCategories": "Public association and filmographies; credited interviews, festival roundups, craft coverage and newsletters.",
+      "searchAndFilters": "Browse Films AFC by listed cinematographer or use curated festival roundups; some direct URLs did not load in text inspection.",
+      "productionCredits": "Member and film indexes link by operator; use project-specific author and image captions and cross-check role with title credits.",
+      "writtenEvidence": "Association presentation, film index and search-indexed Cannes 2023 roundup; independently read first-person Berrada interview via ARRI.",
+      "visualEvidence": "Photo and interview examples vary; AFC gallery pixels were not inspected in this pass.",
+      "audiovisualEvidence": "The index describes some external video interviews; none played in this pass.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No AFC-authorized programmatic catalogue API substantiated in targeted public search; existence and reuse permission are unknown."
+      },
+      "access": "Public indexed pages, but some article/direct lookups were not available in the text tool. No sign-in attempted.",
+      "licensing": "Public discovery and original notes only. No official license for reuse of interviews, embedded videos or images verified. Respect project and photographer credits.",
+      "researchValue": "Find credited production choices in French and some English; especially useful for comparing camera, grip, lighting and grade decisions on international work.",
+      "limitations": "A direct credit is required before attributing a shot. An unavailable article result does not imply site denial or general exclusivity.",
+      "evidenceUrls": [
+        "https://www.afcinema.com/Presentation-de-l-AFC-12869.html",
+        "https://www.afcinema.com/spip.php?page=films",
+        "https://www.afcinema.com/Les-entretiens-au-Festival-de-Cannes-2023.html"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
     }
   ]
 }

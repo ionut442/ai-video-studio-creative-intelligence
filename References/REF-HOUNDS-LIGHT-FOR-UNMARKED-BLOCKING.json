@@ -1,0 +1,87 @@
+{
+  "id": "REF-HOUNDS-LIGHT-FOR-UNMARKED-BLOCKING",
+  "recordType": "reference",
+  "title": "Hounds (Les Meutes): light the usable space instead of a fixed mark",
+  "summary": "Amine Berrada describes prioritizing performer freedom and camera access while letting darkness and directional sources control what can be seen.",
+  "categories": [
+    "Moroccan cinema",
+    "cinematography",
+    "lighting",
+    "production"
+  ],
+  "dimensions": [
+    "blocking freedom",
+    "light placement",
+    "night contrast",
+    "face readability"
+  ],
+  "knowledge": {
+    "choice": [
+      "Berrada describes lighting to allow degrees of movement, keeping light support out of the actors’ ground space where he could, and shooting handheld to follow unmarked performance.",
+      "With darkness as a starting point, pick the few meaningful features that can be read. He describes choosing directional city light and small color-contrast sources, not filling every dark area.",
+      "Berrada used the same camera model as on Banel & Adama, but his comparisons emphasize crew decisions and story needs rather than assuming a camera creates a consistent look."
+    ],
+    "locator": "First credited production image after the photocall in Cannes gallery: foreground man in a white undershirt and figure behind him; warm rectangular sources behind cool/neutral darker regions. The still cannot identify the lamps or actual capture hour."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/amine-berrada-on-shooting-cannes-hits-hounds-and-banel-and-adama",
+      "accessed": "2026-12-10",
+      "medium": "first-person cinematographer interview",
+      "notes": "Handheld decisions, room to move, light placement, local sources and counterpoint with Banel & Adama."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/les-meutes/",
+      "accessed": "2026-12-10",
+      "medium": "official festival listing",
+      "notes": "Director Kamal Lazraq, production countries and credited gallery."
+    },
+    {
+      "id": "S3",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzA1XC8xNTk1NTUucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0%3D",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected festival still",
+      "notes": "First credited production still after the photocall; not a cut or full scene."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Small facial shines and light clothing preserve shape in front of darker areas and bright warm rectangles.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Berrada reports making space for performers by avoiding ground-based supports within the usable area and following them rather than requiring exact marks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Readability can be assessed along multiple possible actor paths rather than only at one staged position.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BANEL-ADAMA-PALETTE-DRYING",
+    "TEC-NIGHT-LOOK-HIERARCHY-PROOF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "For an owned rehearsal, use two plausible actor routes and ordinary safe location lighting. At each turning point check the gesture, head silhouette and relevant eye contact in the rendered output before adding broad fill.",
+  "limitations": [
+    "No sequence played; no in-frame light identified definitively. No actor improvisation, support rig or exact setting inferred from still appearance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
