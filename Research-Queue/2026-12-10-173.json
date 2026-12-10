@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-173",
+  "queue": [
+    {
+      "id": "Q-20261210-173-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BAD-GENIUS-SPACE-AND-EYELINE-FRAMING"
+      ],
+      "reason": "Stills are not a film sequence.",
+      "completionEvidence": "Authorized versions with measured attention changes and spatial information, not trailer inferred as feature."
+    },
+    {
+      "id": "Q-20261210-173-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CUT-ATTENTION-HANDOFF"
+      ],
+      "reason": "No original A/B photographed.",
+      "completionEvidence": "Matched depth-first and reaction-first sequences with unprompted fact and geography notes."
+    }
+  ]
+}

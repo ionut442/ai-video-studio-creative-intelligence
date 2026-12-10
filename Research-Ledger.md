@@ -1049,3 +1049,9 @@
 - Added 2 candidates and improved 0. Library total: 397 unique records.
 - Compared two published pictures and the maker’s craft accounts; distinguished selectivity from cadence and queued a change-impact fixture.
 - [Batch manifest](Manifests/2026-12-10-172.json) · [Local validation queue](Research-Queue/2026-12-10-172.json)
+
+## CI-20261210-173 · 2026-12-10 · Bad Genius: distinguish spatial orientation from interpersonal stakes
+
+- Added 1 candidate and improved 1. Library total: 398 unique records.
+- Compared two published gallery stills and the director’s craft interview. Improved an attention handoff with a benign deadline proof, without inferring release edits.
+- [Batch manifest](Manifests/2026-12-10-173.json) · [Local validation queue](Research-Queue/2026-12-10-173.json)

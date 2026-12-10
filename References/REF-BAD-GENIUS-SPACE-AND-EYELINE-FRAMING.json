@@ -1,0 +1,81 @@
+{
+  "id": "REF-BAD-GENIUS-SPACE-AND-EYELINE-FRAMING",
+  "recordType": "reference",
+  "title": "Bad Genius: contrast a single subject in space with a confrontation framed by proximity",
+  "summary": "Festival stills from the Thai thriller show alternative attention structures: isolation with a receding space cue and a close arrangement governed by two faces. The director’s interview documents a collaborative search for framing and edit, not these frames’ cut order.",
+  "categories": [
+    "editing reference",
+    "cinematography",
+    "Thailand"
+  ],
+  "dimensions": [
+    "spatial orientation",
+    "eyeline",
+    "stakes clarity"
+  ],
+  "knowledge": {
+    "contributors": "NZIFF lists director Nattawut Poonpiriya and editor Chonlasit Upanigkit. In the Thai Q&A, Poonpiriya credits feedback from his cinematographer and his editor and describes allowing room for performers.",
+    "locators": "NZIFF 2017 Bad Genius archive header carousel → image 1 and image 4. Compare the fully settled slides, not the carousel transition.",
+    "storyTransfer": "For a benign deadline scene, choose one orientation image that explains where the action is going and one reaction setup that shows what the outcome means. Do not copy scene content or infer an order from gallery navigation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nziff.co.nz/2017/archive-1/bad-genius/",
+      "accessed": "2026-12-10",
+      "medium": "film festival credits and two directly inspected header carousel stills",
+      "notes": "Image 1 and image 4 only for observations. Festival framing of the release as suspense is contextual."
+    },
+    {
+      "id": "S2",
+      "url": "https://thematter.co/entertainment/talk-with-bad-genius-director/24030",
+      "accessed": "2026-12-10",
+      "medium": "published first-person Thai-language director interview",
+      "notes": "Director describes framing collaboration and values editor Upanigkit’s contribution."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Image 1: a single person stands just right of center on a train platform. Ceiling lights and platform lines recede to the left behind her.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Image 4: two people in light shirts face each other over a table; the right figure leans in toward the seated left figure. The frame makes the narrow space between faces conspicuous.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Poonpiriya credits camera-side framing suggestions and his editor’s contribution during post-production.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Changing from a depth cue to a face-to-face cue can change the viewer’s primary question from destination to social consequence.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an owned edit involving a benign missed appointment, pair a space-readable approach shot with a close conversational beat. Ask viewers what changed in the stakes at the handoff.",
+  "limitations": [
+    "Two unsequenced festival stills only. No cut order, scene action, duration, sound or eye tracking measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
