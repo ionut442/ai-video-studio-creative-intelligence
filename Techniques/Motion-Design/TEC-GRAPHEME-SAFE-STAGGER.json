@@ -24,7 +24,8 @@
       "words or characters excluding spaces",
       "static shaped text with grouped movement"
     ],
-    "contract": "Keep source copy in logical order. Test shape and punctuation through the reveal and end state; preserve words or the whole shaped line when smaller unit motion is not proven."
+    "contract": "Keep source copy in logical order. Test shape and punctuation through the reveal and end state; preserve words or the whole shaped line when smaller unit motion is not proven.",
+    "indicScriptGuard": "A general grapheme filter is not sufficient for some scripts. Devanagari conjuncts can require explicit script-appropriate grouping or whole-word animation plus fluent-reader review."
   },
   "sources": [
     {
@@ -39,6 +40,13 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
       "medium": "Adobe documentation text",
       "notes": "Documents selector units and selection bases; Characters counts spaces, unlike Characters Excluding Spaces.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/International/ilreq/devanagari/",
+      "medium": "W3C Devanagari layout requirements",
+      "notes": "Describes orthographic syllable and conjunct boundaries.",
       "accessed": "2026-12-10"
     }
   ],
@@ -66,7 +74,8 @@
   "relatedIds": [
     "RES-AE-MIXED-SCRIPT-CHECK",
     "TEC-RTL-SHAPED-REVEAL",
-    "TEC-STAGGER-CHOREOGRAPHY"
+    "TEC-STAGGER-CHOREOGRAPHY",
+    "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Render the identical localized line with each selector base, capture visible transitions around spaces and combining marks, and compare with approved static copy. If the destination font or engine cannot reproduce the sample, record the fallback and use grouped motion.",
@@ -78,5 +87,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-123",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-GULLY-BOY-HAND-LETTERED-SCRIPT-TRANSITIONS",
+      "type": "reference",
+      "path": "References/REF-GULLY-BOY-HAND-LETTERED-SCRIPT-TRANSITIONS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-123.json",
+  "schema": "Schemas/record.schema.json"
+}

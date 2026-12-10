@@ -749,3 +749,9 @@
 - Added 1 candidate and improved 1. Library total: 321 unique records.
 - Used W3C and government chart guidance and updated the series-continuity record. Queued local moving crossover and crop tests.
 - [Batch manifest](Manifests/2026-12-10-122.json) · [Local validation queue](Research-Queue/2026-12-10-122.json)
+
+## CI-20261210-123 · 2026-12-10 · Gully Boy: bilingual hand lettering and Devanagari title QA
+
+- Added 2 candidates and improved 1. Library total: 323 unique records.
+- Inspected the title thumbnail, used the maker credits and W3C script material, and improved the general text-stagger record. No motion timing inferred.
+- [Batch manifest](Manifests/2026-12-10-123.json) · [Local validation queue](Research-Queue/2026-12-10-123.json)

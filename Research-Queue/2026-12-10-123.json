@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-123",
+  "queue": [
+    {
+      "id": "Q-20261210-123-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GULLY-BOY-HAND-LETTERED-SCRIPT-TRANSITIONS"
+      ],
+      "reason": "No cast credit transition played.",
+      "completionEvidence": "Authorized version and exact locators for the observed readable states and in-between treatment."
+    },
+    {
+      "id": "Q-20261210-123-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
+        "TEC-GRAPHEME-SAFE-STAGGER"
+      ],
+      "reason": "No fluent-reader or output test performed.",
+      "completionEvidence": "Approved original strings and reader notes showing correct marks, shaping and title read states."
+    }
+  ]
+}

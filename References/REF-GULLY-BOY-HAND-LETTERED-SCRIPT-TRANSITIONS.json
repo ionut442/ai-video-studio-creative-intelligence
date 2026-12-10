@@ -1,0 +1,82 @@
+{
+  "id": "REF-GULLY-BOY-HAND-LETTERED-SCRIPT-TRANSITIONS",
+  "recordType": "reference",
+  "title": "Gully Boy — lettering transforms between English and Hindi cast credits",
+  "summary": "Studio Kokaachi and Prabha Mallya designed typography that reflects the film’s mixed-language musical world. One visual sample shows a clear Devanagari title over a dark night street, not the complete credit transformation.",
+  "categories": [
+    "motion design",
+    "typography",
+    "title sequences"
+  ],
+  "dimensions": [
+    "bilingual hand lettering",
+    "figure-ground",
+    "script transitions",
+    "source context"
+  ],
+  "knowledge": {
+    "brief": "Kokaachi describes taking the character’s mixing of Hindi and English in lyrics as a creative reference after Zoya Akhtar asked for a simple typography-led opening.",
+    "credits": "Studio upload labels Kokaachi as concept and art direction and Prabha Mallya as typography design and animation. Interview reports a handmade stencil approach.",
+    "posterFrame": "The uploader’s selected thumbnail shows thick textured yellow lettering over a dark elevated street view; openings, top strokes and marks remain visually prominent.",
+    "takeaway": "A consistent handmade texture can unite scripts without erasing their distinct readable shapes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://animatorsguild.com/2020/07/05/studio-kokaachi/",
+      "medium": "firsthand title studio interview",
+      "notes": "States brief, language inspiration and stenciled approach.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/336972310",
+      "medium": "first-party motion studio upload landing page",
+      "notes": "Credits typography and animation, and distinguishes cast-name transitions from other contents; no playback.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://i.vimeocdn.com/video/783958300-c63df4e62ea9946318836e8206b829d3c23fbb33da224bad9e14decd0e0a2869-d_2400?region=us",
+      "medium": "directly inspected studio-upload thumbnail",
+      "notes": "One title frame shown on the video listing.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One thumbnail uses yellow, visibly textured Devanagari lettering over a dark city street shot.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Kokaachi describes a type-led cast-credit sequence intermixing the scripts and credits Mallya for the custom design and animation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve each script’s primary readable state while using texture as a common voice.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Independent concept only: build a licensed or original bilingual title with language-specific readable states and one shared tactile treatment. Consult a competent reader for approved copy.",
+  "limitations": [
+    "One thumbnail and maker account only. No timing, individual name transition or sound assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
