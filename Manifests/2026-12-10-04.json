@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-04",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-ALL-THE-BEAUTY-EDITORIAL",
+      "type": "reference",
+      "path": "References/REF-ALL-THE-BEAUTY-EDITORIAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DOCUMENTARY-RETURN-ANCHOR",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-DOCUMENTARY-RETURN-ANCHOR.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ARCHIVE-CUTAWAY-ROLE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-ARCHIVE-CUTAWAY-ROLE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DOCUMENTARY-STRUCTURE-TEST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DOCUMENTARY-STRUCTURE-TEST.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-04.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -30,3 +30,9 @@
 - Added 6 candidates (2 reference, 2 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 46 unique records.
 - Added cinematography and colour coverage without assuming original grade settings: crew account references, transform checks, gamut diagnostics and a look-development playbook. First-party text only; playback and technical tests are queued.
 - [Batch manifest](Manifests/2026-12-10-03.json) · [Local validation queue](Research-Queue/2026-12-10-03.json)
+
+## CI-20261210-04 · 2026-12-10 · Documentary structure and archival cutaways
+
+- Added 4 candidates (1 reference, 2 technique, 1 playbook); improved 0 existing records. Library total: 50 unique records.
+- Fills the documentary editorial-planning gap with dual-thread orientation and fact-role tagging. First-person written editor evidence; no playback or paper-cut tests yet.
+- [Batch manifest](Manifests/2026-12-10-04.json) · [Local validation queue](Research-Queue/2026-12-10-04.json)

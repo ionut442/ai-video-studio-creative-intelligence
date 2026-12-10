@@ -1,0 +1,56 @@
+{
+  "id": "REF-ALL-THE-BEAUTY-EDITORIAL",
+  "recordType": "reference",
+  "title": "All the Beauty and the Bloodshed: returning to a suspended thread",
+  "summary": "Use a chapter handoff that lets history add meaning to an active present, not a chronological detour.",
+  "categories": [
+    "documentary",
+    "portrait"
+  ],
+  "dimensions": [
+    "narrative",
+    "pacing",
+    "archival structure"
+  ],
+  "knowledge": {
+    "study": "Test what makes viewers remember the unresolved question after an extended background passage.",
+    "localReview": "On authorized playback, note chapter cue, outgoing and incoming narrative function, and re-entry anchor. Treat interview estimates as recollections, not measurements."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/blog/aotc/all-the-beauty-and-the-bloodshed-with-editor-amy-foote/",
+      "medium": "first-person editor interview",
+      "notes": "Amy Foote on alternating lives, chapter breaks and archive context",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Editor Amy Foote describes alternating an ongoing story with eras of Nan Goldin's life. Chapter breaks lead into backstories; the contemporary thread leaves the viewer with a reason to return.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a chapter handoff that lets history add meaning to an active present, not a chronological detour.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DOCUMENTARY-RETURN-ANCHOR",
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Use a chapter handoff that lets history add meaning to an active present, not a chronological detour.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

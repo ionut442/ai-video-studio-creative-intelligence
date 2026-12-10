@@ -1,0 +1,70 @@
+{
+  "id": "PLB-DOCUMENTARY-STRUCTURE-TEST",
+  "recordType": "playbook",
+  "title": "Documentary paper cut: chronology versus dual thread",
+  "summary": "Build two paper cuts using the same verified scene blocks before spending time polishing either version.",
+  "categories": [
+    "documentary",
+    "production methodology"
+  ],
+  "dimensions": [
+    "story structure",
+    "editorial review",
+    "evidence"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Write the principal question and tag scene blocks by verified time, narrative function and archive rights.",
+      "A: linear timeline. B: deliberate interruptions only where the return answers a richer question.",
+      "Screen rough cuts without explaining the intended structure; ask for time/subject orientation and what changed in the viewer's understanding."
+    ],
+    "decision": "Choose interleaving only if viewers preserve causality and experience added thematic meaning. Otherwise prefer chronology or use a single explicit flashback.",
+    "qa": "No insert, J/L audio cue or reaction suggests an unverified causal link; stop polishing until the stronger structure is clear."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/blog/aotc/all-the-beauty-and-the-bloodshed-with-editor-amy-foote/",
+      "medium": "first-person editor interview",
+      "notes": "Amy Foote on alternating lives, chapter breaks and archive context",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.sundance.org/blogs/the-visionaries-a-roundtable-of-documentary-editors-share-their-tips-and-tricks-3/",
+      "medium": "first-person editing roundtable",
+      "notes": "Editors discussing the documentary story-development process",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Professional documentary editors describe story work in post; Foote documents a specific interleaved portrait approach.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Build two paper cuts using the same verified scene blocks before spending time polishing either version.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-THE-BEAUTY-EDITORIAL",
+    "TEC-DOCUMENTARY-RETURN-ANCHOR",
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Build two paper cuts using the same verified scene blocks before spending time polishing either version.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,61 @@
+{
+  "id": "TEC-ARCHIVE-CUTAWAY-ROLE",
+  "recordType": "technique",
+  "title": "Give each archival cutaway a fact role",
+  "summary": "Classify archival visuals as evidence, contextual geography or expressive illustration before inserting them under narration.",
+  "categories": [
+    "documentary",
+    "editing"
+  ],
+  "dimensions": [
+    "provenance",
+    "shot selection",
+    "story"
+  ],
+  "knowledge": {
+    "steps": [
+      "Make one asset tag for source, date/place certainty and rights; make a separate usage tag identifying the role in this cut.",
+      "Reserve unsignaled direct statement-to-image matches for footage that depicts the stated event. For illustrative cuts, use a cue or caption if context could mislead.",
+      "Run a cold review with the image and narration combined; replace images that cause unsupported identity, time or place assumptions."
+    ],
+    "variants": "Use owned contemporary location pickups for geographical context, or a graphic if footage could blur the distinction.",
+    "quality": "Narrative continuity improves without increasing what the piece appears to assert."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/blog/aotc/all-the-beauty-and-the-bloodshed-with-editor-amy-foote/",
+      "medium": "first-person editor interview",
+      "notes": "Amy Foote on alternating lives, chapter breaks and archive context",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Foote distinguishes personal photography from stock used in part to situate the audience in a location.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Classify archival visuals as evidence, contextual geography or expressive illustration before inserting them under narration.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-THE-BEAUTY-EDITORIAL",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Classify archival visuals as evidence, contextual geography or expressive illustration before inserting them under narration.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

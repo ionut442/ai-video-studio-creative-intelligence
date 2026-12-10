@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-04",
+  "queue": [
+    {
+      "id": "Q-20261210-04-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ALL-THE-BEAUTY-EDITORIAL",
+        "TEC-DOCUMENTARY-RETURN-ANCHOR",
+        "PLB-DOCUMENTARY-STRUCTURE-TEST"
+      ],
+      "reason": "Test whether dual-thread structure improves understanding over chronology.",
+      "completionEvidence": "Authorized reference notes and an original rough cut A/B, scoring orientation, causal clarity and thematic recall."
+    },
+    {
+      "id": "Q-20261210-04-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ARCHIVE-CUTAWAY-ROLE",
+        "TEC-ARCHIVE-SOUND-PROVENANCE"
+      ],
+      "reason": "Ensure the archive provenance travels across picture and sound.",
+      "completionEvidence": "A rights-cleared sample with independent visual and sonic provenance labels checked against audience inference."
+    }
+  ]
+}
