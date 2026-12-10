@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-96",
+  "queue": [
+    {
+      "id": "Q-20261210-96-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY"
+      ],
+      "reason": "No authored motion or on-site use verified from the two stills.",
+      "completionEvidence": "Authorized example with exact media locator and the separate responsibility of organization and act labels."
+    },
+    {
+      "id": "Q-20261210-96-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+      ],
+      "reason": "No event branding fixture was produced.",
+      "completionEvidence": "Fictional package with device/crop recognition results for act, organizer and optional style tie."
+    }
+  ]
+}

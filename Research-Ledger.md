@@ -587,3 +587,9 @@
 - Added 1 candidate and improved 0. Library total: 285 unique records.
 - Grounded a level-matched cue check in official phase-analysis references. No listening or render executed. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-95.json) · [Local validation queue](Research-Queue/2026-12-10-95.json)
+
+## CI-20261210-96 · 2026-12-10 · Mexico City identity references: signature opener versus event information
+
+- Added 2 candidates and improved 0. Library total: 287 unique records.
+- Inspected two artist-published MUXIC stills and compared their roles with Hornet’s documented event opener. No animation timings claimed. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-96.json) · [Local validation queue](Research-Queue/2026-12-10-96.json)

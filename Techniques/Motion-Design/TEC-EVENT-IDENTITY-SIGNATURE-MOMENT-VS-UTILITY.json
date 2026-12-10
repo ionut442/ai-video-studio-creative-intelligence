@@ -1,0 +1,72 @@
+{
+  "id": "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+  "recordType": "technique",
+  "title": "Separate an event’s signature moment from its utility graphics",
+  "summary": "An opener can make an expressive promise; a bill, speaker card or holding slate needs to identify people and roles across contexts. Decide which brand attributes carry across without forcing every format to replay the opener.",
+  "categories": [
+    "event design",
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "role hierarchy",
+    "cross-format production",
+    "motion grammar",
+    "identity"
+  ],
+  "knowledge": {
+    "variants": [
+      "Signature opener: one strong expressive carrier and a readable end identity.",
+      "Utility card: featured person or event name, organizer ID, relevant context, text and portrait safe areas.",
+      "Holding slate: resilient, calm and recognizably branded even when static.",
+      "Social crop: preserve the first scan priority and test long names with pronunciation or location text where useful."
+    ],
+    "handoff": "Inventory which assets are fixed versus editable by role. Keep audio optional unless the destination specifically relies on it, and do not imply a source project had a live visual or score you have not observed.",
+    "acceptance": "A viewer can name the featured act or speaker quickly in a utility card and can recognize the shared organizer when shown several formats together."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://manuelestrada.mx/works/muxic",
+      "medium": "designer case",
+      "notes": "Lists multiple production contexts and published stills show different headline roles.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.hellohornet.com/projects/offf-mx---titles",
+      "medium": "Hornet production case and director statement",
+      "notes": "Itay Tevel describes a concept-led OFFF MX opening yielding forms for the event branding; asset animations were not inspected.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The cases give two routes from creative concept to event identity: a multi-format design package and forms derived from a narrative opener.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Reserve the most expressive movement for the opener and use a representative static or low-motion utility fallback.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY",
+    "RES-CURATED-MOTION-CREDIT-CROSSCHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create a short fictional package with opener, act card and still slate. Export wide, square and tall alternatives. Ask viewers to name who is performing, who organizes it and which assets they would group together.",
+  "limitations": [
+    "No actual concert screens, duration, sound or workflow executed. Hornet’s maker text only; asset access not verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,77 @@
+{
+  "id": "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY",
+  "recordType": "reference",
+  "title": "MUXIC — distinguish the organizer lockup from the featured act",
+  "summary": "Two artist-published brand assets show a legible organizational identifier and a different ranking for an event image. Manuel Estrada credits coverage across digital, social, and live-event formats.",
+  "categories": [
+    "motion design",
+    "identity",
+    "event graphics"
+  ],
+  "dimensions": [
+    "typography",
+    "lockup",
+    "channel adaptation",
+    "visual hierarchy"
+  ],
+  "knowledge": {
+    "brandStill": "A white ring-based graphic and wordmark sit beside a vertical divider on black, with the organizational descriptor in smaller lines.",
+    "eventStill": "A red-lit portrait of three people carries the wider, brighter INTERPOL line and a subordinate MUXIC TALKS line. The organizational logo does not have to occupy the same role as the display headline.",
+    "commission": "Manuel Estrada identifies MOOI Collective as producer and credits his lead motion artist/visual identity role.",
+    "takeaway": "Keep the organization legible in its dedicated lockup; shift the hierarchy to the act when the viewer is deciding what event the image represents."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://manuelestrada.mx/works/muxic",
+      "medium": "first-party practitioner case text",
+      "notes": "Role, listed channels and scope of identity/animation work.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://manuelestrada.mx/uploads/muxic/logo_13692_13692.jpg",
+      "medium": "directly inspected artist-published identity still",
+      "notes": "Square black/white logo presentation linked from the case.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://manuelestrada.mx/uploads/muxic/interpol_00055.jpg",
+      "medium": "directly inspected artist-published event still",
+      "notes": "Square red portrait with the event title and MUXIC TALKS label.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The black and white frame gives MUXIC headline priority; the red event still gives priority to the act name and uses MUXIC TALKS as a distinct line below.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Estrada lists logo design, brand system and animated materials across multiple channels.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Design a fictional organizer and 2–3 event acts. Compare flyer, event screen, and simple logo end card. Preserve accurate billing hierarchy without duplicating an existing logomark.",
+  "limitations": [
+    "Two stills only. Not a claim that the frame uses any animation, or that its visible typography is representative of a live screen package."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
