@@ -1,0 +1,85 @@
+{
+  "id": "REF-RIO-CARNAVAL-RIBBON-AND-OPERATOR-CONTROLS",
+  "recordType": "reference",
+  "title": "Rio Carnaval: an expressive ribbon layer over a recognizable letter scaffold",
+  "summary": "Tátil documents a generative identity inspired by flag-bearing movement. Inspectable working views show a typography layer, gestural ribbons and explicit controls, with a different evidentiary status from a verified sound-responsive performance.",
+  "categories": [
+    "motion identity",
+    "live graphics",
+    "Brazil",
+    "creative coding"
+  ],
+  "dimensions": [
+    "gestural accent",
+    "parameterized typography",
+    "operator state",
+    "input provenance"
+  ],
+  "knowledge": {
+    "contributors": "Tátil credits Plau and André Burnier on the creative programming tool within a larger team.",
+    "locators": "Tátil mixed-edition project page, two adjacent working views immediately above Creative Programming: green-background tablet and split drummer/tool view. The separately labeled 2025 Refresh sits further down.",
+    "comparison": "The two working views show how a ribbon can be expressive while underlying black segmented letters remain a recognizable scaffold. The site describes event-screen drum response, but neither working view makes that causality observable alone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tatil.com.br/cases/rio-carnaval-2022",
+      "accessed": "2026-12-10",
+      "medium": "primary mixed-edition project case, two directly inspected display samples",
+      "notes": "Case launched in 2022 and documents a 2025 refresh. Samples are tool depictions, not a measured live signal test."
+    },
+    {
+      "id": "S2",
+      "url": "https://site.tatil.com.br/creative-coding",
+      "accessed": "2026-12-10",
+      "medium": "studio's first-party creative-programming explanation",
+      "notes": "Studio describes transforming a flag bearer's gesture and responding to sound inputs."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Tablet sample: black segmented vertical lettering on white, a small overlapping pink/green ribbon cluster, adjustable controls on both sides, and a hand touching the display.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Split sample: a person holding a drum on the left; a parameter panel with a BPM control in the middle; striped letters and a larger green accent on the right.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Tátil describes editable characteristics of the ribbons and live drum response on the giant screens in its separately identified refresh.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A system can expose understandable controls and keep ribbon gesture optional when text is the critical read.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SF-SYMPHONY",
+    "TEC-AUDIO-ENVELOPE-TYPE",
+    "TEC-REACTIVE-IDENTITY-LOSES-INPUT-GRACEFULLY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Adapt the division of labour with an original word scaffold and accent ribbons, not the original geometry. Plan manual control and fixed fallback before promising responsiveness at a real event.",
+  "limitations": [
+    "Two discrete webpage samples, not necessarily consecutive, no audio assessed. No microphone permissions, source-code inspection, actual tool interaction or stage verification."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

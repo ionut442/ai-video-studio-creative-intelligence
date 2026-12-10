@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-171",
+  "queue": [
+    {
+      "id": "Q-20261210-171-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-RIO-CARNAVAL-RIBBON-AND-OPERATOR-CONTROLS"
+      ],
+      "reason": "Working images do not verify sound-to-motion causality.",
+      "completionEvidence": "Lawful demonstration with independent input and visible corresponding motion, tagged by edition."
+    },
+    {
+      "id": "Q-20261210-171-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REACTIVE-IDENTITY-LOSES-INPUT-GRACEFULLY"
+      ],
+      "reason": "No original dropout simulation or device validation.",
+      "completionEvidence": "Four-state offline cue fixture with protected read and safe re-entry."
+    }
+  ]
+}

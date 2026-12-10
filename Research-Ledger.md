@@ -1037,3 +1037,9 @@
 - Added 2 candidates and improved 0. Library total: 393 unique records.
 - Compared three time-bracketed visual samples and maker typography accounts; queued a role-based axis matrix. No audio or transition timing asserted.
 - [Batch manifest](Manifests/2026-12-10-170.json) · [Local validation queue](Research-Queue/2026-12-10-170.json)
+
+## CI-20261210-171 · 2026-12-10 · Rio Carnaval: keep a legible scaffold when live motion drops out
+
+- Added 2 candidates and improved 0. Library total: 395 unique records.
+- Compared two maker tool samples, authored a four-state original recovery proof, and documented two discovery catalogues. No live driver tested.
+- [Batch manifest](Manifests/2026-12-10-171.json) · [Local validation queue](Research-Queue/2026-12-10-171.json)

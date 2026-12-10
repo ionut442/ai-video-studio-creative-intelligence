@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-171",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-RIO-CARNAVAL-RIBBON-AND-OPERATOR-CONTROLS",
+      "type": "reference",
+      "path": "References/REF-RIO-CARNAVAL-RIBBON-AND-OPERATOR-CONTROLS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REACTIVE-IDENTITY-LOSES-INPUT-GRACEFULLY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-REACTIVE-IDENTITY-LOSES-INPUT-GRACEFULLY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-171.json",
+  "schema": "Schemas/record.schema.json"
+}

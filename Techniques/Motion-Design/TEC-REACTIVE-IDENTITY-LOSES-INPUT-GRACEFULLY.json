@@ -1,0 +1,71 @@
+{
+  "id": "TEC-REACTIVE-IDENTITY-LOSES-INPUT-GRACEFULLY",
+  "recordType": "technique",
+  "title": "Specify what a reactive identity does when its signal disappears",
+  "summary": "A sound-reactive show graphic needs a calm default and a manual override independent of the normal envelope. Dropout and silence should not look like broken typography.",
+  "categories": [
+    "motion design",
+    "live graphics",
+    "production methodology"
+  ],
+  "dimensions": [
+    "fallback",
+    "input gates",
+    "operator controls",
+    "readable state"
+  ],
+  "knowledge": {
+    "states": [
+      "Ready: known-safe text, no input required.",
+      "Reactive: input valid and confirmed, affect only an optional accent with bounded travel; protect essential type.",
+      "Quiet hold: input still available but quiet, settle instead of triggering on noise.",
+      "Lost/recovering: audio clock stopped or samples absent, blend to stock hold; resume at an operator-approved cue or clean phrase."
+    ],
+    "drivers": "Use an owned, prerecorded signal for a no-permission test. Separate low level from unavailable or stale samples. Expose one labeled sensitivity parameter, a bypass, and a fixed fallback preview for the operator.",
+    "proof": [
+      "Feed normal hit, long silence with valid samples, clipped input, then no input while picture keeps advancing. Note whether fallback differs from valid silence only when that distinction helps operation.",
+      "Re-enter with a short known phrase. Check there is no abrupt jump or bright flash, protected words remain legible, and a local timeout value can be changed without replacing the graphic.",
+      "Test a manual-only transition using the same cue sheet and compare it with the reactive version."
+    ],
+    "boundary": "For audience-critical instructions or noisy uncontrolled inputs, choose the manual or static state by default."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tatil.com.br/cases/rio-carnaval-2022",
+      "accessed": "2026-12-10",
+      "medium": "studio's interactive system and operator-panel samples",
+      "notes": "Supports the question of what operators can control; fault behavior not documented."
+    },
+    {
+      "id": "S2",
+      "url": "https://site.tatil.com.br/creative-coding",
+      "accessed": "2026-12-10",
+      "medium": "first-party motion coding case text",
+      "notes": "Describes creative sound reactivity; fault-state model is original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable signature independent of signal, a manual bypass and an intentional recovery gate lower the creative cost of input loss.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RIO-CARNAVAL-RIBBON-AND-OPERATOR-CONTROLS",
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE",
+    "TEC-AUDIO-ENVELOPE-TYPE",
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In the existing motion editor, mock each state as its own entry into an original cue fixture before connecting any device. Compare the output, not the brand artwork.",
+  "limitations": [
+    "Original operational pattern; no event system, live feed or threshold tested. Not a claim about Tátil’s production safety logic."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
