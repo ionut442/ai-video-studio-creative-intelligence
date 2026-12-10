@@ -1805,3 +1805,9 @@
 - Added 2 candidates and improved 0. Library total: 566 unique records.
 - Firsthand Samoan and Pacific filmmaker accounts with credit checks and two safe original adaptation tests.
 - [Batch manifest](Manifests/2026-12-10-298.json) · [Local validation queue](Research-Queue/2026-12-10-298.json)
+
+## CI-20261210-299 · 2026-12-10 · Measure pitch-only, tempo-only and sample-rate changes separately
+
+- Added 1 candidate and improved 1. Library total: 567 unique records.
+- Four original FFmpeg synthetic audio conditions actually measured; sound quality and DAW cue alignment remain queued.
+- [Batch manifest](Manifests/2026-12-10-299.json) · [Local validation queue](Research-Queue/2026-12-10-299.json)

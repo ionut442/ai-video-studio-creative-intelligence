@@ -21,7 +21,8 @@
     "review": [
       "Compare dry and derived cue against dialogue with levels matched by ear and a meter.",
       "Listen in mono and on a small speaker; if the source disappears or the words blur, reduce density or omit the treatment."
-    ]
+    ],
+    "pitchGuard": "If you want the source to share a pitch relationship with the score but still land on the same edit, measure pitch and duration separately. A rate shift shortens or lengthens the file; a nominal pitch-only process still needs its destination onset and tail checked."
   },
   "sources": [
     {
@@ -50,7 +51,8 @@
     "REF-CHERNOBYL-LOCATION-SCORE",
     "TEC-ARCHIVE-SOUND-PROVENANCE",
     "RES-FFMPEG-SOUND-QA",
-    "TEC-MOTIF-REPRISE-INVARIANT"
+    "TEC-MOTIF-REPRISE-INVARIANT",
+    "RES-FFMPEG-PITCH-VERSUS-DURATION-QA"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Record in a normal authorized workspace. Log source ID, processing and timing role; never reuse the film’s recordings or score.",
@@ -61,5 +63,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

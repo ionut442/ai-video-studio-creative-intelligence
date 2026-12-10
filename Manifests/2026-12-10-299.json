@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-299",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-FFMPEG-PITCH-VERSUS-DURATION-QA",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-PITCH-VERSUS-DURATION-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOCATION-TIMBRE-TO-SCORE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-LOCATION-TIMBRE-TO-SCORE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-LOCATION-TIMBRE-TO-SCORE"
+  ],
+  "queue": "Research-Queue/2026-12-10-299.json",
+  "schema": "Schemas/record.schema.json"
+}

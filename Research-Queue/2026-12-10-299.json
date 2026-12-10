@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-299",
+  "queue": [
+    {
+      "id": "Q-20261210-299-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FFMPEG-PITCH-VERSUS-DURATION-QA",
+        "TEC-LOCATION-TIMBRE-TO-SCORE"
+      ],
+      "reason": "Test production pitch processing against two real owned cue anchors and a rendered tail.",
+      "completionEvidence": "Output counts and explicit timestamp fit plus independent listening notes."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "RES-FFMPEG-PITCH-VERSUS-DURATION-QA",
+  "recordType": "resource",
+  "title": "Separate a pitch move, a tempo move and sample-rate reinterpretation",
+  "summary": "In one synthetic FFmpeg experiment, the same nominal 1.25 factor produced different pitch/duration pairs depending on the operation.",
+  "categories": [
+    "Sound",
+    "Resources"
+  ],
+  "dimensions": [
+    "pitch timing",
+    "sample rate",
+    "derived score stem"
+  ],
+  "knowledge": {
+    "fixture": {
+      "scope": "FFmpeg 7.1.6 with installed rubberband filter, 440 Hz generated sine, two seconds at 48 kHz; count central positive-going zero crossings over 0.9 s and decoded float sample count.",
+      "filterPaths": [
+        "anull",
+        "asetrate=60000,aresample=48000",
+        "rubberband=pitch=1.25",
+        "atempo=1.25"
+      ],
+      "rows": [
+        {
+          "mode": "dry",
+          "samples": 96000,
+          "durationMs": 2000,
+          "centralPositiveCrossings": 396,
+          "estimatedHz": 440
+        },
+        {
+          "mode": "rate",
+          "samples": 76800,
+          "durationMs": 1600,
+          "centralPositiveCrossings": 495,
+          "estimatedHz": 550
+        },
+        {
+          "mode": "pitch",
+          "samples": 96000,
+          "durationMs": 2000,
+          "centralPositiveCrossings": 495,
+          "estimatedHz": 550
+        },
+        {
+          "mode": "tempo",
+          "samples": 76807,
+          "durationMs": 1600.1458333333333,
+          "centralPositiveCrossings": 396,
+          "estimatedHz": 440
+        }
+      ]
+    },
+    "transfer": "To make a pitched effect land on a picture cue, choose whether timing is allowed to move. Preserve both the original and the processed layer and check the end and onset against the actual delivery timeline. Pitch-only changes on a sine do not establish transient alignment on a real sound."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#asetrate",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Sample-rate reinterpretation changes speed and pitch."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#rubberband",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Distinguishes time-stretch and pitch-shift options."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#atempo",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Tempo change path."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Rate reinterpretation produced 550 Hz and 1600 ms; pitch shift produced 550 Hz and 2000 ms; tempo shift preserved the central 440 Hz estimate but produced about 1600.15 ms.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Never infer which cue anchors survive from the control label alone.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOCATION-TIMBRE-TO-SCORE",
+    "RES-AAC-PRIMING-PROBE-DECODED-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a synthetic hit or own recorded instrument at comfortable output level, align two transients to owned video, and run pitch and length checks separately. Recheck after the actual export and manually review sound quality. Keep source and derived mix stems separately labeled.",
+  "limitations": [
+    "Original sine processed and measured only. No sound auditioned, transient fidelity, latency, phase, pitch artifact or platform delivery tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
