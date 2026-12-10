@@ -263,3 +263,9 @@
 - Added 2 candidates and improved 0. Library total: 165 unique records.
 - Adds two metadata and retrieval records; expands the separate source inventory to 23 with CineMontage, Designing Sound and A Sound Effect. No asset use or local import tested.
 - [Batch manifest](Manifests/2026-12-10-41.json) · [Local validation queue](Research-Queue/2026-12-10-41.json)
+
+## CI-20261210-42 · 2026-12-10 · Audio description: make room before the final mix
+
+- Added 3 candidates and improved 0. Library total: 168 unique records.
+- Compares alternative soundtrack editions with early describer consultation and adds a spotting exercise. Written sources only; no accessibility validation claimed.
+- [Batch manifest](Manifests/2026-12-10-42.json) · [Local validation queue](Research-Queue/2026-12-10-42.json)

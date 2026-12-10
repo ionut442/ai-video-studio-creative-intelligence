@@ -1,0 +1,58 @@
+{
+  "id": "REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK",
+  "recordType": "reference",
+  "title": "Notes on Blindness: one film, different listening treatments",
+  "summary": "A distributor lists both spoken description and a separately enhanced storytelling soundtrack.",
+  "categories": [
+    "sound",
+    "accessibility"
+  ],
+  "dimensions": [
+    "audio description",
+    "alternate version"
+  ],
+  "knowledge": {
+    "directors": [
+      "Peter Middleton",
+      "James Spinney"
+    ],
+    "editions": [
+      "standard",
+      "audio-described",
+      "enhanced soundtrack"
+    ],
+    "platformScope": "BFI Player listing, not a count for all territories or releases."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://player.bfi.org.uk/free/film/watch-notes-on-blindness-introduction-to-the-audio-soundtracks-2016-online",
+      "medium": "official distributor catalogue text",
+      "notes": "Describes BFI's separate standard, spoken-description and enhanced soundtrack editions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "BFI describes the spoken-description version as explaining what happens outside dialogue. Its enhanced version uses more narration from John and Marilyn and additional sound design and music. BFI lists them as separate editions.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-RADIANCE-DESCRIBER-CONSULTATION",
+    "PLB-DESCRIPTION-AND-SOUND-SPACE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use alternate sound design as a separate experiment rather than presuming it can replace a described deliverable.",
+  "limitations": [
+    "Written sources only; no audio-description or alternate mix playback evaluated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-42",
+  "queue": [
+    {
+      "id": "Q-20261210-42-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK",
+        "REF-RADIANCE-DESCRIBER-CONSULTATION"
+      ],
+      "reason": "Compare authorized described or enhanced editions when available.",
+      "completionEvidence": "Exact edition, track identification and directly listened-to locators."
+    },
+    {
+      "id": "Q-20261210-42-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-DESCRIPTION-AND-SOUND-SPACE"
+      ],
+      "reason": "Test access to a visual-only beat with intended audiences.",
+      "completionEvidence": "Versioned cue sheet, two original outputs and audience feedback."
+    }
+  ]
+}

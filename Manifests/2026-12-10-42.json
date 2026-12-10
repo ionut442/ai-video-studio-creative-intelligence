@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-42",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK",
+      "type": "reference",
+      "path": "References/REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-RADIANCE-DESCRIBER-CONSULTATION",
+      "type": "reference",
+      "path": "References/REF-RADIANCE-DESCRIBER-CONSULTATION.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DESCRIPTION-AND-SOUND-SPACE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DESCRIPTION-AND-SOUND-SPACE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-42.json",
+  "schema": "Schemas/record.schema.json"
+}

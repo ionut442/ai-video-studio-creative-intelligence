@@ -1,0 +1,51 @@
+{
+  "id": "REF-RADIANCE-DESCRIBER-CONSULTATION",
+  "recordType": "reference",
+  "title": "Radiance: involve a describer before locking the edit",
+  "summary": "Practitioner consultation influenced the film’s depiction of audio description and the approach to its description script.",
+  "categories": [
+    "sound",
+    "accessibility"
+  ],
+  "dimensions": [
+    "audio description",
+    "consultation"
+  ],
+  "knowledge": {
+    "director": "Naomi Kawase",
+    "audioDescriber": "Takako Matsuda",
+    "descriptionCompany": "Palabra Inc."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blogs.bmj.com/medical-humanities/2024/04/10/on-the-art-of-audio-description-interview-with-naomi-kawase-director-of-the-film-radiance/",
+      "medium": "director interview text",
+      "notes": "Kawase on Takako Matsuda, reading the script and working with blind testers.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kawase recalls discussing the film and its written description with the describer. She says the company involves blind people as testers and distinguishes checking the script from listening to the final tracks herself.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK",
+    "PLB-DESCRIPTION-AND-SOUND-SPACE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Bring a describer in during treatment and rough cut, then review the accessible version with blind or low-vision people rather than relying solely on a sighted no-picture check.",
+  "limitations": [
+    "Written sources only; no audio-description or alternate mix playback evaluated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
