@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-222",
+  "queue": [
+    {
+      "id": "Q-20261210-222-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-HINABI-CONTRASTING-VISUAL-SYSTEMS-AND-VOICE",
+        "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE"
+      ],
+      "reason": "Identify which bridge preserves a connection between original contrasting visual treatments.",
+      "completionEvidence": "Three matched variants, a muted review and an original cue provenance slip."
+    }
+  ]
+}

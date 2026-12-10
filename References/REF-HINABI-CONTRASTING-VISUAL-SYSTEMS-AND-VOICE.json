@@ -1,0 +1,95 @@
+{
+  "id": "REF-HINABI-CONTRASTING-VISUAL-SYSTEMS-AND-VOICE",
+  "recordType": "reference",
+  "title": "Hinabi: relate contrasting visual treatments without flattening their differences",
+  "summary": "The Acid House describes an idea of weaving contrasting designs, while Anjeline de Dios independently documents the origin of a credited vocal contribution.",
+  "categories": [
+    "Motion-Design",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "mixed visual languages",
+    "motif continuity",
+    "collaboration provenance"
+  ],
+  "knowledge": {
+    "roles": "The Acid House credits Pauline and Ivan Despi for story/creative direction, Reev Robledo for sound design, Pauline Vicencio-Despi for music and Anjeline de Dios for vocals. The performer describes the origin of one earlier recording used for the score.",
+    "sampleScope": "Inspected the first, second and fifth stills from the Stash case gallery as separate static observations. The visual sample does not establish a continuous handoff, the appearance of an individual sonic cue or its exact placement.",
+    "transfer": "Design two different visual grammars that agree on one recognizable event, gesture or directional choice while remaining distinct in silhouette and texture. If adding a sound bridge, keep its approved provenance separate from the visuals."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/311938495",
+      "accessed": "2026-12-10",
+      "medium": "first-party studio upload description and credits",
+      "notes": "The Acid House documents its woven concept and contributors."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.behance.net/gallery/75052537/Hinabi-Pause-Fest-2019",
+      "accessed": "2026-12-10",
+      "medium": "indexed studio-authored project case",
+      "notes": "The Acid House describes using contrasting visual aesthetics to explore a weaving premise."
+    },
+    {
+      "id": "S3",
+      "url": "https://anjeline.net/Music",
+      "accessed": "2026-12-10",
+      "medium": "credited performer’s first-person notes, twang / Hinabi",
+      "notes": "Anjeline de Dios identifies a recorded vocal contribution later used by Pauline Vicencio-Despi in the score."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.stashmedia.tv/pause-fest-2019-hinabi-acid-house/",
+      "accessed": "2026-12-10",
+      "medium": "curated case quoting the creators and displaying public images",
+      "notes": "Sampled the first, second and fifth images in its project gallery: filenames 0849, 0850 and 0814. These are not verified consecutive frames."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a weaving premise and several separately credited creative contributors.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The vocal performer says an earlier recording of hers was used in the short’s score.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three separate stills were available in the named project gallery; they were sampled independently.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One approved bridge may provide more continuity than forcing all visual and audio layers to share a single finish.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original abstract approaches for two short sections with one matching entry/exit direction; optionally bridge with a recorded original sound whose use is approved. Compare whether the bridge preserves differences while still feeling intentional.",
+  "limitations": [
+    "No audio or video played; do not infer which sound accompanies a particular image or reproduce the collaborators’ voice or cultural graphics."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

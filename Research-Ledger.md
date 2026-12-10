@@ -1343,3 +1343,9 @@
 - Added 2 candidates and improved 0. Library total: 473 unique records.
 - Read the Filipino designer’s account, original essay and institutional project statement. Added a motion-title comparison without claiming unresolved stills or playback.
 - [Batch manifest](Manifests/2026-12-10-221.json) · [Local validation queue](Research-Queue/2026-12-10-221.json)
+
+## CI-20261210-222 · 2026-12-10 · Hinabi: bridge contrasting treatments without erasing their differences
+
+- Added 2 candidates and improved 0. Library total: 475 unique records.
+- Added Filipino motion/sound research, sampled three independent stills and verified distinct vocal, music and sound-design credits. No audio or moving frames played.
+- [Batch manifest](Manifests/2026-12-10-222.json) · [Local validation queue](Research-Queue/2026-12-10-222.json)

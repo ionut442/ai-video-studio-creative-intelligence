@@ -1,0 +1,76 @@
+{
+  "id": "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE",
+  "recordType": "technique",
+  "title": "Connect contrasting motion treatments with one shared gesture and an optional independent sound",
+  "summary": "Use a single stable relationship across two scenes with different textures or graphic rules. Keep the movement and chorus of sources separable so a missed connection does not demand a full restyle.",
+  "categories": [
+    "Motion-Design",
+    "Sound"
+  ],
+  "dimensions": [
+    "style transitions",
+    "motion anchor",
+    "sonic provenance"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Design two simple original animation worlds with different shape or depth behavior. Choose one bridge such as same direction, contact pose or travel endpoint.",
+      "Make a matched-movement cut, a sound-only bridge and a combined bridge with the same timing and unchanged surrounding shots.",
+      "Use a safe original or cleared cue and note whether it carries continuity without giving the incorrect impression that the two visual sources belong to one physical event."
+    ],
+    "pass": "Viewers can point out both the distinction and one shared action. The transition remains intelligible muted; the sound supports instead of concealing the visual handoff."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/311938495",
+      "accessed": "2026-12-10",
+      "medium": "first-party studio upload description and credits",
+      "notes": "The Acid House documents its woven concept and contributors."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.behance.net/gallery/75052537/Hinabi-Pause-Fest-2019",
+      "accessed": "2026-12-10",
+      "medium": "indexed studio-authored project case",
+      "notes": "The Acid House describes using contrasting visual aesthetics to explore a weaving premise."
+    },
+    {
+      "id": "S3",
+      "url": "https://anjeline.net/Music",
+      "accessed": "2026-12-10",
+      "medium": "credited performer’s first-person notes, twang / Hinabi",
+      "notes": "Anjeline de Dios identifies a recorded vocal contribution later used by Pauline Vicencio-Despi in the score."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The makers identify contrasting design aesthetics around a weaving theme and the performer identifies a separate reused recording role.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Testing single bridges before combining them isolates which cue preserves coherence.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-HINABI-CONTRASTING-VISUAL-SYSTEMS-AND-VOICE",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-SOUND-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Produce original low-effort graphic swatches and from-scratch foley. Keep one stable direction or pose and compare all variants at the same duration, checking first reading with audio off.",
+  "limitations": [
+    "Original fixture unrun; no cultural voice sample or borrowed asset necessary."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
