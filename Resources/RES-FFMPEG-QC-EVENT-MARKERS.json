@@ -25,7 +25,8 @@
       "observed value where available",
       "intent disposition"
     ],
-    "guardrail": "Do not trim/remove on a detection alone. Open-ended events near EOF and silence in only one channel require a deliberate test."
+    "guardrail": "Do not trim/remove on a detection alone. Open-ended events near EOF and silence in only one channel require a deliberate test.",
+    "freezeQualification": "Test a known structural freeze in a clean and a changing-grain export before trusting absence of default clip flags. Calibrate on a deliberate slow movement case too; a detector flag is evidence for review, not permission to remove content."
   },
   "sources": [
     {
@@ -48,7 +49,8 @@
   "relatedIds": [
     "TEC-EXPORT-INTENT-VERSUS-DEFECT",
     "RES-FFMPEG-SOUND-QA",
-    "RES-FFPROBE-CONFORM-REPORT"
+    "RES-FFPROBE-CONFORM-REPORT",
+    "TEC-DETECT-FROZEN-ACTION-UNDER-CHANGING-GRAIN"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Use a small original reference export with an intentional pause and an accidental duplicate segment to tune a review list, not a destructive cleanup.",
@@ -59,5 +61,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

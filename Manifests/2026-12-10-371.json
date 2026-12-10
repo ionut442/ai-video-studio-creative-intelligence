@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-371",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-DETECT-FROZEN-ACTION-UNDER-CHANGING-GRAIN",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-DETECT-FROZEN-ACTION-UNDER-CHANGING-GRAIN.json",
+      "version": 1
+    },
+    {
+      "id": "RES-FFMPEG-QC-EVENT-MARKERS",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-QC-EVENT-MARKERS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-FFMPEG-QC-EVENT-MARKERS"
+  ],
+  "queue": "Research-Queue/2026-12-10-371.json",
+  "schema": "Schemas/record.schema.json"
+}

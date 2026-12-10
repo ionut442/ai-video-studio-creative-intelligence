@@ -1,0 +1,76 @@
+{
+  "id": "TEC-DETECT-FROZEN-ACTION-UNDER-CHANGING-GRAIN",
+  "recordType": "technique",
+  "title": "Test freeze detection against changing grain and known editorial holds",
+  "summary": "In an original FFmpeg experiment a motionless structural region with changing fine noise passed the default freeze scanner, even though its clean sibling's exact hold was flagged. Raising tolerance recovered the witness in this one fixture.",
+  "categories": [
+    "post-production",
+    "delivery QC",
+    "motion design"
+  ],
+  "dimensions": [
+    "freeze versus grain",
+    "threshold calibration",
+    "intentional holds",
+    "false negatives"
+  ],
+  "knowledge": {
+    "experiment": "Original 128×64 grayscale plate at 25 fps, 45 frames; a 30×28 bright rectangle moves 3 px every ordinary frame, then holds structurally through [10,30). Clean control and same sequence with seeded independent per-pixel ±2-code-value noise modulation. FFV1 lossless and exact byte readback; use FFmpeg 7.1.6 freezedetect with minimum 0.4 s.",
+    "results": "At n=0.001 clean hold was marked [0.4,1.2) seconds, noisy twin had no event. At n=0.009 both marked that same interval, duration 0.8 s. The measured values are test thresholds, not delivery defaults or reconstructed film grain.",
+    "why": "A detector works from sample differences, not a notion of character, object, graphics purpose or desired rhythm. Animated grain, sensor noise or changing background can obscure a frozen foreground; higher threshold can also mistake legitimate slow movement for no change.",
+    "guard": "Use expected visual motion landmarks, compare pixel difference with content-aware inspection/intent log, and check the same source before and after the look/encode when a detector anomaly matters. A detected static legal card is not an edit instruction."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#freezedetect",
+      "accessed": "2026-12-10",
+      "medium": "official detector documentation",
+      "notes": "Noise-floor and duration parameters; decoder outcomes produced with original files, not from examples."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.ffmpeg.org/ffmpeg-codecs.html#FFV1",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation",
+      "notes": "Lossless diagnostic file format for fixed inputs."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents freeze detection as a component-difference and duration check with a noise floor.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded original clips confirmed structural hold at frames 10–29. Detector found it in the clean plate at both tolerances, missed it in the noisy plate at 0.001 and recovered it at 0.009.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pair a detector threshold study with the intended cuts and active area, including both slow motion and valid held titles.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-FFMPEG-QC-EVENT-MARKERS",
+    "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Include authentic slow pan, fixed legal card, and intentionally injected mid-action duplicate window in a test delivery. Compare clean intermediate, final grain and final codec. Document detector parameters and corroborate every suspect interval against an approved reference before disposition.",
+  "limitations": [
+    "Original 8-bit grayscale fixture, not film-grain statistics or whole programme sensitivity/specificity. No audience visibility, codec transport, alarm threshold recommendation or delivery compliance conclusion."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

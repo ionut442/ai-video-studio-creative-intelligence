@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-371",
+  "queue": [
+    {
+      "id": "Q-20261210-371-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DETECT-FROZEN-ACTION-UNDER-CHANGING-GRAIN",
+        "RES-FFMPEG-QC-EVENT-MARKERS"
+      ],
+      "reason": "Run a known-defect and intentional-hold fixture through the actual render/grain/encode route with alternate tolerances.",
+      "completionEvidence": "Produce raw and final detector logs, verified editorial intent and false positive/negative examples."
+    }
+  ]
+}

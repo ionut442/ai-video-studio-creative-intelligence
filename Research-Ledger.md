@@ -2237,3 +2237,9 @@
 - Added 1 candidate and improved 0. Library total: 659 unique records.
 - An original decoded two-stem PCM fixture retained 576 samples of separation, whereas nearest-picture-frame quantization collapsed both events into one sample.
 - [Batch manifest](Manifests/2026-12-10-370.json) · [Local validation queue](Research-Queue/2026-12-10-370.json)
+
+## CI-20261210-371 · 2026-12-10 · Calibrate freeze checks against a changing-grain negative control
+
+- Added 1 candidate and improved 1. Library total: 660 unique records.
+- Two decoded original plates prove a real structural hold can disappear from a sample-difference alert at one threshold. Reviewed boundaries explicitly; no recommendation to auto-remove holds.
+- [Batch manifest](Manifests/2026-12-10-371.json) · [Local validation queue](Research-Queue/2026-12-10-371.json)
