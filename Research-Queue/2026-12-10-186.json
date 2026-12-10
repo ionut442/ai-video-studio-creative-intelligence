@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-186",
+  "queue": [
+    {
+      "id": "Q-20261210-186-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES"
+      ],
+      "reason": "Toy described but it and the finished sequence not directly observed.",
+      "completionEvidence": "Authorized source with distinct set, prop and finished-frame locators."
+    },
+    {
+      "id": "Q-20261210-186-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-MOTIF-SHARED-BETWEEN-SET-AND-HAND-PROP"
+      ],
+      "reason": "No owned set/prop prototype filmed.",
+      "completionEvidence": "Wide, close and neutral control with independent recognition notes."
+    }
+  ]
+}

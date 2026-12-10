@@ -1,0 +1,77 @@
+{
+  "id": "REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES",
+  "recordType": "reference",
+  "title": "Qala: translate a recurring shape between built space and a hand prop",
+  "summary": "In a firsthand production account, the Qala team describes turning a maze discovered on a scout into both set and toy. Inspected production photographs distinguish that built set from a richly furnished recording-studio scene.",
+  "categories": [
+    "production design",
+    "cinematography",
+    "India"
+  ],
+  "dimensions": [
+    "set versus prop",
+    "visual motif",
+    "set documentation",
+    "surface contrast"
+  ],
+  "knowledge": {
+    "contributors": "Firsthand article credits director Anvitaa Dutt, production designer Meenal Agarwal and cinematographer Siddharth Diwan (published also as Sidharth on the page); photographs are credited to Hitesh Mulani/Netflix.",
+    "locators": "Photo caption beginning ‘The labyrinth outside Qala’s childhood house’ and the final credited recording-studio photo showing performers and fabric behind the table.",
+    "comparison": "The cool practical set image includes visible crew and fixtures: it is not evidence of the finished film exposure. The recording-studio photo uses patterned fabric and warm light; the attributed anecdotes describe historical material research, not audible acoustics.",
+    "mechanism": "The article reports an on-set maze and miniature derived from the same spatial idea. That correspondence supplies a motif before editorial or post treatment, without requiring the shots to be adjacent."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.architecturaldigest.in/story/how-netflixs-qala-a-period-drama-melds-architecture-and-art-to-bring-a-bygone-era-to-life/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production interview and two directly inspected credited production images",
+      "notes": "The maze set/fabricated toy description is captioned. Two static photos only."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Labyrinth photo shows cool blue ambience, a low geometric hedge, a small warm pool by the building and visible crew/equipment along the side.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Recording-studio photo shows a warm-toned interior with heavy patterned curtain folds, several people near a wooden table, and camera and playing equipment in view.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The production account reports that one location find led to a built maze and hand-sized version. Agarwal also describes studying recording-studio surfaces and equipment.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Motif continuity can live in the geometry of multiple physical assets, even if the exposure and emotional register change.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-MOTIF-SHARED-BETWEEN-SET-AND-HAND-PROP",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP",
+    "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original motif, pick a route, corner or central void that survives both wide set and close prop treatments. Prove recognition before designing a match cut or any second layer.",
+  "limitations": [
+    "Two production images, no film playback or sound. The toy itself was described, not independently viewed; no scale, material, lens or color transform measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-186",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES",
+      "type": "reference",
+      "path": "References/REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-MOTIF-SHARED-BETWEEN-SET-AND-HAND-PROP",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MOTIF-SHARED-BETWEEN-SET-AND-HAND-PROP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-186.json",
+  "schema": "Schemas/record.schema.json"
+}

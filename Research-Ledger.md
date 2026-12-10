@@ -1127,3 +1127,9 @@
 - Added 1 candidate and improved 1. Library total: 413 unique records.
 - Compared three public stills, cross-checked studio credits and extended the chapter system with a low-clearance/title-read control.
 - [Batch manifest](Manifests/2026-12-10-185.json) · [Local validation queue](Research-Queue/2026-12-10-185.json)
+
+## CI-20261210-186 · 2026-12-10 · Qala: connect a space and a small prop through one shape
+
+- Added 2 candidates and improved 0. Library total: 415 unique records.
+- Used credited production images and firsthand interviews; authored a cross-scale recognition exercise without inferring the finished frame or soundtrack.
+- [Batch manifest](Manifests/2026-12-10-186.json) · [Local validation queue](Research-Queue/2026-12-10-186.json)

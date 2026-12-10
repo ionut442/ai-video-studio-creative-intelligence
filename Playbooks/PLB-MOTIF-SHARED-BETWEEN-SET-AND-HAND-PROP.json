@@ -1,0 +1,58 @@
+{
+  "id": "PLB-MOTIF-SHARED-BETWEEN-SET-AND-HAND-PROP",
+  "recordType": "playbook",
+  "title": "Prove a visual motif survives the move from wide set to tiny object",
+  "summary": "Preserve a meaningful feature rather than copying all surface details. Let set, hand prop and optional motion layer express the same idea at different viewing scales.",
+  "categories": [
+    "production design",
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "cross-scale recognition",
+    "real versus designed source",
+    "edit flexibility",
+    "art brief"
+  ],
+  "knowledge": {
+    "brief": "Choose an original theme such as a recurring detour in a small venue. Design an abstract route as a floor plan, hand-held card and optional digital matte. Use only owned or authorized geometry.",
+    "map": [
+      "Mark invariant: one opening, bend, interval or silhouette. Mark which surface details belong exclusively to large or small scale.",
+      "Build two no-effects scouts with matched camera framing: clear wide and readable close. If both only connect by color, test grayscale; if both look identical and redundant, change material or viewpoint but retain the invariant.",
+      "Compare direct comparison, a delayed reprise and an unrelated neutral insert. Check motif recognition separately from where viewers think they are in the story.",
+      "Hold close prop detail for safe reading independent of any overlay. Use a straight cut as control before a stylized scale handoff."
+    ],
+    "acceptance": "Without prompting, viewers identify the correspondence without assuming the two products are the same physical object or that their locations are adjacent."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.architecturaldigest.in/story/how-netflixs-qala-a-period-drama-melds-architecture-and-art-to-bring-a-bygone-era-to-life/",
+      "accessed": "2026-12-10",
+      "medium": "production design case featuring firsthand accounts",
+      "notes": "Described set-plus-toy link inspires the original production test, not a reconstruction."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One shared spatial feature is a stronger testable cross-scale anchor than an entire matching pattern.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-QALA-MAZE-ACROSS-SET-AND-PROP-SCALES",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Deliver a continuity note containing the large and small role, shared cue, production owner, independent approval still and reset path for a late change.",
+  "limitations": [
+    "No original set, prop, matte or edit test created. Do not infer the order of the reference title/film from the exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
