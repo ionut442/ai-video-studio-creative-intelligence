@@ -1,0 +1,69 @@
+{
+  "id": "RES-AE-GLYPH-STROKE-ORDER",
+  "recordType": "resource",
+  "title": "After Effects text stroke compositing order",
+  "summary": "Use documented native fill and stroke controls to compare outline variants before replacing editable graphics with shapes.",
+  "categories": [
+    "After Effects",
+    "typography",
+    "implementation"
+  ],
+  "dimensions": [
+    "fill and stroke",
+    "glyph preservation",
+    "editable text"
+  ],
+  "knowledge": {
+    "controls": [
+      "Stroke Width",
+      "Line Join",
+      "Fill Over Stroke",
+      "All Fills Over All Strokes"
+    ],
+    "comparison": "Compare a single-letter order with layer-wide order where animated letterforms collide; inspect counters and acute joins against both a textured plate and flat neutral background."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/add-text/formatting-characters-and-paragraphs/formatting-characters-character-panel.html",
+      "medium": "Adobe product documentation",
+      "notes": "Text fills and strokes, line join, and the per-character 3D restriction.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG21/Techniques/general/G18",
+      "medium": "W3C technique text",
+      "notes": "Consider the background immediately behind each letter; includes shading and outlines.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe describes a centered glyph stroke and layer-level stacking controls, with a restriction on ordering between characters in per-character 3D.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A larger centered stroke need not yield clearer small type; compare fill-first layering or choose a backdrop when tight counters become hard to distinguish.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOVING-PLATE-TITLE-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Duplicate a 2D text layer; compare a fine outline and rounded joins against a localized backing with identical size and timing. Try a word with narrow counters, diagonal joins and overlapping animated characters. Verify small playback and phone export rather than assuming composition settings survive downsampling.",
+  "limitations": [
+    "Adobe instructions were inspected but not run locally.",
+    "No universal outline size follows from the docs."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

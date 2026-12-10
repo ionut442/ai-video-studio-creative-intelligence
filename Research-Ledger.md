@@ -359,3 +359,9 @@
 - Added 3 candidates and improved 0. Library total: 211 unique records.
 - Compares Reggio’s stated visual approaches and adds a restrained original montage exercise. Source interviews and catalogue text only.
 - [Batch manifest](Manifests/2026-12-10-57.json) · [Local validation queue](Research-Queue/2026-12-10-57.json)
+
+## CI-20261210-58 · 2026-12-10 · Moving overlay contrast and meaningful graphic boundaries
+
+- Added 3 candidates and improved 0. Library total: 214 unique records.
+- Documented W3C reference thresholds and After Effects text controls; separated text from meaning-bearing boundaries and queued export checks. No renders were inspected. Next: alternate to editorial or sound.
+- [Batch manifest](Manifests/2026-12-10-58.json) · [Local validation queue](Research-Queue/2026-12-10-58.json)

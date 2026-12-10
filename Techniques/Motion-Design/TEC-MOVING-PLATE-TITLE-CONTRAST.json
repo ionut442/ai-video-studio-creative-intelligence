@@ -1,0 +1,71 @@
+{
+  "id": "TEC-MOVING-PLATE-TITLE-CONTRAST",
+  "recordType": "technique",
+  "title": "Test title contrast at the worst frame, not the hero still",
+  "summary": "Choose the lightest intervention that keeps moving-footage overlays legible throughout their reading window.",
+  "categories": [
+    "motion design",
+    "typography",
+    "accessibility"
+  ],
+  "dimensions": [
+    "readability",
+    "background separation",
+    "quality control"
+  ],
+  "knowledge": {
+    "variables": [
+      "overlay placement",
+      "plate luminance",
+      "stroke or backing treatment",
+      "intended reading window"
+    ],
+    "test": "Keep copy and type position fixed. Compare plain type, a tight outline, a wider localized scrim, and an opaque plate. Include the brightest and darkest local background, a cut under the text, and a frame with dense moving detail."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG21/Techniques/general/G18",
+      "medium": "W3C technique text",
+      "notes": "Consider the background immediately behind each letter; includes shading and outlines.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "medium": "W3C criteria explanation",
+      "notes": "Distinguishes ordinary text and large text in the web standard; warns against rounding upward.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "G18 places the contrast comparison at each letter's immediate background and describes outlines and shading as possible controls.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For a text overlay on footage, compare rendered output through the readable hold; the hardest background can arrive in the middle rather than at entrance or exit.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY",
+    "RES-AE-GLYPH-STROKE-ORDER",
+    "TEC-CAPTION-SEMANTIC-GROUPING"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a contrast reference target for the intended output and record separately any contractual requirements. Check representative least-legible moments on the smallest intended output and again after encode; request an unprompted readback. For essential text that must be understood during an animated reveal, include that reveal instead of exempting it.",
+  "limitations": [
+    "Web contrast guidance is an input to video QA, not proof of video accessibility conformance.",
+    "No assets were rendered or contrast values measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

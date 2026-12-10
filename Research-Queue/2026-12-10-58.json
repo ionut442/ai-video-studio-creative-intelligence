@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-58",
+  "queue": [
+    {
+      "id": "Q-20261210-58-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOVING-PLATE-TITLE-CONTRAST",
+        "TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY",
+        "RES-AE-GLYPH-STROKE-ORDER"
+      ],
+      "reason": "Contrast, route identity and glyph shape can fail during the hold or after downsampling.",
+      "completionEvidence": "A/B plates with time-stamped worst frames, an encoded readback, route identity in grayscale and a counters/collisions comparison."
+    }
+  ]
+}

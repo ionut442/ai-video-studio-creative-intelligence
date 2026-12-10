@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-58",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 2,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "TEC-MOVING-PLATE-TITLE-CONTRAST",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MOVING-PLATE-TITLE-CONTRAST.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-GLYPH-STROKE-ORDER",
+      "type": "resource",
+      "path": "Resources/RES-AE-GLYPH-STROKE-ORDER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-58.json",
+  "schema": "Schemas/record.schema.json"
+}

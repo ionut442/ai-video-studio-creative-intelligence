@@ -1,0 +1,73 @@
+{
+  "id": "TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY",
+  "recordType": "technique",
+  "title": "Protect the graphic boundary that carries meaning",
+  "summary": "Keep the region or series distinction readable even when an animated map or diagram passes over a difficult background.",
+  "categories": [
+    "motion design",
+    "infographics",
+    "accessibility"
+  ],
+  "dimensions": [
+    "semantic encoding",
+    "visual hierarchy",
+    "line readability"
+  ],
+  "knowledge": {
+    "prioritize": [
+      "sequence marker",
+      "active route and alternative route",
+      "boundary needed to read the comparison"
+    ],
+    "variants": [
+      "clear border against both sides",
+      "dashes or shape plus a direct label",
+      "mute the surrounding base map and keep the active feature intact"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G209",
+      "medium": "W3C technique text",
+      "notes": "Distinguishes meaning-bearing graphic segments through adjacency or contrasting boundaries.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/curricula/designer-modules/visual-design/",
+      "medium": "W3C teaching module",
+      "notes": "Recommends visual cues beyond color and teaches graphical element contrast.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "G209 discusses adjacency for necessary graphics, not contrast between arbitrary colors anywhere in the image.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A marker can meet contrast while the branch it points to is indistinguishable. A muted, monochrome pass should preserve the same route or series identification.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOVING-PLATE-TITLE-CONTRAST",
+    "REF-ESRI-MIGRATION-TRACK-ANNOTATION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Write down which exact boundary the viewer must follow. Inspect where two shapes touch, where a route crosses a bright plate, and where lines merge during the move; repeat with labels and grayscale. Choose one redundant identity cue and preserve it in the final crop.",
+  "limitations": [
+    "No animated infographic was inspected or measured.",
+    "A decorative region edge does not automatically warrant emphasis."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
