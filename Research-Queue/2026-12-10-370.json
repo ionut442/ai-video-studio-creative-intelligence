@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-370",
+  "queue": [
+    {
+      "id": "Q-20261210-370-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PRESERVE-FOLEY-SAMPLE-OFFSETS-INSIDE-PICTURE-BEAT"
+      ],
+      "reason": "Check real consented action and rooted sound timing in Premiere or target renderer with media-normalized timestamps.",
+      "completionEvidence": "Include picture landmarks, multitrack timing, listening feedback and playback/export boundary check."
+    }
+  ]
+}

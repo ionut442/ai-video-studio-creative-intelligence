@@ -1,0 +1,76 @@
+{
+  "id": "TEC-PRESERVE-FOLEY-SAMPLE-OFFSETS-INSIDE-PICTURE-BEAT",
+  "recordType": "technique",
+  "title": "Keep distinct Foley contact offsets inside the same picture beat",
+  "summary": "In original decoded PCM, two authored 12 ms-separated audio markers mapped to the same nearest video frame and merged into one when forced to frame time. Preserving sample offsets retained their order.",
+  "categories": [
+    "sound",
+    "editing",
+    "sync and conformance"
+  ],
+  "dimensions": [
+    "sample-accurate offsets",
+    "audio versus picture clock",
+    "two-contact beat",
+    "transient integrity"
+  ],
+  "knowledge": {
+    "distinguish": "The picture event needs an exact frame reference; multiple audio events may live around it without sharing its quantization. Use an anchor frame plus sample positions in an explicitly specified mix rate and continuous adjusted timeline.",
+    "fixture": "At 30000/1001 fps and 48 kHz, nearest audio sample to the start of picture frame 10 (zero-indexed) is 16016. Original debug impulses in separate stereo lanes at samples 15728 and 16304 are respectively six milliseconds either side. Both map to nearest picture frame 10, but retain 576 sample separation if kept in the audio clock.",
+    "decodedProof": "Two one-second WAVs in FFmpeg 7.1.6 PCM float32. Authored two-lane readback is exactly 15728/16304; snapping both hits to frame time gives 16016/16016. Summing lanes without attenuation yields amplitudes 0.125 and 0.25 at distinct sample positions in authored version; one summed 0.375 sample in the snapped negative. This is debug math, not a loudness or perceptual prescription.",
+    "workflow": "Freeze actual shown contact frame, choose which sub-frame movement texture must lead or trail it, preserve event ownership by stem, and test the rendered picture/audio pair. Move entries from the latest anchor if picture actually changed. Avoid assuming that indices on a browser/WebCodecs or compressed output share this decoded PCM timeline."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/sequence-settings-reference.html",
+      "accessed": "2026-12-10",
+      "medium": "official NLE documentation",
+      "notes": "Premiere can display Audio Samples or Milliseconds for finer editing than picture frames; the NLE was not run."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#pan",
+      "accessed": "2026-12-10",
+      "medium": "official audio filter documentation",
+      "notes": "Mix semantics for FFmpeg pan; all values are original measured markers."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes audio time units for sample-level editing from picture frame display settings.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded authored PCM contained two nonzero sample positions 576 samples apart; decoded frame-snapped PCM summed the two lanes at one sample.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Place sound samples from a picture anchor without snapping every performance transient to it, then listen at intended level and delivery conditions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+    "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT",
+    "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use low-level debug markers only in a private bench validation file. Then cut a benign owned cloth-and-contact scene: A keeps pre-contact textile and principal touch separate; B shares a video-frame boundary. Compare raw stem event clocks, perceived cause, audible order and licensed Premiere/Studio result. Clean result must never include diagnostic markers.",
+  "limitations": [
+    "Original numeric impulses, no audio listening, threshold for audio perception, loudness judgment, external mix, AV container sync or platform delivery.",
+    "Not an instruction to place all Foley early or late; measured 12 ms is a stress case only."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -2231,3 +2231,9 @@
 - Added 2 candidates and improved 0. Library total: 658 unique records.
 - Two first-person music-film cases distinguish dramatic beats after a prepared assembly from performed contact sound that informs picture while it is still changing. No playback claimed.
 - [Batch manifest](Manifests/2026-12-10-369.json) · [Local validation queue](Research-Queue/2026-12-10-369.json)
+
+## CI-20261210-370 · 2026-12-10 · Preserve sound-event offsets when picture cues share a frame
+
+- Added 1 candidate and improved 0. Library total: 659 unique records.
+- An original decoded two-stem PCM fixture retained 576 samples of separation, whereas nearest-picture-frame quantization collapsed both events into one sample.
+- [Batch manifest](Manifests/2026-12-10-370.json) · [Local validation queue](Research-Queue/2026-12-10-370.json)
