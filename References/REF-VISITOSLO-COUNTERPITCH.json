@@ -1,0 +1,50 @@
+{
+  "id": "REF-VISITOSLO-COUNTERPITCH",
+  "recordType": "reference",
+  "title": "VisitOSLO: give the place a skeptical narrator",
+  "summary": "A point of view can supply a story spine when a conventional landmark sequence would only produce a list.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "tourism",
+    "narration",
+    "editorial concept"
+  ],
+  "knowledge": {
+    "transfer": "Write narration and picture evidence as separate columns. Let the pictures support a concrete visitor benefit without the narration listing it again.",
+    "risk": "Do not turn a genuinely limiting condition into an untrue promise, or assume irony survives translation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bma.iccaworld.com/gallery/finalists/pdfs/VisitOslo%20Submission.pdf#page=2",
+      "medium": "campaign owner’s award submission",
+      "notes": "VisitOSLO describes the skeptical narrator and intentionally understated creative brief.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "VisitOSLO’s submission describes a skeptical protagonist developed with NewsLab and irony designed to communicate pride indirectly.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FAROE-REMOTE-TOURISM",
+    "TEC-PLACE-CLAIM-AND-PROOF"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Use an original, locally specific voice. Show the version with subtitles to a viewer unfamiliar with the place and ask what they believe it offers.",
+  "limitations": [
+    "Campaign metrics are self-reported and not used. No line reading, shot sequence, or audience response independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

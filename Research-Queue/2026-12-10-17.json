@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-17",
+  "queue": [
+    {
+      "id": "Q-20261210-17-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-VISITOSLO-COUNTERPITCH",
+        "REF-FAROE-REMOTE-TOURISM"
+      ],
+      "reason": "Compare a lawful promotional film with clearly identified activation footage, if accessible.",
+      "completionEvidence": "Versioned observations distinguishing case study, live format and finished film."
+    },
+    {
+      "id": "Q-20261210-17-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PLACE-CLAIM-AND-PROOF"
+      ],
+      "reason": "Test benefit recall and mistaken inferences in one original destination cut.",
+      "completionEvidence": "Two edited variants and a claim-to-proof sheet with first-view recaps."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "REF-FAROE-REMOTE-TOURISM",
+  "recordType": "reference",
+  "title": "Faroe Islands Remote Tourism: put the audience in the guide’s path",
+  "summary": "Use the documented live activation as a comparator for guided point of view, not as a finished-film shot reference.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "tourism",
+    "participation",
+    "point of view"
+  ],
+  "knowledge": {
+    "transfer": "For a linear film, tie each location to an action a guide or visitor can take; use an orientation frame and a consequential turn.",
+    "notAnEquivalent": "A viewer offered only a fixed cut has no interactive control; never describe that cut as replicating the original interaction."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://visitfaroeislands.com/en/press-professionals/toolbox/campaigns/press-remote-tourism1",
+      "medium": "campaign owner’s archive",
+      "notes": "Visit Faroe Islands describes participant-directed virtual tours through a local guide.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The campaign owner documents a live experience in which distant viewers could interact with a local guide’s route through the islands.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-VISITOSLO-COUNTERPITCH",
+    "TEC-PLACE-CLAIM-AND-PROOF"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Film a safe, permitted walk with a local contributor and build a clear route in three beats; show what the person actually does between scenic views.",
+  "limitations": [
+    "Campaign description only; no live session or film playback inspected and no footage reused."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

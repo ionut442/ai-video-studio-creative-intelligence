@@ -108,3 +108,9 @@
 - Added 3 candidates and improved 1. Library total: 97 unique records.
 - Adds a two-world palette case, an on-set-first separation technique, and a Resolve shared-hue test. Creator and vendor text verified; playback and grading remain unrun.
 - [Batch manifest](Manifests/2026-12-10-16.json) · [Local validation queue](Research-Queue/2026-12-10-16.json)
+
+## CI-20261210-17 · 2026-12-10 · Travel storytelling: character, route and proof
+
+- Added 3 candidates and improved 0. Library total: 100 unique records.
+- Adds two campaign-owner cases and a proof-oriented travel edit worksheet. Distinguishes a fixed promotional film from a live guided activation. No film playback or campaign metrics asserted.
+- [Batch manifest](Manifests/2026-12-10-17.json) · [Local validation queue](Research-Queue/2026-12-10-17.json)

@@ -1,0 +1,76 @@
+{
+  "id": "TEC-PLACE-CLAIM-AND-PROOF",
+  "recordType": "technique",
+  "title": "Give each destination claim one observable proof beat",
+  "summary": "Use travel footage to establish experiences, not merely to illustrate a list of superlatives.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "travel editing",
+    "point of view",
+    "claim QA"
+  ],
+  "knowledge": {
+    "fields": [
+      "claim",
+      "whose experience",
+      "what the footage proves",
+      "limitation",
+      "what to remove"
+    ],
+    "example": "If the claim is that several experiences connect by a single riverside path, include enough orientation to see the route or say less; a sequence of attractive views does not establish connectivity.",
+    "cuts": [
+      "Skeptical narration plus observable evidence",
+      "Quiet guide-led route where action makes the point",
+      "Scenic-only cut as a control"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bma.iccaworld.com/gallery/finalists/pdfs/VisitOslo%20Submission.pdf#page=2",
+      "medium": "campaign owner’s award submission",
+      "notes": "VisitOSLO describes the skeptical narrator and intentionally understated creative brief.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://visitfaroeislands.com/en/press-professionals/toolbox/campaigns/press-remote-tourism1",
+      "medium": "campaign owner’s archive",
+      "notes": "Visit Faroe Islands describes participant-directed virtual tours through a local guide.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "One owner describes a skeptical character as the organizing device, while the other describes an audience-guided local viewpoint.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "A tourist should be able to name an experience shown and distinguish it from a blanket promise.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-VISITOSLO-COUNTERPITCH",
+    "REF-FAROE-REMOTE-TOURISM",
+    "REF-JAPAN-NEONS-SAKURAS",
+    "TEC-MATERIAL-CORRESPONDENCE"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Write a three-beat route with original footage; keep the beats that viewers remember for the experience, not just the location name. Check voice-off and subtitle passes.",
+  "limitations": [
+    "No tourism outcome, access condition, travel advice, or format-performance claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
