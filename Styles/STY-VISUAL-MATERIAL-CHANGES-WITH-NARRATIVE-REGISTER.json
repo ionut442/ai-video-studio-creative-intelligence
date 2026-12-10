@@ -1,0 +1,94 @@
+{
+  "id": "STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER",
+  "recordType": "style",
+  "title": "Distinct material registers with a shared narrative anchor",
+  "summary": "Assign different edge, texture and layering rules to present experience, remembered experience and an imagined possibility, while keeping an object or action recognized across versions.",
+  "categories": [
+    "motion design",
+    "animation",
+    "visual style"
+  ],
+  "dimensions": [
+    "material contrast",
+    "narrative plane",
+    "perceptual anchor",
+    "visual continuity"
+  ],
+  "knowledge": {
+    "designMatrix": {
+      "diffuse": "Soft contrast around the background; preserve a readable action silhouette.",
+      "silhouette": "Set explicit overlap order and light/dark contact points, with cloth or planar texture as supporting detail.",
+      "line": "Use line density and repeated motifs intentionally. Reserve open areas near faces/essential text instead of making every region equally busy."
+    },
+    "review": "Keep the simplest version in greyscale; add independent action, sound or verbal cue to avoid relying on hue. Refer to credited examples without adopting their cultural designs."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.espaicavallers.com/en/exhibition/el-sueno-de-la-sultana-proces-creatiu/",
+      "accessed": "2026-12-10",
+      "medium": "official creative-process exhibition",
+      "notes": "Describes watercolour, cut-out puppet and henna-informed narrative registers."
+    },
+    {
+      "id": "S2",
+      "url": "https://moin-filmfoerderung.de/en/aktuelles/2023/10/02/a-feminist-science-fiction-story",
+      "accessed": "2026-12-10",
+      "medium": "co-funder profile with maker interviews and credited art",
+      "notes": "Herguera and producer Fabian Driehorst on the three approaches; images credited Fabian&Fred."
+    },
+    {
+      "id": "S3",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/Sultanas_Dream_-_Still_2.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset gallery image used in the watercolour paragraph."
+    },
+    {
+      "id": "S4",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/ROKEYA_MUJERES_COCIENDO_.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset image captioned as the silhouette technique."
+    },
+    {
+      "id": "S5",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/CALLES_DE_LADYLAND.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset image labeled Mehndi style."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The reference specimens show three distinguishable distributions of edge and surface detail.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A material system with shared action/projection anchors can make conceptual transitions clearer than arbitrary filters.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER",
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make 3 original 2–3 s cards without licensed reference pixels. Hold story object and noun constant; vary only shape, tone edge and density. Compare full color vs grey and mask around sticky doorways/hands before choosing a transition approach.",
+  "limitations": [
+    "Original comparison hypothesis, not a reconstruction, an assertion about audience perception or an approved cultural sample.",
+    "No motion study yet."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

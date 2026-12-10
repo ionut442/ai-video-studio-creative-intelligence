@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-364",
+  "queue": [
+    {
+      "id": "Q-20261210-364-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER"
+      ],
+      "reason": "Check authorized transition specimens for continuity of visual/action anchors and exactly what changes.",
+      "completionEvidence": "Log source edition and direct measured time separately; do not claim techniques solely from look."
+    },
+    {
+      "id": "Q-20261210-364-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER"
+      ],
+      "reason": "Render a rights-cleared original three-state scene and check register in greyscale and at phone size.",
+      "completionEvidence": "Save raw source roles, anchor witness and comparison notes."
+    }
+  ]
+}

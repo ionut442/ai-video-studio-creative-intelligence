@@ -1,0 +1,113 @@
+{
+  "id": "REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER",
+  "recordType": "reference",
+  "title": "Sultana’s Dream: animation materials distinguish present, historical and imagined worlds",
+  "summary": "Isabel Herguera's film gives distinct narrative work to watercolor, silhouetted cut-outs and Mehndi-informed drawing; credited examples show why a simple palette swap would not express the same distinction.",
+  "categories": [
+    "animation",
+    "colour",
+    "motion design"
+  ],
+  "dimensions": [
+    "visual register",
+    "material meaning",
+    "cross-cultural collaboration",
+    "pictorial density"
+  ],
+  "knowledge": {
+    "documented": "Current journey uses watercolor backgrounds with digitally animated characters, the historical strand uses multiplane cut-outs developed with shadow-theatre collaborators, and Ladyland uses a visual system developed with henna artists. The film adapts Rokeya Hossain's story; regional forms are credited collaborators' work, not generic texture assets.",
+    "specimens": "The watercolor selection shows diffuse teal foliage/sky around an isolated vivid red shape and strong branch silhouettes. The cut-out selection has opaque articulated limbs over translucent colored cloth-like fields and layered shutters. The Ladyland selection extends fine ornamental linework into foliage, clothing and animals with a much paler ground. These are three labeled nonconsecutive images, not verified edits between them.",
+    "recognitionRule": "An original use can distinguish the present, memory and projection through edge quality and mark density as well as color, retaining a consistent action or cue through changes. Do not imitate identifiable traditional motifs without appropriate collaboration and permission."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.espaicavallers.com/en/exhibition/el-sueno-de-la-sultana-proces-creatiu/",
+      "accessed": "2026-12-10",
+      "medium": "official creative-process exhibition",
+      "notes": "Describes watercolour, cut-out puppet and henna-informed narrative registers."
+    },
+    {
+      "id": "S2",
+      "url": "https://moin-filmfoerderung.de/en/aktuelles/2023/10/02/a-feminist-science-fiction-story",
+      "accessed": "2026-12-10",
+      "medium": "co-funder profile with maker interviews and credited art",
+      "notes": "Herguera and producer Fabian Driehorst on the three approaches; images credited Fabian&Fred."
+    },
+    {
+      "id": "S3",
+      "url": "https://premiosquirino.org/en/winners-2024/",
+      "accessed": "2026-12-10",
+      "medium": "official award category credits",
+      "notes": "Sultana's Dream won Visual Development in 2024; not the feature film award."
+    },
+    {
+      "id": "S4",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/Sultanas_Dream_-_Still_2.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset gallery image used in the watercolour paragraph."
+    },
+    {
+      "id": "S5",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/ROKEYA_MUJERES_COCIENDO_.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset image captioned as the silhouette technique."
+    },
+    {
+      "id": "S6",
+      "url": "https://moin-assets.b-cdn.net/img/storage/images/magazin/Stories/2023/CALLES_DE_LADYLAND.jpg?fit=max&fm=webp&h=724&q=85&w=1200",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected co-funder still",
+      "notes": "Inset image labeled Mehndi style."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The exhibition and interviewed makers assign three distinct production approaches to the journey, historical life and imaginary realm.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The 2024 Quirino award category was Best Visual Development, not Best Feature.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three published stills contrast diffuse atmosphere with bold edges, opaque silhouetted limbs over translucency, and dense fine drawing distributed through the setting.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Material/edge logic can carry narrative register even before viewers correctly identify the palette.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER",
+    "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw three toolkit studies of the same original teacup action: opaque cut silhouettes, soft granular wash and sparse/dense graphic line. Preserve one silhouette or cue across all forms, compare which register is recognizable in monochrome and document ownership of every visual source.",
+  "limitations": [
+    "Three attributed gallery stills and process reporting; no clip sequence, sound, measured detail/lighting or actual first appearance verified.",
+    "No traditional design being reused or claim of a universal color or materials code."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

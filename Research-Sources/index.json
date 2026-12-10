@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 57,
+  "total": 58,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2044,6 +2044,44 @@
         "https://www.cea.or.th/en/single-project/BKKDW2026",
         "https://www.chiangmaidesignweek.com/en/cmdw2025/content/150586",
         "https://www.bangkokdesignweek.com/en/bkkdw2026/content/150722"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "premios-quirino-ibero-american-animation-credits",
+      "name": "Premios Quirino public Ibero-American animation archive",
+      "url": "https://premiosquirino.org/en/palmares/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "Ibero-American animation",
+        "visual development",
+        "animation design",
+        "sound design",
+        "production credits"
+      ],
+      "contentCategories": "Palmarés tables, edition winners, shortlisted films, selected design and creative role credits, and an Ibero-American animation white paper.",
+      "searchAndFilters": "Browse edition and recognition category; look up the original and English title. Entries may share a year while award categories differ. Study winning and finalist credits independently.",
+      "productionCredits": "Tables identify directors, producers and role/category-specific credits in selected cases; follow credited makers and official funding/producer sources for process details.",
+      "writtenEvidence": "Reviewed historical palmarés, the 2024 winners category list, white paper listing and legal notice.",
+      "visualEvidence": "No award-site media required; the companion research record compares images from the film's co-funder editorial instead.",
+      "audiovisualEvidence": "No content playback used in this verification.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted public search did not substantiate a documented official API. Do not treat website access, embeds or links as an API or permission for extraction."
+      },
+      "access": "Referenced tables and legal notice accessible publicly without account or fee. Individual film editions may be separately restricted.",
+      "licensing": "Legal notice reserves rights to site/third-party content and allows honest links without falsely implying association. Link only; reproduce neither assets nor complete tables.",
+      "researchValue": "Find craft contributors and animation approaches across Ibero-American regions; category-level records can surface visual development, scoring, music videos and commissioned shorts.",
+      "limitations": "Competition scope and listings are selective; award listings do not provide full crew, detailed techniques or view rights.",
+      "evidenceUrls": [
+        "https://premiosquirino.org/en/palmares/",
+        "https://premiosquirino.org/en/winners-2024/",
+        "https://premiosquirino.org/en/white-paper/",
+        "https://premiosquirino.org/aviso-legal/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

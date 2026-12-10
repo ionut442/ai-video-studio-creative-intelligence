@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-364",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER",
+      "type": "reference",
+      "path": "References/REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER.json",
+      "version": 1
+    },
+    {
+      "id": "STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER",
+      "type": "style",
+      "path": "Styles/STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-364.json",
+  "schema": "Schemas/record.schema.json"
+}

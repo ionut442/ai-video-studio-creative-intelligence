@@ -2195,3 +2195,9 @@
 - Added 1 candidate and improved 1. Library total: 648 unique records.
 - Three original decoded marker sequences isolate camera revision parallax: an exact middle match still misses the near and far anchors. Formula-based control verified fixture, not Blender.
 - [Batch manifest](Manifests/2026-12-10-363.json) · [Local validation queue](Research-Queue/2026-12-10-363.json)
+
+## CI-20261210-364 · 2026-12-10 · Use distinct animation materials to locate narrative worlds
+
+- Added 2 candidates and improved 0. Library total: 650 unique records.
+- Verified the Quirino discovery catalogue and rights note; directly inspected three credited Sultana's Dream stills representing documented material registers. No film timing or external assets published.
+- [Batch manifest](Manifests/2026-12-10-364.json) · [Local validation queue](Research-Queue/2026-12-10-364.json)
