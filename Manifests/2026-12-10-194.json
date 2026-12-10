@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-194",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP",
+      "type": "reference",
+      "path": "References/REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-194.json",
+  "schema": "Schemas/record.schema.json"
+}

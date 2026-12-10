@@ -1175,3 +1175,9 @@
 - Added 2 candidates and improved 0. Library total: 427 unique records.
 - Read firsthand accounts and producer credits; compared two public stills and authored an original character cue proof. No sound or practical prop reconstruction claimed.
 - [Batch manifest](Manifests/2026-12-10-193.json) · [Local validation queue](Research-Queue/2026-12-10-193.json)
+
+## CI-20261210-194 · 2026-12-10 · Sound and score: give each a turn in the foreground
+
+- Added 2 candidates and improved 0. Library total: 429 unique records.
+- Used Lim Ting Li’s firsthand design account and separated credited titles; created an original lead-role cue fixture.
+- [Batch manifest](Manifests/2026-12-10-194.json) · [Local validation queue](Research-Queue/2026-12-10-194.json)

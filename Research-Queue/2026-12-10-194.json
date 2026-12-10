@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-194",
+  "queue": [
+    {
+      "id": "Q-20261210-194-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP"
+      ],
+      "reason": "Only director/sound-maker accounts; no audio played.",
+      "completionEvidence": "Authorized version with independently described audible foreground cues and exact locators."
+    },
+    {
+      "id": "Q-20261210-194-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS"
+      ],
+      "reason": "Owned audio variants not created.",
+      "completionEvidence": "Level-matched single and combined layers scored for cue and emotional clarity."
+    }
+  ]
+}

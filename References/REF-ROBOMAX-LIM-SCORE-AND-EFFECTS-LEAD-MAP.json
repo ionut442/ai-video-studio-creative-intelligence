@@ -1,0 +1,69 @@
+{
+  "id": "REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP",
+  "recordType": "reference",
+  "title": "Robomax: let score and effects trade lead roles before the mix",
+  "summary": "Sound designer Lim Ting Li describes working with composer Sarah Warne from the script stage to reserve different moments for effects and score. This is testimony about Robomax, not a reconstruction of another credited title.",
+  "categories": [
+    "sound design",
+    "animation",
+    "Singaporean craft"
+  ],
+  "dimensions": [
+    "composer collaboration",
+    "lead-layer cues",
+    "synthetic character sound",
+    "attribution"
+  ],
+  "knowledge": {
+    "contributors": "Lim identifies director Moayad Fahmi and composer Sarah Warne; she recounts her own sound-design and mixing work. Momo separately credits Lim for A Useful Ghost; no workflow from that title inferred.",
+    "makerIntent": "The director wanted scale, but Lim and Warne avoided having all elements dominate together. Lim describes combining a quiet organic quality with metal sounds for character.",
+    "transfer": "Translate foreground allocation, not the same recorded ingredients. An original non-identifying wooden creak and paper shift can provide contrasting purposeful texture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tva.onscreenasia.com/2014/02/tva-exclusive-interview-with-award-winning-singaporean-sound-designer-ting-li-lim/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Robomax case, sound-versus-music decisions, and material contrast in effects."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.momofilm.co/features/a-useful-ghost",
+      "accessed": "2026-12-10",
+      "medium": "official producer credits for another title",
+      "notes": "Cross-link to the sound designer’s separate work, not evidence that methods were identical."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lim says she and Warne decided at script stage where sound effects or music would lead. She describes combining softer organic cues with metallic sounds for personality.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Changing foreground responsibility can increase the perceived range of a sequence without simply turning the mix up.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS",
+    "REF-A-USEFUL-GHOST-CHARACTER-THROUGH-ORDINARY-FUNCTION",
+    "PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mark lead, secondary and quiet layers for three benign beats before mixing an original scene. Listen to the score and effects separately and together at matched comfortable level.",
+  "limitations": [
+    "No sequence/audio heard and no original sample used. No technical settings, library licensing or attribution beyond the cited written accounts."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

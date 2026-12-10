@@ -1,0 +1,58 @@
+{
+  "id": "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS",
+  "recordType": "technique",
+  "title": "Give effects and score different foreground turns",
+  "summary": "Before balancing levels, decide what sound tells the story at each beat. A cue map makes it possible to reduce competition without making the mix uniformly sparse.",
+  "categories": [
+    "sound design",
+    "sound editing",
+    "scoring"
+  ],
+  "dimensions": [
+    "foreground ownership",
+    "timing",
+    "layered tone",
+    "coherent character"
+  ],
+  "knowledge": {
+    "roles": [
+      "Effects lead: one tactile action locates the viewer; constrain score around it.",
+      "Score leads: keep supporting tone or ambience without making every gesture a focal effect.",
+      "Quiet point: use location continuity or deliberate silence to let the physical idea settle."
+    ],
+    "proof": "Use a short original object action and a benign resolution. Compare both layers always on with a lead-swapped version and an effects-only control. Level match whole variants as a starting comparison, then check whether the intended cue is actually easy to hear.",
+    "handoff": "Give musical and effects tracks separate stems and neutral timing markers. Ask whether revised music should lead, support or leave space at each changed beat; do not constrain actual tuning to a generic ducking threshold.",
+    "acceptance": "The viewer can identify the focal action, texture and change in mood without feeling every layer claims attention at once. Preserve eligible dialogue independently."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tva.onscreenasia.com/2014/02/tva-exclusive-interview-with-award-winning-singaporean-sound-designer-ting-li-lim/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound design interview",
+      "notes": "Documented script-stage foreground planning; cue categories and fixture are original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A lead-role schedule makes a local intentional contrast distinct from accidentally loud music or effects.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+    "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Add lead and support roles to the existing cue sheet. Export comparable original stems, then test action recall and brief quiet transitions.",
+  "limitations": [
+    "No actual recording, commercial music licence, mixing session or audition run. Do not copy the prototype source material."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
