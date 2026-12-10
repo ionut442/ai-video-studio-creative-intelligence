@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-282",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-RELATIVE-LAYER-APERTURE-AUDIENCE-MOVE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-RELATIVE-LAYER-APERTURE-AUDIENCE-MOVE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-282.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "TEC-RELATIVE-LAYER-APERTURE-AUDIENCE-MOVE",
+  "recordType": "technique",
+  "title": "Static marks, moving viewpoint: use relative alignment to open or close a field",
+  "summary": "Make a banded image reveal using overlapping apertures rather than a traveling paint stroke, then protect critical copy with its own unaffected layer.",
+  "categories": [
+    "Motion Design",
+    "Cinematography"
+  ],
+  "dimensions": [
+    "viewpoint occlusion",
+    "phase shift",
+    "pattern aliasing"
+  ],
+  "knowledge": {
+    "documentedReference": "Tselinny's architectural exhibition describes gaps in the facade giving a relatively open frontal view and a more unified oblique appearance. The original software test uses two flat masks; it does not model or replicate that building.",
+    "measuredFixture": {
+      "pitch": 12,
+      "gap": 6,
+      "samples": 240,
+      "definition": "Pixel probe is open only if both periodic masks are open. Offset the second mask only; choose 20 whole periods to avoid edge crop. Columns are arbitrary samples, not dimensions.",
+      "rows": [
+        {
+          "shiftTicks": 0,
+          "visible": 120,
+          "total": 240,
+          "fraction": 0.5
+        },
+        {
+          "shiftTicks": 1,
+          "visible": 100,
+          "total": 240,
+          "fraction": 0.4166666666666667
+        },
+        {
+          "shiftTicks": 3,
+          "visible": 60,
+          "total": 240,
+          "fraction": 0.25
+        },
+        {
+          "shiftTicks": 5,
+          "visible": 20,
+          "total": 240,
+          "fraction": 0.08333333333333333
+        },
+        {
+          "shiftTicks": 6,
+          "visible": 0,
+          "total": 240,
+          "fraction": 0
+        },
+        {
+          "shiftTicks": 9,
+          "visible": 60,
+          "total": 240,
+          "fraction": 0.25
+        },
+        {
+          "shiftTicks": 12,
+          "visible": 120,
+          "total": 240,
+          "fraction": 0.5
+        }
+      ]
+    },
+    "transfer": "An apparent closing can be driven by relative horizontal movement while individual bars remain simple. Use only a few broad elements at delivery size; avoid tight lines, high-contrast flicker and unintended aliasing. Keep specific text outside of the effect or reveal once and lock still."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.tselinny.org/en/event/from-sky-to-earth",
+      "accessed": "2026-12-10",
+      "medium": "commissioning institution exhibition essay",
+      "notes": "Describes front-view gaps and apparent unification from oblique positions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.tselinny.org/en/building",
+      "accessed": "2026-12-10",
+      "medium": "commissioning institution building overview",
+      "notes": "Explains the view-dependent curtain motif, not digital mask settings."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The institution describes the appearance changing with the viewer's angle rather than a literal moving surface.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original periodic-mask arithmetic gave 50% visibility aligned, 25% at a quarter pitch and 0% at half pitch, returning to 50% after a whole pitch.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat a single oscillation as optional motion, with the name and date offered in a separately stable area.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+    "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use two digital mask layers over an original abstract image with four to six broad regions, then compare one short relative offset pass, a small smooth shift, and a static frame. Check legibility, stepping and edge interference after resize and downsampling. Use a still alternative where motion could disturb reading.",
+  "limitations": [
+    "Firsthand exhibit text and a synthetic numerical mask test only. No site video, optical measurement, construction guidance, material copying, rendered aliasing or web accessibility compliance claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

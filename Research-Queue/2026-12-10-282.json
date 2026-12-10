@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-282",
+  "queue": [
+    {
+      "id": "Q-20261210-282-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-RELATIVE-LAYER-APERTURE-AUDIENCE-MOVE"
+      ],
+      "reason": "Check original mask motion, static fallback and practical resizing.",
+      "completionEvidence": "Rendered values at three representative holds, sustained text condition and no-flash/alias review."
+    }
+  ]
+}
