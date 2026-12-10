@@ -1,0 +1,67 @@
+{
+  "id": "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING",
+  "recordType": "reference",
+  "title": "American Graffiti — keep a radio program legible at different distances",
+  "summary": "Walter Murch describes using a dry composite radio program and multiple re-recorded space treatments to let recurring music shift between foreground and background without losing its connection to the story world.",
+  "categories": [
+    "sound design",
+    "music",
+    "editing"
+  ],
+  "dimensions": [
+    "offscreen source",
+    "room acoustics",
+    "point of audition",
+    "diegetic music"
+  ],
+  "knowledge": {
+    "documented": "Murch credits Marcia Lucas with assembling the radio program, and explains retaining the clear program plus atmospheric recordings made by playing it into a real space and re-recording it. He describes changing their balance by scene.",
+    "creativePoint": "As the mix privileges dialogue, make the source remain recognizable without requiring all its detail. The same sound can become close without becoming a different song or scene.",
+    "versionBoundary": "His account distinguishes the original mono mix and later revisions. No size, presence or specific timing should be assumed for another mix."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lucasfilm.com/news/walter-murch-american-graffiti/",
+      "medium": "Lucasfilm firsthand interview",
+      "notes": "Murch describes the radio assembly, space recordings, final dry/wet blend and original presentation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://soundenvironments.wordpress.com/wp-content/uploads/2011/11/01_constantini_murch_intellect.pdf#page=5",
+      "medium": "firsthand Murch interview PDF",
+      "notes": "Murch describes the wider idea of replaying audio into a physical space and capturing the result.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch describes separating the clear radio program and the re-recorded space, using the combination to place music in relation to dialogue.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable broadcast identity can tie separate scene locations together when each location changes the way it is heard.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original cleared cue or radio-style recording in a small sound exercise; plan near, far and across-threshold listening states without copying the soundtrack.",
+  "limitations": [
+    "No film mix or album auditioned. No specific mix setting or licensing conditions for the original soundtrack verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -761,3 +761,9 @@
 - Added 1 candidate and improved 0. Library total: 324 unique records.
 - Compared documented frame treatments and original research on visibility; queued a controlled movement test without new software.
 - [Batch manifest](Manifests/2026-12-10-124.json) · [Local validation queue](Research-Queue/2026-12-10-124.json)
+
+## CI-20261210-125 · 2026-12-10 · In-world sound: preserve the source while the room changes
+
+- Added 2 candidates and improved 0. Library total: 326 unique records.
+- Used Walter Murch’s firsthand mix account and prepared a controlled original dry/space comparison. No audio inspected or acquired.
+- [Batch manifest](Manifests/2026-12-10-125.json) · [Local validation queue](Research-Queue/2026-12-10-125.json)

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-125",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING",
+      "type": "reference",
+      "path": "References/REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-125.json",
+  "schema": "Schemas/record.schema.json"
+}

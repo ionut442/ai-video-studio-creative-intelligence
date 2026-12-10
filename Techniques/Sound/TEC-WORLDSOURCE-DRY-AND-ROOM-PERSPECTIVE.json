@@ -1,0 +1,72 @@
+{
+  "id": "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
+  "recordType": "technique",
+  "title": "Split an in-world source into identifier and space",
+  "summary": "Keep an original sound recognizable as its room and distance change. Mix a dry or less-treated cue and a distinct environmental treatment instead of using volume alone to represent offscreen space.",
+  "categories": [
+    "sound design",
+    "editorial sound",
+    "mixing"
+  ],
+  "dimensions": [
+    "space",
+    "distance",
+    "dialogue hierarchy",
+    "source identity"
+  ],
+  "knowledge": {
+    "setup": [
+      "Pick the story event the sound identifies and one recognizable feature that can survive treatment.",
+      "Create a clean recording and a restrained space version. If using a real-room recording, use a safe ordinary setup with original cleared sound and no disruptive playback level.",
+      "Compare volume-only, space-only and combined variants. Test how distance, focus and speech readability survive on mono or small speakers.",
+      "At an edit across a doorway or cutaway, decide if the cue should lead, follow or persist across the picture cut. Preserve an advance cue only when it is narratively helpful."
+    ],
+    "acceptance": "The listener recognizes the sound as the same source while hearing a meaningful difference in distance or enclosure. Dialogue clearly wins during required words."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lucasfilm.com/news/walter-murch-american-graffiti/",
+      "medium": "firsthand sound designer interview",
+      "notes": "Describes separately balancing clean program and rerecorded space.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://soundenvironments.wordpress.com/wp-content/uploads/2011/11/01_constantini_murch_intellect.pdf#page=5",
+      "medium": "original interview excerpt",
+      "notes": "Explains worldizing as playing a recording in a space and capturing the result.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch reports using clean and spatial layers as separate contributors to a coherent scene effect.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Match source identity before changing perceived room so an offscreen cue reads as position rather than a new event.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING",
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create a short original chime or neutral broadcast excerpt. Mix a near and around-corner treatment against the same picture and dialogue, and compare spatial identification and intelligibility against a volume-only control.",
+  "limitations": [
+    "No room recording, plug-in or comparative audition performed. No implied right to replay or publish commercial music."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

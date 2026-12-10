@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-125",
+  "queue": [
+    {
+      "id": "Q-20261210-125-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING"
+      ],
+      "reason": "No original or remixed film sequence heard.",
+      "completionEvidence": "Known release/mix, exact locators and independent distance/clarity observations."
+    },
+    {
+      "id": "Q-20261210-125-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE"
+      ],
+      "reason": "No original space test completed.",
+      "completionEvidence": "Clean original, spatial and volume-only alternatives with dialogue and source recognition notes."
+    }
+  ]
+}
