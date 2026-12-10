@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-235",
+  "queue": [
+    {
+      "id": "Q-20261210-235-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-JACOB-MIMMI-NEIGHBOURHOOD-THROUGH-LOCAL-MOTIFS",
+        "PLB-PLACE-CHARACTER-THREE-RECOGNITION-CUES"
+      ],
+      "reason": "Separate spatial, behavior and sound contributions to place recognition.",
+      "completionEvidence": "Owned visual and sound variants with unprompted reviewer notes."
+    }
+  ]
+}

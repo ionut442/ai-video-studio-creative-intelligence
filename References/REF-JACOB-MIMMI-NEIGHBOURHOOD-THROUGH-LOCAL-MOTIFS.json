@@ -1,0 +1,80 @@
+{
+  "id": "REF-JACOB-MIMMI-NEIGHBOURHOOD-THROUGH-LOCAL-MOTIFS",
+  "recordType": "reference",
+  "title": "Jacob, Mimmi and the Talking Dogs: make a neighborhood legible through art, behavior and a local song",
+  "summary": "Edmunds Jansons describes neighborhood-specific choices through stylization, small character appearances and a local song separate from the broader score.",
+  "categories": [
+    "Motion-Design",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "animated place",
+    "location specificity",
+    "art direction collaboration"
+  ],
+  "knowledge": {
+    "art": "Jansons describes setting a visual direction with Elīna Brasliņa, discussing what to stylize, then allowing the art designer room to explore. He links the appearance of particular movement-theater figures to local experience and an intentional pacing interruption.",
+    "music": "Jansons distinguishes the broader score from a locally informed song credited to Edgars Šubrovskis, for the neighborhood’s mixed character.",
+    "sample": "The labeled publicity still next to the first interview question was inspected as a separate image; it does not prove which song accompanies any location."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://arterritory.com/lv/skatuve_-ekrans/intervijas/23373-animacija_viss_ir_briniskigs/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Latvian director Q&A",
+      "notes": "Edmunds Jansons discusses collaboration with Brasliņa, locally informed character motifs and commissioning a distinct song for the location."
+    },
+    {
+      "id": "S2",
+      "url": "https://atomart.lv/en/jacob-mimmi-and-the-talking-dogs",
+      "accessed": "2026-12-10",
+      "medium": "first-party animation studio film page",
+      "notes": "Credits director, art designer, score, different song contributor and cut-out/2D format."
+    },
+    {
+      "id": "S3",
+      "url": "https://arterritory.com/images/main/01_JekabsMimmi.jpg",
+      "accessed": "2026-12-10",
+      "medium": "captioned publicity still on the interview page",
+      "notes": "One project still directly inspected."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director describes local experience as influencing the visual and musical choices and the main producer credits distinct contributors.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One labeled publicity still was viewed separately from the written account.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Small observed activities can make an invented sequence feel more local even without an obvious landmark.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-PLACE-CHARACTER-THREE-RECOGNITION-CUES",
+    "REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Choose a harmless and authorized everyday place you know. Invent original characters and framing, then compare how one behavior, one spatial marker and one original non-imitative cue convey place in that scene.",
+  "limitations": [
+    "One public still, no music or film played, and no implication of a representative stereotype or existing cultural asset rights."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

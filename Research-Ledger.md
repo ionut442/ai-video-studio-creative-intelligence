@@ -1421,3 +1421,9 @@
 - Added 2 candidates and improved 0. Library total: 496 unique records.
 - Added Estonian sand-animation provenance and a safe owned illustration fixture. Production credits only; film media and unrelated content were not inspected.
 - [Batch manifest](Manifests/2026-12-10-234.json) · [Local validation queue](Research-Queue/2026-12-10-234.json)
+
+## CI-20261210-235 · 2026-12-10 · Jacob and Mimmi: build neighborhood specificity in picture and sound
+
+- Added 2 candidates and improved 0. Library total: 498 unique records.
+- Read producer and filmmaker sources and inspected one labeled publicity still. Added an original place-recognition proof; no film or sound played.
+- [Batch manifest](Manifests/2026-12-10-235.json) · [Local validation queue](Research-Queue/2026-12-10-235.json)

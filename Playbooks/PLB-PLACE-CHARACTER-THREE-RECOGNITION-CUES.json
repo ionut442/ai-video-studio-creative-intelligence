@@ -1,0 +1,67 @@
+{
+  "id": "PLB-PLACE-CHARACTER-THREE-RECOGNITION-CUES",
+  "recordType": "playbook",
+  "title": "Prove an animated place with three small cues rather than a landmark montage",
+  "summary": "Use one spatial relationship, one observable everyday behavior, and one independently sourced sound. Compare how they jointly identify a setting without assuming a tradition or entire community is uniform.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "environment storytelling",
+    "art direction",
+    "location sound"
+  ],
+  "knowledge": {
+    "fixtures": [
+      "Make an original small scene around a crossing, entrance or informal meeting point. Use a staged behavior with a clear relationship to the space; record or create a permitted neutral audio cue.",
+      "Compare structure-only, behavior plus structure, and a cross-layer final variant; keep color and basic plot fixed. Define if the sound is evidence, reconstruction or original music.",
+      "Ask what kind of place it feels like, which detail supported that answer and whether it suggests an unsupported identity or geography."
+    ],
+    "gate": "If only location labels or stereotypes make the scene recognizable, refine the behavior and environment before amplifying the surface finish."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://arterritory.com/lv/skatuve_-ekrans/intervijas/23373-animacija_viss_ir_briniskigs/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Latvian director Q&A",
+      "notes": "Edmunds Jansons discusses collaboration with Brasliņa, locally informed character motifs and commissioning a distinct song for the location."
+    },
+    {
+      "id": "S2",
+      "url": "https://atomart.lv/en/jacob-mimmi-and-the-talking-dogs",
+      "accessed": "2026-12-10",
+      "medium": "first-party animation studio film page",
+      "notes": "Credits director, art designer, score, different song contributor and cut-out/2D format."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The producers distinguish art design, score and a specific original song in credits.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A cross-layer review can preserve a sense of place without assigning it to one stereotyped cue.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-JACOB-MIMMI-NEIGHBOURHOOD-THROUGH-LOCAL-MOTIFS",
+    "PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE",
+    "TEC-PERIOD-BED-WITHOUT-DEFAULT-SOUND-SYMBOLS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make original stills and a short owned sound sketch. Review without explanation in sequence, muted, then with audio-only where appropriate; compare inferred location and provenance notes.",
+  "limitations": [
+    "Original fixture unrun and no neighborhood recording or cultural artwork reused."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
