@@ -1,0 +1,65 @@
+{
+  "id": "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE",
+  "recordType": "reference",
+  "title": "Abishkar’s International Mother Language Day: letterforms as subjects and text",
+  "summary": "A Dhaka studio’s case study makes Bangla letterforms part of the imagery, which creates a useful distinction between expressive fragments and titles people must actually read.",
+  "categories": [
+    "Motion-Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "Bangla typography",
+    "expressive type animation",
+    "motion deliverables"
+  ],
+  "knowledge": {
+    "documented": "Abishkar’s own case page describes 3D Bangla lettering moving through emergence, transformation and dissolution, surrounded by particle effects. It lists separate broadcast and social versions.",
+    "transfer": "Assign every title beat one role: letterform as sculptural image, approved phrase as reading task, or deliberately timed handoff between those states. Budget more stability for the reading role instead of using the same dissolve everywhere.",
+    "production": "Keep normalized source text, the approved shaped word, and animated artwork separately. Give revised localization copy its own fresh approved shape rather than preserving out-of-date outlines."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://abishkar.com/project/international-mother-language-day-3d-animation/",
+      "accessed": "2026-12-10",
+      "medium": "maker’s production case study",
+      "notes": "Abishkar documents the intended role of Bangla letterforms and reports its deliverables."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/2024/DNOTE-beng-lreq-20240709/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Bengali layout draft note",
+      "notes": "Provides the orthographic grouping distinction used in the original exercise, not in the studio's disclosed workflow."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes Bangla letterforms transforming and dissolving in an original CGI commission.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Reading and imagery can have separate motion budgets; the case does not disclose where the original film allocated them.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "TEC-TYPE-MASK-REVEAL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original, fluent-reviewed words. Build an expressive lead-in and a stable reading hold with the same final copy; compare with a version in which particles continue during the hold. Have a fluent viewer read the title once at final display size without scrubbing.",
+  "limitations": [
+    "Case-study text only; no film or still inspected. No claims about shot order, contrast, shaping method or audio sync.",
+    "Proposed exercise not performed; do not reconstruct the commission’s lettering or symbolic imagery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

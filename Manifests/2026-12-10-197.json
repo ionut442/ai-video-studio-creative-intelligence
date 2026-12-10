@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-197",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE",
+      "type": "reference",
+      "path": "References/REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-197.json",
+  "schema": "Schemas/record.schema.json"
+}

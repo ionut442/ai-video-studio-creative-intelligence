@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-197",
+  "queue": [
+    {
+      "id": "Q-20261210-197-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE",
+        "TEC-GRAPHEME-SAFE-STAGGER"
+      ],
+      "reason": "Check readable title intervals without splitting a shaped Bengali syllable.",
+      "completionEvidence": "Fluent-reviewed export, static baseline and captured paired conjunct/hasant frames."
+    }
+  ]
+}

@@ -1193,3 +1193,9 @@
 - Added 2 candidates and improved 0. Library total: 433 unique records.
 - Reviewed the credited finishing studio and attributed firsthand account. Added a layer-level verification fixture; no footage or audio inspected.
 - [Batch manifest](Manifests/2026-12-10-196.json) · [Local validation queue](Research-Queue/2026-12-10-196.json)
+
+## CI-20261210-197 · 2026-12-10 · Abishkar Bangla lettering: make the read hold separate from the expressive reveal
+
+- Added 1 candidate and improved 1. Library total: 434 unique records.
+- Added a documented Bangla motion reference and improved the existing grapheme-safe stagger technique with a specific conjunct/visible-hasant acceptance test. Text sources only.
+- [Batch manifest](Manifests/2026-12-10-197.json) · [Local validation queue](Research-Queue/2026-12-10-197.json)
