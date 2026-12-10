@@ -1,0 +1,67 @@
+{
+  "id": "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
+  "recordType": "reference",
+  "title": "Salt Gösterim: a film strand gains movement without replacing parent typography",
+  "summary": "Informal Project describes keeping Salt’s type system while using streams of successive frames across still posters, social assets and screening loops.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "parent brand relationship",
+    "sequential image layout",
+    "static and moving variants"
+  ],
+  "knowledge": {
+    "documented": "The studio describes the screening programme’s identity as an expression of sequential film frames and says it reinterpreted Salt’s typography with movement. The asset set spans poster, social, screen loop and motion components.",
+    "transfer": "Let the parent institution supply text hierarchy and navigation cues. Use a strand-specific sequence of imagery to signal the programme; it should remain recognizable in an isolated poster or muted loop.",
+    "failure": "If the strip reads as three simultaneous recommendations, the poster loses one event’s title and promise. Use a dominant frame or a lower contrast band of subordinate frames."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://informalproject.co/all/salt_gosterim/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand design studio case study",
+      "notes": "States the concept, parent typography and delivery families."
+    },
+    {
+      "id": "S2",
+      "url": "https://saltonline.org/tr/punto-pikaj-baski-gosterim-programi-2819",
+      "accessed": "2026-12-10",
+      "medium": "institution screening programme",
+      "notes": "A public example of Salt’s screening information, not proof of which template was used."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio identified sequential frames as the layout principle and lists screen loops and still posters among the outputs.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One dominant image plus lower emphasis neighbours can preserve a single focal hierarchy in both poster and loop.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original clips of a print workshop. Build one poster and a muted loop from a master typography system and three owned frames. Test thumbnail and mid-loop freeze states for one clearly understood event, title and date; test a high-motion cut and a static alternative. Do not copy Salt typography, artwork or sequences.",
+  "limitations": [
+    "Case-study descriptions and institution page only. No official playback, independently inspected frame sequence, hold length or audience effect."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

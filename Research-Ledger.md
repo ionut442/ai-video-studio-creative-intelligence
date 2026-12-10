@@ -1535,3 +1535,9 @@
 - Added 1 candidate and improved 0. Library total: 526 unique records.
 - Verified programme text and added one credited festival archive source. No playback claimed.
 - [Batch manifest](Manifests/2026-12-10-253.json) · [Local validation queue](Research-Queue/2026-12-10-253.json)
+
+## CI-20261210-254 · 2026-12-10 · Turkish broadcast and screening systems: keep utility fields stable while identity moves
+
+- Added 2 candidates and improved 0. Library total: 528 unique records.
+- Firsthand İstanbul NOW and Informal Project case studies. Playback and original implementation remain unverified.
+- [Batch manifest](Manifests/2026-12-10-254.json) · [Local validation queue](Research-Queue/2026-12-10-254.json)

@@ -1,0 +1,68 @@
+{
+  "id": "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM",
+  "recordType": "reference",
+  "title": "İstanbul NOW: separate the on-air grid from a programme’s expressive tone",
+  "summary": "Kadir Özbek describes a single channel vocabulary working across separators and a fixed layout carrying presenter, title and schedule for distinct programme groups.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "master control",
+    "stable field slots",
+    "programme taxonomy"
+  ],
+  "knowledge": {
+    "documented": "Özbek specifies a shared 1920×1080 coordinate system for live, location, logo and rating elements. Programme cards retained the same field layout while colour keys and separator moods changed by editorial function.",
+    "transfer": "Keep utility slots stable across assets and galleries. Let content type change the palette and motion accent; never require colour to infer a state. Leave space for a motion hold that works even if transmission joins late.",
+    "caution": "A creator portfolio documents designed deliverables rather than independently proving channel carriage, regulatory compliance, or that every gallery used the rules."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://kadirozbek.com/en/projects/istanbul-now-on-air-master-control-graphics/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand designer case study",
+      "notes": "Defines separator jobs, fixed screen graphics and consistent promo fields."
+    },
+    {
+      "id": "S2",
+      "url": "https://kadirozbek.com/en/projects/istanbul-now-brand-identity/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand brand guide case study",
+      "notes": "Describes the shared mark and brand application system."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The designer distinguishes fixed utility overlay placement from the tone, whole-screen separator design and programme category colour.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Designing stable slots as separately testable inputs helps keep the promise readable when show artwork or transmission context changes.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION",
+    "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up several original shows with shared title/day/time layouts but varying long titles, missing hosts and image placement. Render with representative live, location and caption overlays; simulate a late join into the readable hold. Flag overflow, information hidden by overlays, or dependence on palette to identify the format. Confirm actual specs with the commissioning broadcaster.",
+  "limitations": [
+    "Designer text and supplied image descriptions inspected. No pixels or animation timings independently measured; no on-air monitoring or confirmation of launch/distribution."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
