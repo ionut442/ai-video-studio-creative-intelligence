@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-288",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT",
+      "type": "resource",
+      "path": "Resources/RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT"
+  ],
+  "queue": "Research-Queue/2026-12-10-288.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1739,3 +1739,9 @@
 - Added 1 candidate and improved 0. Library total: 557 unique records.
 - Generated and inspected original synthetic raster and metrics. The failed ttb advance is a specific measured limitation, not a supported typesetting workaround.
 - [Batch manifest](Manifests/2026-12-10-287.json) · [Local validation queue](Research-Queue/2026-12-10-287.json)
+
+## CI-20261210-288 · 2026-12-10 · Separate a documented vertical-script reference from live browser shaping
+
+- Added 0 candidates and improved 1. Library total: 557 unique records.
+- Inspected the W3C image and recorded unusable linked test-body state without inferring which browsers shape correctly.
+- [Batch manifest](Manifests/2026-12-10-288.json) · [Local validation queue](Research-Queue/2026-12-10-288.json)

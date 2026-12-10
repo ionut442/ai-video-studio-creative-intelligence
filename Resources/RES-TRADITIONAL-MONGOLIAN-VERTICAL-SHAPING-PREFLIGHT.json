@@ -107,7 +107,8 @@
       ],
       "result": "Ink boxes existed for ttb despite zero reported advance for all three probes, and visual forms clustered near the top rather than proving a full joined vertical word. In this one implementation the lateral metrics were nonzero. The variant changed raster/metrics. Neither fallback drawing individual glyphs nor rotating independent characters fixes the semantics."
     },
-    "transfer": "Typeset a complete approved word/line with script-aware support before animating. Use a single shaped run or reviewed vectors if the actual compositor cannot handle editable text; hold verified readable column order. Keep accessible literal text separate where appropriate."
+    "transfer": "Typeset a complete approved word/line with script-aware support before animating. Use a single shaped run or reviewed vectors if the actual compositor cannot handle editable text; hold verified readable column order. Keep accessible literal text separate where appropriate.",
+    "publicComparison": "The static W3C reference shows long Mongolian columns and rotated Latin runs. It is an illustration of the documented intended arrangement, not a live Chrome text rendering test. The generated index links for 003 and 005 displayed the fixture header only without the example body in the checked session. Use separately owned text fixtures to validate actual output."
   },
   "sources": [
     {
@@ -130,6 +131,20 @@
       "accessed": "2026-12-10",
       "medium": "Unicode Mongolian positional forms chart",
       "notes": "Documents script-specific variation selectors. The fixture is synthetic and not a spelling example."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.w3.org/International/articles/vertical-text/index-data/basic-mn.png",
+      "accessed": "2026-12-10",
+      "medium": "W3C static reference image directly inspected",
+      "notes": "Caption assigns this to left-to-right Mongolian columns with embedded mixed Latin runs."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.w3.org/International/tests/html-css/list-text-direction.en.php",
+      "accessed": "2026-12-10",
+      "medium": "W3C test index",
+      "notes": "Lists exploratory Mongolian vertical-text-003 and mixed Latin vertical-text-005 HTML5 tests."
     }
   ],
   "observations": [
@@ -157,6 +172,13 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "W3C’s illustration showed two groups of arranged vertical content and Latin runs rotated alongside Mongolian text. This was an image, not evidence that the checked browser shaped the underlying characters.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -167,11 +189,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Confirm actual fluent-approved copy, installed font, platform layout mode and advance for two lines and a variation-bearing word where appropriate. Validate visible line order, punctuation, and glyph continuity with a fluent reviewer both in still and in first fully readable motion state. If vertical advance is zero or joining changes, treat as blocked and use reviewed shapes from a supports-verified app with editable source retained.",
   "limitations": [
-    "Original diagnostic raster actually produced; no final Mongolian graphic or authentic words validated, actual web/NLE output and artistic readability still queued. No font files or imagery committed."
+    "Original diagnostic raster actually produced; no final Mongolian graphic or authentic words validated, actual web/NLE output and artistic readability still queued. No font files or imagery committed.",
+    "Two linked public test pages did not expose actual specimen text in the checked session; current browser implementation not classified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

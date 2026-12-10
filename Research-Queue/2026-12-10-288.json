@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-288",
+  "queue": [
+    {
+      "id": "Q-20261210-288-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT"
+      ],
+      "reason": "Use an owned mixed-script fixture plus the documented orientation comparison, not a static reference as pass evidence.",
+      "completionEvidence": "Actual target-browser or renderer output with complete glyph and column checks."
+    }
+  ]
+}
