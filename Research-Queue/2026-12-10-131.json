@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-131",
+  "queue": [
+    {
+      "id": "Q-20261210-131-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VERIFY-LANGUAGE-AND-ACCESSIBILITY-TRACK-ROLES"
+      ],
+      "reason": "No actual package or selected track auditioned.",
+      "completionEvidence": "Original fixture with correctly labeled and deliberately swapped cues, plus recognized track roles and picture version."
+    }
+  ]
+}

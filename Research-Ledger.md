@@ -797,3 +797,9 @@
 - Added 1 candidate and improved 0. Library total: 331 unique records.
 - Used official tooling documentation without claiming a cross-browser matrix. Queued original alpha and fallback checks.
 - [Batch manifest](Manifests/2026-12-10-130.json) · [Local validation queue](Research-Queue/2026-12-10-130.json)
+
+## CI-20261210-131 · 2026-12-10 · Final audio package QA: verify language, default and described track selection
+
+- Added 1 candidate and improved 0. Library total: 332 unique records.
+- Used first-party delivery documentation to distinguish menu labels from decoded content. Queued local and permitted preview checks only.
+- [Batch manifest](Manifests/2026-12-10-131.json) · [Local validation queue](Research-Queue/2026-12-10-131.json)

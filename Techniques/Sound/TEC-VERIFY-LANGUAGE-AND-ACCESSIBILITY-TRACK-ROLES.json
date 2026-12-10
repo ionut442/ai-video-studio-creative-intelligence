@@ -1,0 +1,84 @@
+{
+  "id": "TEC-VERIFY-LANGUAGE-AND-ACCESSIBILITY-TRACK-ROLES",
+  "recordType": "technique",
+  "title": "Verify that a player exposes the intended audio versions",
+  "summary": "Language, audio-description status and track names are not interchangeable. Audit the selected audio from the final package, not only the stems, so default playback and accessibility options are correctly labeled.",
+  "categories": [
+    "postproduction",
+    "localization",
+    "accessibility QA"
+  ],
+  "dimensions": [
+    "audio selection",
+    "language metadata",
+    "audio description",
+    "delivery verification"
+  ],
+  "knowledge": {
+    "prepare": [
+      "List each picture version and the associated primary mix, dubbed languages, audio description and other approved optional tracks.",
+      "Record metadata and intended default behavior separately from the visible display name. Check what happens when the device has a different preferred language or matching track is absent.",
+      "Verify the program, not just menus: use one language-specific spoken cue and one distinctive described visual moment to confirm selected audio actually matches its label."
+    ],
+    "tests": [
+      "Cold-start the permitted preview for the default track.",
+      "Switch each approved version and confirm alignment, intelligibility, and that accessibility options are identified.",
+      "Check smallest supported player, accepted captions/audio combinations and picture version tags. If an option is missing, distinguish incorrect packaging, disabled device preference and actual absence of source."
+    ],
+    "acceptance": "The picture and track content match and access features are discoverable rather than mislabeled as duplicate language tracks."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://developer.apple.com/documentation/http-live-streaming/adding-alternate-media-to-a-playlist?language=objc",
+      "medium": "Apple HLS documentation",
+      "notes": "Shows alternate audio selections with separate language, name, autoselection and default fields.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html",
+      "medium": "Apple HLS authoring specification",
+      "notes": "Describes accessibility characteristics and audio descriptions within applicable Apple HLS workflows.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications",
+      "medium": "Netflix partner archival documentation",
+      "notes": "Distinguishes alternate-language mix and audio-description deliverable types.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Apple's alternate-media model separates language, label and selection attributes, while archival delivery guidance distinguishes dubbed and described audio.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Listen to representative story moments on every selected track rather than treating a menu label as proof of the correct asset.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DUBBING-ME-AND-LANGUAGE-OPTIONALS",
+    "PLB-DESCRIPTION-AND-SOUND-SPACE",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original fictional language and audio-description cues in a permitted local preview. Compare intended and swapped metadata, then have a reviewer discover and confirm each version through actual playback.",
+  "limitations": [
+    "No player, language selection, platform upload or metadata authored. Follow the actual delivery spec; this is a general QA design, not an assurance of compatibility."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
