@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-137",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-DUNE-PART-TWO-MASS-THROUGH-MATERIAL",
+      "type": "reference",
+      "path": "References/REF-DUNE-PART-TWO-MASS-THROUGH-MATERIAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SOUND-MASS-WITHOUT-SUB-ONLY",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SOUND-MASS-WITHOUT-SUB-ONLY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-137.json",
+  "schema": "Schemas/record.schema.json"
+}

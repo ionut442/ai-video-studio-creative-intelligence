@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-137",
+  "queue": [
+    {
+      "id": "Q-20261210-137-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DUNE-PART-TWO-MASS-THROUGH-MATERIAL"
+      ],
+      "reason": "No release soundtrack inspected.",
+      "completionEvidence": "Permitted version and specific locators where material, wind and music are distinguished."
+    },
+    {
+      "id": "Q-20261210-137-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SOUND-MASS-WITHOUT-SUB-ONLY"
+      ],
+      "reason": "No speaker comparison performed.",
+      "completionEvidence": "Blind story cue descriptions at matched levels on full and restricted bandwidth with documentation of devices."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "TEC-SOUND-MASS-WITHOUT-SUB-ONLY",
+  "recordType": "technique",
+  "title": "Keep the reading of heavy motion when the sub disappears",
+  "summary": "Sample a deep mass layer and recognizable contact details separately, then test feeling and direction on full-range and limited-bandwidth playback.",
+  "categories": [
+    "sound design",
+    "mix QA",
+    "short-form delivery"
+  ],
+  "dimensions": [
+    "perceived mass",
+    "bandwidth",
+    "materials",
+    "device translation"
+  ],
+  "knowledge": {
+    "layers": [
+      "Motion body: an evolving broad weight or volume shift.",
+      "Contact information: identifiable scrape, grains, resonant rattle or a location-anchored transient corresponding to the action.",
+      "Perspective: keep local and distant textures distinguishable without making both equally literal."
+    ],
+    "test": [
+      "Make an original base, weight-only comparison, and matched-level weight-plus-contact comparison. Keep picture and dialogue fixed and avoid limiting only one mix to win the comparison.",
+      "Watch/listen through main monitors, then replay on the real smallest intended speaker at a comfortable, fixed volume. Note what changed in story clarity before checking meters.",
+      "Ask what moved and when. If limited playback hides the event entirely, fix meaningful surface contact and rhythmic progression, not broad gain."
+    ],
+    "pitfall": "Bass management and an LFE program channel are distinct; a convenient control-room bypass does not prove what the platform actually plays."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/dune-part-two-sound/",
+      "accessed": "2026-12-10",
+      "medium": "supervising sound editor interview",
+      "notes": "Example of foreground material interaction used to convey mass."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.genelec.com/key-technologies/bass-management-system",
+      "accessed": "2026-12-10",
+      "medium": "monitor manufacturer technical explainer",
+      "notes": "Low-frequency redirection and main-vs-LFE channels. No product recommendation implied."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Genelec distinguishes bass management for main channels from an LFE program channel.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched three-condition comparison can show which contact details still communicate the intended event when bass extension changes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DUNE-PART-TWO-MASS-THROUGH-MATERIAL",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use licensed or self-recorded sources, a single simple action and a real delivery device. If a mono review is also needed, track it separately from bandwidth.",
+  "limitations": [
+    "No mix rendered or auditioned. Do not copy a fixed EQ crossover or loudness setting from this record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

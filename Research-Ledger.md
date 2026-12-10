@@ -833,3 +833,9 @@
 - Added 0 candidates and improved 2. Library total: 340 unique records.
 - Clarified documented instance editing and connected the width-budget record to an original three-card adoption check. No app project edited or rendered.
 - [Batch manifest](Manifests/2026-12-10-136.json) · [Local validation queue](Research-Queue/2026-12-10-136.json)
+
+## CI-20261210-137 · 2026-12-10 · Sound scale: make the surrounding material carry part of the movement
+
+- Added 2 candidates and improved 0. Library total: 342 unique records.
+- Used Richard King’s documented craft choices and a monitoring reference; queued original device translation and authorized listening checks.
+- [Batch manifest](Manifests/2026-12-10-137.json) · [Local validation queue](Research-Queue/2026-12-10-137.json)

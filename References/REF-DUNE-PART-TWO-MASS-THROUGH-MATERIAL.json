@@ -1,0 +1,71 @@
+{
+  "id": "REF-DUNE-PART-TWO-MASS-THROUGH-MATERIAL",
+  "recordType": "reference",
+  "title": "Dune: Part Two: describe scale through the material a creature moves",
+  "summary": "Sound designer Richard King describes favoring the consequences of movement in sand over a generic creature call, with wind retaining its own dramatic role.",
+  "categories": [
+    "sound design",
+    "Foley",
+    "cinematic worldbuilding"
+  ],
+  "dimensions": [
+    "mass",
+    "environment coupling",
+    "texture",
+    "attention"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Near contact: Foley and field sand could support grit and small movement. King credits Dan O’Connell and John Cucci for Foley.",
+      "Large movement: King describes gathering friction and displacement recordings in sand and processing them for mass; his rationale was environmental interaction rather than an automatic roar.",
+      "Dramatic point of audition: his account distinguishes the enveloping wind of the ride from effects receding as music takes focus."
+    ],
+    "handoff": "Keep a source map for distinct layers; don't assume all sounds within a landscape need to be isolated into dozens of handoff channels."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/dune-part-two-sound/",
+      "accessed": "2026-12-10",
+      "medium": "first-person sound supervisor interview",
+      "notes": "Read Foley, Sandworms and Waves of sand sections; recorded materials, design rationale and sense of motion."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dolby.com/creator-lab/podcast/denis-villeneuve-and-the-sound-of-dune-part-two/",
+      "accessed": "2026-12-10",
+      "medium": "official podcast listing",
+      "notes": "Production context only; listenership and contained sounds not assessed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "King recounts working with sand movement and wind to convey scale and point of view, and credits Foley collaborators for grit and footsteps.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A source can feel large because the material around it responds at multiple scales, even without adding a sound representing its voice.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOUND-MASS-WITHOUT-SUB-ONLY",
+    "REF-DUNE-TIMING-A-LONG-VFX-PLATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "For an original kinetic scene, define which movement changes the nearby surface and which changes the whole environment; give these actions distinct tracks instead of pitching down a single effect.",
+  "limitations": [
+    "No released film or podcast audio auditioned. No attribution of an isolated effect, specific EQ, exact duration or spatial channel content."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
