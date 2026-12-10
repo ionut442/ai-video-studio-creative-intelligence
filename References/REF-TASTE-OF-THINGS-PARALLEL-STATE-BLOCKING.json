@@ -1,0 +1,69 @@
+{
+  "id": "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING",
+  "recordType": "reference",
+  "title": "The Taste of Things: the camera arrives when a parallel action becomes ready",
+  "summary": "Trần Anh Hùng explains how positioning camera and performers turned the state of each cooking task into a cue for the next point of attention.",
+  "categories": [
+    "cinematography",
+    "editorial planning",
+    "performance"
+  ],
+  "dimensions": [
+    "blocking",
+    "parallel actions",
+    "state continuity"
+  ],
+  "knowledge": {
+    "film": "The Taste of Things / La Passion de Dodin Bouffant, directed by Trần Anh Hùng (2023).",
+    "principle": "The movement between dishes was choreographed around the observable state of each task, not just camera geography. The director also describes avoiding a presentation built primarily around stylized food beauty shots.",
+    "boundary": "The director’s account of three long shots refers to his description of shooting one cooking scene. It is not a measured shot breakdown for the completed opening.",
+    "contrast": "Keep the process visible in a held master where simultaneous activity matters. Use a cut only where it improves comprehension or intentionally obscures a step."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://offscreencentral.com/2024/02/14/the-taste-of-thing-interview-with-director-tran-anh-hung/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand text interview with director",
+      "notes": "Director describes synchronized staged dishes, long shots and rhythm entrusted to actors."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/la-passion-de-dodin-bouffant/",
+      "accessed": "2026-12-10",
+      "medium": "official festival title and credits",
+      "notes": "Confirms film identity and author roles. No festival media opened."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Trần describes reaching each cooking process at the appropriate state during the camera movement and retaining room for performer rhythm.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A meaningful handoff depends on the state at arrival, not on camera movement being elaborate.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-BLOCKING-PERSPECTIVE-AB",
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "TEC-PARALLEL-PROCESS-ARRIVAL-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw two concurrent task lanes, specifying what changes visibly at the camera handoff. Rehearse actor reset points and preserve an uninterrupted take as an editing control.",
+  "limitations": [
+    "No sequence watched or timed; no sound heard. Blocking and process descriptions are attributed to the director."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

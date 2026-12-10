@@ -1,0 +1,56 @@
+{
+  "id": "TEC-PARALLEL-PROCESS-ARRIVAL-CUES",
+  "recordType": "technique",
+  "title": "Cue a camera or cut to the next task’s meaningful state",
+  "summary": "For scenes built from simultaneous work, decide which visible state must be present on each arrival. Use a rehearsed master and a selective cut version to test comprehension.",
+  "categories": [
+    "production methodology",
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "process continuity",
+    "camera arrival",
+    "parallel action"
+  ],
+  "knowledge": {
+    "fixture": "An original craft table with two benign concurrent tasks: assemble a small printed fold-out and arrange colored tiles. One performer hands an insert to the other. Label start, visible change, completion and intentional omissions per task.",
+    "method": [
+      "Rehearse a continuous pass. Set a visual cue from the performer at the next station instead of setting every move against a timer.",
+      "Capture a hard-cut alternative with one wide orientation shot and inserts at the same state transitions. Log the order of task states rather than choosing merely the most attractive close-up.",
+      "Hold framing, performers and task order as comparable as practical. Ask new viewers who hands off what, whether work was concurrent and whether the object’s new state is clear."
+    ],
+    "variation": "Reveal a completed step late only if discovery outranks how-to comprehension. Restore the transition state for instructional deliverables.",
+    "failure": "If the camera reaches an already-finished action, either cue the performer later or frame the completed state as an intentional ellipsis. Reset hand position and props across pickups."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://offscreencentral.com/2024/02/14/the-taste-of-thing-interview-with-director-tran-anh-hung/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand process interview",
+      "notes": "Inspires next-station readiness; the fixture and checks are our own."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing a continuous pass to sparse cut coverage isolates whether simultaneity or clarity of the handoff is doing the work.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a shared cue sheet with task, visible state, trigger, target frame and pickup reset. Save both variants and write a one-line intent for each omission before assembling review footage.",
+  "limitations": [
+    "No recreation or comparison test conducted. Do not infer this is a reconstruction of the film’s edit."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

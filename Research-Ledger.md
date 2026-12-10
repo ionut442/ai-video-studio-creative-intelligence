@@ -995,3 +995,9 @@
 - Added 1 candidate and improved 1. Library total: 382 unique records.
 - Added Faustina’s firsthand account, upgraded the credit-window proof, and catalogued Bratus with separate evidence and access notes.
 - [Batch manifest](Manifests/2026-12-10-163.json) · [Local validation queue](Research-Queue/2026-12-10-163.json)
+
+## CI-20261210-164 · 2026-12-10 · The Taste of Things: arrive on a meaningful process state
+
+- Added 2 candidates and improved 0. Library total: 384 unique records.
+- Read the director’s firsthand description and festival credits; proposed an original blocking-versus-coverage comparison without claiming playback.
+- [Batch manifest](Manifests/2026-12-10-164.json) · [Local validation queue](Research-Queue/2026-12-10-164.json)

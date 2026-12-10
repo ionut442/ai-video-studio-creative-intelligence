@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-164",
+  "queue": [
+    {
+      "id": "Q-20261210-164-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING"
+      ],
+      "reason": "Film not inspected.",
+      "completionEvidence": "Verified release locator, state order, and distinction between held coverage and cut."
+    },
+    {
+      "id": "Q-20261210-164-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PARALLEL-PROCESS-ARRIVAL-CUES"
+      ],
+      "reason": "No paired process scenes produced.",
+      "completionEvidence": "Rehearsed long master, cut version and unprompted continuity feedback."
+    }
+  ]
+}

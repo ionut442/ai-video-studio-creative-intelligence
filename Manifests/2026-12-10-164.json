@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-164",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING",
+      "type": "reference",
+      "path": "References/REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PARALLEL-PROCESS-ARRIVAL-CUES",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-PARALLEL-PROCESS-ARRIVAL-CUES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-164.json",
+  "schema": "Schemas/record.schema.json"
+}
