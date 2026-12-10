@@ -1,0 +1,89 @@
+{
+  "id": "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE",
+  "recordType": "technique",
+  "title": "Choose optical type for the final reading role",
+  "summary": "Assign optical variants separately for display titles and small persistent text. Test the final output rather than inferring readability from editor zoom or raw pixel height.",
+  "categories": [
+    "typography",
+    "motion design"
+  ],
+  "dimensions": [
+    "optical sizing",
+    "readability",
+    "motion"
+  ],
+  "knowledge": {
+    "roles": [
+      "Hero/display: prioritize character at the size viewers actually see.",
+      "Utility: use an appropriate text-oriented cut or explicit optical setting if supported.",
+      "Fallback: use a static text instance if a variable axis is lost during render."
+    ],
+    "steps": [
+      "Build a comparison with the same phrase, weight target, output height and background movement.",
+      "Check actual engine support for the requested optical instance instead of assuming auto mode behaves identically in preview and export.",
+      "Recheck spacing and line breaks after changing cuts; evaluate display and utility designs separately at each delivery size.",
+      "For animated scale, test pinning the optical design through the read or changing it only at a controlled breakpoint."
+    ],
+    "acceptance": [
+      "First viewers read the role-critical words on the smallest delivery.",
+      "No intended strokes vanish or names reflow mid-shot.",
+      "Renderer/load substitution and chosen font license are documented."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.typotheque.com/articles/designing-type-systems",
+      "medium": "foundry article and published specimens visually inspected",
+      "notes": "Continuous Optical Sizes section: two Jannon specimens shown side by side and the blue Greta Sans diagram.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/dvaraxistag_opsz",
+      "medium": "OpenType specification text",
+      "notes": "Optical-size axis interpretation and viewing-condition caveats.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/adobe-fonts/source-serif/wiki/Source-Serif-Readme",
+      "medium": "official font project documentation text",
+      "notes": "Source Serif history and optical-size contributors.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "OpenType describes optical size as a design-variation axis with interpretation in typographic points. The registry discusses context when choosing an optical size.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Do not copy a points-to-pixels conversion blindly into a video preset. Compare purpose-built cuts at matched output size in actual viewing conditions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TYPOTHEQUE-OPTICAL-CUT-SPECIMENS",
+    "TEC-BOUNDED-FONT-AXIS",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original copy over one high-detail and one quiet background. Compare a display cut and text cut in the smallest delivery, keeping duration stable; review reflow and a final encoded sample.",
+  "limitations": [
+    "No font installation, local render, device testing or rights determination performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

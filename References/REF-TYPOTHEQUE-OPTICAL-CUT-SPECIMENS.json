@@ -1,0 +1,61 @@
+{
+  "id": "REF-TYPOTHEQUE-OPTICAL-CUT-SPECIMENS",
+  "recordType": "reference",
+  "title": "Typotheque: optical cuts change details, not only scale",
+  "summary": "Equalizing the apparent size of specimens makes differences between small-text and display designs visible.",
+  "categories": [
+    "typography",
+    "motion design"
+  ],
+  "dimensions": [
+    "type design",
+    "optical size",
+    "stroke contrast"
+  ],
+  "knowledge": {
+    "author": "Peter Biľak",
+    "locators": [
+      "Continuous Optical Sizes: enlarged small specimen at left, larger cut at right",
+      "Blue diagram immediately below the Greta Sans explanation"
+    ],
+    "interpretationBoundary": "The figure demonstrates glyph treatment, not readability metrics for moving video."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.typotheque.com/articles/designing-type-systems",
+      "medium": "foundry article and published specimens visually inspected",
+      "notes": "Continuous Optical Sizes section: two Jannon specimens shown side by side and the blue Greta Sans diagram.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In the two side-by-side serif specimens, the left sample shows heavier, softer-edged strokes; the right shows more pronounced thick-to-thin contrast and sharper terminal shaping. The Greta diagram below organizes recommended sizes in bands with visibly different values.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The foundry differentiates text-spaced regular forms from tighter display extremes within its Greta Sans system.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Compare your own licensed small-text and display instances with the same phrase and final displayed font height before selecting one for a lower third.",
+  "limitations": [
+    "Static foundry specimens only; no font metrics, licensing for a deliverable or video legibility measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

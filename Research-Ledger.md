@@ -311,3 +311,9 @@
 - Added 3 candidates and improved 0. Library total: 189 unique records.
 - Adds an interview-backed mix reference, standards resource and original phrase-level ducking comparison. No listening or metering performed.
 - [Batch manifest](Manifests/2026-12-10-49.json) · [Local validation queue](Research-Queue/2026-12-10-49.json)
+
+## CI-20261210-50 · 2026-12-10 · Optical type: pick the cut for the output and reading job
+
+- Added 2 candidates and improved 0. Library total: 191 unique records.
+- Compared paired font specimens and a foundry sizing diagram. Adds a video-specific optical-variant test without claiming measured legibility.
+- [Batch manifest](Manifests/2026-12-10-50.json) · [Local validation queue](Research-Queue/2026-12-10-50.json)

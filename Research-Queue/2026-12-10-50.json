@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-50",
+  "queue": [
+    {
+      "id": "Q-20261210-50-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TYPOTHEQUE-OPTICAL-CUT-SPECIMENS",
+        "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE"
+      ],
+      "reason": "Compare licensed or open optical cuts in original motion fixtures.",
+      "completionEvidence": "Same-size final renders plus property parity, word-read and reflow checks."
+    }
+  ]
+}
