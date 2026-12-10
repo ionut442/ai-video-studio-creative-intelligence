@@ -1955,3 +1955,9 @@
 - Added 2 candidates and improved 0. Library total: 595 unique records.
 - Built two bounded Gondry-era research cases and cross-linked original tests for visual music, without relying on unverified timing or copyright assets.
 - [Batch manifest](Manifests/2026-12-10-323.json) · [Local validation queue](Research-Queue/2026-12-10-323.json)
+
+## CI-20261210-324 · 2026-12-10 · Measure edge entry separately from a landmark's intended hit
+
+- Added 0 candidates and improved 1. Library total: 595 unique records.
+- Verified actual frame incidence in a two-lane original movement fixture linked to the landmark-rhythm reference.
+- [Batch manifest](Manifests/2026-12-10-324.json) · [Local validation queue](Research-Queue/2026-12-10-324.json)

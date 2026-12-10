@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-324",
+  "queue": [
+    {
+      "id": "Q-20261210-324-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE"
+      ],
+      "reason": "Synthetic geometry/codec check complete, real music alignment untested.",
+      "completionEvidence": "Use own percussion, choose edge or centre hit, audition both in the same fabricated scene, and test which beat observers experience as aligned."
+    }
+  ]
+}

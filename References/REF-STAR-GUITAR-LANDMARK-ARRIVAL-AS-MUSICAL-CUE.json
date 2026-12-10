@@ -16,7 +16,59 @@
   "knowledge": {
     "distinction": "A cut, an object arriving at an in-frame position and a change in relative speed are separate carriers of rhythm. Landmarks can create pulse within shots without changing the viewer's orientation.",
     "fixture": "For a synthetic lateral scene, assign an authored music cue to a cue line crossed by one shape family. Use another lane for a slower part. Keep intervening texture non-cuing so a crossing remains meaningful.",
-    "versionBoundary": "MoMA's holdings page lists a duration that differs from the official label upload metadata; log exact authorized asset IDs before sharing timestamps."
+    "versionBoundary": "MoMA's holdings page lists a duration that differs from the official label upload metadata; log exact authorized asset IDs before sharing timestamps.",
+    "originalGeometryProof": {
+      "scope": "Original local 320×180 frame sequence, 96 frames at 24 fps; Pillow draws eleven-pixel-wide blocks in two tracks. FFV1 round trip checked exact RGB at the cue-line pixel. The simple shapes and timing are unrelated to the copyrighted video's objects.",
+      "motion": "x=124 + (cueFrame−frame)*velocityPxPerFrame; the defined trigger is centre crossing, not entry into the sample column. Both layers share x=124 and have different y positions.",
+      "decodedLinePasses": [
+        {
+          "velocity": 4,
+          "lineIncidenceFirstCentreLast": [
+            [
+              23,
+              24,
+              25
+            ],
+            [
+              47,
+              48,
+              49
+            ],
+            [
+              71,
+              72,
+              73
+            ]
+          ],
+          "computed48000HzSampleForCentre": [
+            48000,
+            96000,
+            144000
+          ]
+        },
+        {
+          "velocity": 2,
+          "lineIncidenceFirstCentreLast": [
+            [
+              34,
+              36,
+              38
+            ],
+            [
+              64,
+              66,
+              68
+            ]
+          ],
+          "computed48000HzSampleForCentre": [
+            72000,
+            132000
+          ]
+        }
+      ],
+      "creativeUse": "Bright or wide shapes can feel early because leading edge arrives first; declare whether the story point is edge, center, full reveal or exit. Review the intended choice against sound rather than assuming any geometry is perceptually correct.",
+      "notAudio": "Sample indices are calculated only. No soundtrack generated for this proof and no audible fit assessed."
+    }
   },
   "sources": [
     {
@@ -46,6 +98,13 @@
       "accessed": "2026-12-10",
       "medium": "official artist upload",
       "notes": "Version locator only. Search-returned runtime differs from MoMA catalogue object."
+    },
+    {
+      "id": "S5",
+      "url": "https://ffmpeg.org/ffprobe-all.html",
+      "accessed": "2026-12-10",
+      "medium": "official frame and stream QA documentation",
+      "notes": "Technical verification context; measured geometry is from original generated and decoded test footage, not the reference work."
     }
   ],
   "observations": [
@@ -73,6 +132,13 @@
         "S2",
         "S4"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "On two original moving lanes, decoded cue-line incidence occurred one frame before the nominated centre when velocity was 4 px/frame, two frames before when velocity was 2 px/frame. All five intended centre frames were observed.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
@@ -84,11 +150,12 @@
   "implementation": "Author a neutral illustrated landscape or an original tabletop track with three distinct rhythms using original sound. Compare one sustained shape/lane animation with a version using cuts at the same cues. Keep shot timing sheet independent of edit format.",
   "limitations": [
     "Written provenance and first-party title metadata only; no music playback or measured hit timing.",
-    "Do not extract music, graphics or repeat exact placements from this work."
+    "Do not extract music, graphics or repeat exact placements from this work.",
+    "Original geometric verification is not a subjective sync or audio pass, and supplies no measurements on Star Guitar."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

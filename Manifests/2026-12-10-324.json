@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-324",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+      "type": "reference",
+      "path": "References/REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE"
+  ],
+  "queue": "Research-Queue/2026-12-10-324.json",
+  "schema": "Schemas/record.schema.json"
+}
