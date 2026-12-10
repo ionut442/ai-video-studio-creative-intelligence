@@ -1877,3 +1877,9 @@
 - Added 0 candidates and improved 1. Library total: 580 unique records.
 - Compared the actual entrant-published umbrella, named-village and device/application images and sharpened the evidence boundary.
 - [Batch manifest](Manifests/2026-12-10-310.json) · [Local validation queue](Research-Queue/2026-12-10-310.json)
+
+## CI-20261210-311 · 2026-12-10 · Measure title-plate contrast after H.264 delivery
+
+- Added 0 candidates and improved 1. Library total: 580 unique records.
+- Encoded and decoded an original three-treatment fixture and retained measured transitions and explicit color assumptions in the technique.
+- [Batch manifest](Manifests/2026-12-10-311.json) · [Local validation queue](Research-Queue/2026-12-10-311.json)

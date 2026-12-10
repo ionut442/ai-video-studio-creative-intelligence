@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-311",
+  "queue": [
+    {
+      "id": "Q-20261210-311-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES"
+      ],
+      "reason": "Provided encoded synthetic decode evidence only; real delivery and viewers are still unverified.",
+      "completionEvidence": "Verify production export under its actual signal chain and compare stage identification independently with neutral-label and no-color variants."
+    }
+  ]
+}

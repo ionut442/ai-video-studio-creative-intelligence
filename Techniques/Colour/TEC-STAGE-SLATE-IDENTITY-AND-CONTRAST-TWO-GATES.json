@@ -62,7 +62,35 @@
       },
       "testThreshold": "4.5:1 reference for normal-size web text used as a fixture threshold, not a broadcast conformance claim."
     },
-    "creativeChoice": "Keep the animated palette in the surround and an opaque title plate stationary. Where that feels too heavy, cut the title and background as a synchronized pair and prove both states and every required visible in-between."
+    "creativeChoice": "Keep the animated palette in the surround and an opaque title plate stationary. Where that feels too heavy, cut the title and background as a synchronized pair and prove both states and every required visible in-between.",
+    "encodedFixture": {
+      "setup": "320×180, 25 fps, 101 frames of original ROOM B title over Pair B; DejaVu Sans Bold 36 px. FFmpeg 7.1.6 libx264 fast preset CRF 27, limited-range BT.709 matrix yuv420p and sRGB transfer tag. Convert with declared matrix/range back to RGB before computing sRGB contrast. This is a declared synthetic path, not reference-monitor calibration.",
+      "sourceMethod": "Each frame has the same label geometry. Use 1113 fully opaque, one-pixel-inset letter pixels and 460 immediate background pixels in an adjacent sample band; use the median luminance of each sample set. This is a flat-patch metric, not edge quality or worst slot.",
+      "data": [
+        {
+          "treatment": "white on animated field",
+          "preFail": 63,
+          "postFail": 64,
+          "encodedMinimum": 1.5072,
+          "encodedMidpoint": 3.4308
+        },
+        {
+          "treatment": "black on animated field",
+          "preFail": 36,
+          "postFail": 37,
+          "encodedMinimum": 2.2967,
+          "encodedMidpoint": 5.9067
+        },
+        {
+          "treatment": "white on #171717 neutral plate",
+          "preFail": 0,
+          "postFail": 0,
+          "encodedMinimum": 17.9278,
+          "encodedMidpoint": 17.9278
+        }
+      ],
+      "frames": "Fail means below 4.5:1 for the fixed sampled patches, not all-pixel, readability or WCAG compliance evaluation."
+    }
   },
   "sources": [
     {
@@ -85,6 +113,13 @@
       "accessed": "2026-12-10",
       "medium": "entrant project documentation",
       "notes": "Antecedent for mixed festival overview versus single identified stage, not source of the original swatches."
+    },
+    {
+      "id": "S4",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#libx264_002c-libx264rgb",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation and local fixture context",
+      "notes": "Documents encoder controls; the decoded metrics come from original local pixels, not the documentation."
     }
   ],
   "observations": [
@@ -110,6 +145,14 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In three original 101-frame H.264/4:2:0 encodes, the fixed black and white unplated treatments added one frame below 4.5:1 after decoding. The opaque neutral-plate treatment retained 17.9278:1 at every measured patch.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -120,7 +163,7 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "For the actual animation, export a full sequence and sample the plate behind each essential label at every intended readable frame. Keep an opaque dark plate and white text as a baseline. Log the worst frame; compare known-label accuracy on full-colour and grayscale copies without requiring a legend lookup.",
   "limitations": [
-    "Original numeric samples use one declared blend space; actual compositor opacity, antialiasing, resampling, gradients, and compression are not represented.",
+    "The synthetic fixture checks one codec, range, declared matrix and flat interior patches. It does not resolve gradients under letters, antialiasing edge contrast, clipping in player/browser transforms, glare or subjective readability.",
     "WCAG references inform a web-oriented test, not a claim of accessibility compliance, delivery certification, or audience validation.",
     "Use original stage designs and authorized assets."
   ],
@@ -128,5 +171,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
