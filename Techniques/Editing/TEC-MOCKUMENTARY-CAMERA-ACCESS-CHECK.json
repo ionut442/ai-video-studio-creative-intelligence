@@ -1,0 +1,67 @@
+{
+  "id": "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK",
+  "recordType": "technique",
+  "title": "Give mockumentary coverage a believable camera access rule",
+  "summary": "Choose when the fictional crew can be present or catch up. Keep coverage and reaction cuts logically available to that crew, while allowing documented format conventions such as direct interviews to carry otherwise missing context.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "fiction"
+  ],
+  "dimensions": [
+    "mockumentary grammar",
+    "camera access",
+    "coverage",
+    "viewpoint"
+  ],
+  "knowledge": {
+    "rules": [
+      "Before blocking, identify the crew’s access and vantage at the moment the event begins.",
+      "A camera cannot automatically be waiting inside a room that the story's crew has not reached. Choose a delayed entrance, an intelligible outside perspective, or a separately motivated fixed camera.",
+      "Log exceptions explicitly: prearranged interviews, embedded recording, or a later spoken account. Do not mix them as if they were equivalent synchronous images."
+    ],
+    "editPass": [
+      "Make a version using plausible available angles, then compare a conventional multi-angle cut. Note the shot whose access breaks the format and the information the audience actually needs.",
+      "Use a truthful reaction from the same beat if the shot is attributed to the crew. In nonfiction do not repurpose the device to fake access or imply a recreated event was contemporaneously captured."
+    ],
+    "acceptance": "The format’s crew logic remains legible without needing an explanation, and the viewer is aware of purposeful limits without losing the action."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/the-paper-and-its-cuts-the-team-behind-the-peacock-mockumentary-tells-all/",
+      "medium": "editors guild interview text",
+      "notes": "David Rogers describes a limited camera crew that must enter spaces and explains distinct talking-head and car-camera conventions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Rogers describes coverage as constrained by where the story's documentary crew plausibly is, including when it has not yet entered a room.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A camera-access map can keep reconstructed events, crew coverage and direct addresses distinct during the assembly.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FLEABAG-PAPER-REACTION-ECONOMY",
+    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Shoot an original fictional room-entry event from an outside-follow angle and a deliberately impossible pre-positioned angle. Compare informative timing and audience detection of the device while keeping performance and audio similar.",
+  "limitations": [
+    "No sequence playback or local audience test. The cited conventions are one production’s described practice, not a universal rule."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-101",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MULTICAM-SYNC-HEAD-AND-TAIL",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MULTICAM-SYNC-HEAD-AND-TAIL.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "REF-FLEABAG-PAPER-REACTION-ECONOMY",
+      "type": "reference",
+      "path": "References/REF-FLEABAG-PAPER-REACTION-ECONOMY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MULTICAM-SYNC-HEAD-AND-TAIL",
+    "REF-FLEABAG-PAPER-REACTION-ECONOMY"
+  ],
+  "queue": "Research-Queue/2026-12-10-101.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -16,7 +16,7 @@
   ],
   "knowledge": {
     "fleabag": "Gary Dollner describes assembling individual scenes with potentially more appealing direct looks than an episode can sustain, then cutting to the strongest once scenes are joined.",
-    "thePaper": "Editor Cohen describes marking awkward or surprising material in dailies and using reactions either as a social read on the characters or as a response akin to the viewer's.",
+    "thePaper": "Picture editor Julie Cohen describes marking awkward or surprising material in dailies and using reactions either as a social read on the characters or as a response akin to the viewer's.",
     "difference": "An aside can give the viewer special access to one character. An ensemble cutaway can instead show that a line lands differently around the room. One should not be used merely as a generic reaction overlay for the other."
   },
   "sources": [
@@ -58,7 +58,8 @@
   ],
   "relatedIds": [
     "TEC-COMEDIC-REACTION-BEAT-PASS",
-    "REF-PLAYTIME-WIDE-COMEDY"
+    "REF-PLAYTIME-WIDE-COMEDY",
+    "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Log one representative source-side reference per reaction job. For an original scene, compare holding the speaker, showing a witness and showing a direct aside only if the story already uses direct address.",
@@ -69,5 +70,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -21,7 +21,7 @@
       "Check a meaningful marker late in the same take, and check around camera stops or discontinuities if present.",
       "For a similar offset at both ends, first investigate alignment error. For a changing offset, inspect drift, timeline rate, sample-rate interpretation or resampling separately. For a step change, look for a dropped or spliced segment."
     ],
-    "editorialGate": "Switch angles silently and then with master audio. Confirm consciousness of the play scene, relevant impacts and mouth motion. Do not mask an unknown cut point with a visually plausible reaction.",
+    "editorialGate": "Switch angles silently and then with master audio. Confirm action continuity, significant impacts and mouth motion. If sync is unresolved, do not hide the issue with a reaction drawn from the wrong beat.",
     "handoff": "Keep timecode convention, take ID, clock source, approved audio and any adjustment record with the group."
   },
   "sources": [
@@ -69,5 +69,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

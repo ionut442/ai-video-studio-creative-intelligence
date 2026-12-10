@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-101",
+  "queue": [
+    {
+      "id": "Q-20261210-101-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK",
+        "TEC-MULTICAM-SYNC-HEAD-AND-TAIL",
+        "REF-FLEABAG-PAPER-REACTION-ECONOMY"
+      ],
+      "reason": "No fictional shot fixture or sync and reaction checks executed.",
+      "completionEvidence": "Original scene using two coverage policies, shared sync cues and first-viewer identification of camera access."
+    }
+  ]
+}
