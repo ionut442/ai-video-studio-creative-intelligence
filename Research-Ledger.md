@@ -1379,3 +1379,9 @@
 - Added 2 candidates and improved 0. Library total: 484 unique records.
 - Inspected three lead-designer stills and the public TDC case, then added a readability and product-inference fixture.
 - [Batch manifest](Manifests/2026-12-10-227.json) · [Local validation queue](Research-Queue/2026-12-10-227.json)
+
+## CI-20261210-228 · 2026-12-10 · Flow: check whether a camera should discover or anticipate the action
+
+- Added 2 candidates and improved 0. Library total: 486 unique records.
+- Added Latvian feature previsualization research with three official gallery samples, firsthand accounts and a controlled virtual-camera test.
+- [Batch manifest](Manifests/2026-12-10-228.json) · [Local validation queue](Research-Queue/2026-12-10-228.json)

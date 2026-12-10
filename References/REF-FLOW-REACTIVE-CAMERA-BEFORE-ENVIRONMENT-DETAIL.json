@@ -1,0 +1,87 @@
+{
+  "id": "REF-FLOW-REACTIVE-CAMERA-BEFORE-ENVIRONMENT-DETAIL",
+  "recordType": "reference",
+  "title": "Flow: rough out the camera and world size, then let the camera react to the performance",
+  "summary": "Gints Zilbalodis describes movement in a basic environment before refinement, and a director-upload note describes adjusting the virtual camera after a first character pass.",
+  "categories": [
+    "Cinematography",
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "virtual camera",
+    "blocking",
+    "environment scale"
+  ],
+  "knowledge": {
+    "sequence": "The director says some simple layouts were developed around the traveling action before environment artists added layers. Route length and available screen time are connected, especially during a long move.",
+    "camera": "For the director’s documented animatic example, the camera was adjusted after animation had started to make the view react more naturally. Do not frame that example as an exact workflow for all shots.",
+    "sample": "The Cannes gallery shows three separate final production images used here to inspect spatial treatment at selected states. They do not prove camera movement, lens metadata or the review ordering."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://animationhub.eu/articles/gints-zilbalodis-about-flow-id-prefer-to-be-a-capybara/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker and producer interview",
+      "notes": "Zilbalodis discusses basic environment blocks, camera and the downstream needs of long takes; Zalcman describes the first animatic and viewing perspective."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=4qUR-gbwsRQ",
+      "accessed": "2026-12-10",
+      "medium": "indexed director-upload description",
+      "notes": "Zilbalodis describes designing scenes directly in 3D and adjusting camera after a first animation pass in this example. No playback."
+    },
+    {
+      "id": "S3",
+      "url": "https://cinemadedemain.festival-cannes.com/en/f/flow/",
+      "accessed": "2026-12-10",
+      "medium": "Cannes gallery and production credits",
+      "notes": "Three distinct production stills sampled: gallery’s second, third and fifth entries (after first FLOW © DR art); not consecutive frames."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Zilbalodis describes blocking camera in a basic environment and considering the speed/length of travel before dressing it.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The indexed upload description reports a later camera adjustment for one example.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three credited public Cannes stills were viewed as separate samples, without establishing an adjacent sequence.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A lead-versus-reaction timing comparison can expose whether a virtual camera feels omniscient or curious.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-VIRTUAL-CAMERA-ANTICIPATES-OR-FOLLOWS",
+    "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV",
+    "TEC-SCALE-ANCHOR-BEFORE-FOCUS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Block an owned three-object 3D environment with an ordinary subject crossing a boundary. Render two rough paths where the camera leads and where it follows the subject; adjust environmental distance before committing to detailed decoration.",
+  "limitations": [
+    "No motion footage, audio or software actually run. No stopwatch, focal values or frame timings attributed to the source."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

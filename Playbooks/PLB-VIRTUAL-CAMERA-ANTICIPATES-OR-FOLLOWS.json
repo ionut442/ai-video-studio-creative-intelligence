@@ -1,0 +1,68 @@
+{
+  "id": "PLB-VIRTUAL-CAMERA-ANTICIPATES-OR-FOLLOWS",
+  "recordType": "playbook",
+  "title": "Compare a virtual camera that knows the action with one that discovers it",
+  "summary": "Use low-detail geometry and a locked performance pass to see whether the camera should lead, follow or wait for an event before moving.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "previsualization",
+    "camera and performance timing",
+    "scene staging"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Create a quiet subject in a bare environment with a doorway, one destination and a known point where attention shifts.",
+      "Camera A is already moving to the destination before the subject. B starts after the subject’s gaze/action. C remains static through the change.",
+      "Fix picture duration and target visibility, record the same subject path for all tests, and permit modifications to set length before adding textures. Mark where each surface enters frame."
+    ],
+    "review": "Ask when the viewer recognized the objective and whose attention the camera seemed to follow. Check environmental clearance, subject contrast, reveal and path collisions before approving the motion."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://animationhub.eu/articles/gints-zilbalodis-about-flow-id-prefer-to-be-a-capybara/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker and producer interview",
+      "notes": "Zilbalodis discusses basic environment blocks, camera and the downstream needs of long takes; Zalcman describes the first animatic and viewing perspective."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=4qUR-gbwsRQ",
+      "accessed": "2026-12-10",
+      "medium": "indexed director-upload description",
+      "notes": "Zilbalodis describes designing scenes directly in 3D and adjusting camera after a first animation pass in this example. No playback."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director describes working out movement with a basic world and revisiting camera response.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Locking the subject’s performance while changing the onset of the camera isolates perceived anticipation.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FLOW-REACTIVE-CAMERA-BEFORE-ENVIRONMENT-DETAIL",
+    "TEC-SCALE-ANCHOR-BEFORE-FOCUS",
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use any authorized existing preview tool, or hand-drawn animatics if it is unavailable. Reuse an original subject and plain read markers, review muted and capture first visible view of the destination in each version.",
+  "limitations": [
+    "Original fixture unrun and no rendering engine, device, timing or production stack required."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

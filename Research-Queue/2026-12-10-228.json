@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-228",
+  "queue": [
+    {
+      "id": "Q-20261210-228-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FLOW-REACTIVE-CAMERA-BEFORE-ENVIRONMENT-DETAIL",
+        "PLB-VIRTUAL-CAMERA-ANTICIPATES-OR-FOLLOWS"
+      ],
+      "reason": "Separate camera response from a change in subject performance or set decoration.",
+      "completionEvidence": "Three owned preview paths, locked performance timing and first-reveal notes."
+    }
+  ]
+}
