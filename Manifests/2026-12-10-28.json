@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-28",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-FURY-ROAD-DAY-NIGHT-GRADE",
+      "type": "reference",
+      "path": "References/REF-FURY-ROAD-DAY-NIGHT-GRADE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NOPE-NIGHT-CONTRAST",
+      "type": "reference",
+      "path": "References/REF-NOPE-NIGHT-CONTRAST.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NIGHT-LOOK-HIERARCHY-PROOF",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-NIGHT-LOOK-HIERARCHY-PROOF.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOOK-CAUSE-LEDGER",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-LOOK-CAUSE-LEDGER.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-LOOK-CAUSE-LEDGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-28.json",
+  "schema": "Schemas/record.schema.json"
+}

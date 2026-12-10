@@ -179,3 +179,9 @@
 - Added 3 candidates and improved 0. Library total: 130 unique records.
 - Adds two filmmaker-led references and a controlled method for testing performance timing against music. Written evidence only; movement and audio comparisons queued.
 - [Batch manifest](Manifests/2026-12-10-27.json) · [Local validation queue](Research-Queue/2026-12-10-27.json)
+
+## CI-20261210-28 · 2026-12-10 · Day-for-night: preserve what the viewer must see
+
+- Added 3 candidates and improved 1. Library total: 133 unique records.
+- Credits cinematography, finishing and colour specialists; separates capture latitude from final luminance and hue. First-person accounts only, direct comparison queued.
+- [Batch manifest](Manifests/2026-12-10-28.json) · [Local validation queue](Research-Queue/2026-12-10-28.json)

@@ -1,0 +1,61 @@
+{
+  "id": "REF-NOPE-NIGHT-CONTRAST",
+  "recordType": "reference",
+  "title": "Nope: treat night contrast as a capture and finishing problem",
+  "summary": "A crew-documented alternative to relying on a uniform grade to simulate night.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "cinematography",
+    "colour",
+    "VFX"
+  ],
+  "knowledge": {
+    "contributors": [
+      "Hoyte van Hoytema: cinematography",
+      "Guillaume Rocheron: visual effects supervision"
+    ],
+    "transfer": "Decide early which component of the image creates the night perception and which needs color/texture retention. The dual-camera solution is a production choice, not a basic fixture requirement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/nope/",
+      "medium": "first-person cinematographer interview",
+      "notes": "Hoyte van Hoytema explains the synchronized infrared and color capture approach.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://britishcinematographer.co.uk/mpcs-vfx-supervisor-guillaume-rocheron-on-bringing-nope-to-life/",
+      "medium": "first-person visual effects supervisor interview",
+      "notes": "Guillaume Rocheron explains how the captures supported controlled night contrast.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The crew describes synchronized infrared and visible-color capture to build a controlled nighttime image in post.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FURY-ROAD-DAY-NIGHT-GRADE",
+    "TEC-NIGHT-LOOK-HIERARCHY-PROOF"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "For a simple original production, use a safe shaded test location and compare a tighter composition with the wider sky-heavy one, rather than attempting a specialty rig.",
+  "limitations": [
+    "No direct visual sample, grade, composite or equipment configuration tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

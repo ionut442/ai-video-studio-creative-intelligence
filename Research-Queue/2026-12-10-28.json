@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-28",
+  "queue": [
+    {
+      "id": "Q-20261210-28-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-FURY-ROAD-DAY-NIGHT-GRADE",
+        "REF-NOPE-NIGHT-CONTRAST"
+      ],
+      "reason": "Compare authorized frames without guessing their grade settings.",
+      "completionEvidence": "Versioned visible hierarchy notes and precise source locators."
+    },
+    {
+      "id": "Q-20261210-28-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-NIGHT-LOOK-HIERARCHY-PROOF"
+      ],
+      "reason": "Check legibility versus night perception on the same output transform.",
+      "completionEvidence": "Three original varieties and first-view action and setting notes."
+    }
+  ]
+}

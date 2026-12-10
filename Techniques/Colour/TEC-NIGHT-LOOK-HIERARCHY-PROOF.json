@@ -1,0 +1,80 @@
+{
+  "id": "TEC-NIGHT-LOOK-HIERARCHY-PROOF",
+  "recordType": "technique",
+  "title": "Prove that night is readable before comparing blue grades",
+  "summary": "Choose the silhouette and surface detail viewers need to read; protect them when darkening the rest of the frame.",
+  "categories": [
+    "Colour"
+  ],
+  "dimensions": [
+    "look development",
+    "luminance hierarchy",
+    "delivery QA"
+  ],
+  "knowledge": {
+    "experiment": [
+      "Shoot an ordinary matched shaded fixture with a useful silhouette and an important small detail.",
+      "Compare luminance-only darkening, a controlled sky/background alternative, and optional selective color.",
+      "Review transient clipping, texture in intentional darkness and which intended action survives at target size."
+    ],
+    "failureModes": [
+      "Bright sky or reflections undermine the location cue.",
+      "Every region becomes equally blue or dark.",
+      "You can identify the person from a still but cannot read their action in motion."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/eric_whipp.php",
+      "medium": "first-person colourist interview",
+      "notes": "Eric Whipp describes protecting recoverable shadow detail and establishing a stylized night treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.kodak.com/en/motion/blog-post/nope/",
+      "medium": "first-person cinematographer interview",
+      "notes": "Hoyte van Hoytema explains the synchronized infrared and color capture approach.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://britishcinematographer.co.uk/mpcs-vfx-supervisor-guillaume-rocheron-on-bringing-nope-to-life/",
+      "medium": "first-person visual effects supervisor interview",
+      "notes": "Guillaume Rocheron explains how the captures supported controlled night contrast.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The crew accounts present distinct capture and finishing choices for controlling night readability.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Fix hierarchy before making a style decision about hue, and review the same output transform across tests.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FURY-ROAD-DAY-NIGHT-GRADE",
+    "REF-NOPE-NIGHT-CONTRAST",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Build three original variants and have a viewer identify time of day and the intended action independently, including on a dimmer small display.",
+  "limitations": [
+    "No universal exposure or blue bias prescribed. Proposed, not visually validated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

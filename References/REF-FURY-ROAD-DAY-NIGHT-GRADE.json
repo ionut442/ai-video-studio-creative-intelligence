@@ -1,0 +1,50 @@
+{
+  "id": "REF-FURY-ROAD-DAY-NIGHT-GRADE",
+  "recordType": "reference",
+  "title": "Fury Road: capture recoverable detail for a dark final grade",
+  "summary": "A colourist’s explanation of why a dark-looking final image need not begin as a dark capture.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "colour grading",
+    "day for night",
+    "shadow detail"
+  ],
+  "knowledge": {
+    "contributor": "Eric Whipp, colourist",
+    "transfer": "Judge the information retained in the tested capture, then design which regions stay readable in the final darkness."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/eric_whipp.php",
+      "medium": "first-person colourist interview",
+      "notes": "Eric Whipp describes protecting recoverable shadow detail and establishing a stylized night treatment.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Whipp describes a brighter daylight capture followed by overall darkening and a stylized blue night treatment, with selected shadow detail recovered in post.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NOPE-NIGHT-CONTRAST",
+    "TEC-NIGHT-LOOK-HIERARCHY-PROOF"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Compare a restrained darkness pass with one that preserves a single motivated visual detail; keep the ungraded take available.",
+  "limitations": [
+    "Interview only. Do not transplant its exposure offset, hue or settings to different cameras or scenes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

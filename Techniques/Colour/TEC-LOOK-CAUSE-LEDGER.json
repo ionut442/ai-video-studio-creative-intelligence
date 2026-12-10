@@ -57,7 +57,8 @@
     "REF-PAST-LIVES-COLOUR",
     "REF-SMALL-AXE-TEXTURE",
     "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
-    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER"
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "TEC-NIGHT-LOOK-HIERARCHY-PROOF"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
   "implementation": "Tag observations by plausible cause before converting a reference image into a production instruction.",
@@ -68,5 +69,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }
