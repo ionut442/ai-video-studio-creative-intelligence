@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-09",
+  "queue": [
+    {
+      "id": "Q-20261210-09-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-SPORTS-PROOF-EDIT",
+        "TEC-SPORTS-COMPLETE-ACTION"
+      ],
+      "reason": "Distinguish excitement from proof of what happened.",
+      "completionEvidence": "Two licensed original edits, traceable action takes and cold outcome/direction comprehension notes."
+    },
+    {
+      "id": "Q-20261210-09-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-RED-BULL-SKATE-MUSEUM",
+        "REF-TOUR-2016-ONBOARD",
+        "TEC-SPORTS-DIRECTION-RESET"
+      ],
+      "reason": "Validate what the published cuts actually do.",
+      "completionEvidence": "Authorized sequence playback notes, including wide-shot return points and no claims beyond the observed range."
+    }
+  ]
+}

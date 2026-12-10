@@ -1,0 +1,69 @@
+{
+  "id": "TEC-SPORTS-DIRECTION-RESET",
+  "recordType": "technique",
+  "title": "Screen-direction reset for action coverage",
+  "summary": "Establish a travel vector and use a neutral or visible reorientation when switching sides of the action.",
+  "categories": [
+    "sports editing",
+    "sports cinematography"
+  ],
+  "dimensions": [
+    "continuity",
+    "direction",
+    "geography"
+  ],
+  "knowledge": {
+    "steps": [
+      "Mark where the camera stands relative to travel and log entry/exit direction for every select.",
+      "Cut side-on-to-side-on only when direction remains intelligible. To switch sides, insert a readable head-on or overhead view, visible route bend, or continuous move that establishes the new direction.",
+      "After a close or onboard shot, restore key positions with an externally anchored view."
+    ],
+    "qa": "Mute the sequence and ask where the subject is going and whether the edit falsely implies reversal."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.adobe.com/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+      "medium": "publisher technical guide",
+      "notes": "Spatial continuity and 180-degree convention",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.letour.fr/en/news/2016/something-new-on-screen/1263903",
+      "medium": "organizer's historical production note",
+      "notes": "Article body describes the 2016 broadcast and onboard perspective",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe describes the 180-degree convention for spatial continuity. The Tour source documents contrasting source viewpoints, not its cut-by-cut direction strategy.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Establish a travel vector and use a neutral or visible reorientation when switching sides of the action.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOUR-2016-ONBOARD",
+    "REF-RED-BULL-SKATE-MUSEUM",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Establish a travel vector and use a neutral or visible reorientation when switching sides of the action.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

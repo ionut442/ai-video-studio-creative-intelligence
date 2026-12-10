@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-09",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-RED-BULL-SKATE-MUSEUM",
+      "type": "reference",
+      "path": "References/REF-RED-BULL-SKATE-MUSEUM.json",
+      "version": 1
+    },
+    {
+      "id": "REF-TOUR-2016-ONBOARD",
+      "type": "reference",
+      "path": "References/REF-TOUR-2016-ONBOARD.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SPORTS-DIRECTION-RESET",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SPORTS-DIRECTION-RESET.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SPORTS-COMPLETE-ACTION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SPORTS-COMPLETE-ACTION.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-SPORTS-PROOF-EDIT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-SPORTS-PROOF-EDIT.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-09.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -60,3 +60,9 @@
 - Added 4 candidates (1 resource, 2 technique, 1 playbook); improved 0 existing records. Library total: 67 unique records.
 - Adds data-explainer methods with static controls, missing-data handling and a parameterized QA comparison. Primary research and official documentation only.
 - [Batch manifest](Manifests/2026-12-10-08.json) · [Local validation queue](Research-Queue/2026-12-10-08.json)
+
+## CI-20261210-09 · 2026-12-10 · Sports coverage: geography, experience and proof
+
+- Added 5 candidates (2 reference, 2 technique, 1 playbook); improved 0 existing records. Library total: 72 unique records.
+- Adds two sports coverage references, screen direction and full-action proof methods, and a short event-film test. Written primary accounts only; no specific cut order, replay length or camera movement measured.
+- [Batch manifest](Manifests/2026-12-10-09.json) · [Local validation queue](Research-Queue/2026-12-10-09.json)

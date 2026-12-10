@@ -1,0 +1,75 @@
+{
+  "id": "PLB-SPORTS-PROOF-EDIT",
+  "recordType": "playbook",
+  "title": "Sports short: spatial proof versus visceral perspective",
+  "summary": "Make two cuts from the same material to choose where overview ends and athlete perspective begins.",
+  "categories": [
+    "sports highlights",
+    "production methodology"
+  ],
+  "dimensions": [
+    "pacing",
+    "geography",
+    "audience comprehension"
+  ],
+  "knowledge": {
+    "fixture": "Owned or cleared footage with one decisive movement and clearly logged shot times.",
+    "A": "Geography first, uninterrupted action proof and one earned reaction.",
+    "B": "Athlete POV hook, brief route/space reset and the exact same proof of outcome.",
+    "review": "Compare direction, result comprehension, suspense and viewpoint. If the hook hides the outcome, move it or return more clearly to a proof angle."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ar.canon-cna.com/pro/stories/red-bull-skate-film/",
+      "medium": "manufacturer-hosted first-person crew breakdown",
+      "notes": "Role-specific angles, reaction coverage and skate trick visibility",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.letour.fr/en/news/2016/something-new-on-screen/1263903",
+      "medium": "organizer's historical production note",
+      "notes": "Article body describes the 2016 broadcast and onboard perspective",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.adobe.com/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+      "medium": "publisher technical guide",
+      "notes": "Spatial continuity and 180-degree convention",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "First-party sources describe distinct foreground, reaction, onboard and wide sources. Coverage methods do not prescribe a single editorial result.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Make two cuts from the same material to choose where overview ends and athlete perspective begins.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SPORTS-COMPLETE-ACTION",
+    "TEC-SPORTS-DIRECTION-RESET",
+    "REF-TOUR-2016-ONBOARD"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Make two cuts from the same material to choose where overview ends and athlete perspective begins.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

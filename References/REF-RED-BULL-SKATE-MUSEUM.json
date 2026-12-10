@@ -1,0 +1,57 @@
+{
+  "id": "REF-RED-BULL-SKATE-MUSEUM",
+  "recordType": "reference",
+  "title": "Red Bull museum skate film: angle selection by trick",
+  "summary": "Use environment, close action and reaction coverage for distinct editorial functions, not interchangeable spectacle.",
+  "categories": [
+    "sport film",
+    "skateboarding",
+    "editorial"
+  ],
+  "dimensions": [
+    "coverage",
+    "lens perspective",
+    "performance"
+  ],
+  "knowledge": {
+    "study": "Differentiate the scale-giving shot, proof of action and audience or athlete proximity.",
+    "verification": "Use authorized playback to map entry, mid-trick and landing coverage. Do not claim the documented camera roles determine the actual edit."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ar.canon-cna.com/pro/stories/red-bull-skate-film/",
+      "medium": "manufacturer-hosted first-person crew breakdown",
+      "notes": "Role-specific angles, reaction coverage and skate trick visibility",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Crew interviewed by Canon distinguish which angles show particular tricks, discuss wide location views and describe closer participant-reaction coverage.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use environment, close action and reaction coverage for distinct editorial functions, not interchangeable spectacle.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SPORTS-COMPLETE-ACTION",
+    "TEC-SPORTS-DIRECTION-RESET"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Use environment, close action and reaction coverage for distinct editorial functions, not interchangeable spectacle.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

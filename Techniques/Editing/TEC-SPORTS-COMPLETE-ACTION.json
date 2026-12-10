@@ -1,0 +1,68 @@
+{
+  "id": "TEC-SPORTS-COMPLETE-ACTION",
+  "recordType": "technique",
+  "title": "Preserve one action from approach to result",
+  "summary": "Keep at least one readable proof view before cutting to expressive detail, particularly for a successful trick or pass.",
+  "categories": [
+    "sports editing",
+    "sports cinematography"
+  ],
+  "dimensions": [
+    "action continuity",
+    "timing",
+    "performance proof"
+  ],
+  "knowledge": {
+    "steps": [
+      "Tag approach, decisive action and resolution on the same take. Select an angle that shows necessary contact or clearance and result.",
+      "Use reactions and detail only where they add scale or meaning; when replaying from another angle, signal the repeat and do not splice different attempts as one successful action.",
+      "Try a single uninterrupted proof view against a more fragmented sequence."
+    ],
+    "qa": "Cold viewers can identify what succeeded and where; compare continuity with sound off and small-screen crops."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ar.canon-cna.com/pro/stories/red-bull-skate-film/",
+      "medium": "manufacturer-hosted first-person crew breakdown",
+      "notes": "Role-specific angles, reaction coverage and skate trick visibility",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.adobe.com/creativecloud/video/discover/what-is-the-180-degree-rule.html",
+      "medium": "publisher technical guide",
+      "notes": "Spatial continuity and 180-degree convention",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The skate crew describes choosing viewpoints that make individual tricks intelligible; Adobe describes spatial continuity as a way to support comprehension.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep at least one readable proof view before cutting to expressive detail, particularly for a successful trick or pass.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RED-BULL-SKATE-MUSEUM",
+    "TEC-SPORTS-DIRECTION-RESET"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Keep at least one readable proof view before cutting to expressive detail, particularly for a successful trick or pass.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

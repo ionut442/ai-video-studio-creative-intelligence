@@ -1,0 +1,56 @@
+{
+  "id": "REF-TOUR-2016-ONBOARD",
+  "recordType": "reference",
+  "title": "Tour de France 2016: onboard and external coverage",
+  "summary": "Use contrasting perspectives to distinguish the athlete’s experience from the event’s progress and geography.",
+  "categories": [
+    "live sports",
+    "cycling"
+  ],
+  "dimensions": [
+    "coverage",
+    "geography",
+    "editorial perspective"
+  ],
+  "knowledge": {
+    "study": "Treat onboard view as perspective, not a substitute for route or position proof.",
+    "verification": "Review only authorized excerpts; log when the wide context returns and whether the onboard insert obscures position changes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.letour.fr/en/news/2016/something-new-on-screen/1263903",
+      "medium": "organizer's historical production note",
+      "notes": "Article body describes the 2016 broadcast and onboard perspective",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The historical organizer article says onboard images and sound could be inserted into the live broadcast, alongside several external camera approaches. Its body is about 2016, not current setup.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use contrasting perspectives to distinguish the athlete’s experience from the event’s progress and geography.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SPORTS-DIRECTION-RESET",
+    "PLB-SPORTS-PROOF-EDIT"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Use contrasting perspectives to distinguish the athlete’s experience from the event’s progress and geography.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
