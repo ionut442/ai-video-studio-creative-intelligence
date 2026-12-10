@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-68",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1,
+    "resource": 2
+  },
+  "records": [
+    {
+      "id": "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-ADOBE-RAMP-SCATTER-QA",
+      "type": "resource",
+      "path": "Resources/RES-ADOBE-RAMP-SCATTER-QA.json",
+      "version": 1
+    },
+    {
+      "id": "RES-NETFLIX-CAMBI-TRIAGE",
+      "type": "resource",
+      "path": "Resources/RES-NETFLIX-CAMBI-TRIAGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-68.json",
+  "schema": "Schemas/record.schema.json"
+}

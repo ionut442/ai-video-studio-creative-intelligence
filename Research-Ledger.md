@@ -419,3 +419,9 @@
 - Added 3 candidates and improved 0. Library total: 236 unique records.
 - Read primary editor and director accounts; distinguished factual anchors from images whose interpretation can change. No footage study. Next: rotate across graphics and finishing.
 - [Batch manifest](Manifests/2026-12-10-67.json) · [Local validation queue](Research-Queue/2026-12-10-67.json)
+
+## CI-20261210-68 · 2026-12-10 · Gradient banding, dither and frame-level QC
+
+- Added 3 candidates and improved 0. Library total: 239 unique records.
+- Read Adobe and Netflix technical docs. Separated effect dither, conversion, compression and metric triage. No commands or test chart executed. Next: rotate camera and motion references.
+- [Batch manifest](Manifests/2026-12-10-68.json) · [Local validation queue](Research-Queue/2026-12-10-68.json)

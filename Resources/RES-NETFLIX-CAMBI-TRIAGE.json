@@ -1,0 +1,65 @@
+{
+  "id": "RES-NETFLIX-CAMBI-TRIAGE",
+  "recordType": "resource",
+  "title": "Netflix CAMBI: triage video contouring without a pass/fail shortcut",
+  "summary": "Use the frame-level detector to locate candidates for review, and distinguish detected banding from extra banding introduced relative to a reference.",
+  "categories": [
+    "quality control",
+    "colour",
+    "implementation"
+  ],
+  "dimensions": [
+    "banding metrics",
+    "reference comparison",
+    "scale"
+  ],
+  "knowledge": {
+    "default": "No-reference and frame-based; uses no temporal model.",
+    "comparativeMode": "Optional reference-relative scoring measures the nonnegative difference; inspect the original standalone score too.",
+    "record": [
+      "tool build",
+      "input bit-depth and resolution",
+      "encoded dimensions if scaled",
+      "frame indices and playback observations"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/Netflix/vmaf/blob/master/resource/doc/cambi.md",
+      "medium": "official maintainer documentation",
+      "notes": "Frame-based no-reference default, full-reference score and scale metadata options.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Maintainer docs distinguish default no-reference operation from the optional comparison mode and explain that viewing conditions affect band visibility.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare a static and moving ramp fixture separately: individual frame flags can surface defects but cannot characterise the perceived breathing of contours.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE",
+    "RES-ADOBE-RAMP-SCATTER-QA",
+    "RES-FFMPEG-QC-EVENT-MARKERS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "If the existing toolchain exposes CAMBI, record features and build version, run same-frame comparisons, and spot-check peaks at intended display size. A visual check and a correct range setup are still required; no tool installation assumed.",
+  "limitations": [
+    "Documentation inspected; no commands run or downloads performed.",
+    "No threshold from the documentation is adopted as a delivery standard."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

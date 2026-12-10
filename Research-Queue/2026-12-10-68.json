@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-68",
+  "queue": [
+    {
+      "id": "Q-20261210-68-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE",
+        "RES-ADOBE-RAMP-SCATTER-QA",
+        "RES-NETFLIX-CAMBI-TRIAGE"
+      ],
+      "reason": "Compositing, encoding and viewing failures need separate fixtures.",
+      "completionEvidence": "Document decoded frame indices for three ramps with a high-depth control, target playback, and optional CAMBI notes."
+    }
+  ]
+}

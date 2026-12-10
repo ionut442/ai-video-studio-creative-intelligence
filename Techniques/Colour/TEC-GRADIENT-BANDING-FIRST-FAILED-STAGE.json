@@ -1,0 +1,86 @@
+{
+  "id": "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE",
+  "recordType": "technique",
+  "title": "Find where a smooth gradient first develops contours",
+  "summary": "Establish whether the contour originates in compositing, quantization, delivery compression, or the playback path before changing the artwork.",
+  "categories": [
+    "motion design",
+    "colour",
+    "finishing"
+  ],
+  "dimensions": [
+    "banding",
+    "precision",
+    "output rendering"
+  ],
+  "knowledge": {
+    "fixture": [
+      "near-black neutral ramp",
+      "shallow saturated ramp",
+      "slowly moving gradient behind a static title"
+    ],
+    "inspect": [
+      "composition high precision",
+      "high-depth intermediate reimport",
+      "target delivery decode on same setup",
+      "intended display pipeline"
+    ],
+    "controls": "Keep crop, transform, matrix and range constant when comparing banding; test localized dither apart from aesthetic grain."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-basics/color-basics.html",
+      "medium": "Adobe product documentation",
+      "notes": "Higher precision and differences between 8-bit conversion during render/export and preview.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html",
+      "medium": "Adobe effect documentation",
+      "notes": "Gradient Ramp effect, its bit-depth support and Ramp Scatter control.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/Netflix/vmaf/blob/master/resource/doc/cambi.md",
+      "medium": "official maintainer documentation",
+      "notes": "Frame-based no-reference default, full-reference score and scale metadata options.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes higher precision processing and export-time dithering from preview, while CAMBI documentation describes frame-based banding detection.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "If contouring appears only after encode, raising the project's bit depth alone will not isolate or necessarily fix the compression stage.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-ADOBE-RAMP-SCATTER-QA",
+    "RES-NETFLIX-CAMBI-TRIAGE",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR",
+    "TEC-REIMPORT-LEVELS-BEFORE-LOOK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original generated graphics. Compare the same frames, then playback the motion. If stills are clean but the movement pulses, inspect across adjacent frames and do not let an independent frame score replace temporal review.",
+  "limitations": [
+    "No actual render or encode checked.",
+    "No universal dither amount or content score is prescribed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
