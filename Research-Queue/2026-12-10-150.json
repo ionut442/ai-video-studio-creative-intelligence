@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-150",
+  "queue": [
+    {
+      "id": "Q-20261210-150-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AFFAIRS-OF-THE-ART-DRAWING-FEEDS-SCRIPT"
+      ],
+      "reason": "No film or rough animation watched.",
+      "completionEvidence": "Authorized sequence or documented pencil test with exact version and pose-to-pose observations."
+    },
+    {
+      "id": "Q-20261210-150-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ROUGH-POSE-CHANGES-THE-BEAT"
+      ],
+      "reason": "No board variants tested.",
+      "completionEvidence": "Three rough states with baseline copy preserved and independent reading checks."
+    }
+  ]
+}

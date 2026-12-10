@@ -911,3 +911,9 @@
 - Added 2 candidates and improved 0. Library total: 361 unique records.
 - Used distinct picture and sound interviews to separate tightly adjacent lines from real overlaps, and queued controlled first-listener checks.
 - [Batch manifest](Manifests/2026-12-10-149.json) · [Local validation queue](Research-Queue/2026-12-10-149.json)
+
+## CI-20261210-150 · 2026-12-10 · Hand-drawn development: let an acting pose test the story before polish
+
+- Added 2 candidates and improved 0. Library total: 363 unique records.
+- Used two coproducer stills and firsthand accounts, queued an original pose-vs-dialogue comparison, and verified the NFB collection and rights guidance as a new discovery source.
+- [Batch manifest](Manifests/2026-12-10-150.json) · [Local validation queue](Research-Queue/2026-12-10-150.json)

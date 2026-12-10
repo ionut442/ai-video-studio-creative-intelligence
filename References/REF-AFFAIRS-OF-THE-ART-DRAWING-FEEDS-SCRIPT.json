@@ -1,0 +1,96 @@
+{
+  "id": "REF-AFFAIRS-OF-THE-ART-DRAWING-FEEDS-SCRIPT",
+  "recordType": "reference",
+  "title": "Affairs of the Art: let drawing influence story without flattening the performance",
+  "summary": "Joanna Quinn describes sketches feeding Les Mills’s writing before storyboard and animatic, and retaining an expressive paper-based drawing phase while digitizing color and composition.",
+  "categories": [
+    "Welsh animation",
+    "hand-drawn short",
+    "character design",
+    "preproduction"
+  ],
+  "dimensions": [
+    "pose exploration",
+    "script feedback",
+    "animatic",
+    "paper-to-digital handoff"
+  ],
+  "knowledge": {
+    "credits": "Joanna Quinn (direction/drawing/animation), Les Mills (writer/producer/color design, per director Q&A); Beryl Productions International and NFB, with animation also credited to James Nutting.",
+    "locators": [
+      "NFB EPK image 3: warm-colored close framing with hand, sunglasses and expressive mouth.",
+      "NFB EPK image 6: small crouched/compressed figures in restrained grey-blue and warm accents against a diagonal surface."
+    ],
+    "distinction": "The inspected stills show different pose and detail priorities; they are not sketch-to-final pairs or adjacent moments. Quinn’s paper preference was a reported production choice, not a general test proving paper is superior."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mediaspace.nfb.ca/epk/affairs-of-the-art/",
+      "accessed": "2026-12-10",
+      "medium": "official coproducer press kit with filmmaker Q&A",
+      "notes": "Describes storyboard/animatic order and the hybrid techniques; includes attributed stills."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cartoonbrew.com/shorts/joanna-quinn-on-the-importance-of-choosing-a-way-of-working-that-ignites-you-204838.html",
+      "accessed": "2026-12-10",
+      "medium": "first-person director interview",
+      "notes": "Quinn reports drawn explorations changing the script, permission constraints for commissioned work and digital color after scanning."
+    },
+    {
+      "id": "S3",
+      "url": "https://mediaspace.nfb.ca/wp-content/uploads/3-AOTA_STILLS_SC_56_BEV7_rev-500x282.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected coproducer still",
+      "notes": "EPK image 3; glasses gesture and close pose."
+    },
+    {
+      "id": "S4",
+      "url": "https://mediaspace.nfb.ca/wp-content/uploads/6-AOTA_STILLS_SC_01_BEV3_rev-500x282.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected coproducer still",
+      "notes": "EPK image 6; low compressed group and surrounding diagonal shading."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still emphasizes fingers, glasses, strong lips and hair around an open smile; the other compresses faces and limbs into a low cluster with restrained wider tonal masses.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Quinn reports sketching during script drafts and feeding drawn ideas back to writing; she describes returning to drawing on paper after a digital trial.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Rough drawings can reveal a better acting beat rather than merely illustrating approved dialogue, while the agreed cleanup process can remain separate.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ROUGH-POSE-CHANGES-THE-BEAT",
+    "STY-POSE-LED-MIXED-MEDIA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use an original gesture exploration before timing lip sync. Preserve the selected pose construction in cleanup and hold the final brief constant when testing paper versus digital.",
+  "limitations": [
+    "Two discrete production stills; no pencil-test timing, animation layers or audio inspected. No artwork copied or tool/runtime evaluation undertaken."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

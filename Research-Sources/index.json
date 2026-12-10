@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 31,
+  "total": 32,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1064,6 +1064,44 @@
         "https://w-n-k.org/gmf",
         "https://w-n-k.org/adoy",
         "https://w-n-k.org/mfac"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "national-film-board-of-canada",
+      "name": "National Film Board of Canada",
+      "url": "https://collection.nfb.ca/about",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "auteur animation",
+        "short documentary",
+        "experimental film",
+        "animation production"
+      ],
+      "contentCategories": "Public collection and filmmaker catalogues, documentaries and animation, selected interactive work, and press kits on Media Space.",
+      "searchAndFilters": "The curator describes searching by partial title and filmmaker; availability can be inspected title-by-title. No programmed search made.",
+      "productionCredits": "Use the title page and press kit; verify creative job and different team roles independently.",
+      "writtenEvidence": "Official press kit contains filmmaker Q&A and source credits; collection scope and terms independently inspected.",
+      "visualEvidence": "Two explicitly credited production stills inspected on the Affairs of the Art press-kit links.",
+      "audiovisualEvidence": "No NFB title playback inspected in this pass; consult the lawful title page for local viewing conditions.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented catalogue API substantiated in targeted public search. Not an inference of absence or authorization."
+      },
+      "access": "Collection and press-kit text are public. Availability of viewing options varies by title and destination; no purchase, download or account used.",
+      "licensing": "Use a link and original analysis only. Check title-level conditions and official terms; press-kit access does not imply redistribution or commercial use authorization.",
+      "researchValue": "Find full craft credits and creator material for hand-made and experimental animation from a public producer.",
+      "limitations": "A production gallery or still filename is not a cut locator. Confirm exact released asset and capture method before audiovisual claims.",
+      "evidenceUrls": [
+        "https://collection.nfb.ca/about",
+        "https://mediaspace.nfb.ca/epk/affairs-of-the-art/",
+        "https://help.nfb.ca/terms/",
+        "https://blog.nfb.ca/blog/2023/04/17/the-nfb-collection-84-years-of-history-109-years-of-cinema-curators-perspective/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

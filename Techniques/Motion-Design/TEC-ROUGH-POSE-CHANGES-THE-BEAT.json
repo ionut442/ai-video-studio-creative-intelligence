@@ -1,0 +1,71 @@
+{
+  "id": "TEC-ROUGH-POSE-CHANGES-THE-BEAT",
+  "recordType": "technique",
+  "title": "Use a rough drawn pose to test whether a written beat should change",
+  "summary": "Before the motion style freezes, compare an illustrated version of the script with one that lets a specific gesture carry the story instead.",
+  "categories": [
+    "animation",
+    "storyboarding",
+    "editorial development"
+  ],
+  "dimensions": [
+    "pose acting",
+    "silhouette",
+    "approval boundary",
+    "animatic"
+  ],
+  "knowledge": {
+    "experiment": [
+      "Write the intended change before making poses. Sketch the original beat, a version with a gesture substituting for one line, and a version with a changed order of action; keep all drawings rough and equal in finish.",
+      "Test what changes on a first silent view, then reintroduce scratch dialogue to check literal content. Ask what the audience inferred, not which drawing was better.",
+      "Where copy or clearance is locked, propose a named alternate for review rather than silently changing the required line or approved claim. Save the original board, marked proposed delta and approval status.",
+      "After the best choice is accepted, carry the silhouette anchor and clear contact into motion/color passes; do not smooth away the action that made the beat read."
+    ],
+    "acceptance": "The reader names the emotional/plot change from the rough. Finished style, sync and voice remain independent approval decisions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mediaspace.nfb.ca/epk/affairs-of-the-art/",
+      "accessed": "2026-12-10",
+      "medium": "coproducer interview",
+      "notes": "Storyboard hierarchy, timed animatic and paper-to-digital process."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cartoonbrew.com/shorts/joanna-quinn-on-the-importance-of-choosing-a-way-of-working-that-ignites-you-204838.html",
+      "accessed": "2026-12-10",
+      "medium": "first-person interview",
+      "notes": "Sketch feedback into the story and distinction between personal and client-approved work."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Quinn describes visually exploring written ideas during drafting, and distinguishes that latitude from commissioned work.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched script/gesture comparison establishes whether a pose revision adds clarity without requiring finished animation.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-AFFAIRS-OF-THE-ART-DRAWING-FEEDS-SCRIPT",
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "TEC-DIALOGUE-POSE-BEFORE-VISEME-CLEANUP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Draw three silhouettes in a few frames or on paper, and write exactly which line or staging change stays unapproved until reviewed.",
+  "limitations": [
+    "No animatic or observer test made. Suitable as an exploration step, not authority to change commissioned or contractual copy."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
