@@ -1,0 +1,77 @@
+{
+  "id": "PLB-ESSAY-TO-MOTION-CLAIM-AND-DENSITY-MAP",
+  "recordType": "playbook",
+  "title": "Map what must be read before turning an essay into a dense motion title",
+  "summary": "Pair a source-and-interpretation ledger with a visual density map. Test both a sparse read and an expressive layer without presenting the latter as uncredited fact.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "title writing",
+    "motion typography",
+    "evidence framing"
+  ],
+  "knowledge": {
+    "roles": [
+      "Required source/author credit and premise: readable independently of motion and sound.",
+      "Original interpretation: use an image relationship, not copied distinctive graphics.",
+      "Expressive accumulation: marks may overlap or vary, but place them away from copy needed to understand what is happening."
+    ],
+    "variants": "Keep original copy and reading intervals identical for a constrained version and a deliberately richer version. In the richer version introduce accent elements only around those holds, or move them relative to known text safe bands.",
+    "acceptance": "A viewer can name the source, paraphrase one claim and distinguish what felt like a design interpretation. In the reduced version the main contents and attribution still work."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://alecfiguracion.com/Tropico-Obscuro",
+      "accessed": "2026-12-10",
+      "medium": "artist’s project page",
+      "notes": "Names the text source and scope as a motion sequence/supercut."
+    },
+    {
+      "id": "S2",
+      "url": "https://publications.risd.edu/grad-show-2024-graphic-design/alec-figuracion",
+      "accessed": "2026-12-10",
+      "medium": "artist-authored institutional project statement",
+      "notes": "Figuracion describes translating a short essay into an intentionally dense title sequence."
+    },
+    {
+      "id": "S3",
+      "url": "https://tc3.canopycanopycanopy.com/contents/tropico-vernacular",
+      "accessed": "2026-12-10",
+      "medium": "original Clara Balaguer essay",
+      "notes": "Shows the distinct source work and its own voice; no passages reproduced."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The artist and original publisher establish separately named text and motion works.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A read/express allocation preserves attribution without forcing expressive density into every second.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TROPICO-OBSCURO-ESSAY-TO-DENSE-KINETIC-TITLE",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID",
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make two owned short title boards and one static version. Test them muted in full and small view, and ask what a new reader actually remembers. Do not copy the source work’s wording, design or visuals.",
+  "limitations": [
+    "Original fixture unrun; this playbook is not a reduction of Filipino design to a single method."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1337,3 +1337,9 @@
 - Added 2 candidates and improved 0. Library total: 471 unique records.
 - Added a Mexican colour workflow and a negative-control handoff fixture grounded in official documentation. No applications or paid services used.
 - [Batch manifest](Manifests/2026-12-10-220.json) · [Local validation queue](Research-Queue/2026-12-10-220.json)
+
+## CI-20261210-221 · 2026-12-10 · Tropico Obscuro: keep source attribution legible inside visual abundance
+
+- Added 2 candidates and improved 0. Library total: 473 unique records.
+- Read the Filipino designer’s account, original essay and institutional project statement. Added a motion-title comparison without claiming unresolved stills or playback.
+- [Batch manifest](Manifests/2026-12-10-221.json) · [Local validation queue](Research-Queue/2026-12-10-221.json)

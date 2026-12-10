@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-221",
+  "queue": [
+    {
+      "id": "Q-20261210-221-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TROPICO-OBSCURO-ESSAY-TO-DENSE-KINETIC-TITLE",
+        "PLB-ESSAY-TO-MOTION-CLAIM-AND-DENSITY-MAP"
+      ],
+      "reason": "Check the source role and main point survive approved motion density.",
+      "completionEvidence": "Two title variants, legible static state and independent reader responses."
+    }
+  ]
+}

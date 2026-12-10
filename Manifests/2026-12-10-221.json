@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-221",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-TROPICO-OBSCURO-ESSAY-TO-DENSE-KINETIC-TITLE",
+      "type": "reference",
+      "path": "References/REF-TROPICO-OBSCURO-ESSAY-TO-DENSE-KINETIC-TITLE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ESSAY-TO-MOTION-CLAIM-AND-DENSITY-MAP",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ESSAY-TO-MOTION-CLAIM-AND-DENSITY-MAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-221.json",
+  "schema": "Schemas/record.schema.json"
+}

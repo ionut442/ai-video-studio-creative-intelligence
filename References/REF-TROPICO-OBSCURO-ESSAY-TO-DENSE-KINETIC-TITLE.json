@@ -1,0 +1,80 @@
+{
+  "id": "REF-TROPICO-OBSCURO-ESSAY-TO-DENSE-KINETIC-TITLE",
+  "recordType": "reference",
+  "title": "Tropico Obscuro: adapt a text’s relationship to density, not just its subject words",
+  "summary": "Alec Figuracion describes translating Clara Balaguer’s essay into a deliberately abundant motion title. Literal quotations, expressive visual density and the artist’s own interpretation remain separate roles.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "essay adaptation",
+    "intentional visual density",
+    "credit and reading states"
+  ],
+  "knowledge": {
+    "scope": "The artist’s 2024 portfolio and RISD statement identify a design research project and adaptation of a named essay, not a professional film’s complete opening or a generic statement about all Filipino design.",
+    "structure": "A dense field may express the argument rather than functioning as a full text transcription. In a new work, reserve an independently readable attribution and premise where they are required.",
+    "transfer": "Translate one documented observation into a change of visual organization, then test whether the audience can read what is a claim and what is an expressive mode."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://alecfiguracion.com/Tropico-Obscuro",
+      "accessed": "2026-12-10",
+      "medium": "artist’s project page",
+      "notes": "Names the text source and scope as a motion sequence/supercut."
+    },
+    {
+      "id": "S2",
+      "url": "https://publications.risd.edu/grad-show-2024-graphic-design/alec-figuracion",
+      "accessed": "2026-12-10",
+      "medium": "artist-authored institutional project statement",
+      "notes": "Figuracion describes translating a short essay into an intentionally dense title sequence."
+    },
+    {
+      "id": "S3",
+      "url": "https://tc3.canopycanopycanopy.com/contents/tropico-vernacular",
+      "accessed": "2026-12-10",
+      "medium": "original Clara Balaguer essay",
+      "notes": "Shows the distinct source work and its own voice; no passages reproduced."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Figuracion describes turning the original essay into a hyper-condensed motion treatment of typographic and formal abundance.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Balaguer’s published essay is distinct from the moving image adaptation.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A separate attribution hold can preserve the source while the expressive field becomes dense.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ESSAY-TO-MOTION-CLAIM-AND-DENSITY-MAP",
+    "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a short essay you own or have permission to adapt. Map one verified source statement, one original interpretation, one nonessential expressive layer and a readable credit. Keep required copy from vanishing when adding modular marks.",
+  "limitations": [
+    "Written sources only; portfolio animations and thesis image pages did not resolve for inspection. No playback, timing, sequence composition or sound asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
