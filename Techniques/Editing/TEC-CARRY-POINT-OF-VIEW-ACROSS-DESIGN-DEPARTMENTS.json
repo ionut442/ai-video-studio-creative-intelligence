@@ -1,0 +1,92 @@
+{
+  "id": "TEC-CARRY-POINT-OF-VIEW-ACROSS-DESIGN-DEPARTMENTS",
+  "recordType": "technique",
+  "title": "Carry a viewpoint through independent picture, type and sound cues",
+  "summary": "Write a short viewpoint brief that survives one channel being removed and keeps creative development material separate from cleared release media.",
+  "categories": [
+    "editing",
+    "motion design",
+    "sound"
+  ],
+  "dimensions": [
+    "point of view",
+    "redundant perceptual cues",
+    "department handoff",
+    "music provenance"
+  ],
+  "knowledge": {
+    "inputs": [
+      "One sentence describing what the chapter character wants.",
+      "A quiet plate and a visually busy plate.",
+      "An owned or cleared scratch cue per chapter, or a verbal cue brief."
+    ],
+    "routing": {
+      "story": "Keep an action or label that names the viewpoint without hue or sound.",
+      "picture": "Pick a costume, object or lighting accent as a carrier; if its narrative use is ambiguous, don't tint the whole shot to force the match.",
+      "type": "Use a distinguishable shape or grouping in addition to colour and set chapter names independently of captions.",
+      "sound": "Record composer, source, versions and cleared/temporary flag separately from the point-of-view prompt."
+    },
+    "testMatrix": [
+      "Full visual and audio: identify the chapter and note which cue made it legible.",
+      "Muted + greyscale: identify the chapter without musical mood or hue.",
+      "Neutral colour + busy plate: verify the name reads while a visual anchor still works.",
+      "Captioned alternate: confirm text placement and export do not obscure either caption or viewpoint."
+    ],
+    "failure": "If people recognize only the colours, keep the palette for mood but redesign the name, framing or repeatable object. If scratch music is the only cue that supplies intended meaning, decide if that meaning belongs in performance/edit or needs a commissioned cue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2023/augure-omen-as-seen-by-baloji/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Baloji on pre-shoot albums, direction and colour in backgrounds and costume."
+    },
+    {
+      "id": "S2",
+      "url": "https://bfidatadigipres.github.io/african%20odysseys%20presents/2024/04/26/omen/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview in screening notes",
+      "notes": "Baloji discusses character palettes, screen names and colour filters."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmfestival.be/en/film/augure-omen",
+      "accessed": "2026-12-10",
+      "medium": "official screening credits",
+      "notes": "Credits Liesa Van der Aa for music and Elke Hoste and Baloji for costumes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Baloji's development process separates the function of character-perspective music during preparation from published film credits.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Mute and greyscale can test whether your design relies on only one channel; this is proposed QC, not a finding about Omen.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-OMEN-CHARACTER-COLOUR-AND-COMPANION-ALBUMS",
+    "TEC-POINT-OF-AUDITION",
+    "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Produce two short original chapter openings with an identical edit skeleton and different story cues. Record comparison renders and blind reader identifications at normal size and phone size. Pass only if viewers can recognize the viewpoint from the muted greyscale version and captions never overlap the chapter text; record sample size and disagreements.",
+  "limitations": [
+    "Proposed production method, not an Omen reconstruction or locally validated viewer result.",
+    "Claims are about cue legibility, not culturally universal colour, sound or type associations."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

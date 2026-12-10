@@ -2081,3 +2081,9 @@
 - Added 1 candidate and improved 1. Library total: 619 unique records.
 - Losslessly encoded and decoded four short tagged media sources and proved a nominal cut can pass while a dissolve requires unavailable source frames.
 - [Batch manifest](Manifests/2026-12-10-344.json) · [Local validation queue](Research-Queue/2026-12-10-344.json)
+
+## CI-20261210-345 · 2026-12-10 · Separate a chapter's colour, music preparation and release cues
+
+- Added 2 candidates and improved 0. Library total: 621 unique records.
+- Baloji's testimony and festival credits underpin a reference and an original cross-department test design. No title-frame, score playback, cue overlap or viewer test is claimed.
+- [Batch manifest](Manifests/2026-12-10-345.json) · [Local validation queue](Research-Queue/2026-12-10-345.json)

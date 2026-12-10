@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-345",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-OMEN-CHARACTER-COLOUR-AND-COMPANION-ALBUMS",
+      "type": "reference",
+      "path": "References/REF-OMEN-CHARACTER-COLOUR-AND-COMPANION-ALBUMS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CARRY-POINT-OF-VIEW-ACROSS-DESIGN-DEPARTMENTS",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CARRY-POINT-OF-VIEW-ACROSS-DESIGN-DEPARTMENTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-345.json",
+  "schema": "Schemas/record.schema.json"
+}

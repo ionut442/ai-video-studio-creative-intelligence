@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-345",
+  "queue": [
+    {
+      "id": "Q-20261210-345-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-OMEN-CHARACTER-COLOUR-AND-COMPANION-ALBUMS"
+      ],
+      "reason": "Check screen-name typography and location of colours on a rights-authorized screening without conflating the albums and score.",
+      "completionEvidence": "Log scenes/timecodes only after playback, state edition, and confirm any album cue identification separately."
+    },
+    {
+      "id": "Q-20261210-345-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CARRY-POINT-OF-VIEW-ACROSS-DESIGN-DEPARTMENTS"
+      ],
+      "reason": "Test chapter recognition across muted, greyscale, busy-plate and captioned variants.",
+      "completionEvidence": "Archive owned render comparison, cue sheet, reader responses and any placement collisions."
+    }
+  ]
+}

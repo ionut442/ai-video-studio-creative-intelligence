@@ -1,0 +1,90 @@
+{
+  "id": "REF-OMEN-CHARACTER-COLOUR-AND-COMPANION-ALBUMS",
+  "recordType": "reference",
+  "title": "Omen: a character colour plan that spans departments",
+  "summary": "Baloji used colour associations across design and chapter naming while making separate point-of-view albums to write character backstory and inform performances.",
+  "categories": [
+    "cinematography",
+    "sound",
+    "typography"
+  ],
+  "dimensions": [
+    "character point of view",
+    "cross-department colour continuity",
+    "companion music",
+    "chapter identity"
+  ],
+  "knowledge": {
+    "viewpoint": "Separate the character's internal life from what the final audience is told. Development material can inform performance without becoming an exposition track.",
+    "colourRouting": "Assign an editable owner to each occurrence of a chapter accent (graphics, costume, set or grade) rather than baking a blanket tint into dailies.",
+    "creditBoundary": "The four albums are authored development or companion works described by Baloji; the festival separately names Liesa Van der Aa as film music composer. This reference does not identify which album cues are present or who authored specific cues in the release."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2023/augure-omen-as-seen-by-baloji/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Baloji on pre-shoot albums, direction and colour in backgrounds and costume."
+    },
+    {
+      "id": "S2",
+      "url": "https://bfidatadigipres.github.io/african%20odysseys%20presents/2024/04/26/omen/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview in screening notes",
+      "notes": "Baloji discusses character palettes, screen names and colour filters."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmfestival.be/en/film/augure-omen",
+      "accessed": "2026-12-10",
+      "medium": "official screening credits",
+      "notes": "Credits Liesa Van der Aa for music and Elke Hoste and Baloji for costumes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Baloji describes four character-perspective albums, begun before the shoot, that informed performers' intentions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Baloji names dark red for Koffi and pink for Paco and describes routing colour through screen-name typography and photographic filters as well as harmony choices for the companion albums.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The film festival separately credits composer Liesa Van der Aa and costume designers Elke Hoste and Baloji.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try a colour plus a non-colour anchor in your own chapter design. Music can inform intention without having to be present in the cut.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CARRY-POINT-OF-VIEW-ACROSS-DESIGN-DEPARTMENTS",
+    "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES",
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For two original fictional viewpoints, record one intention and one visual motif per person. Pair a distinct shape or letterform with one accent, and test chapter-card variants on a neutral and a busy background. Separately log composer, intended cue use and release status; do not infer them from a music reference.",
+  "limitations": [
+    "Firsthand testimony and festival credits inspected; no direct image, title-frame, audio or screening examination in this pass.",
+    "No colour code, font identification, cue placement, transition timing, or exact score/album overlap verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
