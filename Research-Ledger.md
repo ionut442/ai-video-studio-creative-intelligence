@@ -317,3 +317,9 @@
 - Added 2 candidates and improved 0. Library total: 191 unique records.
 - Compared paired font specimens and a foundry sizing diagram. Adds a video-specific optical-variant test without claiming measured legibility.
 - [Batch manifest](Manifests/2026-12-10-50.json) · [Local validation queue](Research-Queue/2026-12-10-50.json)
+
+## CI-20261210-51 · 2026-12-10 · VFX inserts: record the clean plate and physical contact
+
+- Added 3 candidates and improved 0. Library total: 194 unique records.
+- Compares two practical reference strategies and proposes a lightweight original fixture. Written practitioner sources only.
+- [Batch manifest](Manifests/2026-12-10-51.json) · [Local validation queue](Research-Queue/2026-12-10-51.json)

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-51",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-PIXOMONDO-DRAGON-CLEAN-PASS",
+      "type": "reference",
+      "path": "References/REF-PIXOMONDO-DRAGON-CLEAN-PASS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BUICK-DINOSAURIA-PRACTICAL-CUES",
+      "type": "reference",
+      "path": "References/REF-BUICK-DINOSAURIA-PRACTICAL-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-51.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-51",
+  "queue": [
+    {
+      "id": "Q-20261210-51-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PIXOMONDO-DRAGON-CLEAN-PASS",
+        "REF-BUICK-DINOSAURIA-PRACTICAL-CUES"
+      ],
+      "reason": "Check eligible breakdowns, distinguishing plates, stand-ins and finished composites.",
+      "completionEvidence": "Direct locators and exact observations."
+    },
+    {
+      "id": "Q-20261210-51-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT"
+      ],
+      "reason": "Compare two synthetic contact/integration treatments using original footage.",
+      "completionEvidence": "Matched plate and composite outputs, placement and contact review notes."
+    }
+  ]
+}

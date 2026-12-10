@@ -1,0 +1,57 @@
+{
+  "id": "REF-BUICK-DINOSAURIA-PRACTICAL-CUES",
+  "recordType": "reference",
+  "title": "Buick Dinosauria: small scale cue, separate contact evidence",
+  "summary": "A usable on-set scale reference did not need to be full size. Some practical world interactions were captured separately.",
+  "categories": [
+    "VFX",
+    "production"
+  ],
+  "dimensions": [
+    "forced perspective",
+    "reference",
+    "compositing"
+  ],
+  "knowledge": {
+    "vfxSupervisor": "Eric Leven",
+    "vfxStudio": "Tippett Studio",
+    "cinematographer": "Robert Richardson",
+    "editorialInputs": [
+      "Toy stand-ins used as rough framing reference.",
+      "Location lighting and photo references.",
+      "Water captured as its own element for a physical interaction."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.fxguide.com/fxfeatured/creature-features-vfx-in-tvcs/",
+      "medium": "practitioner interview text",
+      "notes": "Eric Leven in the Tippett section on rough placement and the separately filmed water interaction.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Leven describes using toy dinosaurs near the lens to agree on approximate screen placement. The case documents separate reference and a water pass for the relevant interaction.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PIXOMONDO-DRAGON-CLEAN-PASS",
+    "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a toy or rough proxy for screen-space scale decisions if a full representation is unavailable. Do not treat it as geometry data.",
+  "limitations": [
+    "Written production evidence only; no footage or reference imagery inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

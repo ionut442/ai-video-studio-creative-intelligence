@@ -1,0 +1,76 @@
+{
+  "id": "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT",
+  "recordType": "playbook",
+  "title": "Capture visual-effects integration evidence while the setup exists",
+  "summary": "Prioritize a clean plate, a low-cost stand-in and one physical contact reference over a long list of unneeded passes.",
+  "categories": [
+    "VFX",
+    "production"
+  ],
+  "dimensions": [
+    "compositing",
+    "contact",
+    "preproduction"
+  ],
+  "knowledge": {
+    "minimum": [
+      "Hero performance take",
+      "Matching clean frame or temporal pass",
+      "Stand-in pose, screen-space scale and eyeline",
+      "Light direction and surface reference",
+      "One interaction detail that locates the insert in the real shot"
+    ],
+    "variants": [
+      "Simple tabletop insert: fixed camera, matching exposure, photographed reference object, surface contact/shadow.",
+      "Moving shot: record lens/track reference and any changes; don't assume a second handheld pass is exactly aligned.",
+      "Large insert: rough screen-position proxy first; add practical interaction only where visible or story-critical."
+    ],
+    "acceptance": [
+      "Insert base stays on the same surface through motion.",
+      "Contact shadow or reflection agrees with the plate and viewpoint.",
+      "Composite holds together in playback at output size.",
+      "Source handles and plate identifiers survive handoff."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.fxguide.com/fxfeatured/creature-features-vfx-in-tvcs/",
+      "medium": "practitioner interview text",
+      "notes": "Leslie Ekker in the Pixomondo section on stand-ins and matched clean passes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.fxguide.com/fxfeatured/creature-features-vfx-in-tvcs/",
+      "medium": "practitioner interview text",
+      "notes": "Eric Leven in the Tippett section on rough placement and the separately filmed water interaction.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Shoot a stand-in for what it can prove, not as a substitute for tracking or appearance evidence. Capture the simplest real interaction viewers rely on to locate the insert.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PIXOMONDO-DRAGON-CLEAN-PASS",
+    "REF-BUICK-DINOSAURIA-PRACTICAL-CUES",
+    "RES-ACES-AMF-PLATE-VIEW-RECIPE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Film an original tabletop insertion with and without a reference object. Build a no-contact and contact-aware composite under the same viewing transform and compare scale, edge and placement.",
+  "limitations": [
+    "No fixture recorded, rendered or tested. No third-party assets assumed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
