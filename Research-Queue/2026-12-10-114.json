@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-114",
+  "queue": [
+    {
+      "id": "Q-20261210-114-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DISPLAY-FILMING-SEPARATE-BANDING-AND-MOIRE"
+      ],
+      "reason": "No timing/geometry test run with a camera and display.",
+      "completionEvidence": "Original screen card, captured variants, difference notes for bars and interference, and final readability check."
+    }
+  ]
+}

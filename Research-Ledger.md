@@ -695,3 +695,9 @@
 - Added 1 candidate and improved 1. Library total: 309 unique records.
 - Inspected the official festival image, checked filmmaker testimony, and linked it to a deliberate-crop review without inferring actual effects or movement.
 - [Batch manifest](Manifests/2026-12-10-113.json) · [Local validation queue](Research-Queue/2026-12-10-113.json)
+
+## CI-20261210-114 · 2026-12-10 · Filming displays: diagnose temporal brightness stripes separately from moiré
+
+- Added 1 candidate and improved 0. Library total: 310 unique records.
+- Used first-party camera guidance to propose separate timing and geometry checks. No stage, paid service or capture used.
+- [Batch manifest](Manifests/2026-12-10-114.json) · [Local validation queue](Research-Queue/2026-12-10-114.json)
