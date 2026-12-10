@@ -1859,3 +1859,9 @@
 - Added 2 candidates and improved 0. Library total: 577 unique records.
 - Documented McLaren's transferable shared-source distinction and verified a safe original head/middle/tail raster and PCM timing fixture.
 - [Batch manifest](Manifests/2026-12-10-307.json) · [Local validation queue](Research-Queue/2026-12-10-307.json)
+
+## CI-20261210-308 · 2026-12-10 · Design in-scene displays for two different readers
+
+- Added 2 candidates and improved 0. Library total: 579 unique records.
+- Three inspected visual samples and maker testimony ground a new original actor-and-audience cue playbook.
+- [Batch manifest](Manifests/2026-12-10-308.json) · [Local validation queue](Research-Queue/2026-12-10-308.json)

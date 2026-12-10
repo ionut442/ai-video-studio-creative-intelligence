@@ -1,0 +1,117 @@
+{
+  "id": "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE",
+  "recordType": "playbook",
+  "title": "Give an in-scene screen a resettable actor cue and a distinct audience cue",
+  "summary": "Author a shot-local two-reader brief and a resettable visual prototype instead of a loop that happens to align in one take.",
+  "categories": [
+    "motion design",
+    "editing",
+    "production"
+  ],
+  "dimensions": [
+    "shot-dependent information hierarchy",
+    "deterministic state transitions",
+    "performer feedback"
+  ],
+  "knowledge": {
+    "briefFields": [
+      "what actor must do",
+      "what audience must notice",
+      "expected first readable frame range",
+      "repeatable playback trigger",
+      "neutral reset",
+      "take-specific exceptions",
+      "fallback insert"
+    ],
+    "states": [
+      {
+        "id": "idle",
+        "label": "Choose an exhibit",
+        "test": "Can the performer see the actual input target?"
+      },
+      {
+        "id": "pending",
+        "label": "Finding exhibition",
+        "test": "Does feedback arrive promptly without looking like success?"
+      },
+      {
+        "id": "confirmed",
+        "label": "Ceramics · Room 2",
+        "test": "Do audience members identify the outcome from the intended coverage?"
+      },
+      {
+        "id": "reset",
+        "test": "Can the operator restore the same start state before every take?"
+      }
+    ],
+    "failureCases": [
+      "Background activity communicates the result before the actor acts.",
+      "Repeated presses start overlapping transitions or end states.",
+      "The actor can use the display but an audience sees only texture.",
+      "The audience gets the exact information earlier than intended because the insert lead-in exposes the outcome."
+    ],
+    "deliverables": [
+      "Renderable artwork for each state",
+      "Trigger/reset cue sheet and separately loopable background",
+      "Wide frame and insert proofs from actual camera output",
+      "Handoff with locked timing data and a fallback title where needed"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://territorystudio.com/project/the-martian/",
+      "accessed": "2026-12-10",
+      "medium": "creator case study",
+      "notes": "Territory documents role-specific screen design and live playback."
+    },
+    {
+      "id": "S2",
+      "url": "https://territorystudio.com/sci-fi-interfaces-and-emerging-technology-3/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production workflow",
+      "notes": "Compuhire triggered motion graphic files in response to actor commands; the studio aligned dialogue, action and graphic content."
+    },
+    {
+      "id": "S3",
+      "url": "https://danielhojlund.com/the-martian/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand animator portfolio",
+      "notes": "Daniel Højlund shares screen artwork and credits the Territory team."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Territory's published workflow distinguishes on-set playback programming from animation creation and maps graphic delivery to story and actor actions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For a simple production, favor explicit reusable playback states and camera coverage proofs over making a truly connected prop system.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE",
+    "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER",
+    "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prototype an offline exhibition kiosk on a blank local graphics screen with no real services, identifiers, telemetry or network access. Time idle-to-pending, confirmed and reset separately. Film a short scene in wide and close views. Test what viewers read with the sound off, then whether the cue also works in the mixed edit.",
+  "limitations": [
+    "An original tabletop exercise is specified, not yet rendered or filmed.",
+    "The particular four states are proposed, not Territory Studio's disclosed state machine."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

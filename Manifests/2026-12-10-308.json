@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-308",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE",
+      "type": "reference",
+      "path": "References/REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-308.json",
+  "schema": "Schemas/record.schema.json"
+}

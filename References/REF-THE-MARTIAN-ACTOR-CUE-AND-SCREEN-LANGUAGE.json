@@ -1,0 +1,115 @@
+{
+  "id": "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE",
+  "recordType": "reference",
+  "title": "The Martian: live screen response follows the scene, not an unattended loop",
+  "summary": "Territory Studio delivered screen graphics for practical playback, and enabled actor commands through a playback team. Inspected imagery distinguishes a direct graphic presentation from a small on-set screen in context.",
+  "categories": [
+    "motion design",
+    "fictional interfaces",
+    "on-set playback"
+  ],
+  "dimensions": [
+    "actor-facing timing",
+    "screen hierarchy",
+    "diegetic continuity"
+  ],
+  "knowledge": {
+    "distinction": "A screen can give the actor a dependable result, give the audience one story fact, or establish place. Choose who must read it in each shot.",
+    "productionNote": "Author command-responsive, repeatable states where performance interacts; decide separately which ornament moves continuously.",
+    "visualNote": "Artwork organized around large light schematics and smaller data clusters does not automatically predict the relative scale or readability of graphics in camera."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://territorystudio.com/project/the-martian/",
+      "accessed": "2026-12-10",
+      "medium": "creator case study",
+      "notes": "Territory documents role-specific screen design and live playback."
+    },
+    {
+      "id": "S2",
+      "url": "https://territorystudio.com/sci-fi-interfaces-and-emerging-technology-3/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production workflow",
+      "notes": "Compuhire triggered motion graphic files in response to actor commands; the studio aligned dialogue, action and graphic content."
+    },
+    {
+      "id": "S3",
+      "url": "https://danielhojlund.com/the-martian/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand animator portfolio",
+      "notes": "Daniel Højlund shares screen artwork and credits the Territory team."
+    },
+    {
+      "id": "S4",
+      "url": "https://images.squarespace-cdn.com/content/v1/5145d26be4b0203706283a5d/1448282147681-SP1ENN8FC1YW2P3TELOT/Territory_Martian_Sc01.jpg",
+      "accessed": "2026-12-10",
+      "medium": "inspected animator-published artwork",
+      "notes": "Screen-work sample with large schematic and data clusters."
+    },
+    {
+      "id": "S5",
+      "url": "https://images.squarespace-cdn.com/content/v1/5145d26be4b0203706283a5d/1494314993376-1Z28FZJ21ATWMPKF8K63/Martian_HAB_S0001.jpg",
+      "accessed": "2026-12-10",
+      "medium": "inspected animator-published artwork",
+      "notes": "Graphic sample pairing broad model views with smaller controls."
+    },
+    {
+      "id": "S6",
+      "url": "https://images.squarespace-cdn.com/content/v1/5145d26be4b0203706283a5d/1488628290270-9KBBQU5UOR49NUI3YK66/DF-07969_Giles%2BKeyte.jpg",
+      "accessed": "2026-12-10",
+      "medium": "inspected portfolio photograph",
+      "notes": "Small costume-mounted graphic at an oblique angle in frame; not proof of any film edit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Territory aligned display content with story, dialogue and action; Compuhire programmed delivered files to respond to actors' commands where appropriate.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One artwork has a dominant light line model on a dark blue plate beside smaller columns. A second organizes two large model views above rows of compact controls and graphs.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The costume screen in the photograph occupies a small oblique patch; its display is visually present, while face and silhouette attract more of the frame.",
+      "sourceIds": [
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check a scene cue's reading role on camera, rather than expecting monitor artwork judged face-on to do the same job after cropping, tilt and lighting.",
+      "sourceIds": [
+        "S2",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE",
+    "TEC-MOVING-PLATE-TITLE-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design a fake museum exhibit display with one state-changing event. Show a wide frame where only the state token must read and an insert where text confirms it. Give the performer an independent cue or reset for each take.",
+  "limitations": [
+    "Two artworks and a photograph are not a finished-cut audit; exact actor-to-animation latency, monitor exposure and set behavior were not observed.",
+    "The graphics described are fictional screen work, not functional designs or operational guidance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

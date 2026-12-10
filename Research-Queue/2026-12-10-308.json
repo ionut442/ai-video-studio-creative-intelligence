@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-308",
+  "queue": [
+    {
+      "id": "Q-20261210-308-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE",
+        "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE"
+      ],
+      "reason": "Reference artworks are static; tabletop proof and repeatability not yet tested.",
+      "completionEvidence": "Record side-by-side wide and insert versions with deliberate reset across takes, then log unassisted cue and outcome recognition."
+    },
+    {
+      "id": "Q-20261210-308-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE"
+      ],
+      "reason": "Artwork/photograph and testimony do not verify final screen timing.",
+      "completionEvidence": "If public reel plays, log an actual on-screen command/result or label the reel as screen montage if no performance is shown."
+    }
+  ]
+}
