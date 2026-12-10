@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-280",
+  "queue": [
+    {
+      "id": "Q-20261210-280-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+      ],
+      "reason": "Listen for unintended edit transients separately from the intended experience of quiet.",
+      "completionEvidence": "Document transient control and muted/matched-gain audience interpretation independently."
+    }
+  ]
+}

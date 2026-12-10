@@ -1691,3 +1691,9 @@
 - Added 1 candidate and improved 0. Library total: 549 unique records.
 - Firsthand director text and production credits, with a benign diagnostic proof and no claim of film listening.
 - [Batch manifest](Manifests/2026-12-10-279.json) · [Local validation queue](Research-Queue/2026-12-10-279.json)
+
+## CI-20261210-280 · 2026-12-10 · Measure an abrupt cut and tiny fade independently of the quiet narrative cue
+
+- Added 0 candidates and improved 1. Library total: 549 unique records.
+- Three original synthetic conditions measured; no playback, loudness preference or audibility claim.
+- [Batch manifest](Manifests/2026-12-10-280.json) · [Local validation queue](Research-Queue/2026-12-10-280.json)

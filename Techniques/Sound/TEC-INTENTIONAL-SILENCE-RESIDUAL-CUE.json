@@ -18,7 +18,29 @@
       "Keep a stable room floor after the cue disappears",
       "Keep only one motivated breath, object, or offscreen cue",
       "Use full silence only where the break reads as a distinct point of view"
-    ]
+    ],
+    "measuredFixture": {
+      "scope": "One synthetic 48 kHz, one-second sequence; no audio played.",
+      "signal": "A 0.1 peak 440 Hz cosine is cut at sample 24,000, comparing hard stop, 240-sample linear fade-out, and that fade with a continuously running 0.005 peak 137 Hz synthetic residual tone.",
+      "measure": "Report absolute jump across samples 23999 and 24000 and RMS of the next 100 ms. Normalized numeric sample values, not perceived loudness.",
+      "rows": [
+        {
+          "what": "hard",
+          "transitionStep": 0.09983418166140332,
+          "residualRms": 0
+        },
+        {
+          "what": "fade",
+          "transitionStep": 0.00041597575692251383,
+          "residualRms": 0
+        },
+        {
+          "what": "fadeWithResidual",
+          "transitionStep": 0.0005056372411815801,
+          "residualRms": 0.003529160190956997
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -34,6 +56,13 @@
       "medium": "sound designer essay",
       "notes": "Randy Thom argues for allocating story space to what sound can contribute.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/se/audition/desktop/editing-audio-files/selecting-audio.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe audio editing documentation",
+      "notes": "Discusses the click risk of waveform edits away from zero crossings; synthetic values independently computed."
     }
   ],
   "observations": [
@@ -48,21 +77,28 @@
       "classification": "proposed_interpretation",
       "claim": "The minimum effective floor is a narrative choice, not a loudness target. A remaining motivated cue can preserve the viewpoint without refilling the beat.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The original hard cut made an adjacent-sample change of about 0.09983 at the nominated boundary, compared with about 0.00042 after a 5 ms fade. The separate residual layer kept nonzero post-cut RMS. Neither value establishes audibility, meaning, or a required fade length.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
-    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+    "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Keep dialogue and picture fixed; listen to music-out plus existing atmosphere, one isolated cue, and no bed. Ask what changed in the story and whether sound seemed broken. Try the winner on stereo speakers, phone and headphones without normalizing away the intended contrast.",
   "limitations": [
-    "No mix, playback or loudness test performed.",
-    "Do not apply the technique automatically to every transition."
+    "Synthetic sample arithmetic only, no mix auditioned, human reports, compression, or loudness test. Do not prescribe the fixture’s timing or tone as a production sound."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
