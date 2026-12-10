@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-91",
+  "queue": [
+    {
+      "id": "Q-20261210-91-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DRIVE-MY-CAR-MOVING-BACKGROUND"
+      ],
+      "reason": "No screen duration, motion or scene order verified.",
+      "completionEvidence": "Authorized passage with exact locators and separately labeled still and motion observations."
+    },
+    {
+      "id": "Q-20261210-91-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER"
+      ],
+      "reason": "No fixed-window variants shot.",
+      "completionEvidence": "Original stationary tests with crop/readability evidence and separated reflection and subject goals."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER",
+  "recordType": "technique",
+  "title": "Treat a window reflection as a controllable visual layer",
+  "summary": "A reflection can tell the viewer where the camera and subject are, or can obscure an expression. Compare retain, attenuate and eliminate only after defining which information should remain visible.",
+  "categories": [
+    "cinematography",
+    "visual design"
+  ],
+  "dimensions": [
+    "reflection",
+    "figure-ground",
+    "window framing",
+    "subject readability"
+  ],
+  "knowledge": {
+    "setup": [
+      "Use a stationary window with original safe objects. Place one readable cue behind the glass and one reflected edge suggesting the surroundings.",
+      "Choose what must remain clear: eyes, product information, hand action, or intentionally hidden detail.",
+      "Change angle, nearby bright surfaces or flagging before assuming every reflection needs removal. Compare polarization only where suitable; it changes the photographed result, not a single isolated overlay."
+    ],
+    "variants": [
+      "Retain a soft environmental cue away from the important detail.",
+      "Attenuate the highlight so both reflection and subject remain interpretable.",
+      "Use an alternate angle or remove the reflection when clarity is paramount."
+    ],
+    "acceptance": [
+      "The subject cue survives at the actual crop and size.",
+      "The viewer can still infer the intended barrier or environment when required.",
+      "Repeated shots do not have a moving unintended glare hotspot that steals the eye."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.academy.canon-me.com/en/fundamentals/polarizing-filters-in-practice",
+      "medium": "manufacturer optics education",
+      "notes": "Describes suppressing reflections on surfaces such as glass with polarizing filters.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tiffen.com/pages/tiffen-filters-overview",
+      "medium": "filter maker reference",
+      "notes": "Discusses use on glass and water and retaining sub-surface detail.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.janusfilms.com/films/2040",
+      "medium": "distributor published stills",
+      "notes": "Visual reference for a window/door aperture framing people, not evidence that the production used optical suppression.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Manufacturer guidance describes suppressing reflections on a pane with a polarizing filter.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Evaluate retention as a creative option before removing all reflection, using a picture-level readability test.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DRIVE-MY-CAR-MOVING-BACKGROUND",
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record original locked stationary-window samples at two positions and two reflection strengths. Compare the same action and framing area in wide and tall crops; log when eyes, hand action and reflected context compete.",
+  "limitations": [
+    "No camera or filter test performed. Effect depends on surface and geometry. No vehicle rigging or moving-vehicle exercise proposed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

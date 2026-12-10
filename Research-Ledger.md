@@ -557,3 +557,9 @@
 - Added 3 candidates and improved 0. Library total: 278 unique records.
 - Compared firsthand macro title and sound design accounts. Queued local Foley and source-playback checks; did not claim images or audio were evaluated. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-90.json) · [Local validation queue](Research-Queue/2026-12-10-90.json)
+
+## CI-20261210-91 · 2026-12-10 · Window framing: two car-scene stills and deliberate reflection control
+
+- Added 2 candidates and improved 0. Library total: 280 unique records.
+- Inspected two Janus stills, read Hamaguchi’s remarks, and kept optical filter guidance separate from any claims about the production. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-91.json) · [Local validation queue](Research-Queue/2026-12-10-91.json)

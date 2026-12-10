@@ -1,0 +1,77 @@
+{
+  "id": "REF-DRIVE-MY-CAR-MOVING-BACKGROUND",
+  "recordType": "reference",
+  "title": "Drive My Car — keep the relationship legible inside and across a window",
+  "summary": "Two distributor stills show different ways to arrange attention around a car. Separately, Ryusuke Hamaguchi describes passing landscape as part of the picture during intimate conversations.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "film reference"
+  ],
+  "dimensions": [
+    "blocking",
+    "frame within frame",
+    "eyeline",
+    "environmental motion"
+  ],
+  "knowledge": {
+    "locators": [
+      "Janus page carousel 1/5: driver closest at right with wheel low in frame; passenger visible behind and left. The two faces are readable while directed differently.",
+      "Janus page carousel 5/5: figure on left leans toward a seated person on right, framed by the red car and the side-window opening."
+    ],
+    "intent": "In the press notes, Hamaguchi describes a moving landscape as part of how a car conversation feels, and Shinomiya adapting camera and light to the performers.",
+    "inference": "The physical aperture organizes the relationship without requiring that both people face the lens. Passing scenery can sustain a restrained shot without demanding frequent cuts.",
+    "comparison": "Test both a shared interior view and an outside-to-inside encounter, using the window boundary as a deliberate framing element rather than uniform background."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.janusfilms.com/films/2040",
+      "medium": "distributor case and two directly inspected stills",
+      "notes": "Carousel indices 1/5 and 5/5; positions refer to the central large image.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/590-/DRIVE%20MY%20CAR%20__%20Press%20Notes%20Final%20%282%29_original.pdf#page=7",
+      "medium": "firsthand director interview in distributor press notes",
+      "notes": "Car-conversation and cinematographer collaboration questions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Janus still 1/5 places two faces inside one vehicle frame; 5/5 places figures across its outer door/window opening.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Hamaguchi attributes part of the visual interest of car conversations to the moving landscape and describes Shinomiya’s performance-first blocking adaptation.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An enclosure is still legible as a shared space when gaze does not meet, if the subjects have distinct readable placement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER",
+    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use stationary test setups with consenting performers to compare a group view and a window-boundary view. Keep both eyelines legible at planned crop and test what the background contributes independently.",
+  "limitations": [
+    "Two press stills only. Not a shot-order comparison or evidence of actual polarizer, glass angle, car rig, scene movement or audio."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
