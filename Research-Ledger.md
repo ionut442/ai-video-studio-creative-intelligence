@@ -1211,3 +1211,9 @@
 - Added 1 candidate and improved 1. Library total: 437 unique records.
 - Added a Bangladesh reference and improved the archive fallback playbook with a function-preserving original song option. Text evidence only.
 - [Batch manifest](Manifests/2026-12-10-199.json) · [Local validation queue](Research-Queue/2026-12-10-199.json)
+
+## CI-20261210-200 · 2026-12-10 · Nahid Masud: preserve room identity when rescuing dialogue
+
+- Added 2 candidates and improved 0. Library total: 439 unique records.
+- Added a short pickup-window playbook and a replacement dialogue placement test based on a firsthand Bangladesh production-sound interview and official Adobe controls. No audio inspected.
+- [Batch manifest](Manifests/2026-12-10-200.json) · [Local validation queue](Research-Queue/2026-12-10-200.json)

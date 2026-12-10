@@ -1,0 +1,57 @@
+{
+  "id": "PLB-DIALOGUE-RESCUE-PICKUP-WINDOW",
+  "recordType": "playbook",
+  "title": "Protect one pickup window for irreplaceable production dialogue",
+  "summary": "Plan a contingency for short environmental overlaps while the performers, blocking and room still match, then tell post exactly what the replacement can and cannot stand in for.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "production sound",
+    "performance continuity",
+    "dialogue recovery"
+  ],
+  "knowledge": {
+    "beforeShoot": "Identify the one or two story-critical lines per setup whose performance would be difficult to recreate. Agree a brief contingency with production, and identify a quieter repeat or a short wild line before releasing the room and performers.",
+    "handoff": "For each compromised line mark source take, expected words, overlap type, whether the moment may be legally/ethically substituted, nearby clean context, likely perspective and availability of a repeat.",
+    "choices": "Keep usable performance first. Use a matched alternate or same-room pickup only if it preserves timing, intent and picture; use ADR last if recall and continuity are possible. Do not mask an altered factual quote with an invisible substitution."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cut2cinema.com/interview/article/179",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production sound mixer interview",
+      "notes": "Nahid Masud distinguishes location perspective from generic studio dubbing and identifies transient overlaps under schedule pressure."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Masud identifies schedule pressure and unplanned transient noise as reasons usable location performance can be lost.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A pre-agreed pickup opportunity can preserve options without forcing an immediate decision about ADR.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ADR-MATCH-ROOM-BEFORE-LONG-TAIL",
+    "RES-TRANSOM-ROOM-TONE-HANDOFF",
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short staged exchange and a quiet artificial distraction not present during the pickup. Compare the selected production tail, alternate and same-room repeat. Verify that the supervisor can reopen the right source and that mouth timing, overlaps and perspective remain credible.",
+  "limitations": [
+    "Planning fixture not performed. Do not copy these substitutions to actuality dialogue without editorial review and clear labeling."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

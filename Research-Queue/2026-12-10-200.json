@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-200",
+  "queue": [
+    {
+      "id": "Q-20261210-200-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ADR-MATCH-ROOM-BEFORE-LONG-TAIL",
+        "PLB-DIALOGUE-RESCUE-PICKUP-WINDOW"
+      ],
+      "reason": "Check pickup and ADR choices against a usable production line and source slate.",
+      "completionEvidence": "Three blind audition variants, matched room references and a reopenable take log."
+    }
+  ]
+}

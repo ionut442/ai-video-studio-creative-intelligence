@@ -1,0 +1,74 @@
+{
+  "id": "TEC-ADR-MATCH-ROOM-BEFORE-LONG-TAIL",
+  "recordType": "technique",
+  "title": "Match replacement dialogue’s proximity before adding a long room tail",
+  "summary": "Use clean adjacent production speech and the known listener position as references. Match proximity and early reflections before turning up decay.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "ADR",
+    "room perspective",
+    "edit continuity"
+  ],
+  "knowledge": {
+    "order": [
+      "Pick a clean line from the same scene and position, not merely the same speaker.",
+      "Compare consonant distance and direct tone against the reference before touching the reverb send. Treat room bed and reflections as different layers.",
+      "Adjust early reflections or a short impulse for placement, then check whether the tail must be audible at all. Listen across the production-to-replacement seam and the silence after each line."
+    ],
+    "fallback": "If the reference is absent, mark the room match uncertain rather than copying parameters from another room. Compare a subtler version and preserve editability."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cut2cinema.com/interview/article/179",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production sound mixer interview",
+      "notes": "Nahid Masud distinguishes location perspective from generic studio dubbing and identifies transient overlaps under schedule pressure."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/audition/desktop/effects-reference/reverb-effects.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe Audition documentation",
+      "notes": "Differentiates early reflections, decay, wet–dry mix and convolution."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Masud describes how clean dubbing can erase the apparent difference between spaces.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe exposes early reflections, decay and dry/wet adjustments as distinct controls.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Matching proximity before decay helps prevent an obvious room tail from hiding a closer, drier recording.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIALOGUE-RESCUE-PICKUP-WINDOW",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP",
+    "RES-TRANSOM-ROOM-TONE-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an owned hallway-to-room exercise, record a usable source line in each location, plus one dry replacement. Compare dry, tail-only and matched-direct-plus-reflection exports at a fixed listening level. Ask a listener to locate the scene and point out edit seams without identifying which line is replaced in advance.",
+  "limitations": [
+    "Original fixture not run; no preferred plugin or parameter preset is asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
