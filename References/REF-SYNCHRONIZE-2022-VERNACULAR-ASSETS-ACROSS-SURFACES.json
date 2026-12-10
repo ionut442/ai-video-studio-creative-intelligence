@@ -1,0 +1,78 @@
+{
+  "id": "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES",
+  "recordType": "reference",
+  "title": "Synchronize Fest 2022: let everyday motifs change function across placements",
+  "summary": "Commissioned illustrations that reference everyday Indonesian life become reusable visual components, from high-volume lineup communication to physical festival elements.",
+  "categories": [
+    "festival identity",
+    "illustration",
+    "Indonesia",
+    "motion design reference"
+  ],
+  "dimensions": [
+    "asset roles",
+    "vernacular source material",
+    "format hierarchy",
+    "production credits"
+  ],
+  "knowledge": {
+    "credits": "The maker portfolio attributes creative direction to Saleh Husein, art direction to Studio Cipsi, illustration to Rakhmat Jaka and motion design and animation to Hardianto Eka Belaw. Portfolio narrative and standalone lineup video may use different role labels; retain asset-specific credits.",
+    "makerEvidence": "Husein describes selecting a South Kalimantan illustrator for the fit of his everyday imagery, deploying those assets across social, site sets and merchandise, and designing interactive props. He gives the example of an oversized snack tin used as a booth, not simply as a printed picture.",
+    "transfer": "Translate the method, not the motifs: identify everyday objects with a credible connection to the place, keep a flexible foreground and plain data layer, and choose one physical placement where a motif either invites action or orients the audience."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.behance.net/gallery/156039911/Synchronize-Fest-2022?l=17",
+      "accessed": "2026-12-10",
+      "medium": "collaborators’ public project and credit text",
+      "notes": "Creator-hosted visual identity case with distinct illustration, art direction and motion roles."
+    },
+    {
+      "id": "S2",
+      "url": "https://pophariini.com/uncategorized/5-pertanyaan-saleh-ale-husein-artistic-director-synchronize-fest-2022/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand text interview in Indonesian with artistic director",
+      "notes": "Describes local illustrator decision, operating constraints and known physical uses."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Creator credits distinguish original illustration, graphic design, art direction and animation on the identity.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Husein describes applying Jaka’s assets to set pieces and merchandise as well as a daily social production workload.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A source motif can preserve recognition while its actual job changes from social framing to stage or site interaction.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY",
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small event, draw two locally grounded motifs, assign hero, information-frame and physical-interaction roles, and design outline and solid reductions that survive distance and low motion.",
+  "limitations": [
+    "Case and interview text only. No directly inspected stills, lineup playback, audio, stage screen configuration or audience measures. The example is not representative of all Indonesian design."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

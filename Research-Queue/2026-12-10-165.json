@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-165",
+  "queue": [
+    {
+      "id": "Q-20261210-165-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES"
+      ],
+      "reason": "Identity and credits sourced; no authorized examples played.",
+      "completionEvidence": "Record exact asset version and observations for lineup, utility or site placement, separately."
+    },
+    {
+      "id": "Q-20261210-165-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+      ],
+      "reason": "No original package or name swap tested.",
+      "completionEvidence": "Act-name and placement swap preserving stable identity across deliverables."
+    }
+  ]
+}

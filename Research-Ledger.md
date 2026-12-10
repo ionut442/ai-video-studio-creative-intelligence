@@ -1001,3 +1001,9 @@
 - Added 2 candidates and improved 0. Library total: 384 unique records.
 - Read the director’s firsthand description and festival credits; proposed an original blocking-versus-coverage comparison without claiming playback.
 - [Batch manifest](Manifests/2026-12-10-164.json) · [Local validation queue](Research-Queue/2026-12-10-164.json)
+
+## CI-20261210-165 · 2026-12-10 · Synchronize Fest 2022: assign locally grounded motifs a job in each format
+
+- Added 1 candidate and improved 1. Library total: 385 unique records.
+- Verified distinct contributor roles and the artistic director’s account. Extended the utility treatment with a late-change proof; no motion claims.
+- [Batch manifest](Manifests/2026-12-10-165.json) · [Local validation queue](Research-Queue/2026-12-10-165.json)

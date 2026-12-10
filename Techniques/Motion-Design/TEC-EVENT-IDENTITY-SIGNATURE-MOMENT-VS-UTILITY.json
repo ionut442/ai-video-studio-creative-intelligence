@@ -22,7 +22,8 @@
       "Social crop: preserve the first scan priority and test long names with pronunciation or location text where useful."
     ],
     "handoff": "Inventory which assets are fixed versus editable by role. Keep audio optional unless the destination specifically relies on it, and do not imply a source project had a live visual or score you have not observed.",
-    "acceptance": "A viewer can name the featured act or speaker quickly in a utility card and can recognize the shared organizer when shown several formats together."
+    "acceptance": "A viewer can name the featured act or speaker quickly in a utility card and can recognize the shared organizer when shown several formats together.",
+    "rolesByPlacement": "For a high-volume festival, mark each original asset as hero-only, utility-safe, or spatial/interactive. Change an act name after export setup and confirm the revised utility card can be published while the opener, merchandise and physical asset need no rebuild."
   },
   "sources": [
     {
@@ -38,6 +39,13 @@
       "medium": "Hornet production case and director statement",
       "notes": "Itay Tevel describes a concept-led OFFF MX opening yielding forms for the event branding; asset animations were not inspected.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://pophariini.com/uncategorized/5-pertanyaan-saleh-ale-husein-artistic-director-synchronize-fest-2022/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand artistic director interview",
+      "notes": "Daily updates and adaptation of the same art assets into sets, merchandise and interactive installations."
     }
   ],
   "observations": [
@@ -53,11 +61,19 @@
       "classification": "proposed_interpretation",
       "claim": "Reserve the most expressive movement for the opener and use a representative static or low-motion utility fallback.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Synchronize’s artistic director describes reusing artist assets across frequent social updates, the site set and merchandise, including props with an audience function.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY",
-    "RES-CURATED-MOTION-CREDIT-CROSSCHECK"
+    "RES-CURATED-MOTION-CREDIT-CROSSCHECK",
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Create a short fictional package with opener, act card and still slate. Export wide, square and tall alternatives. Ask viewers to name who is performing, who organizes it and which assets they would group together.",
@@ -68,5 +84,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
