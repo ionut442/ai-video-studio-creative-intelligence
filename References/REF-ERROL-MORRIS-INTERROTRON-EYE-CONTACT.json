@@ -1,0 +1,58 @@
+{
+  "id": "REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT",
+  "recordType": "reference",
+  "title": "Errol Morris: shoot eye contact as a relationship",
+  "summary": "A filmmaker accounts for aligning the subject's view of a live interlocutor with the recording lens to retain direct address without asking for a lens-only performance.",
+  "categories": [
+    "cinematography",
+    "documentary"
+  ],
+  "dimensions": [
+    "direct address",
+    "interview eyeline",
+    "viewer position"
+  ],
+  "knowledge": {
+    "distinction": "A near-camera partner may approximate eye contact, but the live reflection makes the interpersonal target coincide with the optical axis.",
+    "sourceCaution": "Treat this as a description of Morris's method, not a guarantee of how every interview shot cuts."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.errolmorris.com/content/eyecontact/interrotron.html",
+      "medium": "filmmaker's first-person Q&A",
+      "notes": "Describes lens-adjacent eyeline and live interviewer image aligned with the lens.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Morris contrasts interviews with the interviewer just beside the lens against placing a live interview image on a two-way mirror.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Camera proximity and conversational eye contact need separate questions in an interview setup; a tight off-axis image can be close but still observational.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-RESCUE-INTERVIEW-A-CAMERA",
+    "TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST",
+    "REF-VISITORS-RECIPROCAL-GAZE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the reference to specify whether the viewer should feel directly addressed or positioned as an observer. Queue a comparison of actual shots before assigning eye-contact timing to the film.",
+  "limitations": [
+    "Firsthand method account only; no scenes measured or ranked.",
+    "Do not infer a chronology of first use from this record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

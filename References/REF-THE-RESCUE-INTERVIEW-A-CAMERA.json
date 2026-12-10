@@ -1,0 +1,72 @@
+{
+  "id": "REF-THE-RESCUE-INTERVIEW-A-CAMERA",
+  "recordType": "reference",
+  "title": "The Rescue: assign direct address to an A camera",
+  "summary": "An interview setup on the documentary used a direct-view device on the A camera within multicamera coverage.",
+  "categories": [
+    "cinematography",
+    "documentary",
+    "multicamera"
+  ],
+  "dimensions": [
+    "eyeline",
+    "camera hierarchy",
+    "testimonial address"
+  ],
+  "knowledge": {
+    "directors": "E. Chai Vasarhelyi and Jimmy Chin.",
+    "supportedScope": "Katznelson's described setup; not every interview or every credited cinematographer's setup.",
+    "editor": "Bob Eisenhardt."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://britishcinematographer.co.uk/david-katznelson-bsc-dff-on-lensing-the-rescue/",
+      "medium": "indexed extract from cinematographer interview",
+      "notes": "Search index displays Katznelson's statement about a three-camera setup and Eye Direct on A; full page could not be opened here.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://jimmychin.com/motion/the-rescue/",
+      "medium": "co-director project page text and credits",
+      "notes": "Confirms three credited cinematographers, directors and editor; trailer player identified but not played.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Katznelson's indexed statement identifies three cameras and an Eye Direct positioned at A for direct-to-camera interview address.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The co-director credits Katznelson, Picha Srisansanee and Ian Seabrook for cinematography.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A multicamera interview can use A deliberately as the relationship anchor without requiring B to impersonate it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT",
+    "TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Map what each angle can communicate before editing. When watching an authorized copy, mark direct address separately from shots merely photographed off-axis; do not map actual camera letters from angle alone.",
+  "limitations": [
+    "Source quotation available through indexing; no playback, timing, B or C position, or shot assignment verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

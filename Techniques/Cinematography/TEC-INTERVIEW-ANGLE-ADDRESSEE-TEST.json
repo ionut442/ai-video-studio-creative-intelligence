@@ -1,0 +1,79 @@
+{
+  "id": "TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST",
+  "recordType": "technique",
+  "title": "Check whether the interview cut changes who is being addressed",
+  "summary": "Compare off-axis pairings and direct-address plus observational coverage without assuming a matching action is enough to preserve viewpoint.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "interviews"
+  ],
+  "dimensions": [
+    "180-degree line",
+    "direct address",
+    "viewer relationship"
+  ],
+  "knowledge": {
+    "variants": [
+      "Use the same side of an off-camera interviewer axis at two distinct scales",
+      "Keep direct address as the A relationship; introduce a side angle only when an observational perspective is intended",
+      "Hold A and bridge with truthful same-moment subject or detail coverage"
+    ],
+    "control": "Keep the speech and continuity evidence fixed across variants. Keep the question and answer connection intact."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.errolmorris.com/content/eyecontact/interrotron.html",
+      "medium": "filmmaker's first-person Q&A",
+      "notes": "Describes lens-adjacent eyeline and live interviewer image aligned with the lens.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://britishcinematographer.co.uk/david-katznelson-bsc-dff-on-lensing-the-rescue/",
+      "medium": "indexed extract from cinematographer interview",
+      "notes": "Search index displays Katznelson's statement about a three-camera setup and Eye Direct on A; full page could not be opened here.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/shot-craft-the-talking-head-shooting-interviews/",
+      "medium": "indexed extract from professional craft article",
+      "notes": "Describes same-side coverage in published Challenger example; embedded shots were not seen.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The ASC indexed description offers a same-side off-axis pairing; Morris and Katznelson describe approaches that position direct address on the main lens.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A perfectly matched gesture may still feel like an addressee switch. A comparison should ask who the speaker is talking to before and after the edit, not just whether the cut feels smooth.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT",
+    "REF-THE-RESCUE-INTERVIEW-A-CAMERA",
+    "TEC-INTERVIEW-PAUSE-MEANING-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Draw interviewer, principal camera and second camera positions on the floor plan. Record a neutral answer with continuous original sync. A/B the same phrase on the principal angle, a same-axis scale change, and an off-axis insert. Make an unprompted addressee check before choosing a variant; don't substitute a reaction that misstates the conversation.",
+  "limitations": [
+    "No multicam test or footage analysis was performed.",
+    "No prescribed universal angle, lens, or focal length."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

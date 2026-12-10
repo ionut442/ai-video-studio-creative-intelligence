@@ -383,3 +383,9 @@
 - Added 3 candidates and improved 0. Library total: 223 unique records.
 - Read EBU recommendation and test resources; separated signal handling, range interpretation and localized gamut correction. No chart execution or measurements. Next: rotate to camera and typography evidence.
 - [Batch manifest](Manifests/2026-12-10-61.json) · [Local validation queue](Research-Queue/2026-12-10-61.json)
+
+## CI-20261210-62 · 2026-12-10 · Interview eyelines and the audience's addressee
+
+- Added 3 candidates and improved 0. Library total: 226 unique records.
+- Compared Morris's first-person method and Katznelson's indexed statement; staged a same-phrase angle test. No settings or edit decisions inferred from unseen footage. Next: typographic generation constraints and post workflows.
+- [Batch manifest](Manifests/2026-12-10-62.json) · [Local validation queue](Research-Queue/2026-12-10-62.json)

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-62",
+  "queue": [
+    {
+      "id": "Q-20261210-62-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT",
+        "REF-THE-RESCUE-INTERVIEW-A-CAMERA"
+      ],
+      "reason": "First-person description and search-indexed interview cannot establish the visual sequencing.",
+      "completionEvidence": "Authorized samples with exact timecodes and what the images show about eye direction, without guessing camera labels."
+    },
+    {
+      "id": "Q-20261210-62-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST"
+      ],
+      "reason": "Gestural continuity can obscure a relationship switch.",
+      "completionEvidence": "Viewers identify who is being addressed for each version, with the tested camera diagram and synced phrase."
+    }
+  ]
+}

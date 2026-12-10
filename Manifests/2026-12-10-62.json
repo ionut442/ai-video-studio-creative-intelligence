@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-62",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT",
+      "type": "reference",
+      "path": "References/REF-ERROL-MORRIS-INTERROTRON-EYE-CONTACT.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-RESCUE-INTERVIEW-A-CAMERA",
+      "type": "reference",
+      "path": "References/REF-THE-RESCUE-INTERVIEW-A-CAMERA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-INTERVIEW-ANGLE-ADDRESSEE-TEST.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-62.json",
+  "schema": "Schemas/record.schema.json"
+}
