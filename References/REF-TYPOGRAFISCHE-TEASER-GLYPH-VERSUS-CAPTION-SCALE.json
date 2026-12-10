@@ -1,0 +1,76 @@
+{
+  "id": "REF-TYPOGRAFISCHE-TEASER-GLYPH-VERSUS-CAPTION-SCALE",
+  "recordType": "reference",
+  "title": "Typografische: let the hero glyph demonstrate and the caption identify",
+  "summary": "Fatih Hardal and Mahmut Kalyoncu’s promotion pairs close, large glyph studies with quieter identification copy; launch teaser and specimen loops do different jobs.",
+  "categories": [
+    "Typography",
+    "Motion Design",
+    "References"
+  ],
+  "dimensions": [
+    "hero letterform",
+    "specimen metadata",
+    "launch versus loop"
+  ],
+  "knowledge": {
+    "documented": "The maker case credits Fatih Hardal for creative direction and type and Mahmut Kalyoncu for motion. It shows a launch teaser and smaller web-based studies.",
+    "comparison": "In one teaser state, giant background strokes are cropped around a contrasting narrow central message. In two smaller specimen states, the large form instead stays centrally legible with small family and availability labels. The background celebrates the font but is not where the viewer gets the message.",
+    "transfer": "Design face identification and specimen shape as separate jobs. In the social derivative, protect just one primary metadata item if the rest cannot be read; in the product specimen allow room to examine the entire form and write the necessary label at readable size."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.mahmutkalyoncu.com/typografisce",
+      "accessed": "2026-12-10",
+      "medium": "maker case page, portfolio embeddings directly sampled",
+      "notes": "Main Typografische teaser and adjacent atoz / 2-& modules."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.motiondesignawards.com/project/1761/typografischecom-teaser-1",
+      "accessed": "2026-12-10",
+      "medium": "project credit listing",
+      "notes": "Corroborates type/creative direction and motion roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One active teaser image had oversized partly cropped strokes behind a white central region with short copy. The adjacent alphabet and ampersand studies showed large centered forms and modestly sized family and explanatory text.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Credits assign type and creative direction to Hardal and motion to Kalyoncu.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Large cropped glyphs can work as a trailer texture when the name has an independent readable plane; a focused specimen should preserve a clearer diagnostic view.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TYPOTHEQUE-OPTICAL-CUT-SPECIMENS",
+    "TEC-BOUNDED-FONT-AXIS",
+    "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With licensed or original letters, make a launch card with an intentionally cropped curved form and a diagnostic card centered on the complete counters/terminals. Use a separate label layer in each. Test at phone size with audio off: ask for the product label and which letter feature each card shows; prefer the focused design where recognition matters.",
+  "limitations": [
+    "Three visual observations from embedded modules, including one muted teaser sample; no exact cue time, full sequence timing, variable-axis technique or sounds independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

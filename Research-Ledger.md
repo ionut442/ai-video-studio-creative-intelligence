@@ -1577,3 +1577,9 @@
 - Added 1 candidate and improved 1. Library total: 533 unique records.
 - Directly inspected a poster triptych, wide venue presentation and sampled muted play; added an original mask/type practice recipe without publishing media.
 - [Batch manifest](Manifests/2026-12-10-260.json) · [Local validation queue](Research-Queue/2026-12-10-260.json)
+
+## CI-20261210-261 · 2026-12-10 · Typografische: compare the type launch teaser with focused specimen loops
+
+- Added 1 candidate and improved 0. Library total: 534 unique records.
+- Directly compared a muted teaser sample and two visible specimen states; credited both creators and queued an original scale test.
+- [Batch manifest](Manifests/2026-12-10-261.json) · [Local validation queue](Research-Queue/2026-12-10-261.json)

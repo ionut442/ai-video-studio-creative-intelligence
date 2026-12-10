@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-261",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-TYPOGRAFISCHE-TEASER-GLYPH-VERSUS-CAPTION-SCALE",
+      "type": "reference",
+      "path": "References/REF-TYPOGRAFISCHE-TEASER-GLYPH-VERSUS-CAPTION-SCALE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-261.json",
+  "schema": "Schemas/record.schema.json"
+}

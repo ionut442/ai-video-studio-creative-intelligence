@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-261",
+  "queue": [
+    {
+      "id": "Q-20261210-261-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TYPOGRAFISCHE-TEASER-GLYPH-VERSUS-CAPTION-SCALE"
+      ],
+      "reason": "Compare original cropped hero and centered diagnostic specimens at realistic size.",
+      "completionEvidence": "Silent-view label recall, letter recognition and contrast checks, with one approved still per shape."
+    }
+  ]
+}
