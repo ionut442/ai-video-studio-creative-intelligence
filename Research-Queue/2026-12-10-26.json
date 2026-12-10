@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-26",
+  "queue": [
+    {
+      "id": "Q-20261210-26-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ALTRUISTS-ANALOG-PITCH",
+        "REF-JUNO-PAPER-ROUNDTRIP"
+      ],
+      "reason": "Distinguish pitch test footage from published production work.",
+      "completionEvidence": "Authorized versions, visible samples, notes on unverified timing and materials."
+    },
+    {
+      "id": "Q-20261210-26-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+      ],
+      "reason": "Separate material interest from unwanted movement.",
+      "completionEvidence": "Three short variants with alignment and readback comparison."
+    }
+  ]
+}

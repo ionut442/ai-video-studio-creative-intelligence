@@ -1,0 +1,51 @@
+{
+  "id": "REF-JUNO-PAPER-ROUNDTRIP",
+  "recordType": "reference",
+  "title": "Juno: keep performance, transform the surface",
+  "summary": "A production case where a photographed performance became registration guidance for a tactile print-and-scan treatment.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "titles",
+    "mixed media",
+    "paper animation"
+  ],
+  "knowledge": {
+    "transfer": "Separate timing and silhouette continuity from the changes contributed by physical treatment.",
+    "tradeoff": "Round-tripping each image gives real variation but increases labor; use selective cadence or a short fixture to estimate it."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.artofthetitle.com/title/juno/",
+      "medium": "first-person title designer breakdown",
+      "notes": "Explains print, hand outline, cutting, scan and stabilization against source performance footage.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The title maker describes printing, outlining and cutting photographed images, then scanning and stabilizing them in After Effects against the original footage.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ALTRUISTS-ANALOG-PITCH",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Use original practice footage, preserve frame ID and compare the scanned silhouette against a reference before compositing.",
+  "limitations": [
+    "Written process only; no reproduced assets, motion timings or local workflow results."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -167,3 +167,9 @@
 - Added 3 candidates and improved 0. Library total: 124 unique records.
 - Credits specialist sound and motion roles and compares a short narrative with a reusable music system. Written studio cases only; direct listening and export tests queued.
 - [Batch manifest](Manifests/2026-12-10-25.json) · [Local validation queue](Research-Queue/2026-12-10-25.json)
+
+## CI-20261210-26 · 2026-12-10 · Analog motion: separate surface character from registration drift
+
+- Added 3 candidates and improved 0. Library total: 127 unique records.
+- Contrasts an explicitly unselected analog pitch with a released print-and-scan title workflow. Adds a small original registration test. Written maker accounts only.
+- [Batch manifest](Manifests/2026-12-10-26.json) · [Local validation queue](Research-Queue/2026-12-10-26.json)

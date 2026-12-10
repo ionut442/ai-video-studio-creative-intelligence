@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-26",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ALTRUISTS-ANALOG-PITCH",
+      "type": "reference",
+      "path": "References/REF-ALTRUISTS-ANALOG-PITCH.json",
+      "version": 1
+    },
+    {
+      "id": "REF-JUNO-PAPER-ROUNDTRIP",
+      "type": "reference",
+      "path": "References/REF-JUNO-PAPER-ROUNDTRIP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PHYSICAL-TEXTURE-REGISTRATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-26.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "REF-ALTRUISTS-ANALOG-PITCH",
+  "recordType": "reference",
+  "title": "The Altruists: practical macro studies in an unselected pitch",
+  "summary": "A designer-led example of testing what a material can express before funding a full animation treatment.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "macro",
+    "motion design",
+    "development"
+  ],
+  "knowledge": {
+    "roles": [
+      "João Vaz Oliveira: concept design and production",
+      "Duarte Elvas: creative direction"
+    ],
+    "transfer": "Name the dramatic change first; audition a real material for how it gathers, drifts or breaks before committing to a look.",
+    "status": "Unselected pitch; not the series’ released titles.",
+    "related": "Pitch exploration versus released production"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
+      "medium": "first-person motion designer pitch breakdown",
+      "notes": "Oliveira distinguishes the unselected pitch and records the macro-photography experiments.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Oliveira identifies a macro, in-camera pitch about attraction, power, tension and collapse, and explicitly notes that the direction was not selected.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-JUNO-PAPER-ROUNDTRIP",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Test a benign tabletop material on scrap paper and evaluate whether the first and last states say something distinct before touching the title typography.",
+  "limitations": [
+    "Written pitch account only; embedded concept clip and examples not visually inspected in this pass."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
