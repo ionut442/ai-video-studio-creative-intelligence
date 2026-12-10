@@ -1,0 +1,81 @@
+{
+  "id": "REF-TOY-STORY-2-COLORSCRIPT-PASTEL-PANELS",
+  "recordType": "reference",
+  "title": "Toy Story 2 — compare scene beats before detailing the colour",
+  "summary": "Pixar publishes two three-panel pastel studies whose differences are legible at thumbnail size: changing warm light within a largely similar composition, and contrast shifting among a figure, a framed image and surroundings.",
+  "categories": [
+    "colour",
+    "visual development",
+    "storyboarding"
+  ],
+  "dimensions": [
+    "colorscript",
+    "scene contrast",
+    "focal hierarchy",
+    "palette shifts"
+  ],
+  "knowledge": {
+    "panelStudy1": "The gallery asset 1.jpg uses three horizontal images stacked vertically. Large cool-blue areas and a recurring upper strip shift between warm pale light and a cooler, quieter version.",
+    "panelStudy7": "The 7.jpg strip uses one blue-dominant figure composition and two variations with a warm-framed subject and different amounts of surrounding warmth.",
+    "context": "Pixar identifies Bill Cone as production designer continuing Ralph Eggleston’s earlier approach and describes the small series as tying light and color to plot. The gallery is preproduction artwork, not the finished pixels."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pixar.com/toy-story-2",
+      "medium": "Pixar production gallery and maker quotation",
+      "notes": "Colorscripts section explains legacy and purpose and identifies Bill Cone.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/1721164462485-D7TRX1GP49QZ93ED25TO/1.jpg",
+      "medium": "directly inspected published Pixar artwork",
+      "notes": "Colorscripts gallery asset 1.jpg, three painted states.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/60241cb68df65b530cd84d95/1721164462466-NQCECFFQUB4AFEWAOS8T/7.jpg",
+      "medium": "directly inspected published Pixar artwork",
+      "notes": "Colorscripts gallery asset 7.jpg, three painted states.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two three-panel artwork strips show alternation between warm and cool regions and changes in what is prominent.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Pixar describes colorscripts as sequences of small studies and attributes continued film use to the production designer.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Reducing detail gives a cleaner test of illumination priorities than using a polished hero frame for every beat.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES",
+    "TEC-HDR-SDR-FOCAL-HIERARCHY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the concept to make original tiny thumbnails across an imagined sequence; don't assume the site arranges them in final cut order.",
+  "limitations": [
+    "Two design images, not verified intermediate or final frames. No film chapter timing or numerical colour values measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -767,3 +767,9 @@
 - Added 2 candidates and improved 0. Library total: 326 unique records.
 - Used Walter Murch’s firsthand mix account and prepared a controlled original dry/space comparison. No audio inspected or acquired.
 - [Batch manifest](Manifests/2026-12-10-125.json) · [Local validation queue](Research-Queue/2026-12-10-125.json)
+
+## CI-20261210-126 · 2026-12-10 · Colorscript design: use adjacent beats to organize light and attention
+
+- Added 2 candidates and improved 0. Library total: 328 unique records.
+- Inspected two Toy Story 2 colorscript strips, distinguished artwork from release frames, and queued original thumbnail story tests.
+- [Batch manifest](Manifests/2026-12-10-126.json) · [Local validation queue](Research-Queue/2026-12-10-126.json)

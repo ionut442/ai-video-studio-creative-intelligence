@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-126",
+  "queue": [
+    {
+      "id": "Q-20261210-126-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TOY-STORY-2-COLORSCRIPT-PASTEL-PANELS"
+      ],
+      "reason": "No screen sequence or counterpart to the painted panels verified.",
+      "completionEvidence": "Exact authorized film locator or producer correspondence, if available; clearly label comparisons."
+    },
+    {
+      "id": "Q-20261210-126-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES"
+      ],
+      "reason": "No original colorscript or reader test completed.",
+      "completionEvidence": "Three small original narrative strips and reader feedback on focal shifts and location continuity."
+    }
+  ]
+}

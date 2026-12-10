@@ -1,0 +1,73 @@
+{
+  "id": "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES",
+  "recordType": "technique",
+  "title": "Build a colorscript from relative beats, not a row of isolated swatches",
+  "summary": "Use low-detail views across a sequence to decide what leads, what recedes and where lighting changes matter. Relate each thumbnail to the one before and after it.",
+  "categories": [
+    "colour",
+    "motion design",
+    "production methodology"
+  ],
+  "dimensions": [
+    "colorscript",
+    "relative lighting",
+    "focal hierarchy",
+    "review"
+  ],
+  "knowledge": {
+    "setup": [
+      "Write a purpose for the scene and a first-look target for each major beat.",
+      "Draw small panels with only dominant light/dark masses, one location envelope and one focal accent. Include neighboring shots rather than only the target shot.",
+      "Comparably test a gradual lighting shift, a hard change at the turn and a quieter held look. Keep garment/object readability and established location identity unless intentionally shifting them.",
+      "Review at thumbnail size before building rendering detail. Tag production variables such as set colour, motivated light, or post adjustment separately to avoid hiding choices in a global grade."
+    ],
+    "handoff": "Give lighting or the colourist the thumbnail, intention, protected details and what may vary, rather than asking them to match a single painted pixel.",
+    "acceptance": "The board indicates where attention should shift, and the strongest contrast changes have a narrative cause."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pixar.com/toy-story-2",
+      "medium": "Pixar production documentation",
+      "notes": "Documents small linked studies and light/color relationships to plot.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.disneyanimation.com/process/lighting/",
+      "medium": "Walt Disney Animation production process",
+      "notes": "Describes visual-development color keys as guidance to lighting artists.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studios describe color design artifacts used to guide later lighting and narrative emphasis.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The board should prescribe relative visual priorities, not just standalone target hues.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOY-STORY-2-COLORSCRIPT-PASTEL-PANELS",
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Draw three tiny original setups around a scene transition. Ask a second reader where their eye goes, what changed and whether both locations still read.",
+  "limitations": [
+    "No production grades, rendered lighting or comparative attention test performed. Swatch colors and sequence examples are not license grants."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
