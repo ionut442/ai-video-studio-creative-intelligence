@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-198",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MACHINES-ACOUSTIC-PERSPECTIVE-RECONSTRUCTION",
+      "type": "reference",
+      "path": "References/REF-MACHINES-ACOUSTIC-PERSPECTIVE-RECONSTRUCTION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-NOISE-DENSITY-WITHOUT-LOUDNESS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-198.json",
+  "schema": "Schemas/record.schema.json"
+}

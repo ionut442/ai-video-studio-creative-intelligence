@@ -1199,3 +1199,9 @@
 - Added 1 candidate and improved 1. Library total: 434 unique records.
 - Added a documented Bangla motion reference and improved the existing grapheme-safe stagger technique with a specific conjunct/visible-hasant acceptance test. Text sources only.
 - [Batch manifest](Manifests/2026-12-10-197.json) · [Local validation queue](Research-Queue/2026-12-10-197.json)
+
+## CI-20261210-198 · 2026-12-10 · Machines: reconstruct industrial density without raising playback level
+
+- Added 2 candidates and improved 0. Library total: 436 unique records.
+- Added a firsthand sound-design reference and an original level-matched workshop audition. No audio or stills inspected.
+- [Batch manifest](Manifests/2026-12-10-198.json) · [Local validation queue](Research-Queue/2026-12-10-198.json)

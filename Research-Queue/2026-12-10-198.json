@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-198",
+  "queue": [
+    {
+      "id": "Q-20261210-198-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-MACHINES-ACOUSTIC-PERSPECTIVE-RECONSTRUCTION",
+        "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS"
+      ],
+      "reason": "Check whether layered acoustic perspective survives level matching.",
+      "completionEvidence": "Two level-matched excerpts, annotated stems and a listener record for action, dialogue and perceived density."
+    }
+  ]
+}

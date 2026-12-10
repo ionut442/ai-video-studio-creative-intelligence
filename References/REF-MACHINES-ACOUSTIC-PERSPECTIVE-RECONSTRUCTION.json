@@ -1,0 +1,73 @@
+{
+  "id": "REF-MACHINES-ACOUSTIC-PERSPECTIVE-RECONSTRUCTION",
+  "recordType": "reference",
+  "title": "Machines: reconstruct the perceived space, not just the location feed",
+  "summary": "Rahul Jain describes using multiple elements to represent how the textile factory felt, not treating a single microphone feed as the whole acoustic perspective.",
+  "categories": [
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "documentary sound",
+    "sonic fidelity",
+    "industrial environment"
+  ],
+  "knowledge": {
+    "documented": "Jain credits sound designer Susmit Bob Nath and describes both on-location material and a sound world assembled from elements. At Yamagata he also describes the lived intensity of the environment.",
+    "criticalDistinction": "Layered reconstruction is not evidence that every accent came from the exact filmed action. Label synchronized, additional location and recreated elements separately; do not silently shift the meaning of someone’s statement or environment.",
+    "transfer": "Translate density through overlap, distance, spectral emphasis and persistence before changing monitoring loudness."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://indianexpress.com/article/entertainment/the-factory-life-4891658/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Rahul Jain discusses recording sounds around the factory, Susmit Bob Nath’s contribution and constructing an experience from multiple elements."
+    },
+    {
+      "id": "S2",
+      "url": "https://yidff.jp/interviews/2017/17i024-e.html",
+      "accessed": "2026-12-10",
+      "medium": "festival’s firsthand director interview",
+      "notes": "Jain recounts the significance and intensity of the location sound."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jain explains that many sounds were recorded around the factory and that the soundscape was built up in post.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Jain’s festival interview discusses the significance and intensity of the onsite environment.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Building different acoustic distances can preserve a sense of the space without relying on greater output level.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use safe recordings of household objects and an owned workbench scene. Separate the direct event, the room bed and an off-screen layer. Compare an aligned location-style sound with a documented reconstruction, then test if listeners can locate the action and understand one short line.",
+  "limitations": [
+    "Firsthand published interviews only. No audio heard, stems inspected or measurements taken.",
+    "No gear, machine access, recording levels, exact event placement or protection specifications asserted. Do not visit an industrial site or monitor at hazardous levels for this exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,60 @@
+{
+  "id": "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS",
+  "recordType": "technique",
+  "title": "Separate perceived acoustic density from playback loudness",
+  "summary": "Make a workshop sound busier with differentiated event rates and distances, then match level for review so loudness alone cannot win the comparison.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "sound design",
+    "perceptual density",
+    "dialogue masking"
+  ],
+  "knowledge": {
+    "fixture": "Use a short owned workbench scene, one clearly timed contact sound, a moderate room bed, a quiet off-screen repeating sound and a single speech line.",
+    "variants": [
+      "A has the scene contact and room bed only. B adds separately timed, softer sources in more than one apparent distance; leave the contact and speech positions unchanged.",
+      "Level-match the same excerpt before blinded comparison. Re-balance any sound obscuring syllables before increasing voice level; do not remove continuity during pauses."
+    ],
+    "evaluation": "Ask listeners to name one visible action, repeat the line and describe whether the space seems busier. If B only becomes more intelligible at a higher playback level, it fails; restore a quieter or sparser role for the new layers."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://indianexpress.com/article/entertainment/the-factory-life-4891658/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Rahul Jain discusses recording sounds around the factory, Susmit Bob Nath’s contribution and constructing an experience from multiple elements."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director of Machines explicitly distinguishes what a single recording can capture from the soundscape assembled for the film.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Matching excerpt level and holding the line/contact constant isolates the creative use of additional events better than comparing an overall level increase.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MACHINES-ACOUSTIC-PERSPECTIVE-RECONSTRUCTION",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Export both variants, save layer labels and the relative gain changes, and compare mono and stereo at a comfortable fixed playback volume. Record the test excerpt and listener responses rather than asserting a loudness or intelligibility standard.",
+  "limitations": [
+    "Proposed audition not performed; no claim that one normalization setting guarantees equivalent perceived loudness.",
+    "Use quiet, authorized sounds; no hazardous location or playback needed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
