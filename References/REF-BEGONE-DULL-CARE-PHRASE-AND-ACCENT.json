@@ -1,0 +1,87 @@
+{
+  "id": "REF-BEGONE-DULL-CARE-PHRASE-AND-ACCENT",
+  "recordType": "reference",
+  "title": "Begone Dull Care: sustain a musical phrase and reserve frame-exact marks for chosen accents",
+  "summary": "Evelyn Lambart and Norman McLaren’s direct-film animation gives a historical contrast between sustained textured visual treatment and deliberately synchronized individual marks.",
+  "categories": [
+    "Canadian experimental animation",
+    "motion design",
+    "visual music"
+  ],
+  "dimensions": [
+    "phrase mapping",
+    "texture",
+    "hand-made film",
+    "accent hierarchy"
+  ],
+  "knowledge": {
+    "credits": "Norman McLaren and Evelyn Lambart: direction, animation and editing; music by the Oscar Peterson Trio, per NFB title and collection credits.",
+    "documentedProcess": [
+      "McLaren describes developing music with Peterson and marking measured phrases and accents before making visuals with Lambart.",
+      "In some parts they treated the imagery as spans of texture largely independent of frame divisions, then added notes of tight synchronization at selected accents; other moments intentionally aligned individual images with percussion.",
+      "Modern takeaway: decide where timing precision changes the viewer’s reading. Do not equate expressive musicality with putting every visual parameter on the audio envelope."
+    ],
+    "locator": "NFB biography’s Guy Blouin April 1949 color-test photograph of Lambart and McLaren at the workbench, beside reels and paints. This is a process image, not a released frame or colour sample."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=5",
+      "accessed": "2026-12-10",
+      "medium": "McLaren’s technical notes archived by the producer",
+      "notes": "Printed page 5 and continuation: music preparation, marked timing and distinct whole-phrase and discrete treatments."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/begone_dull_care/",
+      "accessed": "2026-12-10",
+      "medium": "official producer film page",
+      "notes": "Public credits and title description."
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.nfb.ca/wp-content/uploads/2018/03/McLaren_Lambart2.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected archival process photograph",
+      "notes": "NFB biography caption identifies photographer Guy Blouin and color-test context; black-and-white photo."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two people in paint-marked coats lean toward a sample at a workbench crowded with jars, with reels visible behind them.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "McLaren distinguishes broad patterns aligned to musical phrases from precisely timed frame marks; the NFB separately credits both co-makers and the trio.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Holding a grammar through phrases and choosing exceptions at accents can make a musical visual feel purposeful without constant mechanical reaction.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE",
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use original marks on ordinary paper or an original digital layer and an authorized short audio excerpt; compare continuous phrase texture to a few manually marked accents. Do not imitate any historical physical materials.",
+  "limitations": [
+    "No film playback or sound inspected; no matching timestamps or materials measured. Process photograph is monochrome, so it cannot establish the film palette."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

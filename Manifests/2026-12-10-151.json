@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-151",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-BEGONE-DULL-CARE-PHRASE-AND-ACCENT",
+      "type": "reference",
+      "path": "References/REF-BEGONE-DULL-CARE-PHRASE-AND-ACCENT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CUE-TABLE-VERSUS-ENVELOPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CUE-TABLE-VERSUS-ENVELOPE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-151.json",
+  "schema": "Schemas/record.schema.json"
+}

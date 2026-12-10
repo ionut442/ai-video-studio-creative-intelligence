@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-151",
+  "queue": [
+    {
+      "id": "Q-20261210-151-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BEGONE-DULL-CARE-PHRASE-AND-ACCENT"
+      ],
+      "reason": "No authorized film or music playback reviewed.",
+      "completionEvidence": "NFB version, exact verified points of selected frame matching and wider phrase response."
+    },
+    {
+      "id": "Q-20261210-151-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CUE-TABLE-VERSUS-ENVELOPE"
+      ],
+      "reason": "No original cue fixture rendered.",
+      "completionEvidence": "Same track compared as phrase-long texture, marked accents, and continuous modulation."
+    }
+  ]
+}

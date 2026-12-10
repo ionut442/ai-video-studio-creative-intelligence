@@ -917,3 +917,9 @@
 - Added 2 candidates and improved 0. Library total: 363 unique records.
 - Used two coproducer stills and firsthand accounts, queued an original pose-vs-dialogue comparison, and verified the NFB collection and rights guidance as a new discovery source.
 - [Batch manifest](Manifests/2026-12-10-150.json) · [Local validation queue](Research-Queue/2026-12-10-150.json)
+
+## CI-20261210-151 · 2026-12-10 · Visual music: switch between phrase-scale texture and selected frame accents
+
+- Added 1 candidates and improved 1. Library total: 364 unique records.
+- Used original notes and a credited process photograph; linked a historical case to the existing cue-table alternative without claiming film or audio playback.
+- [Batch manifest](Manifests/2026-12-10-151.json) · [Local validation queue](Research-Queue/2026-12-10-151.json)
