@@ -1,0 +1,69 @@
+{
+  "id": "TEC-PRODUCT-RULE-TO-MOTION-TRUTH-CHECK",
+  "recordType": "technique",
+  "title": "Prove which product rule a motion system is allowed to borrow",
+  "summary": "Turn a single product behavior into a reusable layout rule while protecting text comprehension and avoiding animations that imply impossible product configurations.",
+  "categories": [
+    "Motion-Design",
+    "Editing"
+  ],
+  "dimensions": [
+    "product-explainer identity",
+    "constraint design",
+    "readability"
+  ],
+  "knowledge": {
+    "process": [
+      "Write the true product behavior as a plain sentence and list what the visual analogy changes. Decide if the rendered shot is metaphor, demonstration or both.",
+      "Build three original compositions using one modular behavior, with a dependable reading hold. Keep variable product panel changes separate from text fit, stable item identity and copy.",
+      "For demonstrations take one valid and one deliberately invalid configuration as offline review cases. Do not publish the invalid version as a feature or rely on viewers knowing the distinction."
+    ],
+    "gate": "If reviews consistently infer the wrong product capability, alter or label the analogy before refining the elegance of the movement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.weronikaszklarek.com/project/tylko",
+      "accessed": "2026-12-10",
+      "medium": "firsthand lead designer case with three named stills",
+      "notes": "Weronika Szklarek describes furniture-grid inspiration, generative design and distinct campaign collaborators. Gallery images Tylko10_Comp, Tylko7_Comp and Tylko3_Comp sampled."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/tdcawards/-award/53627/furniture-that-fits-for-people-that-dont/",
+      "accessed": "2026-12-10",
+      "medium": "TDC project credit and entrant description",
+      "notes": "Links Tylko’s configurator idea to the motion design system and identifies studio and agency."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The source case describes a motion system structurally inspired by the configurable product.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two scores, readability and truthful product inference, can reveal distinct failure modes before finishing.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TYLKO-CONFIGURATOR-CONSTRAINT-IN-MOTION",
+    "PLB-PRODUCT-METAPHOR-PROOF",
+    "TEC-FILTERED-GRID-READ-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a fictional configurable object with written allowed states, then make one actual state animation and one plainly graphic analogy. Test in mute/full-scale and minimum display conditions.",
+  "limitations": [
+    "Original fixture unrun and no brand graphics, product measurements or templates used."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

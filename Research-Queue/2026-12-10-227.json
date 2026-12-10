@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-227",
+  "queue": [
+    {
+      "id": "Q-20261210-227-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TYLKO-CONFIGURATOR-CONSTRAINT-IN-MOTION",
+        "TEC-PRODUCT-RULE-TO-MOTION-TRUTH-CHECK"
+      ],
+      "reason": "Separate motion metaphor comprehension from true configurable behavior.",
+      "completionEvidence": "Original positive and negative controls with read-state and inference notes."
+    }
+  ]
+}

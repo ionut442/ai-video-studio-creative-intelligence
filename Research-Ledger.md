@@ -1373,3 +1373,9 @@
 - Added 1 candidate and improved 1. Library total: 482 unique records.
 - Added Colombian live motion research and an operator switching test to the existing stage playbook. Added the public TDC cases to discovery without using paid archive access.
 - [Batch manifest](Manifests/2026-12-10-226.json) · [Local validation queue](Research-Queue/2026-12-10-226.json)
+
+## CI-20261210-227 · 2026-12-10 · Tylko: borrow a product constraint without overstating the product
+
+- Added 2 candidates and improved 0. Library total: 484 unique records.
+- Inspected three lead-designer stills and the public TDC case, then added a readability and product-inference fixture.
+- [Batch manifest](Manifests/2026-12-10-227.json) · [Local validation queue](Research-Queue/2026-12-10-227.json)

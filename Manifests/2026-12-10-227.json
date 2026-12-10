@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-227",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-TYLKO-CONFIGURATOR-CONSTRAINT-IN-MOTION",
+      "type": "reference",
+      "path": "References/REF-TYLKO-CONFIGURATOR-CONSTRAINT-IN-MOTION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PRODUCT-RULE-TO-MOTION-TRUTH-CHECK",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PRODUCT-RULE-TO-MOTION-TRUTH-CHECK.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-227.json",
+  "schema": "Schemas/record.schema.json"
+}

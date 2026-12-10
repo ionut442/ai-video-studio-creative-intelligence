@@ -1,0 +1,74 @@
+{
+  "id": "REF-TYLKO-CONFIGURATOR-CONSTRAINT-IN-MOTION",
+  "recordType": "reference",
+  "title": "Tylko: translate a product constraint into a readable motion system",
+  "summary": "The design case describes connecting shelf-like grids and adaptable type to the premise of configurable furniture. Treat this as a visual analogy, not a demonstration that every animated arrangement is a real product option.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "configurable product",
+    "grid logic",
+    "kinetic type"
+  ],
+  "knowledge": {
+    "documented": "Lead designer Weronika Szklarek describes grid structures reflecting shelving and a generative design system developed with Studio Dumbar/DEPT at Grey London. The TDC entry describes online and out-of-home work.",
+    "sample": "Three named portfolio stills were inspected individually. They do not prove one continuous clip, exact module order, all motion states or software inputs.",
+    "use": "A motion system can express fit by showing how an arrangement changes under a constraint. Preserve the word and read area when panels change; separately label any product demonstration and true constraints."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.weronikaszklarek.com/project/tylko",
+      "accessed": "2026-12-10",
+      "medium": "firsthand lead designer case with three named stills",
+      "notes": "Weronika Szklarek describes furniture-grid inspiration, generative design and distinct campaign collaborators. Gallery images Tylko10_Comp, Tylko7_Comp and Tylko3_Comp sampled."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/tdcawards/-award/53627/furniture-that-fits-for-people-that-dont/",
+      "accessed": "2026-12-10",
+      "medium": "TDC project credit and entrant description",
+      "notes": "Links Tylko’s configurator idea to the motion design system and identifies studio and agency."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The lead designer identifies shelving grids and generative layouts as creative principles, corroborated by the entrant’s configurator description.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three named stills were viewed as distinct examples in the lead designer’s project gallery.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Designing a repeatable rule makes an adaptable identity easier to test than relying on arbitrary shape reuse.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PRODUCT-RULE-TO-MOTION-TRUTH-CHECK",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "TEC-FILTERED-GRID-READ-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prototype a 3×3 original graphic with a variable message region and an unchanged reading hold. In a separate controlled product demo, only visualize allowed product states. Ask viewers which displays are actual demonstrations and which are branding.",
+  "limitations": [
+    "Three static images and text only. No campaign footage, playback, product function, variable range or use of generative code verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
