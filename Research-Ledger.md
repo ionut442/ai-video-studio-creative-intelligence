@@ -233,3 +233,9 @@
 - Added 1 candidates and improved 3. Library total: 153 unique records.
 - Reviewed six published stills across two sequences, versioned both references and added an original reading-hierarchy test. No timings or audio inferred.
 - [Batch manifest](Manifests/2026-12-10-36.json) · [Local validation queue](Research-Queue/2026-12-10-36.json)
+
+## CI-20261210-37 · 2026-12-10 · Non-speech captions: preserve the clue and the reveal
+
+- Added 1 candidates and improved 0. Library total: 154 unique records.
+- Adds a scene-level test for meaningful non-speech captions, linked to ambience continuity and delivery. Written guidance only.
+- [Batch manifest](Manifests/2026-12-10-37.json) · [Local validation queue](Research-Queue/2026-12-10-37.json)

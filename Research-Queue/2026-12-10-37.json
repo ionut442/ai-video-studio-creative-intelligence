@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-37",
+  "queue": [
+    {
+      "id": "Q-20261210-37-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CAPTION-SOUND-STORY-CUE"
+      ],
+      "reason": "Test cue access and disclosure timing with an original clip.",
+      "completionEvidence": "Muted and audible first-view logs and final player caption checks."
+    }
+  ]
+}

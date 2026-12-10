@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-37",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CAPTION-SOUND-STORY-CUE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-CAPTION-SOUND-STORY-CUE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-37.json",
+  "schema": "Schemas/record.schema.json"
+}

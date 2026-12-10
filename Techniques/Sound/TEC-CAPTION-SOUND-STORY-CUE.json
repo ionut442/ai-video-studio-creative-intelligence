@@ -1,0 +1,75 @@
+{
+  "id": "TEC-CAPTION-SOUND-STORY-CUE",
+  "recordType": "technique",
+  "title": "Caption the sound clue, not an unrevealed cause",
+  "summary": "Preserve the dramatic timing of meaningful sounds for viewers using captions.",
+  "categories": [
+    "sound",
+    "accessibility",
+    "editing"
+  ],
+  "dimensions": [
+    "story cues",
+    "captions",
+    "information timing"
+  ],
+  "knowledge": {
+    "steps": [
+      "Log when the mix discloses presence, source, location and change separately.",
+      "Label the first meaningful clue neutrally if the source is ambiguous.",
+      "Update the label when identity or direction becomes both clear and important.",
+      "Avoid covering dialogue or an on-screen title."
+    ],
+    "example": "A low rattle starts offscreen; identify it as a loose vent only after the scene makes that clear.",
+    "acceptance": [
+      "Muted viewer detects the clue without learning the source earlier.",
+      "Dialogue and cues both remain readable.",
+      "The target player renders the labels at the intended times."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "medium": "W3C guidance text",
+      "notes": "Meaningful non-speech information and speaker identification.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://dcmp.org/learn/602-captioning-key---sound-effects-and-music",
+      "medium": "DCMP authoring guidance text",
+      "notes": "Sound specificity, attribution, repetition and music.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C includes meaningful sound effects in captioning, and the DCMP authoring guidance discusses sound description, source attribution and repeated labels.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Caption what is audible without identifying a source before somebody watching with sound could recognize it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Make a short original scene with an offscreen clue and later reveal. Compare sound-on viewing with muted captions and record when viewers identify the sound and source.",
+  "limitations": [
+    "No player validation or accessibility user testing was carried out."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
