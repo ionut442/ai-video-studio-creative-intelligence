@@ -1,0 +1,71 @@
+{
+  "id": "PLB-OPENER-CARD-AND-SEQUENCE",
+  "recordType": "playbook",
+  "title": "One brief, two opener treatments: full sequence and standalone card",
+  "summary": "Keep the visual identity consistent while testing which opener format does enough with the time available.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "previsualization",
+    "title design",
+    "editorial QA"
+  ],
+  "knowledge": {
+    "brief": "Original 15–25 second opener plus a standalone title-card alternative for a fictional documentary series.",
+    "control": "Same lockup, theme sentence and intended audience; adapt information and duration to each deliverable.",
+    "decision": "Use the shortest opener that communicates the idea; if names must appear, protect credit windows independently.",
+    "review": [
+      "Ask what the project feels like before explaining the brief.",
+      "Check exact credit transcription for the long-name fixture.",
+      "Review at intended screen size as well as muted."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://chips.nyc/work/severance/",
+      "medium": "typography studio portfolio",
+      "notes": "Distinguishes the standalone title from type designed for the animated opener.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/163284811",
+      "medium": "studio-authored upload description and credits",
+      "notes": "Giant Ant documents its gaming-history concept and the speaker-introduction brief; credits Antfood for music and SFX.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The CHIPS project documents both a standalone title and custom type for the main sequence; Giant Ant describes an opener serving a speaker introduction task.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare independent deliverables, rather than accelerating a full credit sequence until it fits.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SEVERANCE-TITLE-SYSTEM",
+    "REF-FITC-GIANT-ANT-TITLES",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Prototype in simple shape and text layers; postpone sound and finish until both routes communicate the idea and the required text is legible.",
+  "limitations": [
+    "Proposed test; references are not performance benchmarks."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

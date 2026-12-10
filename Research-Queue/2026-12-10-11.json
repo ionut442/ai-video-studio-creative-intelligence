@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-11",
+  "queue": [
+    {
+      "id": "Q-20261210-11-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SEVERANCE-TITLE-SYSTEM",
+        "REF-FITC-GIANT-ANT-TITLES"
+      ],
+      "reason": "Compare credit-window and thematic timing only with lawful playback.",
+      "completionEvidence": "Versioned notes with inspected offsets and explicit playback limits."
+    },
+    {
+      "id": "Q-20261210-11-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+        "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+        "PLB-OPENER-CARD-AND-SEQUENCE"
+      ],
+      "reason": "Test readability and instance isolation with original material.",
+      "completionEvidence": "Two exports, a blind readback, and before/after evidence for three credit instances."
+    }
+  ]
+}

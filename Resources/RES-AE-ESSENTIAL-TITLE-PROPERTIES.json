@@ -1,0 +1,54 @@
+{
+  "id": "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+  "recordType": "resource",
+  "title": "After Effects: instance credit text without cloning the animation",
+  "summary": "Make repeated title cards configurable while preventing a local fix from changing the master.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "After Effects",
+    "templates",
+    "titles"
+  ],
+  "knowledge": {
+    "controls": [
+      "Source Text",
+      "role label",
+      "optional color accent"
+    ],
+    "changeCheck": "Edit one nested instance, then compare all other cards before and after. Keep a scratch copy for deliberate source-level propagation tests.",
+    "pitfall": "Push promotes an override into the source; Pull resets a local property back to the source."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/essential-properties/essential-properties.html",
+      "medium": "official technical documentation",
+      "notes": "Documents nested instance controls and source-property relinking.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents that nested precomps can override values, and Push relinks by writing the override back to the source.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Expose only needed controls on a three-card test composition. Set one extreme name and confirm its siblings and the master do not change when the instance text is edited.",
+  "limitations": [
+    "AE version and render behavior not tested; no MOGRT interchange promised."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

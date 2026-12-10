@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-11",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-SEVERANCE-TITLE-SYSTEM",
+      "type": "reference",
+      "path": "References/REF-SEVERANCE-TITLE-SYSTEM.json",
+      "version": 1
+    },
+    {
+      "id": "REF-FITC-GIANT-ANT-TITLES",
+      "type": "reference",
+      "path": "References/REF-FITC-GIANT-ANT-TITLES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TITLE-HOOK-AND-CREDIT-WINDOW.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+      "type": "resource",
+      "path": "Resources/RES-AE-ESSENTIAL-TITLE-PROPERTIES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-OPENER-CARD-AND-SEQUENCE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-OPENER-CARD-AND-SEQUENCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WIDTH-BUDGET-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-WIDTH-BUDGET-TYPE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-11.json",
+  "schema": "Schemas/record.schema.json"
+}

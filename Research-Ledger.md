@@ -72,3 +72,9 @@
 - Added 3 candidates (1 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 75 unique records.
 - Adds caption-track integrity, restrained kinetic typography and dual deliverable QA. Web accessibility guidance and tool docs are verified as written sources; no rendering or conformance claim.
 - [Batch manifest](Manifests/2026-12-10-10.json) · [Local validation queue](Research-Queue/2026-12-10-10.json)
+
+## CI-20261210-11 · 2026-12-10 · Title sequences: thematic hooks and readable credits
+
+- Added 5 candidates; improved 1 existing records. Library total: 80 unique records.
+- Compares a story-led opener with an information-heavy conference title. Adds a credit-window check and scoped AE instancing; no playback, layout measurements or template execution.
+- [Batch manifest](Manifests/2026-12-10-11.json) · [Local validation queue](Research-Queue/2026-12-10-11.json)

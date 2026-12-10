@@ -1,0 +1,59 @@
+{
+  "id": "REF-FITC-GIANT-ANT-TITLES",
+  "recordType": "reference",
+  "title": "FITC Toronto 2016: credit density inside an evolving world",
+  "summary": "A conference opener can use progression to organize many names without making every card a separate idea.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "conference opener",
+    "information design",
+    "motion"
+  ],
+  "knowledge": {
+    "brief": "Introduce a large slate of speakers using one organizing conceit.",
+    "transfer": [
+      "Group credit blocks by editorial chapter.",
+      "Retain one consistent name position or timing rule while the surrounding world changes.",
+      "Test for missed names before tuning transitions."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/163284811",
+      "medium": "studio-authored upload description and credits",
+      "notes": "Giant Ant documents its gaming-history concept and the speaker-introduction brief; credits Antfood for music and SFX.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Giant Ant reports using 30 game references to portray the evolution of gaming while introducing 75 speakers; music and sound effects are credited to Antfood.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A changing world and a stable name system are compatible, but this is a proposed technique, not a claim about the finished on-screen placement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SEVERANCE-TITLE-SYSTEM",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Build an original event opener with invented speaker names and generic visual cues in place of third-party game art.",
+  "limitations": [
+    "No direct viewing, sound analysis, or credit timing measurements; studio-reported counts are not independently enumerated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

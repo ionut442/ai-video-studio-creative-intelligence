@@ -1,0 +1,67 @@
+{
+  "id": "REF-SEVERANCE-TITLE-SYSTEM",
+  "recordType": "reference",
+  "title": "Severance: one identity across two kinds of opener",
+  "summary": "Use the first-season main title and the standalone episode-one card as a case in shared identity, not a recipe to imitate the imagery.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "title design",
+    "thematic metaphor",
+    "typography"
+  ],
+  "knowledge": {
+    "designQuestion": "Which idea can survive when the complete opener is replaced by one card?",
+    "transfer": [
+      "Derive a frame of reference from script tensions before style frames.",
+      "Design and assess the fallback title lockup as an independent deliverable."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.siggraph.org/2022/07/creator-of-tv-shows-title-sequence-hopes-you-feel-uncomfortable.html/",
+      "medium": "first-person creator interview",
+      "notes": "Oliver Latta describes moving from script themes to mood boards and a surreal treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://chips.nyc/work/severance/",
+      "medium": "typography studio portfolio",
+      "notes": "Distinguishes the standalone title from type designed for the animated opener.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Latta says he extracted themes from an episode script and explored divided identity through surrealism.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "CHIPS identifies both an episode-one standalone title and custom type for the animated main title.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FITC-GIANT-ANT-TITLES",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "For an original opener, draft a one-sentence tension and derive visual rules that work with and without animation.",
+  "limitations": [
+    "Written sources only; sequence structure, exact type settings and timetables not verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
