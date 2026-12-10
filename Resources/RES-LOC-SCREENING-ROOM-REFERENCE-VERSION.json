@@ -1,0 +1,79 @@
+{
+  "id": "RES-LOC-SCREENING-ROOM-REFERENCE-VERSION",
+  "recordType": "resource",
+  "title": "Use historical screening-room records to identify the exact represented copy",
+  "summary": "Record the collection’s public item URL and the specific representation being compared, then keep historic claims, current access and creative reuse as separate fields.",
+  "categories": [
+    "reference discovery",
+    "archive production",
+    "film history"
+  ],
+  "dimensions": [
+    "archive metadata",
+    "representation",
+    "rights",
+    "viewing locators"
+  ],
+  "knowledge": {
+    "fields": [
+      "Title and historical production credit as catalogued",
+      "Item URL and collection, displayed edition or file against which observation was made",
+      "Whether a soundtrack, title card or color difference is observed in this copy or substantiated as original by the catalogue",
+      "Rights note and access status, checked independently of the visual observation"
+    ],
+    "workflow": "For a design comparison, use one confirmed release or represented copy as the evidence base. If the record doesn't identify sound or restoration provenance, write 'present in viewed copy' rather than attributing it to the original production."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.loc.gov/collections/national-screening-room/about-this-collection/",
+      "medium": "collection profile",
+      "notes": "Explains the aim and mixed rights status of the historic moving-image collection.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/",
+      "medium": "indexed collection rights guidance",
+      "notes": "Identifies item restrictions and responsibility for intended reuse.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.loc.gov/apis/json-and-yaml",
+      "medium": "official metadata API documentation",
+      "notes": "Documents structured catalogue metadata, not visual inspection or reuse.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Library describes a mixed-rights public viewing collection and separately documents a structured-data API.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Bind every directly inspected shot or sound to the representation actually viewed rather than treating it as definitive original-production evidence.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Select one accessible item and compare its catalogue version description with the displayed copy. Record one re-findable locator and keep any unresolved soundtrack or restoration attribution explicit.",
+  "limitations": [
+    "No concrete item, API response or film was inspected. No rights determination shown."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

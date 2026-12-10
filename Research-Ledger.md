@@ -629,3 +629,9 @@
 - Added 1 candidate and improved 0. Library total: 293 unique records.
 - Used practitioner-tool documentation to distinguish animated texture and changed geometry. Queued a controlled readback and repeatability test. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-102.json) · [Local validation queue](Research-Queue/2026-12-10-102.json)
+
+## CI-20261210-103 · 2026-12-10 · Add the Library of Congress National Screening Room to archival research
+
+- Added 1 candidate and improved 0. Library total: 294 unique records.
+- Catalogued a new historical source and its documented metadata API; added a representation-specific viewing record. No film or API result claimed. Next: verify historical examples and rotate craft.
+- [Batch manifest](Manifests/2026-12-10-103.json) · [Local validation queue](Research-Queue/2026-12-10-103.json)

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 26,
+  "total": 27,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -884,6 +884,43 @@
         "https://www.edp.jp/works/design-talks-plus-opening-movie/",
         "https://www.edp.jp/works/jounetsu-tairiku-title-sequence-mainichi-broadcasting-system-inc/",
         "https://www.edp.jp/works/design-museum-wo-dsign-suru-title-sequence/"
+      ]
+    },
+    {
+      "id": "library-of-congress-national-screening-room",
+      "name": "Library of Congress National Screening Room",
+      "url": "https://www.loc.gov/collections/national-screening-room/about-this-collection/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "film history",
+        "archival production",
+        "editing",
+        "cinematography"
+      ],
+      "contentCategories": "Institutional curated moving-image collection with archival context and catalogue records.",
+      "searchAndFilters": "Start with the collection and item-level catalogue. Search by creator, subject and period; follow the individual item's catalogue/rights metadata.",
+      "productionCredits": "Use the catalogue and named production company where supplied; treat uncertain filmmaker attribution as unknown.",
+      "writtenEvidence": "Institutional collection description, rights notice and API documentation independently identified.",
+      "visualEvidence": "No footage or specific still inspected for inventory entry.",
+      "audiovisualEvidence": "Platform is intended for public viewing; item delivery may vary. No specific playback verified.",
+      "access": "Public collection-level information. Identify streaming/download/education restrictions at item level before using or copying anything.",
+      "licensing": "Collection spans copyrighted and public-domain material. The collection advisory is not an item-level reuse decision. Use public links only in this research; verify item, components and intended use before production.",
+      "researchValue": "Find original historic screen examples and capture release/transfer or source-version differences.",
+      "limitations": "Metadata cannot establish visual appearance, timecode, original color or creator decisions on its own.",
+      "officialApi": {
+        "status": "official_documentation_found",
+        "notes": "Library of Congress publishes a loc.gov JSON/YAML API for catalogue metadata. No exact collection request or ability to fetch footage via API tested; documentation does not grant reuse.",
+        "url": "https://www.loc.gov/apis/json-and-yaml"
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "evidenceUrls": [
+        "https://www.loc.gov/collections/national-screening-room/about-this-collection/",
+        "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/",
+        "https://www.loc.gov/apis/json-and-yaml"
       ]
     }
   ]
