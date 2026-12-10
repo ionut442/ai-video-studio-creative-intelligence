@@ -905,3 +905,9 @@
 - Added 1 candidates and improved 0. Library total: 359 unique records.
 - Used official typography and field guidance, separated interlaced output from progressive playback, and queued a realistic credit-list comparison.
 - [Batch manifest](Manifests/2026-12-10-148.json) · [Local validation queue](Research-Queue/2026-12-10-148.json)
+
+## CI-20261210-149 · 2026-12-10 · Dialogue congestion: keep the urgency and protect the words that matter
+
+- Added 2 candidates and improved 0. Library total: 361 unique records.
+- Used distinct picture and sound interviews to separate tightly adjacent lines from real overlaps, and queued controlled first-listener checks.
+- [Batch manifest](Manifests/2026-12-10-149.json) · [Local validation queue](Research-Queue/2026-12-10-149.json)

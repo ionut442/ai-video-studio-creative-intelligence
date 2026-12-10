@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-149",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-BEAR-CROSTALK-WITH-NARRATIVE-PRIORITY",
+      "type": "reference",
+      "path": "References/REF-THE-BEAR-CROSTALK-WITH-NARRATIVE-PRIORITY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CROSSTALK-CLEAN-HANDOFF-WORDS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-CROSSTALK-CLEAN-HANDOFF-WORDS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-149.json",
+  "schema": "Schemas/record.schema.json"
+}

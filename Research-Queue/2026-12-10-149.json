@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-149",
+  "queue": [
+    {
+      "id": "Q-20261210-149-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-BEAR-CROSTALK-WITH-NARRATIVE-PRIORITY"
+      ],
+      "reason": "No episode material or podcast audio reviewed.",
+      "completionEvidence": "Permitted version and distinct locators for near adjacency, true overlap and clean room tone."
+    },
+    {
+      "id": "Q-20261210-149-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CROSSTALK-CLEAN-HANDOFF-WORDS"
+      ],
+      "reason": "No original multitrack fixture tested.",
+      "completionEvidence": "Three matched levels, word recollection and sound-continuity notes across a reverse cut."
+    }
+  ]
+}

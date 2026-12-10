@@ -1,0 +1,80 @@
+{
+  "id": "TEC-CROSSTALK-CLEAN-HANDOFF-WORDS",
+  "recordType": "technique",
+  "title": "Protect the words that carry the beat in overlapping dialogue",
+  "summary": "Keep expressive congestion but give the important line enough room to remain understood, even when the picture cuts into another take mid-interruption.",
+  "categories": [
+    "dialogue editing",
+    "sound mixing",
+    "editorial QA"
+  ],
+  "dimensions": [
+    "split sources",
+    "turn density",
+    "overlap",
+    "speech comprehension"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Mark primary story words, competitive voiced texture and interruptions that are themselves plot events. Use one original take as pacing backbone; keep alternate track/source labels before trimming.",
+      "Test a close but non-overlapping version, one with paired overlap only where it adds character, and one with dense crosstalk. Preserve identical picture and core dialogue; compare at comparable output level.",
+      "If a reverse cut jumps mid-word or swaps space, first compare a clean alternative from owned independent captures, or continue the appropriate audio across the cut. Don't sum closely related mics blindly; check combing, articulation, perspective and gaps.",
+      "Keep a short room tone or similarly consistent air around the edit. Review with picture, then audio-only, at comfortable playback on a small speaker as well as work monitors."
+    ],
+    "acceptance": "Without prompting, listeners recover the primary words and who's speaking while still describing the intended urgency. The clean backbone survives and alternate fragments remain traceable for later mix."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/blog/aotc/art-of-the-cut-with-the-editors-of-hulus-the-bear/",
+      "accessed": "2026-12-10",
+      "medium": "editor interview",
+      "notes": "Describes choosing an appropriate backbone take."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awardsdaily.com/2024/08/08/the-emmy-nominated-sound-team-of-the-bear-on-creating-and-controlling-the-chaos-and-occasional-quiet-of-the-groundbreaking-series/",
+      "accessed": "2026-12-10",
+      "medium": "sound team interview",
+      "notes": "Distinguishes rapid turns and crossover seams in true overlap."
+    },
+    {
+      "id": "S3",
+      "url": "https://izotope.com/community/blog/the-bear",
+      "accessed": "2026-12-10",
+      "medium": "dialogue and mix interview",
+      "notes": "Describes recorded sources and seamless end goal."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Multiple source options and very close dialogue spacing are both described by practitioners; neither proves overlapping words inevitably read.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Testing tight turns separately from actual overlaps isolates intelligibility from overall speed.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-BEAR-CROSTALK-WITH-NARRATIVE-PRIORITY",
+    "TEC-SOUND-BRIDGE",
+    "TEC-SOUND-MASS-WITHOUT-SUB-ONLY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use two volunteers or tracks recorded locally with their agreement, speaking fictional short lines. Compare the readability of target words rather than setting a fixed loudness difference.",
+  "limitations": [
+    "No fixture recorded or tested. Playback-comparison proposal is not an accessibility or loudness certification."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

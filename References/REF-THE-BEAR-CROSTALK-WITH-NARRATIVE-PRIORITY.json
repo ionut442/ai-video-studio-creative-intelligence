@@ -1,0 +1,89 @@
+{
+  "id": "REF-THE-BEAR-CROSTALK-WITH-NARRATIVE-PRIORITY",
+  "recordType": "reference",
+  "title": "The Bear: distinguish rapid turn-taking from true dialogue overlap",
+  "summary": "Picture and sound contributors describe preserving a believable conversational backbone, then choosing which words and overlaps need an isolated editorial or mix decision.",
+  "categories": [
+    "television editing",
+    "dialogue editorial",
+    "sound design"
+  ],
+  "dimensions": [
+    "crosstalk",
+    "intelligibility",
+    "production takes",
+    "viewpoint"
+  ],
+  "knowledge": {
+    "contributors": "Joanna Naugle and Adam Epstein (picture editing, referenced seasons); Scott D. Smith (production sound), Evan Benjamin (dialogue edit), Steve Giammaria (supervising sound/mix), per interviews.",
+    "case": [
+      "For the series’ early material, Naugle describes choosing a strong paced take as a backbone rather than manufacturing all urgency from isolated words.",
+      "Discussing Fishes, Giammaria and Benjamin distinguish tightly adjacent lines from some genuinely simultaneous phrases; a cut across an actual overlap may create a hard dialogue edit problem.",
+      "Production coverage extends possibilities, but Benjamin says the intended assembled result shouldn't sound like a switch between takes and mics."
+    ],
+    "caution": "Account-based distinction, not a counted breakdown of lines or the suggestion that every overlapping phrase must remain separately intelligible at the same moment."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/blog/aotc/art-of-the-cut-with-the-editors-of-hulus-the-bear/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand picture-editor interview",
+      "notes": "Backbone take and production of crowded dialogue."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awardsdaily.com/2024/08/08/the-emmy-nominated-sound-team-of-the-bear-on-creating-and-controlling-the-chaos-and-occasional-quiet-of-the-groundbreaking-series/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound-team interview",
+      "notes": "Fishes turn-taking and an audio seam when picture cuts into a reverse."
+    },
+    {
+      "id": "S3",
+      "url": "https://izotope.com/community/blog/the-bear",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound-team interview",
+      "notes": "Roles, emphasis priorities and avoiding audible source changes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Naugle reports leaning on a suitably paced backbone take; the invited sound team reports that close turns can give an impression of more overlap than is literally present.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Benjamin explains using multiple inputs while seeking a coherent sense of one recording.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Preserve the expressive timing of the situation, reserving isolated remedial work for lines where ambiguity harms comprehension or a seam is audible.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CROSSTALK-CLEAN-HANDOFF-WORDS",
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Create a cut-side note distinguishing the intended primary voice, tightly adjacent reply and overlapping texture. Test whether a new listener can report the urgent line, not merely whether the scene feels loud.",
+  "limitations": [
+    "No episode audio compared or measured. No plug-in, settings or mic counts adopted as recommendations."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
