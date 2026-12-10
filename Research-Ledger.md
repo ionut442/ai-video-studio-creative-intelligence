@@ -593,3 +593,9 @@
 - Added 2 candidates and improved 0. Library total: 287 unique records.
 - Inspected two artist-published MUXIC stills and compared their roles with Hornet’s documented event opener. No animation timings claimed. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-96.json) · [Local validation queue](Research-Queue/2026-12-10-96.json)
+
+## CI-20261210-97 · 2026-12-10 · Typography delivery: chroma sampling and thin saturated edges
+
+- Added 1 candidate and improved 0. Library total: 288 unique records.
+- Used documented pixel layouts to propose a master-versus-delivery edge check. No video encoded. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-97.json) · [Local validation queue](Research-Queue/2026-12-10-97.json)

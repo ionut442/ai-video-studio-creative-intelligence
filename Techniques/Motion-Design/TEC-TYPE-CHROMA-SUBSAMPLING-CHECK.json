@@ -1,0 +1,76 @@
+{
+  "id": "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+  "recordType": "technique",
+  "title": "Test thin saturated graphics in the actual delivery chroma format",
+  "summary": "Thin coloured strokes can rely on colour difference where brightness contrast is weak. Compare compositing output with the actual delivery encode before judging edge softness or contrast as a font problem.",
+  "categories": [
+    "typography",
+    "colour",
+    "delivery QA"
+  ],
+  "dimensions": [
+    "chroma subsampling",
+    "edge legibility",
+    "lower thirds",
+    "encode comparison"
+  ],
+  "knowledge": {
+    "cases": [
+      "One flat control with strong light/dark separation.",
+      "One saturated accent on a close-luma background.",
+      "Original title and rule variants with wider strokes or a restrained neutral keyline."
+    ],
+    "method": [
+      "Keep crop, raster size, content, colour management, and bit depth comparable while isolating the chroma sampling change where possible.",
+      "Check the reported pixel format rather than deriving it from the extension or brand name alone.",
+      "Review the original master and final encoded rendition at 1× and at the smallest viewing size. Distinguish softness, edge colour bleeding and motion flicker from incorrect colour tags or post-scaling.",
+      "If only the delivered edge fails, change luma separation, stroke width, spacing or the sampling path allowed by the destination. Do not expect encoding an already subsampled input into a richer format to reconstruct missing original detail."
+    ],
+    "acceptance": "Important characters, punctuation and fine rules remain distinct in both still and moving states without depending on hue alone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/medfound/recommended-8-bit-yuv-formats-for-video-rendering",
+      "medium": "Microsoft pixel format documentation",
+      "notes": "Contrasts full sampling, horizontal 4:2:2 chroma downsampling and horizontal-plus-vertical 4:2:0.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://support.apple.com/en-by/guide/final-cut-pro/ver90ba496f/mac",
+      "medium": "Apple codec glossary",
+      "notes": "Distinguishes 4:2:2 image sources and full-resolution 4:4:4:4 variants used for graphics/composites. Not a delivery mandate.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Microsoft describes lower spatial chroma sampling than luma in 4:2:2 and 4:2:0 formats and shows the direction of subsampling.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A true delivery comparison of both brightness-led and hue-led thin marks can isolate a fragile design from an editor-preview issue.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAIN-MASTER-ENCODE-PAIR",
+    "RES-AE-GLYPH-STROKE-ORDER",
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Render original title fixtures with tight and generous strokes over dark and similar-luma background cards. Encode controlled comparisons with source and delivered chroma recorded; freeze on repeated frame locators and test normal-speed reading.",
+  "limitations": [
+    "No codec or final platform rendition tested here. Perceived results vary with scaling, codec and display."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
