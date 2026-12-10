@@ -881,3 +881,9 @@
 - Added 2 candidates and improved 0. Library total: 354 unique records.
 - Compared two maker stage photographs, documented a difference from written ADOY notes, and added W(N)K as a rights-reserved discovery source. No playback or timed show verification.
 - [Batch manifest](Manifests/2026-12-10-144.json) · [Local validation queue](Research-Queue/2026-12-10-144.json)
+
+## CI-20261210-145 · 2026-12-10 · Pickup briefs: preserve what comes before and after the edit
+
+- Added 1 candidates and improved 0. Library total: 355 unique records.
+- Adapted first-person second-unit guidance into a neutral tabletop comparison and distinguished production notes from unverified project footage.
+- [Batch manifest](Manifests/2026-12-10-145.json) · [Local validation queue](Research-Queue/2026-12-10-145.json)

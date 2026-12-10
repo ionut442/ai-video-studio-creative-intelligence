@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-145",
+  "queue": [
+    {
+      "id": "Q-20261210-145-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS"
+      ],
+      "reason": "No independent pickup fixture tested.",
+      "completionEvidence": "Two versions cut into the same originals; record hand continuity, cue timing and whether viewers can explain the insert."
+    }
+  ]
+}

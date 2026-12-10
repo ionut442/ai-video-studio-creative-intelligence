@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-145",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS",
+      "type": "playbook",
+      "path": "Playbooks/PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-145.json",
+  "schema": "Schemas/record.schema.json"
+}

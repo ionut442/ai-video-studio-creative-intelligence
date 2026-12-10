@@ -1,0 +1,72 @@
+{
+  "id": "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS",
+  "recordType": "playbook",
+  "title": "Brief pickups against both neighboring shots",
+  "summary": "Record not just how a pickup should look but which cut it replaces or supports, what came immediately before it, and which details the next shot requires.",
+  "categories": [
+    "production",
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "second-unit continuity",
+    "screen direction",
+    "lighting handoff",
+    "shot intent"
+  ],
+  "knowledge": {
+    "brief": [
+      "Provide episode/sequence and current cut version plus shot IDs or still pairs for start and finish. Describe what information this insert adds or delays. Identify likely prev/next if the cut is not fixed, and label that dependency.",
+      "Match screen direction, movement entry/exit, subject distance, gesture or hand state and lighting direction before copying grade. Note intended exposure and monitoring transform, not just RGB values from a web still.",
+      "Ask for a base pass made to cut in and a deliberately contrasting option only if useful. Leave comfortable source handles without prescribing a universal duration. Preserve sound perspective or a clean bed if the edit needs one."
+    ],
+    "review": [
+      "Play before→pickup→after rather than comparing thumbnails alone. Check orientation and gesture in motion, then grade using the agreed pipeline.",
+      "Ask an editor unfamiliar with the pickup to say why that close view occurs. If it reads as unrelated or accidentally reveals information early, restore the intentional shot or make a correctly motivated replacement."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/post/shot-craft/the-ins-and-outs-of-2nd-unit/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand ASC crew interviews",
+      "notes": "Three cinematographers discuss adjacent cuts, access to dailies, information from first unit and shared monitoring information."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/article/suspiria-season-of-the-witch/",
+      "accessed": "2026-12-10",
+      "medium": "indexed cinematography production account",
+      "notes": "Indexed text attributes pickup reference in Suspiria to first-unit shot-list and lighting-plot information; the direct text lookup did not load."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bleibtreu directly recommends thinking about the previous and following cuts; colleagues discuss production contacts, dailies and continuity references.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pairing the two cut neighbors with a one-sentence job and source handles makes it easier to tell matching errors from narrative-placement errors.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT",
+    "TEC-REACTION-STITCH-WITHOUT-AN-INSERT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Shoot a safe tabletop action and have a second person reproduce a hand-detail pickup using the brief. Compare against instructions that provide only a style still.",
+  "limitations": [
+    "No actual teams contacted or scenes tested. The rate or duration of pickups and project-specific matching values are not inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
