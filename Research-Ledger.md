@@ -1667,3 +1667,9 @@
 - Added 2 candidates and improved 0. Library total: 546 unique records.
 - Three direct Tajik animation stills and firsthand case notes; technical transfer examples are original and small-scale.
 - [Batch manifest](Manifests/2026-12-10-275.json) · [Local validation queue](Research-Queue/2026-12-10-275.json)
+
+## CI-20261210-276 · 2026-12-10 · Bukhara Biennial: compare an invitation with sampled kinetic date states
+
+- Added 1 candidate and improved 0. Library total: 547 unique records.
+- Directly inspected two static assets and multiple visual states of the public studio animation. No sequence duration or licensed asset transfer claimed.
+- [Batch manifest](Manifests/2026-12-10-276.json) · [Local validation queue](Research-Queue/2026-12-10-276.json)

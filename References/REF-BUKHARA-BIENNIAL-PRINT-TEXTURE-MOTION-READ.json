@@ -1,0 +1,99 @@
+{
+  "id": "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+  "recordType": "reference",
+  "title": "Bukhara Biennial: use the same print texture with a different reading path in motion",
+  "summary": "Studio Manuel Raeder’s project separates a compact stacked-letter mark from text carried on irregular illustrated shapes; sampled animation introduces a different role for the event date.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "print-to-motion",
+    "textural illustration",
+    "information timing"
+  ],
+  "knowledge": {
+    "credits": "The commissioning biennial lists Studio Manuel Raeder for graphic design; the project credits Oyjon Khayrullaeva for organ illustrations. The observation here is on the documented invitation and animated Uzbek artwork; it does not infer a production role for every visible motif.",
+    "comparison": "The condensed mark is four dark B forms descending on a diagonal. The upright invitation separately places white text groups across irregular pale-blue zones on green and includes the small diagonal mark. The orange horizontal animated artwork has different sampled states with irregular pale forms, partly obstructed decorative typography, and a larger plain single-line date in later sampled states.",
+    "transfer": "Keep the graphic surface and its reading order separate. Let a texture cover decorative typography during an expressive phase, but provide an independently readable information hold. Do not copy the poster layout into a horizontal loop mechanically."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://manuelraeder.com/project/bukhara-biennial-recipes-for-broken-hearts/",
+      "accessed": "2026-12-10",
+      "medium": "credited design studio case",
+      "notes": "Identity and relevant maker credits."
+    },
+    {
+      "id": "S2",
+      "url": "https://bukharabiennial.uz/en/bb2025/imprint",
+      "accessed": "2026-12-10",
+      "medium": "commissioner credits",
+      "notes": "Confirms studio role."
+    },
+    {
+      "id": "S3",
+      "url": "https://cdn.manuelraeder.com/wp-content/uploads/Bukhara-Biennial_short-version-logo_black-3-02.png",
+      "accessed": "2026-12-10",
+      "medium": "public mark directly inspected",
+      "notes": "Condensed diagonal mark."
+    },
+    {
+      "id": "S4",
+      "url": "https://cdn.manuelraeder.com/wp-content/uploads/250821_Bukhara-Biennial_Opening-Invitation_01.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public invitation directly inspected",
+      "notes": "Vertical print specimen, separated copy regions."
+    },
+    {
+      "id": "S5",
+      "url": "https://cdn.manuelraeder.com/wp-content/uploads/BBBB_horizontal_4K_ORANGE_UZ-Animated-Image-Small.gif",
+      "accessed": "2026-12-10",
+      "medium": "public animated file visually sampled",
+      "notes": "Separate visual snapshots; no exact GIF frame indices, timing or seam verified."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The compact mark and layout are distinct: diagonal lettering is a small element in the invitation, where copy moves among irregular shapes.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The animated samples include texture alone, decorative text partly behind shapes, and a large plain date line above the same kind of imagery.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Multiple reading roles can preserve print texture without making the date depend on it.",
+      "sourceIds": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
+    "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES",
+    "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original ink textures and a fictitious calendar. Prepare a poster and horizontal loop using the same two image roles. Animate only the decorative field during the date hold, then compare against a version where the date overlaps moving texture. Evaluate silent viewing and static contrast in worst sampled poses.",
+  "limitations": [
+    "Two static assets and separate browser samples of one animated file; no exact event dates recommended, sequence timing measured or source production assets copied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

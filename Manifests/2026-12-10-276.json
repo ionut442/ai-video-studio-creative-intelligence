@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-276",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+      "type": "reference",
+      "path": "References/REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-276.json",
+  "schema": "Schemas/record.schema.json"
+}

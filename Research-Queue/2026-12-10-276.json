@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-276",
+  "queue": [
+    {
+      "id": "Q-20261210-276-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ"
+      ],
+      "reason": "Check distinct reading paths on actual original print and motion drafts.",
+      "completionEvidence": "Approved still, fully legible date hold and weakest-contrast sample in each aspect ratio."
+    }
+  ]
+}
