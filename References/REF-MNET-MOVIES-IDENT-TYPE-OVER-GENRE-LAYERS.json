@@ -1,0 +1,76 @@
+{
+  "id": "REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS",
+  "recordType": "reference",
+  "title": "M-Net Movies: separate genre energy from the promo’s legible fact",
+  "summary": "BlackBelt’s public project imagery combines large type, hand-drawn accents and faces in a South African channel package. The project stills show separate information and expressive roles without revealing how long each role is readable.",
+  "categories": [
+    "broadcast graphics",
+    "television promo",
+    "South Africa"
+  ],
+  "dimensions": [
+    "copy hierarchy",
+    "overlay occlusion",
+    "rest state",
+    "contrast"
+  ],
+  "knowledge": {
+    "contributors": "BlackBelt identifies Originators and Mnet as the client/commission context and names Jono Skelton as designer in the case copy. Full credits are not supplied.",
+    "locators": "Public page stills immediately below embedded clip: partial Sunday/evening tile at left, orange single-word tile at right; first full-width Action Movies carousel still labeled ‘For website_Comp 1_2026-04-18_16.15.39’. Filename is a locator, not a timecode.",
+    "contrast": "Some effects ride across foreground text and a person. The actual fraction of each shot with unoccluded critical information is not visible from these examples."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://black-belt.co.za/2026/04/18/mnet-movies/",
+      "accessed": "2026-12-10",
+      "medium": "maker case text and three directly inspected public image regions",
+      "notes": "Images include a partially cropped schedule graphic, orange graphic tile, and a full-width promo specimen. Private embed not accessed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still combines large orange and smaller white display words at left, a darkly lit face at right, and bright white drawn accents across both.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two other webpage graphics present different priorities: oversized directionally cropped day/time text over a glowing background and one dark word against flat orange diagonals.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker identifies this as 2023 channel promo branding.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Brand energy and required tune-in information can be different layers with different readability budgets.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY",
+    "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design an original genre package with bright accent, featured subject and practical information in different groups, then test a clean version where the latter remains independently visible.",
+  "limitations": [
+    "Public graphic samples only; no tested flash frequency, on-air placement, audio, transition behavior or video duration. The embedded clip was labelled private and not accessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

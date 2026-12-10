@@ -1139,3 +1139,9 @@
 - Added 1 candidate and improved 1. Library total: 416 unique records.
 - Compared three public studio stills, improved the match-cut comparison, and verified a Mumbai title-design catalogue.
 - [Batch manifest](Manifests/2026-12-10-187.json) · [Local validation queue](Research-Queue/2026-12-10-187.json)
+
+## CI-20261210-188 · 2026-12-10 · M-Net Movies: let genre graphics energize the frame without hiding the schedule
+
+- Added 2 candidates and improved 0. Library total: 418 unique records.
+- Inspected public portfolio imagery, did not access the private embed, and designed an original quiet-versus-expressive promo test.
+- [Batch manifest](Manifests/2026-12-10-188.json) · [Local validation queue](Research-Queue/2026-12-10-188.json)

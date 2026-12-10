@@ -1,0 +1,58 @@
+{
+  "id": "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY",
+  "recordType": "technique",
+  "title": "Proof genre-graphics accents without surrendering the schedule",
+  "summary": "Keep expressive marks separate from the viewer’s action or tune-in information. Compare a clean lockup with a single bounded non-flashing accent layer before adding production complexity.",
+  "categories": [
+    "motion typography",
+    "promo graphics",
+    "readability QA"
+  ],
+  "dimensions": [
+    "priority bands",
+    "graphic overlap",
+    "silent proof",
+    "fallback"
+  ],
+  "knowledge": {
+    "fixture": "Fictional broadcast card with an original face-free or licensed illustration, genre word and made-up day/time. Keep separate lanes for large genre, brand and practical copy. No brand graphics borrowed.",
+    "variants": [
+      "Clean baseline, no accent; moderate non-flashing accent excluding text; expressive accent that crosses only the decorative layer, with protected text and a clear still state.",
+      "Use different visual weights or cutoff positions for subject art and scene effects. Either reserve a calm band or change cue timing before allowing any effect to hide the schedule.",
+      "Check grayscale, smallest actual viewing size, reduced-motion fallback and longest practical line. If considering flashing elsewhere use the appropriate destination review and safe alternative; static drawings of lightning do not establish temporal behavior."
+    ],
+    "acceptance": "A first-time viewer identifies the genre and day/time from the intended read state and remembers the organizer; no accessibility or clarity impact from the optional accent."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://black-belt.co.za/2026/04/18/mnet-movies/",
+      "accessed": "2026-12-10",
+      "medium": "first-party brand case and public stills",
+      "notes": "Observed title-versus-effect layering. The production procedure and baseline are original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating decorative cuts from the scheduling read makes the energetic version and still fallback directly comparable.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS",
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+    "RES-W3C-FLASH-REVIEW",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make two crops with the actual expected interface overlays, ask viewers to transcribe the time without pausing, and leave the neutral variant available by default.",
+  "limitations": [
+    "No motion or flash fixture created. Accessibility compliance cannot be established from a still or a subjective check alone."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

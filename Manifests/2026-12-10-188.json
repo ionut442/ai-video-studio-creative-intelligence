@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-188",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS",
+      "type": "reference",
+      "path": "References/REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-188.json",
+  "schema": "Schemas/record.schema.json"
+}

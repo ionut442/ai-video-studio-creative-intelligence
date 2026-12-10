@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-188",
+  "queue": [
+    {
+      "id": "Q-20261210-188-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS"
+      ],
+      "reason": "Embedded video private; no retry or access request.",
+      "completionEvidence": "An authorized project version, with specific readable states and separate temporal assessment if available."
+    },
+    {
+      "id": "Q-20261210-188-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY"
+      ],
+      "reason": "Owned promo specimens not created.",
+      "completionEvidence": "Wide/tall readable day and time with non-flashing creative accents and fallback."
+    }
+  ]
+}
