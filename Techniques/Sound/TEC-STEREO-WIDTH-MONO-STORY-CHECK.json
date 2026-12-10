@@ -26,7 +26,28 @@
       "A meter is a diagnostic, not proof that a named sound remains intelligible.",
       "Sonic pleasure from optional spatial layers need not be identical in mono if the event and direction-independent meaning still register."
     ],
-    "acceptance": "The intended cue can still be identified at its exact point in both playback conditions. The stereo version still conveys useful depth or width and neither is favored merely by louder playback."
+    "acceptance": "The intended cue can still be identified at its exact point in both playback conditions. The stereo version still conveys useful depth or width and neither is favored merely by louder playback.",
+    "measuredFixture": {
+      "scope": "One second of generated 48 kHz stereo. FFmpeg 7.1.6 pan, then astats overall RMS. Amplitudes normalized to 1. No source material or speakers involved.",
+      "method": "Compare left-only pan with mono = 0.5*FL + 0.5*FR. The in-phase and polarity-opposed cases use equal amplitude 0.10 at 440 Hz per channel. The dry-plus option keeps that 440 Hz signal in phase and adds an amplitude 0.05, polarity-opposed 880 Hz component.",
+      "rows": [
+        {
+          "case": "in-phase",
+          "leftRmsDb": -23.0103,
+          "sumRmsDb": -23.0103
+        },
+        {
+          "case": "opposed only",
+          "leftRmsDb": -23.0103,
+          "sumRmsDb": "-infinity (silence)"
+        },
+        {
+          "case": "in-phase dry plus opposed layer",
+          "leftRmsDb": -22.0412,
+          "sumRmsDb": -23.0103
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -42,6 +63,20 @@
       "medium": "Adobe Audition documentation",
       "notes": "Documents phase-analysis tools as diagnostics for audio channels.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#pan",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg documentation",
+      "notes": "Explicit channel weighting in the pan filter."
+    },
+    {
+      "id": "S4",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#astats",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg documentation",
+      "notes": "Audio statistics including RMS; the fixture was independently run."
     }
   ],
   "observations": [
@@ -56,6 +91,14 @@
       "classification": "proposed_interpretation",
       "claim": "Check actual narrative cue survival instead of using a master correlation reading as a pass/fail criterion.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "A controlled average fold in FFmpeg canceled the identical polarity-inverted signal completely. The same average retained the coherent dry signal when the opposing spectral layer was added. Neither left-solo measurement showed silence.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -65,11 +108,11 @@
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use original center dialogue or a dry contact sound plus a stereo ambience. Compare one ordinary mix and one exaggerated width variant, then locate the failing part at matched level and revise only that stem.",
   "limitations": [
-    "No mix auditioned and no tool or codec locally verified. Follow the intended outlet’s actual downmix if a delivery spec requires it."
+    "Original sine fixture measured numerically; no sound was auditioned. It is not a loudness, audibility or delivery compatibility test, and it does not represent every stereo device or downmix policy."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

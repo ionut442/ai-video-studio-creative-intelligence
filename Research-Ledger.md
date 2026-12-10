@@ -1601,3 +1601,9 @@
 - Added 0 candidates and improved 1. Library total: 536 unique records.
 - Added directly observed differences with exact public still locations; no inference that the images are adjacent or representative of every interior.
 - [Batch manifest](Manifests/2026-12-10-264.json) · [Local validation queue](Research-Queue/2026-12-10-264.json)
+
+## CI-20261210-265 · 2026-12-10 · Measure stereo-to-mono cue survival with an original synthetic FFmpeg fixture
+
+- Added 0 candidates and improved 1. Library total: 536 unique records.
+- Executed three original stereo cases and six left/mono RMS measurements in FFmpeg; no claimed auditory review.
+- [Batch manifest](Manifests/2026-12-10-265.json) · [Local validation queue](Research-Queue/2026-12-10-265.json)

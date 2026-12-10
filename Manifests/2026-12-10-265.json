@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-265",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-STEREO-WIDTH-MONO-STORY-CHECK",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-STEREO-WIDTH-MONO-STORY-CHECK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-10-265.json",
+  "schema": "Schemas/record.schema.json"
+}

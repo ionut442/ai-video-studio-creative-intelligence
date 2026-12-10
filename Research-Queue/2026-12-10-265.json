@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-265",
+  "queue": [
+    {
+      "id": "Q-20261210-265-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+      ],
+      "reason": "Take the measured cancellation check to an actual owned story cue, using the destination fold.",
+      "completionEvidence": "Stereo and mono playback review at matched level, with measured cue proxies and actual intelligibility logged separately."
+    }
+  ]
+}
