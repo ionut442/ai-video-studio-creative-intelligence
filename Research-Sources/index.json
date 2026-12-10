@@ -905,13 +905,13 @@
       "productionCredits": "Use the catalogue and named production company where supplied; treat uncertain filmmaker attribution as unknown.",
       "writtenEvidence": "Institutional collection description, rights notice and API documentation independently identified.",
       "visualEvidence": "No footage or specific still inspected for inventory entry.",
-      "audiovisualEvidence": "Platform is intended for public viewing; item delivery may vary. No specific playback verified.",
+      "audiovisualEvidence": "Official Market Street upload listing checked; browser playback did not render. No film frame or audio attributed.",
       "access": "Public collection-level information. Identify streaming/download/education restrictions at item level before using or copying anything.",
       "licensing": "Collection spans copyrighted and public-domain material. The collection advisory is not an item-level reuse decision. Use public links only in this research; verify item, components and intended use before production.",
       "researchValue": "Find original historic screen examples and capture release/transfer or source-version differences.",
       "limitations": "Metadata cannot establish visual appearance, timecode, original color or creator decisions on its own.",
       "officialApi": {
-        "status": "official_documentation_found",
+        "status": "documented_platform_api",
         "notes": "Library of Congress publishes a loc.gov JSON/YAML API for catalogue metadata. No exact collection request or ability to fetch footage via API tested; documentation does not grant reuse.",
         "url": "https://www.loc.gov/apis/json-and-yaml"
       },

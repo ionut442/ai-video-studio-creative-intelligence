@@ -635,3 +635,9 @@
 - Added 1 candidate and improved 0. Library total: 294 unique records.
 - Catalogued a new historical source and its documented metadata API; added a representation-specific viewing record. No film or API result claimed. Next: verify historical examples and rotate craft.
 - [Batch manifest](Manifests/2026-12-10-103.json) · [Local validation queue](Research-Queue/2026-12-10-103.json)
+
+## CI-20261210-104 · 2026-12-10 · Early traveling viewpoints: bind the copy and plan a readable arrival
+
+- Added 2 candidates and improved 1. Library total: 296 unique records.
+- Compared two item records, checked the official upload listing, and updated the archival resource. Direct playback did not render and remains queued; no imagery or timing measurements claimed.
+- [Batch manifest](Manifests/2026-12-10-104.json) · [Local validation queue](Research-Queue/2026-12-10-104.json)

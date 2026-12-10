@@ -1,0 +1,76 @@
+{
+  "id": "TEC-TRAVELLING-FRAME-ROUTE-AND-ARRIVAL",
+  "recordType": "technique",
+  "title": "Give a traveling frame a clear route and arrival state",
+  "summary": "Movement can replace several edits when the viewer can identify a stable axis, passing landmarks and a destination. Design these readability states separately from the means of camera transport.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "route",
+    "landmarks",
+    "arrival",
+    "parallax"
+  ],
+  "knowledge": {
+    "beats": {
+      "establish": "Hold a recognizable central route or spatial reference at the start.",
+      "travel": "As near details cross the frame, keep one distance anchor long enough for the viewer to tell which way the viewpoint is moving.",
+      "arrival": "Slow, stop, or cut to a distinct destination only if viewers can name what has changed."
+    },
+    "variants": [
+      "Wide route emphasizing landmarks",
+      "Constrained route emphasizing passing boundaries",
+      "Simple map or designed card that makes the path clearer without unnecessary camera travel"
+    ],
+    "test": "Keep length and route fixed while comparing stable and unstable anchors. Ask first-time viewers to sketch the route and identify the destination before explaining it."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blogs.loc.gov/now-see-hear/2026/04/a-tale-of-two-films-the-san-francisco-earthquake-1906-before-and-after/",
+      "medium": "Library of Congress article",
+      "notes": "Documents an early perspective whose camera travels along a street route.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.loc.gov/item/00694394/",
+      "medium": "indexed archive catalogue",
+      "notes": "Documents distinct enclosed route and mobile camera perspective.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The records attribute two early camera views to movement along routes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable spatial axis and a distinguishable arrival can let the moving frame carry otherwise necessary orientation cuts.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LOC-EARLY-ROUTE-MOTION-COMPARISON",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+    "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a tabletop camera exercise or original animation for one safe path with two landmarks. Compare versions and log which reference anchors viewers noticed.",
+  "limitations": [
+    "No shot playback or physical route experiment completed. The technique is a proposed transfer, not a description of exact frames in the reference films."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

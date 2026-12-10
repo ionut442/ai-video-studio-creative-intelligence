@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-104",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LOC-EARLY-ROUTE-MOTION-COMPARISON",
+      "type": "reference",
+      "path": "References/REF-LOC-EARLY-ROUTE-MOTION-COMPARISON.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TRAVELLING-FRAME-ROUTE-AND-ARRIVAL",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-TRAVELLING-FRAME-ROUTE-AND-ARRIVAL.json",
+      "version": 1
+    },
+    {
+      "id": "RES-LOC-SCREENING-ROOM-REFERENCE-VERSION",
+      "type": "resource",
+      "path": "Resources/RES-LOC-SCREENING-ROOM-REFERENCE-VERSION.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-LOC-SCREENING-ROOM-REFERENCE-VERSION"
+  ],
+  "queue": "Research-Queue/2026-12-10-104.json",
+  "schema": "Schemas/record.schema.json"
+}

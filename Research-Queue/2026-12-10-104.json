@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-104",
+  "queue": [
+    {
+      "id": "Q-20261210-104-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LOC-EARLY-ROUTE-MOTION-COMPARISON",
+        "RES-LOC-SCREENING-ROOM-REFERENCE-VERSION"
+      ],
+      "reason": "Archive item returned HTTP 503; official upload buffered without displaying footage.",
+      "completionEvidence": "Stable copy ID and directly verified landmarks or time locators."
+    },
+    {
+      "id": "Q-20261210-104-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TRAVELLING-FRAME-ROUTE-AND-ARRIVAL"
+      ],
+      "reason": "No original route exercise completed.",
+      "completionEvidence": "Two tabletop or simulated route variants and viewer-reported anchors/arrival."
+    }
+  ]
+}

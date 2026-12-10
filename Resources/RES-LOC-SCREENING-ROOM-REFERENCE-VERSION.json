@@ -21,7 +21,8 @@
       "Whether a soundtrack, title card or color difference is observed in this copy or substantiated as original by the catalogue",
       "Rights note and access status, checked independently of the visual observation"
     ],
-    "workflow": "For a design comparison, use one confirmed release or represented copy as the evidence base. If the record doesn't identify sound or restoration provenance, write 'present in viewed copy' rather than attributing it to the original production."
+    "workflow": "For a design comparison, use one confirmed release or represented copy as the evidence base. If the record doesn't identify sound or restoration provenance, write 'present in viewed copy' rather than attributing it to the original production.",
+    "representationExample": "The official Market Street upload has a visible catalog-linked duration of 8:39, but the reproduced footage did not load. Bind this duration to the upload listing, not the original or another scan."
   },
   "sources": [
     {
@@ -44,6 +45,13 @@
       "medium": "official metadata API documentation",
       "notes": "Documents structured catalogue metadata, not visual inspection or reuse.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.youtube.com/watch?v=jZpKqOoMpnk",
+      "accessed": "2026-12-10",
+      "medium": "official publisher listing and player metadata",
+      "notes": "Opened listing; playback remained buffering; no video or audio observed."
     }
   ],
   "observations": [
@@ -64,7 +72,8 @@
   ],
   "relatedIds": [
     "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
-    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION",
+    "REF-LOC-EARLY-ROUTE-MOTION-COMPARISON"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Select one accessible item and compare its catalogue version description with the displayed copy. Record one re-findable locator and keep any unresolved soundtrack or restoration attribution explicit.",
@@ -75,5 +84,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

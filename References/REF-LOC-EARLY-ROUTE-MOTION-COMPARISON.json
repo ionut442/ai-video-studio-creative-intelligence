@@ -1,0 +1,84 @@
+{
+  "id": "REF-LOC-EARLY-ROUTE-MOTION-COMPARISON",
+  "recordType": "reference",
+  "title": "Early traveling-camera views — public street versus enclosed route",
+  "summary": "Two Library of Congress records document early moving viewpoints. Distinguish the motion premise and represented version from any unverified playback appearance.",
+  "categories": [
+    "cinematography",
+    "film history",
+    "editing"
+  ],
+  "dimensions": [
+    "moving viewpoint",
+    "spatial orientation",
+    "archive version",
+    "route"
+  ],
+  "knowledge": {
+    "market": "The Library attributes the street journey to the Miles Brothers and describes its forward view from a cable car. Catalogue item 00694408; official streaming upload displays 8:39, which is not an original runtime claim.",
+    "subway": "Catalogue item 00694394 / digital ID ntscrm.01810601 identifies a rail journey and describes how the mobile viewpoint and separately provided light were achieved. Indexed catalogue runtime is conditional on presentation at 15 fps, not a measured browser duration.",
+    "comparison": "A forward-moving frame can carry anticipation through recognizable public landmarks or through relative position and passage in an enclosed route. These are comparison hypotheses to test in the actual films."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.loc.gov/item/00694408/",
+      "medium": "indexed item-level archive metadata; browser item returned 503",
+      "notes": "Item title, attribution and representation pointer only.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=jZpKqOoMpnk",
+      "medium": "official upload landing page and player metadata",
+      "notes": "Visible listing and runtime 8:39; player buffered without showing film frames.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.loc.gov/item/00694394/",
+      "medium": "indexed official catalogue record",
+      "notes": "Records digital ID, credited work, presentation rate and mobile viewpoint.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://blogs.loc.gov/now-see-hear/2026/04/a-tale-of-two-films-the-san-francisco-earthquake-1906-before-and-after/",
+      "medium": "Library of Congress curatorial article text",
+      "notes": "Gives the documented street route setup and separate historic context.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The archive documents moving viewpoints on two routes. The official Market Street upload and the archive item catalogue address different representations.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "unknown_or_unverified",
+      "claim": "No archived video frame or audio rendered during the playback attempt; shot boundaries, ordering, presentation speed and soundtrack are not verified.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-LOC-SCREENING-ROOM-REFERENCE-VERSION",
+    "TEC-TRAVELLING-FRAME-ROUTE-AND-ARRIVAL",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the catalogue and exact digital identifiers to align a later viewing pass to the source version. Do not copy the recordings or repeat the historical production setups.",
+  "limitations": [
+    "No frame/audio observation. A temporary service failure does not establish access rights or permanent unavailability."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
