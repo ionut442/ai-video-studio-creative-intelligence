@@ -1,0 +1,84 @@
+{
+  "id": "TEC-EDGE-HALATION-AND-BLOOM-ISOLATION",
+  "recordType": "technique",
+  "title": "Review halation-like edges separately from bloom and grain",
+  "summary": "When emulating a film-like image, decide whether the scene needs a narrow coloured edge effect, broader light spread, grain, or none. Preserve a usable comparison at each stage.",
+  "categories": [
+    "colour",
+    "motion design",
+    "look development"
+  ],
+  "dimensions": [
+    "halation",
+    "bloom",
+    "highlight control",
+    "luma separation"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "Halation-like treatment: evaluate a localized high-contrast bright edge and its neighboring dark area.",
+      "Bloom treatment: evaluate broad glow or lowered local contrast around bright sources.",
+      "Grain treatment: evaluate frame texture over light and dark areas independently of either glow."
+    ],
+    "review": [
+      "Hold grading transform and exposure fixed across plain, edge, bloom and combined variants.",
+      "Include a controlled practical next to skin, a bright title and a low-contrast matte edge. Make sure a shadow, a key edge or a caption doesn't become unintentionally colored or illegible.",
+      "Inspect adjacent shots and final encode at playback size; evaluate effect variation at bright frames, not only one hero still.",
+      "Log the node location and working/output display setup, since a threshold interpreted in one setup is not portable to another."
+    ],
+    "fallback": "When equipment or licensed software does not support a named emulation effect, use an already available manual visual comparison in a permitted setup or keep the original; no purchase implied."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf#page=34",
+      "medium": "Kodak filmmaker guide",
+      "notes": "Documents photographic construction used to reduce halation; physical stock choices are distinct from software emulation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf?_v=1757574010000#page=257",
+      "medium": "Blackmagic Design training guide, lesson 6",
+      "notes": "Documents halation and bloom as separately available Film Look Creator treatments; its exercise requires Studio.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/blonde-a-chaotic-canvas/",
+      "medium": "indexed cinematographer testimony",
+      "notes": "Documents creative iterative use, not threshold values.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kodak describes film construction that reduces halation; the Resolve guide distinguishes halation and bloom in a digital emulation tool.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Evaluate tight edge color and broad contrast loss separately before accepting the combined look.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BLONDE-ITERATIVE-GRAIN-HALATION-DAILIES",
+    "TEC-HDR-SDR-FOCAL-HIERARCHY",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original footage, existing tools and four matched variants. Review the smallest intended output and a bright-to-dark edit; note if the effect reveals a matte seam or competes with the actor or title.",
+  "limitations": [
+    "No digital effect, stock or scene locally tested. Coefficients and rendering order depend on the footage and workflow. No paid upgrade requested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

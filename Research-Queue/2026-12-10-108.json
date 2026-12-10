@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-108",
+  "queue": [
+    {
+      "id": "Q-20261210-108-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BLONDE-ITERATIVE-GRAIN-HALATION-DAILIES"
+      ],
+      "reason": "No dailies or release playback inspected.",
+      "completionEvidence": "Authorized shot anchors with directly observed edge behavior and no guessed settings."
+    },
+    {
+      "id": "Q-20261210-108-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-EDGE-HALATION-AND-BLOOM-ISOLATION"
+      ],
+      "reason": "No controlled look comparison completed.",
+      "completionEvidence": "Original paired clips in four comparable states with edge, title and adjacent-cut notes."
+    }
+  ]
+}

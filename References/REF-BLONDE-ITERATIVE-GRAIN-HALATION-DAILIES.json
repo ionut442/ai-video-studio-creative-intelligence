@@ -1,0 +1,59 @@
+{
+  "id": "REF-BLONDE-ITERATIVE-GRAIN-HALATION-DAILIES",
+  "recordType": "reference",
+  "title": "Blonde — iterate halation and grain in dailies as separate choices",
+  "summary": "Cinematographer Chayse Irvin describes an early dailies feedback loop with colorist Benny Estrada rather than one fixed emulation applied without checking selected shots.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "postproduction"
+  ],
+  "dimensions": [
+    "dailies",
+    "halation",
+    "grain",
+    "look development"
+  ],
+  "knowledge": {
+    "workflow": "Irvin describes exchanging Resolve work with EFilm dailies colorist Benny Estrada and refining added grain and halation until the appearance met their goals.",
+    "transfer": "Compare exposure, shadow and bright edges in one repeatable monitor path. Record which properties came from grade, grain, or edge treatment rather than naming the combined result a single stock recipe.",
+    "boundary": "The production account does not identify universal treatment strength or prove that any specific shot exhibits visible halation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/article/blonde-a-chaotic-canvas/",
+      "medium": "indexed ASC cinematographer testimony",
+      "notes": "Irvin’s first-person account identifies repeated dailies work, grain and halation experimentation.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Irvin describes an iterative dailies handoff involving grain and halation.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding intermediate look states makes this feedback loop more useful than judging one composite setting by memory.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-EDGE-HALATION-AND-BLOOM-ISOLATION",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original setup with bright practicals and face detail. Preserve a pre-treatment plate and compare an edge-only and grain-only look against it.",
+  "limitations": [
+    "Indexed testimony only; no film or dailies visually measured. No settings supplied or inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

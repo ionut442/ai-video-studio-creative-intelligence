@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-108",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BLONDE-ITERATIVE-GRAIN-HALATION-DAILIES",
+      "type": "reference",
+      "path": "References/REF-BLONDE-ITERATIVE-GRAIN-HALATION-DAILIES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-EDGE-HALATION-AND-BLOOM-ISOLATION",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-EDGE-HALATION-AND-BLOOM-ISOLATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-108.json",
+  "schema": "Schemas/record.schema.json"
+}

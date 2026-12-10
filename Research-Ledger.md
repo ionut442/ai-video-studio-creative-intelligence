@@ -659,3 +659,9 @@
 - Added 2 candidates and improved 0. Library total: 302 unique records.
 - Inspected one producer still and traced firsthand explanations of media roles. Queued scene and evidence-class recognition checks.
 - [Batch manifest](Manifests/2026-12-10-107.json) · [Local validation queue](Research-Queue/2026-12-10-107.json)
+
+## CI-20261210-108 · 2026-12-10 · Film look development: independently review halation, bloom and grain
+
+- Added 2 candidates and improved 0. Library total: 304 unique records.
+- Compared manufacturer guidance and a crew member’s documented dailies process. Queued isolated original look tests without software purchase.
+- [Batch manifest](Manifests/2026-12-10-108.json) · [Local validation queue](Research-Queue/2026-12-10-108.json)
