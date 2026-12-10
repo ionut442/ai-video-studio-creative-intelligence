@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-327",
+  "queue": [
+    {
+      "id": "Q-20261210-327-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE"
+      ],
+      "reason": "Production account only; not a cut log.",
+      "completionEvidence": "If the company's authorized excerpt is available, mark whether a real relation involves phase, framing, musical entry or another connection with exact viewed offsets."
+    },
+    {
+      "id": "Q-20261210-327-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE",
+        "TEC-CHOREOGRAPHY-FIRST-PASS"
+      ],
+      "reason": "No original movement or animation proof run.",
+      "completionEvidence": "Compare two setups with same-phase and displaced-phase joins under muted and original sound."
+    }
+  ]
+}

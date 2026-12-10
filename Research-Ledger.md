@@ -1973,3 +1973,9 @@
 - Added 0 candidates and improved 1. Library total: 596 unique records.
 - Tested three original eight-frame bridges and documented when interpolation changes both bookend holds and silhouette count.
 - [Batch manifest](Manifests/2026-12-10-326.json) · [Local validation queue](Research-Queue/2026-12-10-326.json)
+
+## CI-20261210-327 · 2026-12-10 · Use repeatable gesture phases to structure movement coverage
+
+- Added 1 candidate and improved 1. Library total: 597 unique records.
+- Added the 1997 Rosas dance-film treatment from the company's archive, and a phase note for the choreography-first edit.
+- [Batch manifest](Manifests/2026-12-10-327.json) · [Local validation queue](Research-Queue/2026-12-10-327.json)

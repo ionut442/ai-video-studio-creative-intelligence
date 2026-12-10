@@ -22,7 +22,8 @@
       "pictureFirst": "Keep strong movement timing fixed, then choose a cue and adjust nonessential boundaries.",
       "reciprocal": "Alternate short passes with one flexible visual span and one flexible musical phrase."
     },
-    "qa": "Check that physical action reads muted; then ask which sound accents add structure."
+    "qa": "Check that physical action reads muted; then ask which sound accents add structure.",
+    "repeatedPhrase": "When multiple performers or setups act out an intentional repetition, create a phase column separate from source timecode and musical bar. Try a phase match first; call any phase collision an intentional choice rather than quietly compensating with speed changes."
   },
   "sources": [
     {
@@ -58,7 +59,8 @@
   "relatedIds": [
     "REF-DANCEN-PICTURE-FIRST",
     "REF-CIRCLE-RECIPROCAL-MUSIC-EDIT",
-    "TEC-RHYTHMIC-CONTRAST"
+    "TEC-RHYTHMIC-CONTRAST",
+    "REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE"
   ],
   "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
   "implementation": "Build both versions from the same original performance; compare muted comprehension, emphasis with sound, and number of revisions.",
@@ -69,5 +71,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

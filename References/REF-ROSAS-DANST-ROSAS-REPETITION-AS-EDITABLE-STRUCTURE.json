@@ -1,0 +1,85 @@
+{
+  "id": "REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE",
+  "recordType": "reference",
+  "title": "Rosas danst Rosas: repeated phrases connect a shorter film across spaces and performers",
+  "summary": "The company documents shortening and strongly intercutting the stage work for film. Repetition and concurrent music design give an editorial structure that does not require the same interpretation of every phrase.",
+  "categories": [
+    "dance film",
+    "editing",
+    "choreography"
+  ],
+  "dimensions": [
+    "phase-aware coverage",
+    "repetition and variation",
+    "architecture as staging"
+  ],
+  "knowledge": {
+    "distinction": "A repeating phrase can be filmed as a spatial and temporal scaffold. A new performance can still change stress, feeling or context while landings or gestures preserve the viewer's orientation.",
+    "productionBoundary": "The company's account supports intercutting multiple performers and using the building's geometry, not an assertion about which cuts match shape or timing.",
+    "proof": "Use 2 consenting performers or an object/2D mock; capture a simple original held-turn-return gesture in two safe frames at distinct scales. Mark preparation, recognition and recovery. Try one same-phase join that changes scale and one deliberate phase collision, then ask what movement just finished."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.rosas.be/en/publications/431-rosas-danst-rosas",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production company's archival page",
+      "notes": "Records film treatment, former school location, separate credits including editor Rudi Maerten, cinematographer Michel Houssiau and choreographer Anne Teresa De Keersmaeker."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.rosas.be/en/productions/378-rosas-danst-rosas",
+      "accessed": "2026-12-10",
+      "medium": "choreographer/company production page",
+      "notes": "Describes the structure of the original dance, its repetitive movement, everyday gesture and concurrent music development."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.dancereflections-vancleefarpels.com/en/film/rosas-danst-rosas",
+      "accessed": "2026-12-10",
+      "medium": "official screening-program page",
+      "notes": "Corroborates venue and performer/cut strategy, not an audiovisual view."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Rosas describes the 1997 film as shorter than the stage show and intercut across several performers in a building whose spatial geometry contributes to the project.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Rosas stage production description treats repetition and small everyday gestures as important, and describes music developed alongside choreography.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A standalone gesture phase may preserve orientation between different performers, even when the repetitions have deliberately different energy or framing.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CHOREOGRAPHY-FIRST-PASS",
+    "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+    "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Group shots by phrase and phase before picking coverage. Preserve recurring gesture landmarks first; vary scale, arrangement or pose energy one axis at a time. Test mute and named-sound variants so structural information does not depend on a beat alone.",
+  "limitations": [
+    "Primary written case only; no film or embedded clip playback, exact timings, edit patterns, or optical match claims.",
+    "Proposed exercise uses original movements and assets, not the original dance, performance recording, or music."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

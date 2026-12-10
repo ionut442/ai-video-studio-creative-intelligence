@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-327",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE",
+      "type": "reference",
+      "path": "References/REF-ROSAS-DANST-ROSAS-REPETITION-AS-EDITABLE-STRUCTURE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CHOREOGRAPHY-FIRST-PASS",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CHOREOGRAPHY-FIRST-PASS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-CHOREOGRAPHY-FIRST-PASS"
+  ],
+  "queue": "Research-Queue/2026-12-10-327.json",
+  "schema": "Schemas/record.schema.json"
+}
