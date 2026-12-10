@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-314",
+  "queue": [
+    {
+      "id": "Q-20261210-314-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+      ],
+      "reason": "Pure-tone downmix phase QA is verified; narrative material was not tested.",
+      "completionEvidence": "Match level and compare audible dry versus delayed-duplicate versions, with the same original consonant, consonant-rich word, or hand contact event. Track whether the event is still identified after device fold-down."
+    }
+  ]
+}

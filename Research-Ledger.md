@@ -1895,3 +1895,9 @@
 - Added 1 candidate and improved 1. Library total: 583 unique records.
 - Added a Dahomey case grounded in Diop's firsthand testimony and a provenance checkpoint for hybrid editorial handoffs.
 - [Batch manifest](Manifests/2026-12-10-313.json) · [Local validation queue](Research-Queue/2026-12-10-313.json)
+
+## CI-20261210-314 · 2026-12-10 · Measure spectral holes hidden by aggregate mono meters
+
+- Added 0 candidates and improved 1. Library total: 583 unique records.
+- Extended stereo-to-mono story checking with two reproducible delayed-copy FFT controls and clear audition limits.
+- [Batch manifest](Manifests/2026-12-10-314.json) · [Local validation queue](Research-Queue/2026-12-10-314.json)

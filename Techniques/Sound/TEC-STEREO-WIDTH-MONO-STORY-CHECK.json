@@ -19,6 +19,7 @@
       "Pick one event, syllable or feature of the music that must survive; write it down before adjusting width.",
       "At matched perceived level, compare stereo, a controlled mono sum, and a small speaker. A missing cue, thinner tone or altered hierarchy is more actionable than the full mix simply sounding narrower.",
       "Check the problem window on a correlation or phase display, then solo the cue or stem to localize the issue.",
+      "If the cue remains present but gets thin, compare a short spectrum of L, R and the mono sum. Check a delayed duplicate independently from polarity and audition the real cue.",
       "Compare reducing width on that element, relying on a stable dry center, or replacing a cancellation-prone layer. Verify the stereo version again."
     ],
     "distinctions": [
@@ -47,6 +48,64 @@
           "sumRmsDb": -23.0103
         }
       ]
+    },
+    "delayedDuplicateFixture": {
+      "scope": "Original coherent 1-second multitone at exact integer FFT bins. Each sine has amplitude 0.055; 48 kHz float32 PCM. Right channel is a circular shift by 0, 24 or 48 samples, avoiding transient edges. Use FFmpeg 7.1.6 explicit average downmix and compare FFT magnitudes and same-window RMS to L.",
+      "bandsHz": [
+        250,
+        500,
+        1000,
+        1500,
+        2000,
+        3000,
+        4000
+      ],
+      "displayFloorDb": -160,
+      "measured": [
+        {
+          "rightDelayMs": 0,
+          "relativeMonoRmsDb": 0,
+          "leftRightCorrelation": 1,
+          "bandsDb": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rightDelayMs": 0.5,
+          "relativeMonoRmsDb": -2.5924,
+          "leftRightCorrelation": 0.101,
+          "bandsDb": [
+            -0.688,
+            -3.01,
+            "at floor",
+            -3.01,
+            0,
+            "at floor",
+            0
+          ]
+        },
+        {
+          "rightDelayMs": 1,
+          "relativeMonoRmsDb": -1.9189,
+          "leftRightCorrelation": 0.2857,
+          "bandsDb": [
+            -3.01,
+            "at floor",
+            0,
+            "at floor",
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "interpretation": "Even positive correlation and modest aggregate loss can conceal a nearly absent band. A duplicated signal delayed only on one side creates frequency-dependent comb cancellation, distinct from an overall polarity inversion."
     }
   },
   "sources": [
@@ -77,6 +136,13 @@
       "accessed": "2026-12-10",
       "medium": "official FFmpeg documentation",
       "notes": "Audio statistics including RMS; the fixture was independently run."
+    },
+    {
+      "id": "S5",
+      "url": "https://tech.ebu.ch/publications/r050",
+      "accessed": "2026-12-10",
+      "medium": "professional broadcast polarity recommendation",
+      "notes": "Technical background for preserving polarity; delay fixture is original and is not a compliance conclusion."
     }
   ],
   "observations": [
@@ -99,6 +165,14 @@
         "S3",
         "S4"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 0.5 ms, average fold left the 2 and 4 kHz test bins unchanged but drove 1 and 3 kHz to the display floor. At 1 ms, 0.5 and 1.5 kHz instead reached the floor; overall RMS loss remained less than 3 dB in either case.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -108,11 +182,11 @@
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use original center dialogue or a dry contact sound plus a stereo ambience. Compare one ordinary mix and one exaggerated width variant, then locate the failing part at matched level and revise only that stem.",
   "limitations": [
-    "Original sine fixture measured numerically; no sound was auditioned. It is not a loudness, audibility or delivery compatibility test, and it does not represent every stereo device or downmix policy."
+    "Original single-tone and multitone fixtures were measured numerically; no audio audition, loudness, transients, audience or delivery-device compatibility tested. Circular shift assumes exact-period tones, not production edits."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }
