@@ -2039,3 +2039,9 @@
 - Added 1 candidate and improved 1. Library total: 610 unique records.
 - Added Kore-eda's documented cue-to-performance revision and a constrained late review branch to the score workflow.
 - [Batch manifest](Manifests/2026-12-10-337.json) · [Local validation queue](Research-Queue/2026-12-10-337.json)
+
+## CI-20261210-338 · 2026-12-10 · Protect narrative detail in both sides of a reflection
+
+- Added 2 candidates and improved 0. Library total: 612 unique records.
+- A credited Taiwanese cinema case and directly inspected transfer pair ground an original two-plane delivery check.
+- [Batch manifest](Manifests/2026-12-10-338.json) · [Local validation queue](Research-Queue/2026-12-10-338.json)

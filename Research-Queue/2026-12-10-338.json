@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-338",
+  "queue": [
+    {
+      "id": "Q-20261210-338-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
+        "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES"
+      ],
+      "reason": "Reduced web stills inspected; production/master reflective-layer test proposed.",
+      "completionEvidence": "Render original two-layer proofs with correct viewing transforms; inspect both anchor cues through export and reduced display conditions."
+    }
+  ]
+}

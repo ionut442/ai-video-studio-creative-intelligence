@@ -1,0 +1,83 @@
+{
+  "id": "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES",
+  "recordType": "technique",
+  "title": "QC reflections as two concurrent story planes",
+  "summary": "When glass or a deliberately composited reflection holds story information, evaluate the visibility of both signals through the final output rather than optimizing only the direct subject.",
+  "categories": [
+    "colour",
+    "compositing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "local contrast conflicts",
+    "two-plane recognition",
+    "finishing quality control"
+  ],
+  "knowledge": {
+    "steps": [
+      "Write separately which cue must read through glass and which must read in the reflection. Tag each as story, context or optional texture.",
+      "Use a locked original reference, then one controlled mixed layer variant at exposure or mix opacity. Inspect production framing and final crop independently; visibility problems at the edge aren't solved by a global push.",
+      "Check one darkest plausible viewer condition and actual distribution file in the correct viewing pipeline. Record if the subject outline is visible but the reflected information has disappeared, or vice versa.",
+      "If an anchor must remain visible past the cut, set a specific read interval and verify it after compression rather than relying on source JPEGs."
+    ],
+    "failure": "Global contrast or clipping may make one plane feel stronger while removing the low-amplitude texture that distinguishes the other. Screen or Plus can fail in highlight regions where Normal blending or bounded additivity remains readable."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/1349-/YiYi_Janus_Press_Notes_tp_r_original.pdf#page=3",
+      "accessed": "2026-12-10",
+      "medium": "distributor press notes with director testimony",
+      "notes": "Edward Yang describes reflections bringing activity from another space into the shot; credits cinematography Weihan Yang and editing Bowen Chen."
+    },
+    {
+      "id": "S2",
+      "url": "https://international.ucla.edu/institute/article/48983",
+      "accessed": "2026-12-10",
+      "medium": "credited transfer producer interview and comparison article",
+      "notes": "Curtis Tsui reports balancing brightness and fine detail in a particular DVD production; editorial second-party comparison supplies exact visual location."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.international.ucla.edu/media/images/yiyicomparison.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published image pair",
+      "notes": "A single bedroom-window composition reproduced as two transfer samples by UCLA; not direct reference to the different incident described in the Janus notes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production and transfer interviews provide distinct examples of preserving reflection as an expressive framing choice and managing its reproducible detail.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Split recognition and technical contrast verification by plane to avoid conflating numerical brightness with legibility.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use two original non-identifying art panels or a synthetic screen composite. Place a known large figure around the window and small points in a darker patch. Compare an intermediate reference and intentionally constrained-output exports side by side, and ask which layer each point appears to occupy.",
+  "limitations": [
+    "Original verification plan, not a reconstruction or a prescription for historical transfer restoration.",
+    "No local visual or audience test performed in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

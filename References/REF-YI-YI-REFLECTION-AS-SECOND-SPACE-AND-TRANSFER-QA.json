@@ -1,0 +1,93 @@
+{
+  "id": "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
+  "recordType": "reference",
+  "title": "Yi Yi: let a reflection carry a second space, and protect it in delivery",
+  "summary": "Edward Yang describes glass as a way to include activity from another space, not merely a layer to remove. A specific published comparison illustrates the difference between showing a brighter window and retaining useful visual layers.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "visual storytelling"
+  ],
+  "dimensions": [
+    "reflected space as information",
+    "image-layer hierarchy",
+    "delivery variation"
+  ],
+  "knowledge": {
+    "distinction": "Glass can carry two concurrent spaces. Recognize which event belongs on each plane so contrast choices don't flatten reflection into texture or erase the subject behind it.",
+    "documented": "Yang talks about using reflections to add information and accepting restrictions on camera motion. A separate account from a Criterion DVD producer weighs brightness against retained detail.",
+    "observed": "In both compared reproductions a warmly lit window, silhouettes and tiny cool/neutral light points are visible. The lower reproduction is brighter, especially around the lamps. This is a reduced-size web sample rather than a calibrated evaluation.",
+    "implementationCue": "Name the two planes in the look brief; test both against the intended crop and final delivery range."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/1349-/YiYi_Janus_Press_Notes_tp_r_original.pdf#page=3",
+      "accessed": "2026-12-10",
+      "medium": "distributor press notes with director testimony",
+      "notes": "Edward Yang describes reflections bringing activity from another space into the shot; credits cinematography Weihan Yang and editing Bowen Chen."
+    },
+    {
+      "id": "S2",
+      "url": "https://international.ucla.edu/institute/article/48983",
+      "accessed": "2026-12-10",
+      "medium": "credited transfer producer interview and comparison article",
+      "notes": "Curtis Tsui reports balancing brightness and fine detail in a particular DVD production; editorial second-party comparison supplies exact visual location."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.international.ucla.edu/media/images/yiyicomparison.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published image pair",
+      "notes": "A single bedroom-window composition reproduced as two transfer samples by UCLA; not direct reference to the different incident described in the Janus notes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Yang recalls recognizing reflections as a way to bring activities from another angular space into the shot.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "A producer of one DVD transfer describes trading brightness against optical detail in the image.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "An archive-linked image pair shows very similar two-plane compositions and visibly different brightness around lamps and the pane, with scattered points seen in both.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Audit retention of cues on both planes rather than selecting the brightest, cleanest or highest-contrast copy by default.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES",
+    "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY",
+    "TEC-LOOK-CAUSE-LEDGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original layered graphic or shoot from a permitted indoor setup with nonidentifying backgrounds. Put one required symbol on each layer, then compare camera/grade choices and export variants. Ask viewers what belongs to the figure's room and what belongs to reflected space.",
+  "limitations": [
+    "Two reduced-size samples of one separate scene; not calibrated, sequential, original negatives or a measurement of new masters.",
+    "Zoom, position, transfer brightness and story cues cannot establish artist approval or the look of every release."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
