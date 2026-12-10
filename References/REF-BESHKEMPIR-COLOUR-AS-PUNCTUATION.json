@@ -1,0 +1,83 @@
+{
+  "id": "REF-BESHKEMPIR-COLOUR-AS-PUNCTUATION",
+  "recordType": "reference",
+  "title": "Beshkempir: reserve a colour return as a distinct narrative beat",
+  "summary": "Festival and distributor material identify the Kyrgyz film; published descriptions of its largely monochrome presentation with colour interruptions suggest a graded contrast worth testing without assigning a single meaning.",
+  "categories": [
+    "Colour",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "colour punctuation",
+    "memory",
+    "monochrome baseline"
+  ],
+  "knowledge": {
+    "documented": "The distributor identifies the film as Beshkempir / The Adopted Son, directed by Aktan Abdykalykow (Arym Kubat). Its page reproduces a contemporary account describing colour shots within a mostly monochrome film. A separate account describes the colour return being intermittent. Arym Kubat identifies the work as part of an autobiographical trilogy.",
+    "transfer": "Keep the treatment consistent enough that the first return of colour is a change the viewer can notice. Compare whether it works as attention, a remembered quality, or a time marker; do not code those interpretations as known intentions.",
+    "alternative": "Compare one full-colour cut, one single colour object in a monochrome field, and a complete shot switching register. Each can suggest a different kind of specialness."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://trigon-film.org/en/films/beshkempir/",
+      "accessed": "2026-12-10",
+      "medium": "distributor catalogue and hosted review excerpt",
+      "notes": "Film listing and third-party description of occasional colour in monochrome context."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.new-east-archive.org/articles/show/13286/aktan-arym-kubat-beshkempir-the-adopted-son-film-kyrgyzstan",
+      "accessed": "2026-12-10",
+      "medium": "published film analysis; no primary playback",
+      "notes": "Describes colour interruptions and attributes a memory anecdote to the director."
+    },
+    {
+      "id": "S3",
+      "url": "https://klassiki.online/aktan-arym-kubat-this-is-what-i-remember-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Identifies the film as autobiographical, not a verified colour timing source."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Two published accounts describe occasional colour interruptions within monochrome passages; no exact shot or duration was verified.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker names Beshkempir as his own autobiographical work.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A rare register change can function as attention punctuation rather than an explanatory code.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Shoot original benign images of an old key or a coloured paper object and a present-day tabletop. Compare the three treatments with identical framing and audio. Ask viewers what changed and what the visual difference made them infer. Preserve the observed effects and reject unintended flashback inference if chronology must stay explicit.",
+  "limitations": [
+    "Written sources only; no film or sound played, and no reconstruction of personal history or local cultural imagery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

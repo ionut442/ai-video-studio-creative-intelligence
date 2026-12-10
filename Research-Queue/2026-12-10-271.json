@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-271",
+  "queue": [
+    {
+      "id": "Q-20261210-271-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BESHKEMPIR-COLOUR-AS-PUNCTUATION"
+      ],
+      "reason": "Verify the visual register distinctions independently in an authorized version.",
+      "completionEvidence": "Version label, actual examples and verified relative order."
+    },
+    {
+      "id": "Q-20261210-271-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BESHKEMPIR-COLOUR-AS-PUNCTUATION"
+      ],
+      "reason": "Compare original colour treatment variants with otherwise identical footage.",
+      "completionEvidence": "Unaided identification of chronology and object salience by variant."
+    }
+  ]
+}

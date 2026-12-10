@@ -1637,3 +1637,9 @@
 - Added 1 candidate and improved 0. Library total: 540 unique records.
 - Unicode charts, firsthand design context and nine original uppercase checks; no font binary or output image was tested.
 - [Batch manifest](Manifests/2026-12-10-270.json) · [Local validation queue](Research-Queue/2026-12-10-270.json)
+
+## CI-20261210-271 · 2026-12-10 · Beshkempir: test colour as punctuation rather than a fixed memory code
+
+- Added 1 candidate and improved 0. Library total: 541 unique records.
+- Documented description and separate firsthand autobiographical context. Exact source patterns and original exercise remain queued.
+- [Batch manifest](Manifests/2026-12-10-271.json) · [Local validation queue](Research-Queue/2026-12-10-271.json)
