@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-158",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-REMOTION-FONT-READY-BEFORE-MEASURE",
+      "type": "resource",
+      "path": "Resources/RES-REMOTION-FONT-READY-BEFORE-MEASURE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF",
+      "type": "playbook",
+      "path": "Playbooks/PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+  ],
+  "queue": "Research-Queue/2026-12-10-158.json",
+  "schema": "Schemas/record.schema.json"
+}

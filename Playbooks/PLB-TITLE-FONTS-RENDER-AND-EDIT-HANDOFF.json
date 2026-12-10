@@ -25,7 +25,8 @@
       "Keep an editable master and a documented authorized fallback. Compare actual lines, punctuation and visible bounds in both fonts at the smallest planned crop.",
       "Test recipient-side access with a clean environment or a collaborator already authorized; missing font links and visual differences are separate failures."
     ],
-    "acceptance": "The next editor can tell what they may edit, how to source the font, and what the intended static output should look like without relying on an unknown packaged binary."
+    "acceptance": "The next editor can tell what they may edit, how to source the font, and what the intended static output should look like without relying on an unknown packaged binary.",
+    "rendererProof": "Do not approve type based only on screenshots from a warm editor preview. For programmatic companion exports, review a cold render and an intentional missing-face case, especially for localized copy and fits near a wrap boundary."
   },
   "sources": [
     {
@@ -69,7 +70,8 @@
   "relatedIds": [
     "TEC-MULTILINGUAL-TITLE-FIT",
     "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
-    "TEC-BOUNDED-FONT-AXIS"
+    "TEC-BOUNDED-FONT-AXIS",
+    "RES-REMOTION-FONT-READY-BEFORE-MEASURE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use an original title and an already-authorized font, then prepare a reference render, editable file and plain dependency list. Dry-run with the preferred font absent and verify the adjusted fallback and current terms before any real handoff.",
@@ -80,5 +82,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

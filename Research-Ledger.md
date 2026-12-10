@@ -959,3 +959,9 @@
 - Added 2 candidates and improved 0. Library total: 374 unique records.
 - Used a credited cinematographer account and production sources; documented the fixture without claiming image inspection, exact settings or real equipment tests.
 - [Batch manifest](Manifests/2026-12-10-157.json) · [Local validation queue](Research-Queue/2026-12-10-157.json)
+
+## CI-20261210-158 · 2026-12-10 · Motion title render QA: verify loaded fonts before layout is measured
+
+- Added 1 candidates and improved 1. Library total: 375 unique records.
+- Used official version-sensitive renderer documentation and extended the editable-vs-render handoff with a concrete missing-font check. No local stack touched.
+- [Batch manifest](Manifests/2026-12-10-158.json) · [Local validation queue](Research-Queue/2026-12-10-158.json)

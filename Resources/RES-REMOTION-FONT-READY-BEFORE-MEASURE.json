@@ -1,0 +1,79 @@
+{
+  "id": "RES-REMOTION-FONT-READY-BEFORE-MEASURE",
+  "recordType": "resource",
+  "title": "Measure titles only after the actual render font and glyphs are available",
+  "summary": "In a frame renderer, explicitly prove that type metrics and shaped glyphs used for fitting match the exported asset, not the player’s cached or fallback face.",
+  "categories": [
+    "motion typography",
+    "renderer QA",
+    "localization"
+  ],
+  "dimensions": [
+    "font readiness",
+    "text measurement",
+    "export consistency",
+    "fallback"
+  ],
+  "knowledge": {
+    "preflight": [
+      "Record approved face, weight/style, variable axis settings, necessary scripts/subsets, licensed source version and expected fallback decision. Prefer an existing approved local asset where suitable; no new dependencies required merely to plan inspection.",
+      "Wait for the declared face before measuring or choosing line breaks. A loaded Latin variant does not prove a separate Korean, Arabic or Devanagari glyph is present; include real approved strings. Check visible canvas/image output instead of trusting a loading success label alone.",
+      "Compare preview, cold export and final encode at the same instant and safe area. If the required face is unavailable, fail deliberately or use a specifically approved alternative and remeasure the line; do not silently reuse the original geometry."
+    ],
+    "whatToLog": "Composition/version, expected variant, exact words and script, text box dimensions, measured width/line count or public-proof observations, and fallback decision."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.remotion.dev/docs/fonts",
+      "accessed": "2026-12-10",
+      "medium": "official Remotion font documentation",
+      "notes": "Local and web font loading; waiting for fonts before measurement."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/delay-render",
+      "accessed": "2026-12-10",
+      "medium": "official Remotion render timing documentation",
+      "notes": "Render wait mechanics, failure handling and preview boundary."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.remotion.dev/docs/flickering",
+      "accessed": "2026-12-10",
+      "medium": "official troubleshooting notes",
+      "notes": "Checks font load sequencing separately from other flickering sources."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Remotion explains waiting for fonts before text measurement and distinguishes render delays from preview behavior.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A cold-export comparison with a known missing-face condition can distinguish visual fallback from a genuine same-font result.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF",
+    "TEC-WIDTH-BUDGET-TYPE",
+    "TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the installed stack and licensed original title fixture. Validate correct load versus unavailable-font behavior before changing text-fit or localization rules.",
+  "limitations": [
+    "No renderer, font files, browser matrix or user production run inspected. API availability depends on the actual installed version; no assertable cross-host or typography guarantee."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

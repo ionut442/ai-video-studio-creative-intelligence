@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-158",
+  "queue": [
+    {
+      "id": "Q-20261210-158-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-REMOTION-FONT-READY-BEFORE-MEASURE",
+        "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+      ],
+      "reason": "No typography export fixture or licensed family tested.",
+      "completionEvidence": "Cold and warm renders plus a missing-font test confirm actual glyph coverage, line breaks and declared fallback."
+    }
+  ]
+}
