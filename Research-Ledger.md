@@ -1553,3 +1553,9 @@
 - Added 2 candidates and improved 0. Library total: 531 unique records.
 - Firsthand filmmakers, documented limitations and safe original rehearsals. No playback claimed.
 - [Batch manifest](Manifests/2026-12-10-256.json) · [Local validation queue](Research-Queue/2026-12-10-256.json)
+
+## CI-20261210-257 · 2026-12-10 · Measure Unicode casing and reveal segmentation with an original fixture
+
+- Added 0 candidates and improved 2. Library total: 531 unique records.
+- Executed seven synthetic casing tests and one grapheme test in one standalone ECMAScript runtime. No visual or authoring-host verification claimed.
+- [Batch manifest](Manifests/2026-12-10-257.json) · [Local validation queue](Research-Queue/2026-12-10-257.json)

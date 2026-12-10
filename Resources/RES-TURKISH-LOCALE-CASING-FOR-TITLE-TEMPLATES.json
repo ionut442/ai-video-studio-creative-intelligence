@@ -16,7 +16,63 @@
     "unicode": "Unicode distinguishes Turkish i → İ and ı → I under locale-aware uppercasing. The default mapping used for unrelated language strings is not interchangeable.",
     "runtime": "A JavaScript renderer implementing ECMA-402 can explicitly case Turkish fields with toLocaleUpperCase('tr'). Do not assume the same implementation in a host expression engine, font feature or design application. Approve literal localized display copy where the implementation is not verified.",
     "fixture": "Test Istanbul vocabulary with correct approved forms: İstanbul → İSTANBUL and ışık → IŞIK. Use a separate English field such as light → LIGHT. Pair examples with an accent-aware name and an unmodified source text field.",
-    "fit": "Proof both metrics and render appearance: dotted uppercase letters need vertical clearance in reveals; fallback font and case changes can alter measured width, line breaks and alignment."
+    "fit": "Proof both metrics and render appearance: dotted uppercase letters need vertical clearance in reveals; fallback font and case changes can alter measured width, line breaks and alignment.",
+    "measuredFixture": {
+      "scope": "One ECMAScript Intl-capable runtime; synthetic strings only.",
+      "method": "Compare locale-aware uppercase to literal expectations and separately compare NFC strings. Inspect leading code points of decomposed input. Also print default uppercase as a counterexample.",
+      "observed": [
+        {
+          "src": "İstanbul",
+          "loc": "tr",
+          "out": "İSTANBUL",
+          "exact": true,
+          "nfc": "İSTANBUL"
+        },
+        {
+          "src": "istanbul",
+          "loc": "tr",
+          "out": "İSTANBUL",
+          "exact": true,
+          "nfc": "İSTANBUL"
+        },
+        {
+          "src": "ışık",
+          "loc": "tr",
+          "out": "IŞIK",
+          "exact": true,
+          "nfc": "IŞIK"
+        },
+        {
+          "src": "light",
+          "loc": "en",
+          "out": "LIGHT",
+          "exact": true,
+          "nfc": "LIGHT"
+        },
+        {
+          "src": "i",
+          "loc": "en",
+          "out": "I",
+          "exact": true,
+          "nfc": "I"
+        },
+        {
+          "src": "İstanbul",
+          "loc": "tr",
+          "out": "İSTANBUL",
+          "exact": true,
+          "nfc": "İSTANBUL"
+        },
+        {
+          "src": "ș",
+          "loc": "ro",
+          "out": "Ș",
+          "exact": true,
+          "nfc": "Ș"
+        }
+      ],
+      "defaultCounterexample": "istanbul.toUpperCase() produced ISTANBUL; explicit Turkish locale produced İSTANBUL."
+    }
   },
   "sources": [
     {
@@ -39,6 +95,13 @@
       "accessed": "2026-12-10",
       "medium": "official Adobe documentation",
       "notes": "Describes scoped Source Text overrides and linking."
+    },
+    {
+      "id": "S4",
+      "url": "https://unicode.org/reports/tr15/",
+      "accessed": "2026-12-10",
+      "medium": "official Unicode standard annex",
+      "notes": "Explains canonical equivalence and NFC; fixture output was independently evaluated."
     }
   ],
   "observations": [
@@ -65,6 +128,15 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Across seven original fixture strings, exact casing matched all supplied expectations. The decomposed Turkish uppercased result began with U+0049 U+0307; NFC produced the equivalent leading U+0130. The ordinary uppercase counterexample lost the expected Turkish dot.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -76,11 +148,11 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Populate adjacent English and Turkish cards with editable source and approved display copy. Check known case pairs in the target runtime, inspect the settled frame and first fully readable frame, and compare the highest dot on the revealed title to the mask. Verify that changing one field’s language or local override leaves neighbouring cards intact. If unsupported, use approved literal display copy instead of replacing all i characters.",
   "limitations": [
-    "Specification-backed expected strings only; host runtimes, fonts, mask timing and local rendering not exercised."
+    "Measured text transformations in one Intl-capable ECMAScript runtime only. No font shaping, browser layout, AE expression support or rendered mask fit exercised."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

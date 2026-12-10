@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-257",
+  "queue": [
+    {
+      "id": "Q-20261210-257-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+        "TEC-GRAPHEME-SAFE-STAGGER"
+      ],
+      "reason": "Repeat the original fixture in the production renderer and inspect fully readable reveal frames, instead of assuming ECMAScript output proves host graphics.",
+      "completionEvidence": "Approved literal display text, runtime outputs, stable glyph groups and real frames for at least one reveal."
+    }
+  ]
+}

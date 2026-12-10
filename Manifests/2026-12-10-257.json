@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-257",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+      "type": "resource",
+      "path": "Resources/RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 5,
+      "previousVersion": 4
+    }
+  ],
+  "improved": [
+    "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-257.json",
+  "schema": "Schemas/record.schema.json"
+}
