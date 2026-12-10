@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-15",
+  "queue": [
+    {
+      "id": "Q-20261210-15-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-FAVOURITE-WIDE-BLOCKING"
+      ],
+      "reason": "Confirm visible blocking without inferring exact lenses.",
+      "completionEvidence": "Version and inspected offsets; explicit unknowns for lens attribution."
+    },
+    {
+      "id": "Q-20261210-15-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VIEWPOINT-BEFORE-LENS",
+        "PLB-BLOCKING-PERSPECTIVE-AB"
+      ],
+      "reason": "Verify matched size and camera footprint.",
+      "completionEvidence": "Three original takes with camera marks and near/far size ratios."
+    }
+  ]
+}

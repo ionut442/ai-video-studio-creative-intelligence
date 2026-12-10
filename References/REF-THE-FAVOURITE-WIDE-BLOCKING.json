@@ -1,0 +1,50 @@
+{
+  "id": "REF-THE-FAVOURITE-WIDE-BLOCKING",
+  "recordType": "reference",
+  "title": "The Favourite: wide coverage makes the room a production constraint",
+  "summary": "Study why wide coverage changes what the camera exposes, not which lens to copy.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "cinematography",
+    "blocking",
+    "production design"
+  ],
+  "knowledge": {
+    "transfer": "Test room edges, reflections and the crew footprint before committing to extreme coverage.",
+    "distinguish": "Aspect ratio, angle of view, viewpoint and lens projection are distinct."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/the-favourite/",
+      "medium": "cinematographer interview",
+      "notes": "Robbie Ryan describes wide lenses and their practical consequences on the film.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Ryan says broad coverage, film and fluid movement were priorities and an extreme wide lens required clearing hall sets of equipment and crew.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-VIEWPOINT-BEFORE-LENS",
+    "REF-PLAYTIME-WIDE-COMEDY"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Scout using the widest planned field of view; record a short pan to reveal the actual footprint.",
+  "limitations": [
+    "Written interview only; no lens assigned to a specific shot."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

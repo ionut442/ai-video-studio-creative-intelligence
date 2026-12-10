@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-15",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-FAVOURITE-WIDE-BLOCKING",
+      "type": "reference",
+      "path": "References/REF-THE-FAVOURITE-WIDE-BLOCKING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-VIEWPOINT-BEFORE-LENS",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-VIEWPOINT-BEFORE-LENS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-BLOCKING-PERSPECTIVE-AB",
+      "type": "playbook",
+      "path": "Playbooks/PLB-BLOCKING-PERSPECTIVE-AB.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-15.json",
+  "schema": "Schemas/record.schema.json"
+}

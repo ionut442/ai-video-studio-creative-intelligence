@@ -1,0 +1,73 @@
+{
+  "id": "PLB-BLOCKING-PERSPECTIVE-AB",
+  "recordType": "playbook",
+  "title": "Scout three ways to frame the same performer",
+  "summary": "Choose whether the place should read as context, loom behind the subject, or mostly disappear.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "location scout",
+    "lens test",
+    "creative direction"
+  ],
+  "knowledge": {
+    "variants": {
+      "A": "Close and wide with a visible background story cue",
+      "B": "Farther and tighter at the same head size",
+      "C": "A crop from A without moving; compare relative sizes with A and check the crop's resolution separately."
+    },
+    "review": [
+      "Can the viewer see the relevant background cue?",
+      "Did equipment or an unintended reflection enter?",
+      "Does the resulting scene tell the same story?"
+    ],
+    "decision": "Choose by story contribution and operational space, not by the most striking still."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-02-pinhole-image-formation-and-linear-perspective.html",
+      "medium": "university author’s optics text",
+      "notes": "Derives projection and distinguishes viewpoint from focal length at matched subject size.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.kodak.com/en/motion/blog-post/the-favourite/",
+      "medium": "cinematographer interview",
+      "notes": "Robbie Ryan describes wide lenses and their practical consequences on the film.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The optics account separates distance and framing; Ryan’s interview gives a practical example of coverage changing set logistics.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "Matched head size plus a same-viewpoint control can distinguish a framing problem from a camera-position problem.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-VIEWPOINT-BEFORE-LENS",
+    "REF-THE-FAVOURITE-WIDE-BLOCKING",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Use an ordinary interview stand-in and a background landmark. Review story clarity blind, then inspect the camera notes.",
+  "limitations": [
+    "Proposed procedure; no physical test run or preferred focal length inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

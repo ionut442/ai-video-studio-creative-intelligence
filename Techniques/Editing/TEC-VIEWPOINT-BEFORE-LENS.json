@@ -1,0 +1,60 @@
+{
+  "id": "TEC-VIEWPOINT-BEFORE-LENS",
+  "recordType": "technique",
+  "title": "Set viewpoint before choosing focal length",
+  "summary": "Choose where the camera stands for the foreground and background relationship, then select framing.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "cinematography",
+    "perspective",
+    "previsualization"
+  ],
+  "knowledge": {
+    "steps": [
+      "Mark subject and background landmark.",
+      "At a fixed viewpoint, record wide and crop for a framing-only control.",
+      "Move closer then farther, matching subject image height by changing focal length where possible."
+    ],
+    "log": [
+      "camera height and position",
+      "sensor/crop mode",
+      "subject height",
+      "background landmark height and overlap"
+    ],
+    "failure": "Do not confuse off-axis stretch, optical distortion and the near/far size relationship."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-02-pinhole-image-formation-and-linear-perspective.html",
+      "medium": "university author’s optics text",
+      "notes": "Derives projection and distinguishes viewpoint from focal length at matched subject size.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The text derives projected size from depth and explains why changing viewpoint at matched subject size changes the relative scale of near and far objects.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-FAVOURITE-WIDE-BLOCKING",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Compare landmark-height-to-subject-height ratio and overlap across camera marks. Keep sensor mode and stabilization crop fixed.",
+  "limitations": [
+    "Pinhole model abstracts lens distortion, focus breathing and depth of field. Test those separately."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

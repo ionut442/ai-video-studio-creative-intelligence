@@ -96,3 +96,9 @@
 - Added 4 candidates and improved 1. Library total: 91 unique records.
 - Adds a wide-frame comedy reference, cause-and-effect coverage, and a repeatable reveal test. Written distributor and attributed filmmaker evidence, no perceptual data or playback claims.
 - [Batch manifest](Manifests/2026-12-10-14.json) · [Local validation queue](Research-Queue/2026-12-10-14.json)
+
+## CI-20261210-15 · 2026-12-10 · Lens blocking: matched size, different viewpoint
+
+- Added 3 candidates and improved 0. Library total: 94 unique records.
+- Adds a production reference, a perspective control, and a two-distance scout. Theoretical and first-person evidence only; no film playback or physical camera test.
+- [Batch manifest](Manifests/2026-12-10-15.json) · [Local validation queue](Research-Queue/2026-12-10-15.json)
