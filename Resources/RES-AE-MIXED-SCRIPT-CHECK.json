@@ -13,7 +13,8 @@
   ],
   "knowledge": {
     "control": "Keep editable logical-order text and record expected language, font, fallback and paragraph direction.",
-    "review": "Compare static text, block-level animation and any character animator against the same exact approved string. Identify any issue as missing glyph, wrong ordering, clipped bounds, or unstable animation."
+    "review": "Compare static text, block-level animation and any character animator against the same exact approved string. Identify any issue as missing glyph, wrong ordering, clipped bounds, or unstable animation.",
+    "selectorCheck": "Hold the exact string and layout fixed; compare the base used by the selector with the intended visible rhythm before changing any duration. Check the first cue after a space and the frame at which each accent arrives."
   },
   "sources": [
     {
@@ -29,6 +30,13 @@
       "medium": "W3C layout requirements",
       "notes": "Documents contextual Arabic joining and left-to-right runs inside predominantly right-to-left text.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+      "medium": "Adobe documentation text",
+      "notes": "Documents selector units and selection bases; Characters counts spaces, unlike Characters Excluding Spaces.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -39,12 +47,20 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe's selector documentation gives Characters, Characters Excluding Spaces, Words and Lines as distinct bases; it does not establish grapheme-level behavior in any given version.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-MULTILINGUAL-TITLE-FIT",
     "TEC-RTL-SHAPED-REVEAL",
-    "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+    "TEC-GRAPHEME-SAFE-STAGGER"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Render approved text in the delivery codec at the smallest intended viewing size and verify shapes and punctuation with a competent reader.",
@@ -55,5 +71,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

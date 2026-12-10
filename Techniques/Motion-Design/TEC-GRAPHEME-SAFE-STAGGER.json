@@ -1,0 +1,82 @@
+{
+  "id": "TEC-GRAPHEME-SAFE-STAGGER",
+  "recordType": "technique",
+  "title": "Separate stagger rhythm from text segmentation",
+  "summary": "Choose word, line, or reliably verified visible units for animation. A source-string index is not evidence that an accent and its base will move together.",
+  "categories": [
+    "motion typography",
+    "localization"
+  ],
+  "dimensions": [
+    "segmentation",
+    "stagger timing",
+    "type shaping"
+  ],
+  "knowledge": {
+    "testSet": [
+      "Romanian precomposed Ș and a canonically equivalent S with combining comma below",
+      "base plus multiple marks where appropriate",
+      "word gap followed by accented glyph",
+      "optional licensed supported emoji sequence"
+    ],
+    "variants": [
+      "per-character selector",
+      "words or characters excluding spaces",
+      "static shaped text with grouped movement"
+    ],
+    "contract": "Keep source copy in logical order. Test shape and punctuation through the reveal and end state; preserve words or the whole shaped line when smaller unit motion is not proven."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "medium": "Unicode standard annex text",
+      "notes": "Default grapheme, word and sentence segmentation; user perception and tailoring limitations.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+      "medium": "Adobe documentation text",
+      "notes": "Documents selector units and selection bases; Characters counts spaces, unlike Characters Excluding Spaces.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Unicode distinguishes grapheme boundaries from raw code-unit offsets and treats default segmentation as an approximation of user-perceived character boundaries.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe describes different bases for range selection, with spaces counted in the Characters mode.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A rhythmic pause at a word boundary should be a conscious choice; do not remove it by splitting a shaped line into independently laid-out text spans.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-MIXED-SCRIPT-CHECK",
+    "TEC-RTL-SHAPED-REVEAL",
+    "TEC-STAGGER-CHOREOGRAPHY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Render the identical localized line with each selector base, capture visible transitions around spaces and combining marks, and compare with approved static copy. If the destination font or engine cannot reproduce the sample, record the fallback and use grouped motion.",
+  "limitations": [
+    "Grapheme-safe segmentation is not equivalent to correct font shaping or bidi handling.",
+    "No After Effects, browser or per-character renderer behavior was tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

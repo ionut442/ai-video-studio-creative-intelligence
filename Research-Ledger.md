@@ -389,3 +389,9 @@
 - Added 3 candidates and improved 0. Library total: 226 unique records.
 - Compared Morris's first-person method and Katznelson's indexed statement; staged a same-phrase angle test. No settings or edit decisions inferred from unseen footage. Next: typographic generation constraints and post workflows.
 - [Batch manifest](Manifests/2026-12-10-62.json) · [Local validation queue](Research-Queue/2026-12-10-62.json)
+
+## CI-20261210-63 · 2026-12-10 · Stagger rhythm without splitting visible text
+
+- Added 1 candidate and improved 1. Library total: 227 unique records.
+- Added a segmentation fixture and incremented the mixed-script AE resource with selector evidence. No render validation. Next: typography case studies or editing sources outside established inventory.
+- [Batch manifest](Manifests/2026-12-10-63.json) · [Local validation queue](Research-Queue/2026-12-10-63.json)

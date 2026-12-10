@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-63",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-MIXED-SCRIPT-CHECK",
+      "type": "resource",
+      "path": "Resources/RES-AE-MIXED-SCRIPT-CHECK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-AE-MIXED-SCRIPT-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-10-63.json",
+  "schema": "Schemas/record.schema.json"
+}
