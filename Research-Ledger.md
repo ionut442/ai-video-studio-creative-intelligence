@@ -467,3 +467,9 @@
 - Added 3 candidates and improved 0. Library total: 257 unique records.
 - Used firsthand animation and sound accounts, with no attributed playback observations. Queued a proxy-blocking exercise and a controlled listening comparison. Next: rotate into other production practices.
 - [Batch manifest](Manifests/2026-12-10-75.json) · [Local validation queue](Research-Queue/2026-12-10-75.json)
+
+## CI-20261210-76 · 2026-12-10 · Expand motion discovery and cross-check credits
+
+- Added 1 candidate and improved 0. Library total: 258 unique records.
+- Added Afrika Designers and Motif Studios to the permanent inventory (25 sources). Added a credit verification recipe grounded in an actual metadata conflict. Next: verify case-specific credits and rotate craft.
+- [Batch manifest](Manifests/2026-12-10-76.json) · [Local validation queue](Research-Queue/2026-12-10-76.json)

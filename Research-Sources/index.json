@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 23,
+  "total": 25,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -776,6 +776,77 @@
         "https://www.asoundeffect.com/",
         "https://www.asoundeffect.com/about/",
         "https://www.asoundeffect.com/the-territory-sound/"
+      ]
+    },
+    {
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API surfaced in targeted public search; this does not establish absence or permission."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "id": "afrika-designers",
+      "name": "Afrika Designers",
+      "url": "https://www.afrikadesigners.com/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "motion design",
+        "animation",
+        "brand identity"
+      ],
+      "contentCategories": "Curated work listings and credits, plus a separate designer and studio directory.",
+      "searchAndFilters": "Browse Motion and animation; use Latest or Most featured and country/creator discovery. Directory also offers location and service filters.",
+      "productionCredits": "Work pages can separate motion/sound, identity and animation roles. Follow the credited practitioner's official portfolio.",
+      "writtenEvidence": "Motion collection, directory and one work page checked; the latter distinguishes some automatically generated tags.",
+      "visualEvidence": "No catalog project image treated as observed in the inventory pass.",
+      "audiovisualEvidence": "Selected projects link to external social posts. No clip playback verified.",
+      "access": "Public browse checked without login; external embeds and account functions are separate.",
+      "licensing": "Reference discovery only. No reuse grant verified for gallery assets or linked posts.",
+      "researchValue": "Find motion designers and studios not routinely surfaced by US or European showcases; trace credit roles.",
+      "limitations": "Metadata can disagree within a listing; do not normalize an event date or production role from title and tags alone.",
+      "evidenceUrls": [
+        "https://www.afrikadesigners.com/format/motion-and-animation",
+        "https://www.afrikadesigners.com/directory",
+        "https://www.afrikadesigners.com/work/3music-awards-2024-motion-design"
+      ]
+    },
+    {
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API surfaced in targeted public search; this does not establish absence or permission."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "id": "motif-studios",
+      "name": "Motif Studios: Motion + Design",
+      "url": "https://www.motifstudios.tv/motion-design",
+      "groups": [
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "motion design",
+        "title sequences",
+        "broadcast design",
+        "visual effects"
+      ],
+      "contentCategories": "Studio portfolio with title sequences, broadcast identity and production galleries.",
+      "searchAndFilters": "Browse Motion + Design and project links; no internal search feature verified.",
+      "productionCredits": "Studio scope is first-party; identify commissioners, lead producers and episode-specific collaborators separately.",
+      "writtenEvidence": "Public motion portfolio and Kizazi Moto case read.",
+      "visualEvidence": "Two Kizazi Moto project gallery stills inspected; see REF-KIZAZI-MOTO-TITLE-FAMILY for locators.",
+      "audiovisualEvidence": "Vimeo title listing is a pointer; playback not verified for this entry.",
+      "access": "Public index, case and two browser-rendered stills checked; embedded video access not assumed.",
+      "licensing": "Link and original analysis only. A published project gallery is not a stock library or reuse permission.",
+      "researchValue": "Follow Cape Town studio case studies and separate title, VFX and episode duties by credited source.",
+      "limitations": "A gallery still establishes a designed state, not an edit order, speed, or final-delivery format.",
+      "evidenceUrls": [
+        "https://www.motifstudios.tv/motion-design",
+        "https://www.motifstudios.tv/kizazimoto",
+        "https://www.motifstudios.tv/about-us"
       ]
     }
   ]

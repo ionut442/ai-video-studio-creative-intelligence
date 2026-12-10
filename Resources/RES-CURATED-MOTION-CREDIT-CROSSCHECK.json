@@ -1,0 +1,85 @@
+{
+  "id": "RES-CURATED-MOTION-CREDIT-CROSSCHECK",
+  "recordType": "resource",
+  "title": "Use a curated motion index as a lead, not a credit authority",
+  "summary": "Start with a curated listing to discover a designer and project, then confirm who did what using practitioner or commissioner sources before claiming a craft decision.",
+  "categories": [
+    "reference discovery",
+    "motion design",
+    "research QA"
+  ],
+  "dimensions": [
+    "provenance",
+    "credit roles",
+    "metadata"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Find competing examples with a similar production job.",
+      "Capture the curator URL and exact credited responsibility. Separate project naming, event date and upload date.",
+      "Open the designer’s own case and look for the matching scope. If it does not name the specific work or year, label that field unresolved.",
+      "Cross-check separate identity/animation roles against the collaborator or commissioner, keeping curation distinct.",
+      "Only log observed visuals from the exact representation inspected."
+    ],
+    "example": "The 3Music Awards entry uses ’24 in the title and displays 2025 in the client field. Yaw BoCa’s portfolio is an independent professional link, not by itself proof of which year belongs to this project.",
+    "acceptance": "The next researcher can follow the link trail and see why a role is confirmed, conflicting or unknown."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.afrikadesigners.com/work/3music-awards-2024-motion-design",
+      "medium": "catalog entry text",
+      "notes": "Displays separate role credits and a title/client-year discrepancy.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://yawboca.com/",
+      "medium": "designer portfolio index",
+      "notes": "First-party discovery lead; not relied on to resolve the 3Music date.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.motifstudios.tv/kizazimoto",
+      "medium": "studio project case",
+      "notes": "Example of declared deliverable scope.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://press.disneyplus.com/disney-plus/kizazi-moto-generation-fire/logos",
+      "medium": "commissioner press kit",
+      "notes": "Corroborates ten stories but not individual designer duties.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The curated work listing shows separate credits and mismatching visible year labels.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A confirmed attribution should identify the exact deliverable and role, not just connect a designer to a project page.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-KIZAZI-MOTO-TITLE-FAMILY",
+    "REF-SURF-SANGOMA-WATER-BLOCKING"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the inventory’s curated and craft groups for manual discovery. Store one evidence row per contested field: curator value, first-party evidence, resolution or outstanding question.",
+  "limitations": [
+    "No award chronology or re-use licensing determined. External posts or platform tags remain leads unless verified independently."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

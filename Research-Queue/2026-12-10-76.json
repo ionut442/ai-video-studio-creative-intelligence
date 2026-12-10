@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-76",
+  "queue": [
+    {
+      "id": "Q-20261210-76-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-CURATED-MOTION-CREDIT-CROSSCHECK"
+      ],
+      "reason": "Check that the evidence worksheet preserves rather than conceals disagreement.",
+      "completionEvidence": "Three cases with distinct credits and an unresolved item kept explicit."
+    }
+  ]
+}
