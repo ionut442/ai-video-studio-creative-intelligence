@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-375",
+  "queue": [
+    {
+      "id": "Q-20261210-375-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-CONTEXT-EDITING-VALENCE-AND-LABEL-EVIDENCE",
+        "TEC-COMPARE-CAUSE-VALENCE-AND-NAMED-EMOTION-IN-REACT"
+      ],
+      "reason": "Compare original approved fiction reactions with blind free-text attribution, valence and label checks.",
+      "completionEvidence": "Report actual participants, sample count, stimuli scope and disagreement; avoid treating general inferences as verified."
+    }
+  ]
+}

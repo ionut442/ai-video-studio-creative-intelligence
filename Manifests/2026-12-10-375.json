@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-375",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "RES-CONTEXT-EDITING-VALENCE-AND-LABEL-EVIDENCE",
+      "type": "resource",
+      "path": "Resources/RES-CONTEXT-EDITING-VALENCE-AND-LABEL-EVIDENCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-COMPARE-CAUSE-VALENCE-AND-NAMED-EMOTION-IN-REACT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-COMPARE-CAUSE-VALENCE-AND-NAMED-EMOTION-IN-REACT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-375.json",
+  "schema": "Schemas/record.schema.json"
+}

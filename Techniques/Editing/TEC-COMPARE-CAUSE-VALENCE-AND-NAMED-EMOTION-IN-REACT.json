@@ -1,0 +1,88 @@
+{
+  "id": "TEC-COMPARE-CAUSE-VALENCE-AND-NAMED-EMOTION-IN-REACT",
+  "recordType": "technique",
+  "title": "Ask what caused the reaction before naming its emotion",
+  "summary": "A reviewer can feel a scene is warmer, name no change in expression, and still misattribute the visible reaction. A good editorial check logs these as separate outcomes.",
+  "categories": [
+    "editing",
+    "sound",
+    "audience review"
+  ],
+  "dimensions": [
+    "reaction context",
+    "cause attribution",
+    "valence",
+    "emotion label"
+  ],
+  "knowledge": {
+    "controlledCut": [
+      "Use the same owned or consented neutral reaction frames, crop, timing and loudness. Compare three separately versioned options: logical context A, alternate logical context B, and neutral/no-insert baseline.",
+      "Ask once for a free description of what the character saw/heard or to whom they reacted. Ask how positive or uneasy it felt separately; only then ask whether the visible expression has a clear name.",
+      "If access matters, repeat with captions plus muted audio. If viewers differ on the actual event sequence or attribution, fix staging or caption roles before adding emotional cues."
+    ],
+    "ethics": "This exercise is for fictional edits. In documentary or interview material hold actual chronology and reaction source fixed, and clearly label nonsynchronous contextual footage. Do not use a stronger rating as proof that an unverified reaction was real."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41815739/",
+      "accessed": "2026-12-10",
+      "medium": "2026 author abstract indexed by NLM",
+      "notes": "Szaszkó and Loebus separate valence ratings from forced emotion labels using an intervening explicit context rating."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01684/full",
+      "accessed": "2026-12-10",
+      "medium": "2017 original behavioral publication",
+      "notes": "Calbi and colleagues use edited glance/context/glance sequences and report more context-congruent labels in their setup."
+    },
+    {
+      "id": "S3",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/62291/",
+      "accessed": "2026-12-10",
+      "medium": "authors' accepted manuscript repository",
+      "notes": "Ildirar and Ewing report qualified findings for experienced viewers and lack of perceived continuity for the first-time sample."
+    },
+    {
+      "id": "S4",
+      "url": "https://journals.sagepub.com/doi/10.1177/0301006617745782",
+      "accessed": "2026-12-10",
+      "medium": "2017 primary experimental abstract",
+      "notes": "Ildirar and colleagues report auditory cues sometimes help viewers link shots; effects were not universal."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Contemporary studies distinguish ratings from category judgments and show that continuity assumptions vary with paradigm.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate perceived cause, valence and emotion label in small editorial reviews.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-CONTEXT-EDITING-VALENCE-AND-LABEL-EVIDENCE",
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Screen small samples in separate viewing orders with consenting adult participants. Keep production notes private, label test-only control clearly and log overclaim risk. Choose the simplest cut that communicates the correct story relation before maximizing intensity.",
+  "limitations": [
+    "Proposed production exercise with no reader results and no authoritative conclusion about emotion attribution beyond scoped studies.",
+    "Do not use the historical experiment anecdote as if this specific inference were validated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

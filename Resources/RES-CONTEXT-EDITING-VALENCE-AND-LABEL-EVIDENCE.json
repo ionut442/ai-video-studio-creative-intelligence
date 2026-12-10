@@ -1,0 +1,93 @@
+{
+  "id": "RES-CONTEXT-EDITING-VALENCE-AND-LABEL-EVIDENCE",
+  "recordType": "resource",
+  "title": "Reaction-shot research: context may change valence without naming a new emotion",
+  "summary": "Modern evidence supports different context effects under different editing and experimental conditions. Use published distinctions to design better editorial review instead of treating the historical Kuleshov anecdote as a universal guarantee.",
+  "categories": [
+    "editing",
+    "research methods",
+    "audience review"
+  ],
+  "dimensions": [
+    "emotional valence",
+    "categorization",
+    "continuity expectations",
+    "story attribution"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "Valence is how positive or negative a reaction feels; a category is the emotion a viewer names. The viewer's belief about what caused the reaction is a third task, not measured by an emotion rating alone.",
+      "Szaszkó and Loebus report positive/negative tone shifts among 32 participants even though forced-label categorization did not change detectably in their boundary design. Their static context and intervening rating break ordinary film continuity.",
+      "Calbi et al. report context-congruent emotion labels under their own edited stimulus arrangement. Ildirar and Ewing report different continuity findings for experienced versus first-time viewers in a distinct study; neither result defines every audience."
+    ],
+    "transfer": "Test relation, quality of feeling and emotion label separately. If testing subtitle access, check who saw/spoke/did what rather than relying on mood."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41815739/",
+      "accessed": "2026-12-10",
+      "medium": "2026 author abstract indexed by NLM",
+      "notes": "Szaszkó and Loebus separate valence ratings from forced emotion labels using an intervening explicit context rating."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01684/full",
+      "accessed": "2026-12-10",
+      "medium": "2017 original behavioral publication",
+      "notes": "Calbi and colleagues use edited glance/context/glance sequences and report more context-congruent labels in their setup."
+    },
+    {
+      "id": "S3",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/62291/",
+      "accessed": "2026-12-10",
+      "medium": "authors' accepted manuscript repository",
+      "notes": "Ildirar and Ewing report qualified findings for experienced viewers and lack of perceived continuity for the first-time sample."
+    },
+    {
+      "id": "S4",
+      "url": "https://journals.sagepub.com/doi/10.1177/0301006617745782",
+      "accessed": "2026-12-10",
+      "medium": "2017 primary experimental abstract",
+      "notes": "Ildirar and colleagues report auditory cues sometimes help viewers link shots; effects were not universal."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "In a context-picture / rating / neutral-face protocol, the 2026 study reported changed evaluation of positivity without a detected change in explicit emotion category.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Other designs reported scoped categorical or continuity effects, highlighting dependency on stimulus and audience context.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An editorial A/B reader should separately report story attribution and emotion intensity or label.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPARE-CAUSE-VALENCE-AND-NAMED-EMOTION-IN-REACT",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Keep the identical approved reaction take, compare two equally long fiction inserts plus neutral control, and see whether the action, interlocutor or information is clearly understood in each.",
+  "limitations": [
+    "Explored original papers/abstracts, not an exhaustive meta-analysis or independent psychology study. Original historical footage not inspected; no universal or clinical claim.",
+    "Do not conflate small volunteer editorial feedback with scientific verification."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

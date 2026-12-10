@@ -2261,3 +2261,9 @@
 - Added 1 candidate and improved 2. Library total: 664 unique records.
 - Three original decoded motion tests expose alternate-frame contact slip or a stuttering backdrop depending on where the hold is applied. Added cited first-person context, not production implementation claims.
 - [Batch manifest](Manifests/2026-12-10-374.json) · [Local validation queue](Research-Queue/2026-12-10-374.json)
+
+## CI-20261210-375 · 2026-12-10 · Separate a reaction’s perceived cause from its emotional tone
+
+- Added 2 candidates and improved 0. Library total: 666 unique records.
+- Compared newer and older primary perception studies and converted their scoped distinctions into an original editorial review technique. No new audience experiment or historical playback claimed.
+- [Batch manifest](Manifests/2026-12-10-375.json) · [Local validation queue](Research-Queue/2026-12-10-375.json)
