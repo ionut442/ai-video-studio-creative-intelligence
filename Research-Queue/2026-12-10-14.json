@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-14",
+  "queue": [
+    {
+      "id": "Q-20261210-14-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PLAYTIME-WIDE-COMEDY"
+      ],
+      "reason": "Check a lawful edition for one clearly identified spatial gag.",
+      "completionEvidence": "Record only inspected frames and sounds, including version and offsets."
+    },
+    {
+      "id": "Q-20261210-14-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GAG-CAUSE-AND-EFFECT-WIDE",
+        "TEC-COMIC-AUDIO-ATTENTION-CUE",
+        "PLB-COMIC-REVEAL-FIRST-VIEW"
+      ],
+      "reason": "Test intelligibility and surprise without retiming the performance.",
+      "completionEvidence": "Original wide and insert versions, cue variants, and anonymous first-view recaps."
+    }
+  ]
+}

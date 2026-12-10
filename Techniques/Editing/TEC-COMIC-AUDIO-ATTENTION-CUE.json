@@ -1,0 +1,68 @@
+{
+  "id": "TEC-COMIC-AUDIO-ATTENTION-CUE",
+  "recordType": "technique",
+  "title": "Use one sound to guide the eye before adding a cut",
+  "summary": "Test whether a small cue clarifies where to look or gives away the joke before the reveal.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "attention",
+    "split edit",
+    "comedy timing"
+  ],
+  "knowledge": {
+    "variants": [
+      "No designed cue",
+      "Cue on consequence",
+      "Cue begins slightly before the visual reveal"
+    ],
+    "risk": "A strong pre-cue can spoil the discovery, especially if it names the unseen object.",
+    "control": "When bridging a cut, move only the audio boundary, not the action or dialogue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html",
+      "medium": "official editing documentation",
+      "notes": "Distinguishes audio-leading and audio-trailing split edits.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://carlottafilms.com/wp-content/uploads/2020/04/DP-PLAYTIME.pdf#page=10",
+      "medium": "distributor restoration press dossier, p. 10",
+      "notes": "Documents a deep, wide approach and the deliberate co-presence of multiple gags.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Adobe documents how a split edit places audio and picture boundaries at different positions.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "claim": "Sound timing as a cue is a proposed staging choice here, not a verified description of a PlayTime sequence.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PLAYTIME-WIDE-COMEDY",
+    "TEC-SOUND-BRIDGE",
+    "TEC-GAG-CAUSE-AND-EFFECT-WIDE"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Screen variants in counterbalanced order with different first-time viewers where possible; ask where they looked and when they knew the consequence.",
+  "limitations": [
+    "Small tests diagnose obvious failures, not universal comedic preferences."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

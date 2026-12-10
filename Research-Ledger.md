@@ -90,3 +90,9 @@
 - Added 4 candidates; improved 1 existing records. Library total: 87 unique records.
 - Distinguishes melodic reprise from location timbre as a musical organizing principle. Adds two controlled production recipes based on written creator accounts; no audio listening or local mix checks.
 - [Batch manifest](Manifests/2026-12-10-13.json) · [Local validation queue](Research-Queue/2026-12-10-13.json)
+
+## CI-20261210-14 · 2026-12-10 · Physical comedy: spatial proof versus reaction cuts
+
+- Added 4 candidates and improved 1. Library total: 91 unique records.
+- Adds a wide-frame comedy reference, cause-and-effect coverage, and a repeatable reveal test. Written distributor and attributed filmmaker evidence, no perceptual data or playback claims.
+- [Batch manifest](Manifests/2026-12-10-14.json) · [Local validation queue](Research-Queue/2026-12-10-14.json)

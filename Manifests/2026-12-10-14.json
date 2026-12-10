@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-14",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-PLAYTIME-WIDE-COMEDY",
+      "type": "reference",
+      "path": "References/REF-PLAYTIME-WIDE-COMEDY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GAG-CAUSE-AND-EFFECT-WIDE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-GAG-CAUSE-AND-EFFECT-WIDE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-COMIC-AUDIO-ATTENTION-CUE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-COMIC-AUDIO-ATTENTION-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-COMIC-REVEAL-FIRST-VIEW",
+      "type": "playbook",
+      "path": "Playbooks/PLB-COMIC-REVEAL-FIRST-VIEW.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SPORTS-COMPLETE-ACTION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SPORTS-COMPLETE-ACTION.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-SPORTS-COMPLETE-ACTION"
+  ],
+  "queue": "Research-Queue/2026-12-10-14.json",
+  "schema": "Schemas/record.schema.json"
+}

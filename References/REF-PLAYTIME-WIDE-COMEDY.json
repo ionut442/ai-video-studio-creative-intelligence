@@ -1,0 +1,64 @@
+{
+  "id": "REF-PLAYTIME-WIDE-COMEDY",
+  "recordType": "reference",
+  "title": "PlayTime: let incidental jokes share the frame",
+  "summary": "Study a composition that gives the viewer room to find more than one joke, while leaving the main action interpretable.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "physical comedy",
+    "blocking",
+    "sound and space"
+  ],
+  "knowledge": {
+    "transfer": "Put the necessary cause and effect in visually distinct zones, then allow one incidental repeat-viewing gag.",
+    "guardrail": "Do not force parallel action into a phone-sized crop if the audience needs to see the whole chain."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://carlottafilms.com/wp-content/uploads/2020/04/DP-PLAYTIME.pdf#page=10",
+      "medium": "distributor restoration press dossier, p. 10",
+      "notes": "Documents a deep, wide approach and the deliberate co-presence of multiple gags.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.criterion.com/films/651",
+      "medium": "official restoration catalog and credits",
+      "notes": "Identifies the restored edition, release materials and department credits.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The restoration distributor describes deliberately simultaneous gags and a preference for wide and medium-wide composition.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "claim": "Criterion’s release credits Gérard Pollicand for editing and Jacques Maumont for sound.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GAG-CAUSE-AND-EFFECT-WIDE",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Use a safe, original office-prop scene to test differentiated action zones; do not borrow the film’s audiovisual material.",
+  "limitations": [
+    "Press and catalog text inspected; no individual shot, edit, or sound cue measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

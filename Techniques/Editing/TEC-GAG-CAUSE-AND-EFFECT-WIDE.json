@@ -1,0 +1,68 @@
+{
+  "id": "TEC-GAG-CAUSE-AND-EFFECT-WIDE",
+  "recordType": "technique",
+  "title": "Protect the complete causal chain of a visual gag",
+  "summary": "Decide what must fit in a single composition before deciding where to cut to reactions.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "visual comedy",
+    "shot selection",
+    "spatial editing"
+  ],
+  "knowledge": {
+    "example": "An actor moves a small box; its motion tugs a visible ribbon and flips a paper sign behind them. Stage the box, link and sign in a legible geometry.",
+    "steps": [
+      "Identify premise, trigger, consequence and recognition.",
+      "Protect trigger and consequence in a master if their relationship is the joke.",
+      "Try a reaction after the consequence; keep it only if it adds a beat instead of restating the sign."
+    ],
+    "qa": "Mute the draft and ask viewers who or what made the sign flip."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://carlottafilms.com/wp-content/uploads/2020/04/DP-PLAYTIME.pdf#page=10",
+      "medium": "distributor restoration press dossier, p. 10",
+      "notes": "Documents a deep, wide approach and the deliberate co-presence of multiple gags.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nybooks.com/articles/2011/06/09/genius-buster-keaton/?pagination=false",
+      "medium": "filmmaker interview excerpt reproduced in a book review",
+      "notes": "Primary statement by Keaton about avoiding a close-up for a spatially distributed gag, as reproduced in the review.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The distributor calls out simultaneous gags in PlayTime; Keaton is quoted describing a preference against close-ups for a gag that occupies more space.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "A reaction close-up need not replace the one view that proves cause and effect.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PLAYTIME-WIDE-COMEDY",
+    "TEC-SPORTS-COMPLETE-ACTION"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Build a wide and a cut-in edit from the same benign tabletop action. Compare unprompted cause recall before judging pace.",
+  "limitations": [
+    "Coverage choice depends on whether the scene's intended payoff is the physical chain, surprise, or a reaction."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

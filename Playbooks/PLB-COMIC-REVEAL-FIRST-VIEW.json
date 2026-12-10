@@ -1,0 +1,68 @@
+{
+  "id": "PLB-COMIC-REVEAL-FIRST-VIEW",
+  "recordType": "playbook",
+  "title": "Blind-test a visual gag before tuning the cuts",
+  "summary": "Use separate checks for understanding, discovery, and interest rather than treating all laughter as confirmation.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "audience test",
+    "coverage",
+    "timing"
+  ],
+  "knowledge": {
+    "fixed": "Same setup, performance take, intended playback size and comparable overall level.",
+    "passes": [
+      "Wide only",
+      "Wide with one motivated reaction cut",
+      "Winning picture variant with early, on-action or omitted audio cue"
+    ],
+    "decision": "If viewers cannot describe the cause, fix staging or coverage before trimming tempo; if they spot the payoff too early, remove the cue or delay the reveal."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://carlottafilms.com/wp-content/uploads/2020/04/DP-PLAYTIME.pdf#page=10",
+      "medium": "distributor restoration press dossier, p. 10",
+      "notes": "Documents a deep, wide approach and the deliberate co-presence of multiple gags.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nybooks.com/articles/2011/06/09/genius-buster-keaton/?pagination=false",
+      "medium": "filmmaker interview excerpt reproduced in a book review",
+      "notes": "Primary statement by Keaton about avoiding a close-up for a spatially distributed gag, as reproduced in the review.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The cited materials document spatial comedy approaches as a starting point for an original comparison.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "Separate first-view comprehension from the optional enjoyment of a background gag on replay.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GAG-CAUSE-AND-EFFECT-WIDE",
+    "TEC-COMIC-AUDIO-ATTENTION-CUE"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Use a harmless tabletop prop, collect one-sentence recaps without naming the gag, and compare normal-size with target-format viewing.",
+  "limitations": [
+    "Fixture proposed, not conducted. No adaptation of dangerous stunts."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

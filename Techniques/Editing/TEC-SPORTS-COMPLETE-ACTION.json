@@ -53,7 +53,8 @@
   ],
   "relatedIds": [
     "REF-RED-BULL-SKATE-MUSEUM",
-    "TEC-SPORTS-DIRECTION-RESET"
+    "TEC-SPORTS-DIRECTION-RESET",
+    "TEC-GAG-CAUSE-AND-EFFECT-WIDE"
   ],
   "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
   "implementation": "Keep at least one readable proof view before cutting to expressive detail, particularly for a successful trick or pass.",
@@ -64,5 +65,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
