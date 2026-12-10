@@ -1,0 +1,66 @@
+{
+  "id": "REF-UNITY-PARTNER-FILMS-EXPOSE-ONE-DIFFERENCE",
+  "recordType": "reference",
+  "title": "Unity partner films: template around what actually varies",
+  "summary": "Jorge Feres describes using one solution icon per partner as the authorial difference across nine films while packaging repeated cards for editors rather than exposing the whole animation composition.",
+  "categories": [
+    "motion design",
+    "production methods",
+    "editorial systems"
+  ],
+  "dimensions": [
+    "semantic graphics controls",
+    "series differentiation",
+    "reuse",
+    "operational roles"
+  ],
+  "knowledge": {
+    "kit": "Intro, outro, title card and question card were supplied as editor-populated assets. According to the designer the icon representing each partner's solution was the controlled visual differentiator; typography and other material still belong to the common series design.",
+    "comparison": "The same maker discusses protecting lineage as designers author independent segments of a live keynote. Here the handoff recipient is an editor, so the template interface should expose semantic choices rather than implementation controls.",
+    "transfer": "Define the editable payload separately from container design, and define the minimum permitted length per card role. Allow different answers to require a longer title, full approved hold or alternate composition, not arbitrary easing and time compression."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.riso.tv/work/motion-system",
+      "accessed": "2026-12-10",
+      "medium": "credited motion designer case study",
+      "notes": "Nine Unity partner films, one solution icon per episode, editor-populated intro/outro/title/question assets."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.riso.tv/work/unite-22",
+      "accessed": "2026-12-10",
+      "medium": "credited lead case study",
+      "notes": "Separate project by the same studio: parallel authorship across motion designers for a live keynote."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Feres identifies the solution icon as the deliberate episode differentiator and introduces editor-populated reusable graphic types.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Exposing small, meaningful choices reduces the need to edit motion keyframes when populating a series.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROTECT-INTRO-READ-AND-OUTRO-IN-RESIZABLE-CARDS",
+    "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original three-episode series choose one role-led variant (e.g. original line icon family) and keep motion rhythm/copy structure invariant unless a deliberate exception is approved. Hand the kit to an editor who did not author it and record errors when they populate valid and malformed cases.",
+  "limitations": [
+    "Firsthand text only; no clips, icons, source project, measured efficiency or claims about how the source templates encode duration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

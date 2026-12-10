@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-361",
+  "queue": [
+    {
+      "id": "Q-20261210-361-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-UNITY-PARTNER-FILMS-EXPOSE-ONE-DIFFERENCE",
+        "TEC-PROTECT-INTRO-READ-AND-OUTRO-IN-RESIZABLE-CARDS"
+      ],
+      "reason": "Test an editor-populated authorized kit and short/long duration in actual playout or output renderer.",
+      "completionEvidence": "Save accepted duration sheet, short-failure path and real reading checks."
+    }
+  ]
+}

@@ -2177,3 +2177,9 @@
 - Added 1 candidate and improved 0. Library total: 643 unique records.
 - Across 100 original masks, fractional sampling removed repeated positions while changing dense pixel coverage; whole-pixel tracking hid those changes but introduced holds and steps. No human legibility result claimed.
 - [Batch manifest](Manifests/2026-12-10-360.json) · [Local validation queue](Research-Queue/2026-12-10-360.json)
+
+## CI-20261210-361 · 2026-12-10 · Separate protected motion and minimum reading time in editor templates
+
+- Added 2 candidates and improved 0. Library total: 645 unique records.
+- A credited Unity toolkit case plus four decoded original frame-ID outputs demonstrate preserving intro, minimum hold and exit, rejecting impossible lengths unless an approved fallback fits.
+- [Batch manifest](Manifests/2026-12-10-361.json) · [Local validation queue](Research-Queue/2026-12-10-361.json)

@@ -1,0 +1,91 @@
+{
+  "id": "TEC-PROTECT-INTRO-READ-AND-OUTRO-IN-RESIZABLE-CARDS",
+  "recordType": "technique",
+  "title": "Protect entry, minimum reading time and exit when a graphics card is resized",
+  "summary": "A fixed-rate synthetic render demonstrates that shorter durations should affect the flexible middle rather than compress distinct intro, mandatory reading and outro phases below their approved minima.",
+  "categories": [
+    "motion design",
+    "production methods",
+    "render validation"
+  ],
+  "dimensions": [
+    "duration contract",
+    "protected windows",
+    "hold minimum",
+    "fallback routing"
+  ],
+  "knowledge": {
+    "contract": "Define entry frames, required readability hold and exit frames independently, counted as half-open ranges. If requested frames cannot fit all three, refuse the main template; use a different approved presentation only if its own minimum fits. A technical minimum is not automatically an accessible reading threshold.",
+    "fixture": "Original frame IDs, 25 fps, 8×8 grayscale, FFV1 lossless. Entry E=[20..25], six frames; hold identifier 100 must remain 12 frames or longer; exit X=[50..57], eight frames, so compound minimum 26. An independently approved static version is represented by 110 and minimum 18 in this hypothetical fixture.",
+    "results": "At 26/41/87 frames, decoded entry and exit bytes match expected sequences exactly and middle holds 12/27/73 frames. At lengths 25 or 18 with no allowed fallback, plan rejects. At 17 even with fallback, rejects. At 18 with approved static option, renders 18 identical alt frames. All four emitted sample files exactly match intended frame bytes.",
+    "tools": "Adobe Responsive Design–Time documents protected regions when nesting or using templates; this fixture does not replicate Adobe or infer how it handles invalid trims. A custom system can specify the same guard as deterministic pure logic before render; design actual fallback and verify in the editor separately."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/add-responsive-design/responsive-design.html",
+      "accessed": "2026-12-10",
+      "medium": "official compositor documentation",
+      "notes": "Protected intro/outro/custom intervals and adaptive time stretching."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/sg/premiere/desktop/add-text-images/insert-images-and-graphics/preserve-intro-outro-animations-while-creating-responsive-design-graphics.html",
+      "accessed": "2026-12-10",
+      "medium": "official editing documentation",
+      "notes": "Describes protected keyframes in Premiere graphics."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ffmpeg.org/ffmpeg-codecs.html#FFV1",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation",
+      "notes": "Frame IDs and decoded byte results come from independent generated proof."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.riso.tv/work/motion-system",
+      "accessed": "2026-12-10",
+      "medium": "credited motion designer case study",
+      "notes": "Nine Unity partner films, one solution icon per episode, editor-populated intro/outro/title/question assets."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents preserving marked time regions while altering other portions of a graphic.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Four synthetic FFV1 outputs retained the requested total count, original protected entry/exit in main variants and no partial motion in the specifically approved fallback. Three requests were rejected by independent preflight.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Protecting entry and exit does not by itself protect a readable hold; validate both roles or choose an approved alternative.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-UNITY-PARTNER-FILMS-EXPOSE-ONE-DIFFERENCE",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+    "PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Version the minimum hold by graphic role, locale and expected complexity. Test exact minimum, one frame short, long duration, alternate template and actual output fps. Count intended frames from decoded state signatures, then verify the real rendered text on intended display and get accessibility/production approval.",
+  "limitations": [
+    "Synthetic frame-ID proof only; no Adobe, Remotion or Studio testing, operator acceptance or actual readability measurement.",
+    "All frame counts are fixture parameters, not default or recommended editorial timings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
