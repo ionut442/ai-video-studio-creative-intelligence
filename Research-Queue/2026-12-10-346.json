@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-346",
+  "queue": [
+    {
+      "id": "Q-20261210-346-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VERIFY-SPEAKER-IDENTITY-AND-OVERLAP-IN-CAPTION-CONVERSION",
+        "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY"
+      ],
+      "reason": "Verify speaker identity and ordering/rendered overlap in the actual player and locale, separately from conversion parity.",
+      "completionEvidence": "Supply cue-diff output and muted wide/narrow playback notes for full overlap and boundary."
+    }
+  ]
+}

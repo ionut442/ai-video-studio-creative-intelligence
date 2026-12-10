@@ -2087,3 +2087,9 @@
 - Added 2 candidates and improved 0. Library total: 621 unique records.
 - Baloji's testimony and festival credits underpin a reference and an original cross-department test design. No title-frame, score playback, cue overlap or viewer test is claimed.
 - [Batch manifest](Manifests/2026-12-10-345.json) · [Local validation queue](Research-Queue/2026-12-10-345.json)
+
+## CI-20261210-346 · 2026-12-10 · Test speaker attribution independently of caption timing
+
+- Added 1 candidate and improved 1. Library total: 622 unique records.
+- An original measured three-cue FFmpeg check preserved all time bounds but lost two voice annotations and two placement settings; a visible-label variant preserved names. No player rendering claimed.
+- [Batch manifest](Manifests/2026-12-10-346.json) · [Local validation queue](Research-Queue/2026-12-10-346.json)

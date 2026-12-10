@@ -1,0 +1,76 @@
+{
+  "id": "TEC-VERIFY-SPEAKER-IDENTITY-AND-OVERLAP-IN-CAPTION-CONVERSION",
+  "recordType": "technique",
+  "title": "Audit speaker identity separately from timing in caption conversion",
+  "summary": "In a three-cue FFmpeg fixture, WebVTT-to-SRT conversion preserved overlapping cue times but discarded voice annotations; explicit visible labels preserved the names in the tested SRT output.",
+  "categories": [
+    "captions",
+    "accessibility",
+    "delivery QC"
+  ],
+  "dimensions": [
+    "voice annotation",
+    "overlapping captions",
+    "conversion",
+    "semantic parity"
+  ],
+  "knowledge": {
+    "fixture": "WebVTT cue A 1000–3750 ms with <v Alex> and line:15%; B 2500–4500 ms with <v Mira> and line:80%; C 4500–5500 ms with [Latch clicks]. Dialogue text authored for the test. 1250 ms overlap, followed by a shared adjacent boundary at 4500 ms.",
+    "procedure": "FFmpeg 7.1.6 default conversion WebVTT→SRT→WebVTT. Compare a separate one-way conversion using visible speaker names in the source payload. Parse timestamps numerically: WebVTT round-trip serializes short times without hours; string equality is not timing validation.",
+    "outcome": "All three intervals, ordinary dialogue and latch cue survived all outputs. Voice names and line settings disappeared on direct SRT and round-trip VTT. Names only survived the explicitly labelled variant; line placement did not.",
+    "policy": "Use meaningful speaker identification where a viewer otherwise cannot tell who is speaking. Prefer explicit text for the target profile if the other mechanism was metadata, formatting or relative layout that did not survive. Decide whether simultaneous lines should remain overlapping or be consolidated as a target-specific editorial choice, not a blanket de-overlap operation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/2026/CRD-webvtt1-20260520/",
+      "accessed": "2026-12-10",
+      "medium": "format specification candidate snapshot",
+      "notes": "Voice span annotation stores the voice name; caption cues and nested-only chapter-title files have different constraints."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-all.html",
+      "accessed": "2026-12-10",
+      "medium": "tool documentation",
+      "notes": "Documents WebVTT and SRT support; measured conversion behavior comes from the original three-cue fixture, not the documentation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "WebVTT voice spans encode the voice name as an annotation, independently of visible text.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "FFmpeg 7.1.6 run on the original three-cue fixture preserved all six numeric boundaries and the 1250 ms overlap, but stripped the two voice names and line settings from direct SRT and round-trip VTT; visible speaker labels survived in the alternate SRT.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A timing-only gate misses loss of speaker identity and layout.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+    "TEC-CAPTION-SEMANTIC-GROUPING",
+    "TEC-CAPTION-SOUND-STORY-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Golden tests should check normalized time intervals, overlap/duration, required speaker associations, non-speech cues and position metadata independently. Then watch muted at phone width, default and large caption size, seeking in and out of the overlap; record any lost names or order ambiguity.",
+  "limitations": [
+    "Original text fixture only. No human legibility test, browser/player rendering, speech playback, imported Studio material or claim about other conversion toolchains.",
+    "This proves losses in the tested route and version, not a universal rule that subtitle overlap cannot display."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

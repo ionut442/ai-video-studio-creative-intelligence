@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-346",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-VERIFY-SPEAKER-IDENTITY-AND-OVERLAP-IN-CAPTION-CONVERSION",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-VERIFY-SPEAKER-IDENTITY-AND-OVERLAP-IN-CAPTION-CONVERSION.json",
+      "version": 1
+    },
+    {
+      "id": "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+      "type": "resource",
+      "path": "Resources/RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY"
+  ],
+  "queue": "Research-Queue/2026-12-10-346.json",
+  "schema": "Schemas/record.schema.json"
+}
