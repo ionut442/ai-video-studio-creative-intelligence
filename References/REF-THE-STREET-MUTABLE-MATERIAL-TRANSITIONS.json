@@ -1,0 +1,95 @@
+{
+  "id": "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS",
+  "recordType": "reference",
+  "title": "The Street: use one transformable material to connect changing rooms and memories",
+  "summary": "Caroline Leaf’s paint-on-glass animation is a study in designing the route between scenes, not just making a soft overlay between already completed shots.",
+  "categories": [
+    "Canadian animation",
+    "adaptation",
+    "motion design"
+  ],
+  "dimensions": [
+    "material metamorphosis",
+    "scene continuity",
+    "emotional frame",
+    "direct animation"
+  ],
+  "knowledge": {
+    "credits": "Caroline Leaf, director; literary source by Mordecai Richler, as catalogued by NFB and Harvard Film Archive.",
+    "craft": [
+      "The Harvard archive describes the shifting figures and interplay of remembered and imagined views when painting directly on glass.",
+      "In the archived filmmaker Q&A, Leaf contrasts more rigid staging in her early sand animation with later transitions and describes knowing endpoints without completely prescribing every physical intermediate.",
+      "An NFB guide describes a bed-cover gesture extinguishing a room and links ordinary gestures across tasks. These examples are attributed descriptions, not frame observations."
+    ],
+    "comparison": "This use of shared material differs from an edit where two renders simply fade. The participation of a shape or gesture in both spaces can carry continuity even when the backgrounds change."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harvardfilmarchive.org/programs/the-animated-art-of-caroline-leaf/4",
+      "accessed": "2026-12-10",
+      "medium": "archive programme and filmmaker Q&A transcript",
+      "notes": "Direct animation context; Leaf on endpoints, early sandbox staging and changing material tests."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/handcrafted_cinema/",
+      "accessed": "2026-12-10",
+      "medium": "official NFB workshop description",
+      "notes": "Documents Leaf’s demonstrations of sand, paint-on-glass and scratch animation; not a claim about playback."
+    },
+    {
+      "id": "S3",
+      "url": "https://collection.nfb.ca/film/the-street-323614",
+      "accessed": "2026-12-10",
+      "medium": "official NFB catalogue",
+      "notes": "Title, adaptation and creative record."
+    },
+    {
+      "id": "S4",
+      "url": "https://www3.nfb.ca/sg/100372.pdf#page=2",
+      "accessed": "2026-12-10",
+      "medium": "official NFB educational guide, indexed page",
+      "notes": "Describes selected gestures and transitions; no corresponding timings observed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The archive and filmmaker’s account establish a direct-animation process supporting exploratory transitions rather than only fixed assets moving over a locked background.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The NFB educational guide describes the bed cover’s relationship to the room transition.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A meaningful gesture carrying across the change can keep an audience oriented even when the actual drawing is being replaced.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-SHAPE-MORPH"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Design original scenes using one persistent gesture or shape across a transition. Test if a viewer can explain why the next scene follows without a text caption.",
+  "limitations": [
+    "Written sources only. No individual image, speed, color recipe or sounds from the film measured. No presumed rights to remake original scene content."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

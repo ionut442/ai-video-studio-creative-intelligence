@@ -935,3 +935,9 @@
 - Added 1 candidates and improved 0. Library total: 367 unique records.
 - Compared manufacturer guidance on categorical maps, log input and look ordering; queued a neutral-target proof with owned equipment.
 - [Batch manifest](Manifests/2026-12-10-153.json) · [Local validation queue](Research-Queue/2026-12-10-153.json)
+
+## CI-20261210-154 · 2026-12-10 · Material transitions: keep one meaningful anchor through a change in the scene
+
+- Added 2 candidates and improved 0. Library total: 369 unique records.
+- Used Caroline Leaf’s archived transcript and the NFB’s own guide, preserving the distinction between described transitions and unobserved timing.
+- [Batch manifest](Manifests/2026-12-10-154.json) · [Local validation queue](Research-Queue/2026-12-10-154.json)

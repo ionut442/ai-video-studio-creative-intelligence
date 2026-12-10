@@ -1,0 +1,70 @@
+{
+  "id": "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+  "recordType": "technique",
+  "title": "Carry one readable anchor through a morph made of mutable material",
+  "summary": "Keep a gesture or meaningful contour through an otherwise changing painted or illustrated world. Where the source is physically overwritten, save quick previews before risking a whole sequence.",
+  "categories": [
+    "motion design",
+    "animation",
+    "physical capture"
+  ],
+  "dimensions": [
+    "transformation",
+    "material continuity",
+    "transition semantics",
+    "checkpoints"
+  ],
+  "knowledge": {
+    "setup": [
+      "Make A, B and one anchor: a thrust, falling edge or foreground shape. Decide which element changes identity and which keeps direction through the change.",
+      "Create an A/B comparison using original marks: a straight cut, a dissolve and a material-led transition. Hold the caption, basic timing and arrival shot constant to assess the mechanism rather than a timing difference.",
+      "Capture intermediate frames before further modifying the original surface. Maintain a reference to the last accepted endpoint and a backup way to arrive at B. Use any safe, familiar, nonhazardous art materials or digital drawing; no historical hardware needed."
+    ],
+    "watchFor": "If viewers lose both where and when they are, recover the persistent movement or introduce a stable new state sooner rather than making more intermediate effects."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harvardfilmarchive.org/programs/the-animated-art-of-caroline-leaf/4",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker Q&A and archive programme",
+      "notes": "Endpoint-based exploration and gradual development of transitions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/handcrafted_cinema/",
+      "accessed": "2026-12-10",
+      "medium": "official NFB workshop listing",
+      "notes": "Direct-animation materials described, not required for this exercise."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Leaf distinguishes early handling of a disappearing shape and her later discovery of transition methods.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Anchoring a changing material transition to one deliberate perceptual feature can preserve orientation while making a scene change felt.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS",
+    "TEC-SHAPE-MORPH",
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Start with a paper or tablet rehearsal of the three versions before committing to a practical capture. Mark which shape must remain readable.",
+  "limitations": [
+    "No camera, artwork or local animation fixture used. Transition timing and number of intermediates are exercise decisions, not source measurements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

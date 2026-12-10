@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-154",
+  "queue": [
+    {
+      "id": "Q-20261210-154-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS"
+      ],
+      "reason": "No authorized film viewed.",
+      "completionEvidence": "Actual transition locators separating moving anchor, changing surfaces, and any sound carry."
+    },
+    {
+      "id": "Q-20261210-154-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+      ],
+      "reason": "No original analogue or digital test run.",
+      "completionEvidence": "Cut, dissolve and material morph with matched endpoints and notes on first-view orientation."
+    }
+  ]
+}
