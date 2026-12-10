@@ -1,0 +1,81 @@
+{
+  "id": "TEC-FOCUS-TRANSFER-OR-SPLIT",
+  "recordType": "technique",
+  "title": "Choose whether focus changes in time or across the frame",
+  "summary": "A rack hands attention from one subject to another. Deep staging can retain both, while a split field selectively changes the optical treatment across the image.",
+  "categories": [
+    "cinematography",
+    "camera craft"
+  ],
+  "dimensions": [
+    "focus",
+    "shot grammar",
+    "blocking"
+  ],
+  "knowledge": {
+    "choose": [
+      "Sequential reveal: mark cue, departure focus and landing focus.",
+      "Parallel reveal: test deeper staging first; use a split field only when spacing or expressive intention warrants it.",
+      "Subjective distortion: set which region changes and why; confirm the effect does not accidentally hide necessary information."
+    ],
+    "qa": [
+      "Shoot a fixed-camera reference and log fixed landmarks for breathing.",
+      "For split field, move an extra or prop through the proposed seam to test it against motion and the intended crop.",
+      "Compare comprehension in landscape and portrait previews; a changed crop may make the seam obvious or remove a required subject."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.transmissionfilms.com.au/uploads/media/At_Eternitys_Gate_-_AUS_press_notes.pdf#page=11",
+      "medium": "distributor production notes text",
+      "notes": "Describes the split diopter as a first-person visual treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/news-en/roger-deakins-cbe-asc-bsc-on-his-journey-to-arri-large-format",
+      "medium": "cinematographer interview text",
+      "notes": "Deakins discusses field of view and preference for minimal image breathing during focus changes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/shot-craft-deep-focus-diopters/",
+      "medium": "professional craft article indexed text",
+      "notes": "Split-field boundary and examples; direct article retrieval unavailable.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The documented tools and examples distinguish changes during a focus pull from a split-field region; the ASC flags the visible boundary as a potential concern.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose the focus approach based on whether viewers should discover facts sequentially or be able to compare them together.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
+    "REF-1917-FOCUS-AND-FRAMING",
+    "TEC-VIEWPOINT-BEFORE-LENS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Frame two original objects at different distances. Compare rack, deeper staging and split-field variant with consistent screen size, duration and key lighting; log first-noticed cue, seam visibility and any measured edge shift.",
+  "limitations": [
+    "Original test not photographed; examples don’t establish universal lens settings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

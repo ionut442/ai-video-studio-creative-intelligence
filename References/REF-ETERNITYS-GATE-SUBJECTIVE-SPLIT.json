@@ -1,0 +1,59 @@
+{
+  "id": "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
+  "recordType": "reference",
+  "title": "At Eternity’s Gate: split focus as subjective distortion",
+  "summary": "An optical division can express unstable perception instead of disguising a focus problem.",
+  "categories": [
+    "cinematography",
+    "camera craft"
+  ],
+  "dimensions": [
+    "point of view",
+    "focal geometry"
+  ],
+  "knowledge": {
+    "director": "Julian Schnabel",
+    "cinematographer": "Benoît Delhomme",
+    "intent": "Treating part of the view differently to express a character’s perception."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.transmissionfilms.com.au/uploads/media/At_Eternitys_Gate_-_AUS_press_notes.pdf#page=11",
+      "medium": "distributor production notes text",
+      "notes": "Describes the split diopter as a first-person visual treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.artdigiland.com/blog/2021/2/24/between-painting-and-cinematography-conversation-with-benoit-delhomme",
+      "medium": "cinematographer interview text",
+      "notes": "Delhomme discusses bifocal inspiration and blurring the lower field.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production notes describe using a split diopter in some first-person images; Delhomme links selective lower-frame blur to a change in Vincent’s state.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-1917-FOCUS-AND-FRAMING",
+    "TEC-FOCUS-TRANSFER-OR-SPLIT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "For an original subjective shot, compare an unbroken view with a spatially split one. Keep faces or evidence necessary to the scene away from a distracting boundary unless the boundary is the point.",
+  "limitations": [
+    "Written production evidence only; no grading, shape or onset timing verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-38",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
+      "type": "reference",
+      "path": "References/REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT.json",
+      "version": 1
+    },
+    {
+      "id": "REF-1917-FOCUS-AND-FRAMING",
+      "type": "reference",
+      "path": "References/REF-1917-FOCUS-AND-FRAMING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FOCUS-TRANSFER-OR-SPLIT",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-FOCUS-TRANSFER-OR-SPLIT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-38.json",
+  "schema": "Schemas/record.schema.json"
+}

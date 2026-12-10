@@ -1,0 +1,50 @@
+{
+  "id": "REF-1917-FOCUS-AND-FRAMING",
+  "recordType": "reference",
+  "title": "1917 lens preparation: preserve framing through a focus change",
+  "summary": "Lens choice can support selective focus without adding a distracting change of framing.",
+  "categories": [
+    "cinematography",
+    "camera craft"
+  ],
+  "dimensions": [
+    "field of view",
+    "focus breathing"
+  ],
+  "knowledge": {
+    "cinematographer": "Roger Deakins",
+    "decision": "Keep breadth of background coverage while selecting focal length and focus characteristics for the intended perspective."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/roger-deakins-cbe-asc-bsc-on-his-journey-to-arri-large-format",
+      "medium": "cinematographer interview text",
+      "notes": "Deakins discusses field of view and preference for minimal image breathing during focus changes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "In his ARRI interview, Deakins describes the attraction of maintaining a wide view with the format/lens combination and his preference to avoid breathing during focus shifts.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
+    "TEC-FOCUS-TRANSFER-OR-SPLIT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record a before-and-after focus pull with a fixed camera and border landmarks; check whether the framing changes independently of sharpness.",
+  "limitations": [
+    "Vendor-hosted interview text only. No specific focus-pull shot or lens measurement asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

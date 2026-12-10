@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-38",
+  "queue": [
+    {
+      "id": "Q-20261210-38-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
+        "REF-1917-FOCUS-AND-FRAMING"
+      ],
+      "reason": "Check eligible clips for depicted focus behavior without generalizing from the interview.",
+      "completionEvidence": "Version and direct shot locators, or record unavailable."
+    },
+    {
+      "id": "Q-20261210-38-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FOCUS-TRANSFER-OR-SPLIT"
+      ],
+      "reason": "Compare three focus grammars on a rights-cleared original subject pair.",
+      "completionEvidence": "Sample clips, border checks and first-view cue logs."
+    }
+  ]
+}

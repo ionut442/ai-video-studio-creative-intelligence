@@ -239,3 +239,9 @@
 - Added 1 candidates and improved 0. Library total: 154 unique records.
 - Adds a scene-level test for meaningful non-speech captions, linked to ambience continuity and delivery. Written guidance only.
 - [Batch manifest](Manifests/2026-12-10-37.json) · [Local validation queue](Research-Queue/2026-12-10-37.json)
+
+## CI-20261210-38 · 2026-12-10 · Focal attention: rack, hold, or split the view
+
+- Added 3 candidates and improved 0. Library total: 157 unique records.
+- Compares two first-person cinematography accounts and proposes a test separating attention shifts from image breathing and boundary artifacts. No direct viewing asserted.
+- [Batch manifest](Manifests/2026-12-10-38.json) · [Local validation queue](Research-Queue/2026-12-10-38.json)
