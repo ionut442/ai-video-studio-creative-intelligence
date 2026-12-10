@@ -1,0 +1,83 @@
+{
+  "id": "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+  "recordType": "reference",
+  "title": "Dejando Huella XX: turn a speaker archive into kinetic type",
+  "summary": "The Mexican event opener took an existing poster's typographic vocabulary and historical speakers as its core assets, rather than adding an unrelated motion metaphor.",
+  "categories": [
+    "motion design",
+    "typography",
+    "title sequences"
+  ],
+  "dimensions": [
+    "naming hierarchy",
+    "print-to-motion handoff",
+    "modular transition elements",
+    "themed opener"
+  ],
+  "knowledge": {
+    "documented": "Don Porfirio credits Tipos Libres as the commissioning conference connection and LEO LAB as the designer of the underlying graphic identity. The animation team identifies names, lines and an X as the deliberate working vocabulary. Motion graphics contributor Alejandro Pérez Pino also documents the project.",
+    "comparison": "The same studio describes the previous year's work as animating supplied illustration by Carlos J. Roldán. For an original adaptation, compare names-as-material with image-as-material; choose based on the editorial job rather than assuming annual continuity requires identical graphics.",
+    "implementationBoundary": "Protect a readable name state and verify spelling/hierarchy separately from decorative moves. Do not infer this show's holds, name order, blend, layout or music from the portfolio text."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/217863901",
+      "accessed": "2026-12-10",
+      "medium": "animation studio's uploader description",
+      "notes": "Don Porfirio credit and originating poster identity; playback not observed."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.behance.net/gallery/63285215/DHXX-Opening-Titles",
+      "accessed": "2026-12-10",
+      "medium": "credited contributor portfolio text",
+      "notes": "Alejandro Pérez Pino lists the motion role, studio, client and the historical-speaker aim."
+    },
+    {
+      "id": "S3",
+      "url": "https://vimeo.com/163625397",
+      "accessed": "2026-12-10",
+      "medium": "animation studio's prior-edition uploader description",
+      "notes": "Credits Carlos J. Roldán for supplied illustration for DH19; playback not observed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Don Porfirio describes taking LEO LAB's typographic identity as the starting point and working with line, names, type and X rather than replacing it.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The earlier edition is described as animated from an artist's supplied illustration.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A transition motif can enter and leave while names retain independent readable poses and approved billing.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+    "REF-DIATIPO-SP23-EXPANSION-WITH-TWO-MODULES",
+    "TEC-ANCHORED-GRAPHIC-ACCENT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With an invented roster, design a complete readable name state first, including stress-case long names and accents; animate two original linking modules independently. Compare one short and one long name with mute and small-screen reads. No trophy mark, names or animation from the references are reused.",
+  "limitations": [
+    "Text-only maker and collaborator evidence; actual footage, embedded frame images, exact transitions, readable durations, and audio were not inspected.",
+    "Not a claim about all years of the festival or any past speaker rights."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

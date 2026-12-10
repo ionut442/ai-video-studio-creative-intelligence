@@ -1,0 +1,75 @@
+{
+  "id": "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+  "recordType": "reference",
+  "title": "Unite 2022: standardize a motion toolkit before splitting a live keynote",
+  "summary": "RISO describes a remote team building shared motion components for a fixed-date keynote, with Figma as the shared design surface and After Effects as the animation destination.",
+  "categories": [
+    "motion design",
+    "production methods",
+    "live event"
+  ],
+  "dimensions": [
+    "handoff contract",
+    "shared animation toolkit",
+    "chapter ownership",
+    "live playback"
+  ],
+  "knowledge": {
+    "producerAccount": "RISO describes creating reusable toolkits so motion designers in three cities could work in parallel on a live keynote, rather than rebuilding presenter segments independently. Unity's own recap confirms the multi-topic keynote and presenter segments.",
+    "transfer": "Design roles matter more than making each visual identical. Establish a stable entry, hold/fallback and exit for names, topic changes and content assets; freeze the schema before assigning independent segments.",
+    "liveBoundary": "The source does not establish how a cue was fired or whether individual graphic elements were timeline-locked or triggered. Don't assume a venue playout format."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.riso.tv/work/unite-22",
+      "accessed": "2026-12-10",
+      "medium": "credited lead case study",
+      "notes": "Shared Figma/After Effects workflow, live keynote context and toolkit-over-segments decision."
+    },
+    {
+      "id": "S2",
+      "url": "https://unity.com/blog/news/unite-2022-keynote",
+      "accessed": "2026-12-10",
+      "medium": "organizer recap",
+      "notes": "Confirms keynote as published event with product and creator segments."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The case study documents Figma as collaborative design source and After Effects for animation, using reusable motion components for parallel delivery.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Unity recap describes multiple creator and technical segments.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Freeze entry/exit semantics, fallback and replaceable text as separate acceptance checks before scaling the toolkit across contributors.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Version an original two-template kit across two fictional speakers, use actual stage specs if approved, and test replaceable names, graphic asset relinks and a static fallback. Rehearse late start, shortened hold and next segment conditions rather than assuming all timings are in the render.",
+  "limitations": [
+    "Studio and organizer text checked. No stage playback, externally sourced image inspection, operator cues, software transfer fidelity or renderer claim verified.",
+    "Original kit proposed for local testing, not supplied by RISO."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

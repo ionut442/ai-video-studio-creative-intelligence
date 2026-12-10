@@ -2141,3 +2141,9 @@
 - Added 2 candidates and improved 0. Library total: 634 unique records.
 - Hertzfeldt's firsthand work grounds a reference and an approval-first voice/animatic playbook using consenting adult performers. No media or direct timing published.
 - [Batch manifest](Manifests/2026-12-10-354.json) · [Local validation queue](Research-Queue/2026-12-10-354.json)
+
+## CI-20261210-355 · 2026-12-10 · Compare a poster-driven opener with a toolkit-driven keynote
+
+- Added 2 candidates and improved 0. Library total: 636 unique records.
+- Mexico's Dejando Huella and the Unite motion package contrast speaker names as expressive material with template roles as operational contracts. Evidence is credit and maker documentation; no playback claimed.
+- [Batch manifest](Manifests/2026-12-10-355.json) · [Local validation queue](Research-Queue/2026-12-10-355.json)

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-355",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+      "type": "reference",
+      "path": "References/REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+      "type": "reference",
+      "path": "References/REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-355.json",
+  "schema": "Schemas/record.schema.json"
+}

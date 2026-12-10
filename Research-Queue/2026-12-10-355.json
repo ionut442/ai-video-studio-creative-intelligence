@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-355",
+  "queue": [
+    {
+      "id": "Q-20261210-355-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+        "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS"
+      ],
+      "reason": "Review maker-authorized presentations for type hierarchy, transition boundaries and role consistency.",
+      "completionEvidence": "Record source edition, exact start/end and separate applause or music assumptions from actually heard features."
+    },
+    {
+      "id": "Q-20261210-355-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+        "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS"
+      ],
+      "reason": "Try an original multi-speaker kit with long names, repurposable accents and a static transition fallback.",
+      "completionEvidence": "Log two authored variants, length/relink tests and cue recovery observations."
+    }
+  ]
+}
