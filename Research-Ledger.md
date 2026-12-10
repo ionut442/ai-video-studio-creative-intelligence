@@ -1853,3 +1853,9 @@
 - Added 1 candidate and improved 2. Library total: 575 unique records.
 - Added The Rider's rough sound workflow; enriched The Quiet Girl's room perspective and the rough-cut screening playbook.
 - [Batch manifest](Manifests/2026-12-10-306.json) · [Local validation queue](Research-Queue/2026-12-10-306.json)
+
+## CI-20261210-307 · 2026-12-10 · Link audiovisual authorship to a shared cue clock
+
+- Added 2 candidates and improved 0. Library total: 577 unique records.
+- Documented McLaren's transferable shared-source distinction and verified a safe original head/middle/tail raster and PCM timing fixture.
+- [Batch manifest](Manifests/2026-12-10-307.json) · [Local validation queue](Research-Queue/2026-12-10-307.json)

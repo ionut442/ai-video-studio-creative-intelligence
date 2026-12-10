@@ -1,0 +1,84 @@
+{
+  "id": "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS",
+  "recordType": "reference",
+  "title": "Synchromy: sound and image generated from one authored event",
+  "summary": "Norman McLaren used optical patterns for the soundtrack and transferred that material to the picture area in colour. The useful modern analogy is a shared source, not a graphic that chases a finished mix.",
+  "categories": [
+    "experimental animation",
+    "sound",
+    "motion design"
+  ],
+  "dimensions": [
+    "shared audiovisual authorship",
+    "optical sound",
+    "event mapping"
+  ],
+  "knowledge": {
+    "distinction": "Audio-reactive animation reads a derivative signal from a mix. A shared event specification can explicitly author both outputs while preserving independent choices of timbre, colour and prominence.",
+    "historicalComparison": "Fischinger's contemporary writings about earlier experiments describe photographed graphic forms as a source of synthetic sound. Do not equate that practice with the separate claim that the same cues are presented in both modalities in McLaren's finished film.",
+    "originalBrief": "Assign each original motif an onset, duration, stream and accent strength. Let the sound change register and the image change weight, with both anchored to the same event rather than requiring identical notation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nfb.ca/film/synchromy/",
+      "accessed": "2026-12-10",
+      "medium": "producer/rights-holder documentation",
+      "notes": "NFB describes optical soundtrack material displayed in colour and credits the film's collaborators."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.centerforvisualmusic.org/Fischinger/SoundOrnaments.htm",
+      "accessed": "2026-12-10",
+      "medium": "archived firsthand writing",
+      "notes": "Fischinger describes his graphic-to-sound experiments; used only as a historical comparator."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.centerforvisualmusic.org/ResearchErrata.html",
+      "accessed": "2026-12-10",
+      "medium": "collection research note",
+      "notes": "Clarifies photographed and printed artwork rather than drawing directly on the soundtrack in Fischinger's experiments."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "NFB describes McLaren's use of the optical soundtrack in the picture area and credits Ron Moore for optical effects and Roger Lamoureux for re-recording.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Fischinger reported synthetic optical tones from graphic forms, and the archive distinguishes producing artwork and photographing it from drawing directly on the sound area.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly declare the narrative cues both outputs share, and allow purely sonic or purely visual ornament to remain independent.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN",
+    "REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original audiovisual cue rows, then render two independent derivatives. Compare a shared-cue version to a version driven by level detection from a mixed soundtrack. Count unintended visual triggers during sounds meant to remain atmospheric.",
+  "limitations": [
+    "No title playback or frame-level beat observation.",
+    "No copy, download, or reuse of the linked works; the proposed test is original."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

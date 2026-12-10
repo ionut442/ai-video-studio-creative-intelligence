@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-307",
+  "queue": [
+    {
+      "id": "Q-20261210-307-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS"
+      ],
+      "reason": "Production description only.",
+      "completionEvidence": "Inspect a lawful playback for cue structure without inferring timings or spectral features from optical production notes."
+    },
+    {
+      "id": "Q-20261210-307-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN"
+      ],
+      "reason": "Separate lossless image and PCM fixture passed; no actual delivery mux or audition.",
+      "completionEvidence": "Verify intended cue alignment by decoding actual delivery video PTS and audio samples at head, middle and tail, allowing for codec priming and documented shifts."
+    }
+  ]
+}

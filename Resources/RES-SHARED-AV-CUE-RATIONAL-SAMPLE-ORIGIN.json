@@ -1,0 +1,110 @@
+{
+  "id": "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN",
+  "recordType": "resource",
+  "title": "Derive audio samples and motion frames from one rational cue origin",
+  "summary": "An encoded visual and PCM fixture shows how adding a rounded per-frame audio increment drifts by 150 ms in about ten minutes at 30000/1001 fps.",
+  "categories": [
+    "audio post",
+    "motion design",
+    "quality control"
+  ],
+  "dimensions": [
+    "audio sample quantization",
+    "timebase pitch-independent alignment",
+    "round trip verification"
+  ],
+  "knowledge": {
+    "formula": "For origin at frame 0, constant video rate num/den, PCM sample rate sr and cue frame k, calculate absoluteSample = round(k * den * sr / num). If starting from timestamped delivery media, additionally account for each stream's actual timestamp origin. Never use k * round(den * sr / num).",
+    "fixture": {
+      "software": "FFmpeg 7.1.6 and Python 3 standard library",
+      "video": "16x16 gray FFV1 in NUT, 18008 frames, accent block of four pixels changing luma only at scripted cue frames; decoded pixels verify indices, not PTS.",
+      "audio": "48 kHz mono PCM WAV, isolated single samples of value 12000; both candidate tracks re-read as signed 16-bit integers. Tracks were not muxed.",
+      "fps": "30000/1001",
+      "samplesPerFrame": "8008/5 = 1601.6",
+      "results": [
+        {
+          "frame": 0,
+          "correct": 0,
+          "perStep": 0,
+          "deltaMs": 0
+        },
+        {
+          "frame": 1800,
+          "correct": 2882880,
+          "perStep": 2883600,
+          "deltaMs": 15
+        },
+        {
+          "frame": 9000,
+          "correct": 14414400,
+          "perStep": 14418000,
+          "deltaMs": 75
+        },
+        {
+          "frame": 18000,
+          "correct": 28828800,
+          "perStep": 28836000,
+          "deltaMs": 150
+        }
+      ]
+    },
+    "handoff": "Keep frame rate as its numerator and denominator, start PTS and sample rate with every event export. For non-CFR content derive each cue from frame PTS, not frame index. Separate intentional sync offset from accidental clock drift."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffprobe-all.html",
+      "accessed": "2026-12-10",
+      "medium": "FFmpeg technical docs",
+      "notes": "Describes inspection of frame, packet and stream data. The cue and drift numbers were measured on original local files, not sourced from the docs."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/webcodecs/",
+      "accessed": "2026-12-10",
+      "medium": "W3C specification",
+      "notes": "Technical context for presentation timestamps and duration, separate from integer frame numbering."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.nfb.ca/film/synchromy/",
+      "accessed": "2026-12-10",
+      "medium": "producer documentation",
+      "notes": "Historical shared audio-picture concept; not a claim about how the modern digital fixture replicates optical film."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded FFV1 luma transitions occurred at frames 0, 1800, 9000 and 18000. Re-read PCM offsets matched both generation rules; accumulated rounded-step offset was 0, 15, 75 and 150 ms relative to absolute conversion.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A head, middle and tail QC check catches timeline drift that a first-beat review cannot distinguish from correct sync.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK",
+    "TEC-MULTICAM-SYNC-HEAD-AND-TAIL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Render a short cue as a sanity check and a long-duration proof at each delivery frame rate. Probe first and last stream PTS, codec delay, trims and frame cues after writing the final mux, then audition the real delivery separately.",
+  "limitations": [
+    "Evidence is only decoded frame number and WAV sample position; no Matroska/MP4 interleave, lossy audio delay, playback, timestamp discontinuity or subjective sync result.",
+    "Tie-breaking and sample negative origin behavior must be declared in a production implementation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

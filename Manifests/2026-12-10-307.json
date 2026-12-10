@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-307",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS",
+      "type": "reference",
+      "path": "References/REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS.json",
+      "version": 1
+    },
+    {
+      "id": "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN",
+      "type": "resource",
+      "path": "Resources/RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-307.json",
+  "schema": "Schemas/record.schema.json"
+}
