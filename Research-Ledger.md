@@ -599,3 +599,9 @@
 - Added 1 candidate and improved 0. Library total: 288 unique records.
 - Used documented pixel layouts to propose a master-versus-delivery edge check. No video encoded. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-97.json) · [Local validation queue](Research-Queue/2026-12-10-97.json)
+
+## CI-20261210-98 · 2026-12-10 · Multiplane parallax: bound the move by what it reveals
+
+- Added 1 candidate and improved 0. Library total: 289 unique records.
+- Compared prepared art planes with documented single-image reconstruction limits. Queued local overscan, cutout-edge and source-integrity checks. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-98.json) · [Local validation queue](Research-Queue/2026-12-10-98.json)

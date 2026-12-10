@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-98",
+  "queue": [
+    {
+      "id": "Q-20261210-98-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+      ],
+      "reason": "No layered panorama or original motion variants rendered.",
+      "completionEvidence": "Three original move variants, revealed-edge checks and a source map for every newly exposed area."
+    }
+  ]
+}

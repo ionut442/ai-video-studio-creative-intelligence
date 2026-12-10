@@ -1,0 +1,90 @@
+{
+  "id": "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+  "recordType": "technique",
+  "title": "Set a parallax move’s reveal budget before animating a still",
+  "summary": "Choose the camera travel and synthetic depth for a layered still by testing what becomes newly visible. If the still never captured the hidden area, disclose or avoid reconstruction when its content is factual.",
+  "categories": [
+    "motion design",
+    "compositing",
+    "editing"
+  ],
+  "dimensions": [
+    "multiplane motion",
+    "occlusion",
+    "truthful imagery",
+    "camera travel"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Separate foreground, midground and background into original or cleared plates; pin one scale anchor that should remain believable throughout.",
+      "Before adding ease or blur, sample the planned camera extremes and sweep through them. Mark newly exposed pixels near cutout silhouettes, the frame edges and transparent foreground detail.",
+      "Give every newly exposed area a source: existing clean plate, intentionally reconstructed non-evidentiary background, or a gap that limits camera travel.",
+      "A pure frame crop or zoom often serves documentary material if moving sideways would expose invented detail. Retain source labeling when reconstructions matter.",
+      "Quantify the allowable move against the smallest output crop rather than the largest preview frame."
+    ],
+    "variants": [
+      "Flat push without relative depth",
+      "Short layered lateral move",
+      "Longer reveal with an explicitly available clean background"
+    ],
+    "acceptance": [
+      "Near and far motion feels distinct without breaking the intended geometry.",
+      "No hole, doubled cutout edge or repeated texture reveals the layer boundary.",
+      "A viewer cannot mistake inferred background detail for capture evidence."
+    ],
+    "context": "Disney’s multiplane precedent used deliberately prepared backgrounds at depth; modern single-image synthesis has a fundamentally different missing-data problem."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://d23.com/a-to-z/multiplane-camera/",
+      "medium": "Disney corporate archive entry",
+      "notes": "Documents depth from separate glass art planes and The Old Mill within Disney’s production history.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html",
+      "medium": "Adobe camera-layer documentation",
+      "notes": "Describes moving the camera relative to 3D layers in a comp.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Shih_3D_Photography_Using_Context-Aware_Layered_Depth_Inpainting_CVPR_2020_paper.pdf#page=1",
+      "medium": "first-page original CVPR paper text",
+      "notes": "States that unseen regions in the original image are synthesized by its model, not recovered from a photograph.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Disney describes prepared artwork planes and the authors of the 3D-photo paper distinguish inpainted newly revealed content from input data.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Design a maximum camera move based on how much clean or approved background actually exists, not solely on how dramatic the effect appears.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH",
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original illustration with an independently created background. Compare a static crop move and two layer-separation settings. Log visibility masks and examine extremes and crossing frames; for archival material prefer no reveal or disclosed reconstruction.",
+  "limitations": [
+    "No local renders, depth model, or Disney sequence playback used. Synthesized background regions do not constitute evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
