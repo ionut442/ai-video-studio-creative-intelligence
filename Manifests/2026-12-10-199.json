@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-199",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS",
+      "type": "reference",
+      "path": "References/REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK"
+  ],
+  "queue": "Research-Queue/2026-12-10-199.json",
+  "schema": "Schemas/record.schema.json"
+}

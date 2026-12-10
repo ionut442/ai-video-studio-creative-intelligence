@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-199",
+  "queue": [
+    {
+      "id": "Q-20261210-199-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS",
+        "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK"
+      ],
+      "reason": "Prove place identification without losing camera access or music provenance.",
+      "completionEvidence": "Three location clips, cleared cue ledger, uniform-ambience comparison and blind viewer notes."
+    }
+  ]
+}

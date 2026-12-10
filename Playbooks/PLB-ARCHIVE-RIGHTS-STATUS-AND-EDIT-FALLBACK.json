@@ -33,7 +33,8 @@
     "editorialFallbacks": [
       "Cleared approximate substitute clearly labeled as illustrative when relevant.",
       "Original typography or location footage with appropriate factual attribution.",
-      "Omit the insert or adjust narration if the evidence cannot be substituted without changing the claim."
+      "Omit the insert or adjust narration if the evidence cannot be substituted without changing the claim.",
+      "If a temp cue establishes a room or family habit but cannot clear, brief an original cue using narrative role, delivery context and broad traits rather than recognizable melody, lyrics, recording or arrangement. Save temp and original as distinct assets; review the new cue and its project-specific usage before promotion."
     ],
     "gate": "A rights notice, archival credit instruction, obtainable copy, and public streaming page should not silently transition an item to cleared. Keep required labels linked to the exact asset mapping in cutdowns."
   },
@@ -58,6 +59,13 @@
       "medium": "Europeana institutional guidance",
       "notes": "Explains object rights statements, including a not-evaluated label that must not be interpreted as approval.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cinemaexpress.com/international/interviews/2024/Sep/11/filmmaker-maksud-hossain-my-goal-is-to-make-films-that-are-an-emotional-experience",
+      "medium": "firsthand director interview",
+      "notes": "Hossain says the production commissioned original songs when intended recordings were unavailable to use.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -73,13 +81,21 @@
       "classification": "proposed_interpretation",
       "claim": "A two-field availability-and-clearance ledger with an editorial fallback prevents an unresolved insert from becoming a de facto approval.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Saba’s director describes original commissions as a way to retain the role of older films in a character’s home without using the original songs.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
     "TEC-ARCHIVE-CUTAWAY-ROLE",
     "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
-    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM",
+    "REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use fictional item identifiers in a practice timeline. Place one approved item, one unresolved insert and one required attribution label, then cut a second delivery version. Verify unresolved never becomes approved, backups remain findable and approved labels do not orphan.",
@@ -90,5 +106,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

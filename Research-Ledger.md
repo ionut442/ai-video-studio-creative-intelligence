@@ -1205,3 +1205,9 @@
 - Added 2 candidates and improved 0. Library total: 436 unique records.
 - Added a firsthand sound-design reference and an original level-matched workshop audition. No audio or stills inspected.
 - [Batch manifest](Manifests/2026-12-10-198.json) · [Local validation queue](Research-Queue/2026-12-10-198.json)
+
+## CI-20261210-199 · 2026-12-10 · Saba: character-bound camera access with place-specific sound
+
+- Added 1 candidate and improved 1. Library total: 437 unique records.
+- Added a Bangladesh reference and improved the archive fallback playbook with a function-preserving original song option. Text evidence only.
+- [Batch manifest](Manifests/2026-12-10-199.json) · [Local validation queue](Research-Queue/2026-12-10-199.json)

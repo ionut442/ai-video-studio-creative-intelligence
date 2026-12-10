@@ -1,0 +1,73 @@
+{
+  "id": "REF-SABA-LOCATION-BY-SOUND-AND-PICTURE-ACCESS",
+  "recordType": "reference",
+  "title": "Saba: limit where the camera can go, then distinguish rooms through sound",
+  "summary": "Maksud Hossain describes keeping picture access tied to Saba and using separate sound signatures for the city, her mother’s home and a workplace.",
+  "categories": [
+    "Cinematography",
+    "Sound"
+  ],
+  "dimensions": [
+    "character-limited coverage",
+    "location sound",
+    "source music"
+  ],
+  "knowledge": {
+    "pictureAccess": "The director says Saba must be present in every scene and that the production chose one nominal focal length. That is a rule of character access, not an instruction to shoot everything as literal eye-line POV or to treat focal length as a universal perspective lock.",
+    "roomDesign": "In the director’s account, local location recordings situate the film in Dhaka, television and original film-era-inspired songs help mark the home, and club music identifies a workplace. Do not equate any single cue with all of Dhaka.",
+    "rightsFallback": "The director says original songs were commissioned because the earlier works were not available to the production for its intended use. The replacement preserved a story function, not an actual existing recording."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinemaexpress.com/international/interviews/2024/Sep/11/filmmaker-maksud-hossain-my-goal-is-to-make-films-that-are-an-emotional-experience",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Maksud Hossain discusses the camera’s story access, Dhaka recordings, location-specific music and commissioning original songs."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=75901&page=2&pyear=2024&sec=401",
+      "accessed": "2026-12-10",
+      "medium": "festival program",
+      "notes": "Corroborates the film and director."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hossain describes restricting camera access to places where Saba is present and choosing a single nominal focal length.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Hossain describes particular sound sources used to mark locations and commissioning originals instead of using unavailable songs.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Vary one room’s sound while keeping the camera’s access rule stable, so the audience can tell who supplies perspective and what supplies geography.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+    "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV",
+    "TEC-PERIOD-BED-WITHOUT-DEFAULT-SOUND-SYMBOLS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Shoot or storyboard three owned, ordinary spaces around one character. Reject cutaways to scenes the character cannot access; render each room with one distinct but cleared near or off-screen cue. Compare with uniform ambience and ask viewers to identify location changes and who they are following.",
+  "limitations": [
+    "No film, stills or audio inspected; the camera and sound descriptions are credited testimony, not our measurements.",
+    "No claim about lens equivalence, the composition of the score, or the rights terms for any particular song."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
