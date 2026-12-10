@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-57",
+  "queue": [
+    {
+      "id": "Q-20261210-57-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+        "REF-VISITORS-RECIPROCAL-GAZE"
+      ],
+      "reason": "Check eligible sections for environmental versus portrait focus and listen only where authorized.",
+      "completionEvidence": "Versioned and directly observed shot/audio locators."
+    },
+    {
+      "id": "Q-20261210-57-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE"
+      ],
+      "reason": "Compare first-view understanding for an original motif with and without a gaze hold.",
+      "completionEvidence": "Matched clips and first-view theme responses."
+    }
+  ]
+}

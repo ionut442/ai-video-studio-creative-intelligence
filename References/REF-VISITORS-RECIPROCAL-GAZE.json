@@ -1,0 +1,65 @@
+{
+  "id": "REF-VISITORS-RECIPROCAL-GAZE",
+  "recordType": "reference",
+  "title": "Visitors: the gaze can be the event",
+  "summary": "A sustained subject looking back can carry a nonverbal film rather than merely interrupting a more active montage.",
+  "categories": [
+    "editing",
+    "nonverbal film"
+  ],
+  "dimensions": [
+    "nonverbal narrative",
+    "portrait",
+    "attention"
+  ],
+  "knowledge": {
+    "director": "Godfrey Reggio",
+    "comparison": "Reciprocal gaze and extended observation contrast with treating surroundings as a moving system."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://revusetcorriges.com/2018/01/01/interview-with-godfrey-reggio/",
+      "medium": "director interview text",
+      "notes": "Reggio on wordless narrative, conventional background as subject and prolonged gaze.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmcomment.com/interview-godfrey-reggio/",
+      "medium": "interview and production overview, indexed text",
+      "notes": "Describes the portrait/panorama contrast in Visitors; full page inaccessible through lookup.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "In a discussion comparing his films through Visitors, Reggio describes long, full-frame faces as a route to recognizing emotional shifts.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Film Comment production overview describes the project as combining close portraits with some more panoramic imagery.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+    "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Try an original neutral gaze hold after a moving environmental passage, and check whether it changes the viewer’s reading before trimming the hold away.",
+  "limitations": [
+    "Written sources only; no timing, sequence composition or score playback independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,78 @@
+{
+  "id": "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE",
+  "recordType": "technique",
+  "title": "Build a wordless essay around what the viewer is studying",
+  "summary": "Alternate systems observed from outside with subjects that look back, while using music to organize changes rather than constantly announce every shot.",
+  "categories": [
+    "editing",
+    "nonverbal film"
+  ],
+  "dimensions": [
+    "nonverbal storytelling",
+    "montage grammar",
+    "score"
+  ],
+  "knowledge": {
+    "outline": [
+      "Start with a visual behavior the viewer can recognize without commentary.",
+      "Repeat the behavior with a clear variation rather than adding unrelated coverage.",
+      "Let a held gaze or contrasting stillness change the viewer’s relationship to the sequence.",
+      "Compare musical phrase boundaries with cuts; reserve exact accent sync for a turning point."
+    ],
+    "qa": [
+      "With sound off, the motif is still recognizable.",
+      "With sound on, the score shapes emphasis without implying unsupported factual relationships.",
+      "A slower hold has a specific observation to reveal, not just extra runtime."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://revusetcorriges.com/2018/01/01/interview-with-godfrey-reggio/",
+      "medium": "director interview text",
+      "notes": "Reggio on wordless narrative, conventional background as subject and prolonged gaze.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.moma.org/calendar/events/9037",
+      "medium": "museum programme text",
+      "notes": "Credits for cinematography and original music, and the exhibited film’s nonverbal conception.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmcomment.com/interview-godfrey-reggio/",
+      "medium": "interview and production overview, indexed text",
+      "notes": "Describes the portrait/panorama contrast in Visitors; full page inaccessible through lookup.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A nonverbal essay can move between observing a system and feeling observed by a subject. Test these as distinct viewing relationships rather than treating pace as the only contrast.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+    "REF-VISITORS-RECIPROCAL-GAZE",
+    "TEC-MONTAGE-ESCALATION",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Film original repeated environment details and one consenting adult portrait. Make matched versions with and without a single portrait hold, using the same license-cleared score; ask first-time viewers who or what the piece is about.",
+  "limitations": [
+    "No source footage copied and no local fixture or score audition executed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

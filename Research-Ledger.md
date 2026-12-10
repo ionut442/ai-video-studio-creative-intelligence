@@ -353,3 +353,9 @@
 - Added 4 candidates and improved 0. Library total: 208 unique records.
 - Contrasts two director-led framing choices and adds a small adaptation exercise and ASC handoff resource. Written evidence only for this batch.
 - [Batch manifest](Manifests/2026-12-10-56.json) · [Local validation queue](Research-Queue/2026-12-10-56.json)
+
+## CI-20261210-57 · 2026-12-10 · Wordless essays: make the environment or the gaze the subject
+
+- Added 3 candidates and improved 0. Library total: 211 unique records.
+- Compares Reggio’s stated visual approaches and adds a restrained original montage exercise. Source interviews and catalogue text only.
+- [Batch manifest](Manifests/2026-12-10-57.json) · [Local validation queue](Research-Queue/2026-12-10-57.json)

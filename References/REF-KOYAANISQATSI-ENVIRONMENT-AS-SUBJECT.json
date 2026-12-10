@@ -1,0 +1,67 @@
+{
+  "id": "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+  "recordType": "reference",
+  "title": "Koyaanisqatsi: promote the environment to the subject",
+  "summary": "A wordless essay gives ordinary systems and surroundings the kind of attention usually given to a principal performer.",
+  "categories": [
+    "editing",
+    "nonverbal film"
+  ],
+  "dimensions": [
+    "nonverbal narrative",
+    "environment",
+    "montage"
+  ],
+  "knowledge": {
+    "director": "Godfrey Reggio",
+    "cinematographer": "Ron Fricke",
+    "composer": "Philip Glass",
+    "development": "Reggio describes trying existing music against filmed images before collaborating with Glass."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://revusetcorriges.com/2018/01/01/interview-with-godfrey-reggio/",
+      "medium": "director interview text",
+      "notes": "Reggio on wordless narrative, conventional background as subject and prolonged gaze.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.moma.org/calendar/events/9037",
+      "medium": "museum programme text",
+      "notes": "Credits for cinematography and original music, and the exhibited film’s nonverbal conception.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Reggio describes moving buildings and traffic from conventional background to the centre of attention and treating image–music alignment as a form of narrative.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "MoMA credits Philip Glass for original music and Ron Fricke for cinematography.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-VISITORS-RECIPROCAL-GAZE",
+    "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Take an ordinary repeated process as the subject of a short original sequence; give its change a shape rather than cutting on every audible beat.",
+  "limitations": [
+    "Written sources only; no timing, sequence composition or score playback independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

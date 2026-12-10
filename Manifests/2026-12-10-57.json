@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-57",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+      "type": "reference",
+      "path": "References/REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT.json",
+      "version": 1
+    },
+    {
+      "id": "REF-VISITORS-RECIPROCAL-GAZE",
+      "type": "reference",
+      "path": "References/REF-VISITORS-RECIPROCAL-GAZE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-57.json",
+  "schema": "Schemas/record.schema.json"
+}
