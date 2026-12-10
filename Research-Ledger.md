@@ -1511,3 +1511,9 @@
 - Added 2 candidates and improved 0. Library total: 521 unique records.
 - Read firsthand director/composer reports and added an original repeated-action mix proof. No source audio or video played.
 - [Batch manifest](Manifests/2026-12-10-249.json) · [Local validation queue](Research-Queue/2026-12-10-249.json)
+
+## CI-20261210-250 · 2026-12-10 · Once Upon a Time in Anatolia: hold the dialogue and audition the cutaway exit
+
+- Added 1 candidate and improved 0. Library total: 522 unique records.
+- Firsthand director interview; story-neutral original edit proof queued. No playback or media committed.
+- [Batch manifest](Manifests/2026-12-10-250.json) · [Local validation queue](Research-Queue/2026-12-10-250.json)

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-250",
+  "queue": [
+    {
+      "id": "Q-20261210-250-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY"
+      ],
+      "reason": "Verify the source-described visual/dialogue relationship using authorized playback.",
+      "completionEvidence": "Private notes on insert entry, exit, dialogue continuity and uncertainty."
+    },
+    {
+      "id": "Q-20261210-250-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY"
+      ],
+      "reason": "Separate insert exit from dialogue delivery in an original three-cut comparison.",
+      "completionEvidence": "Three cuts with unchanged dialogue plus unprompted comprehension and tone notes."
+    }
+  ]
+}

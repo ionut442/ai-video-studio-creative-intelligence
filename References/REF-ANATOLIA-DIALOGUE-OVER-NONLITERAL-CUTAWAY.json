@@ -1,0 +1,60 @@
+{
+  "id": "REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY",
+  "recordType": "reference",
+  "title": "Once Upon a Time in Anatolia: dialogue across a nonliteral cutaway",
+  "summary": "Nuri Bilge Ceylan tried an unplanned apple cutaway under dialogue, then shortened the insert because its later movement changed the emotional reading.",
+  "categories": [
+    "Editing",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "nonliteral cutaway",
+    "dialogue continuity",
+    "exit point"
+  ],
+  "knowledge": {
+    "documented": "Ceylan says that he found the apple by chance on an off day, tried the shot with dialogue over it, and cut before a later portion in which it moved back into the stream.",
+    "transfer": "An observational insert can respond to subtext instead of illustrating a noun the dialogue mentions. Decide its end point separately: continued movement can imply release or possibility even if spoken words remain fixed.",
+    "pitfall": "An insert can invite a literal causal reading or turn a subtle beat into an obvious metaphor. Compare versions using the same dialogue and mix."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tribecafilm.com/news/512c15f31c7d76d9a900093a-the-darkness-once-upon-a",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Ceylan describes the origin and use of the insert and his reason for shortening it."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Ceylan says he placed dialogue over the found apple shot and did not use the section in which the apple moved back into the stream.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the dialogue fixed while changing only the exit helps separate the visual ending’s emotional effect from the line delivery.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOUND-BRIDGE",
+    "TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record an original conversation about leaving a familiar room and an unrelated benign insert, such as a bookmark that first settles and then lifts in the breeze. Keep dialogue unchanged in three cuts: faces throughout, insert ending at rest, and insert ending after motion resumes. Ask viewers to summarize the exchange and describe its final tone. The chosen insert preserves meaning without creating a false causal link.",
+  "limitations": [
+    "Director interview inspected; the film and audio were not played, no exact cut points or dialogue offsets measured, and the original proof is queued."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

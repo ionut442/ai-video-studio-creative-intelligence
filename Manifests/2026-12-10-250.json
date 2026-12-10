@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-250",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY",
+      "type": "reference",
+      "path": "References/REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-250.json",
+  "schema": "Schemas/record.schema.json"
+}
