@@ -1,0 +1,91 @@
+{
+  "id": "REF-PAS-DE-DEUX-TEMPORAL-CONTOUR-ECHO",
+  "recordType": "reference",
+  "title": "Pas de deux: let delayed outlines open out from and return to one readable pose",
+  "summary": "Norman McLaren describes printing time-staggered duplicates of cleanly contoured dancers, so moving limbs separate while coincident held shapes can read as one.",
+  "categories": [
+    "Canadian experimental film",
+    "motion design",
+    "dance film"
+  ],
+  "dimensions": [
+    "temporal sampling",
+    "silhouette",
+    "retained pose",
+    "optical printing"
+  ],
+  "knowledge": {
+    "process": "McLaren’s technical notes describe not making multiple images during photography. He reports testing rear light to keep the duplicated silhouettes readable, then offsetting repeated exposures in the optical printer.",
+    "compare": "This is different from blur used to simulate shutter exposure. An identifiable prior body position is part of the treatment, so which edge and time samples remain visible determines whether a viewer can reconstruct the action.",
+    "locator": "Official NFB title jacket: white serif italic title above figures with fan-like repeated light contours on black. This is promotional artwork, not a counted released frame.",
+    "credit": "NFB production credits include Norman McLaren and dancers Margaret Mercier and Vincent Warren. Choreographer Ludmilla Chiriaeff is identified by the NFB’s related Dance of Time interview listing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=44",
+      "accessed": "2026-12-10",
+      "medium": "author’s technical notes in producer archive",
+      "notes": "Printed Notes on the Multiple Image Technique of Pas de Deux, p. 44 and following; backlighting and successive exposure offsets."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/pas_de_deux_en/",
+      "accessed": "2026-12-10",
+      "medium": "official NFB title page",
+      "notes": "Credits and jacket link; separate from source playback."
+    },
+    {
+      "id": "S3",
+      "url": "https://assets.nfbcdn.ca/medias/norman/jackets/pasdedeux_keyart_2x3.jpg?h=413&w=265",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected NFB key art",
+      "notes": "Promotional case, figures and repeated contours."
+    },
+    {
+      "id": "S4",
+      "url": "https://collection.nfb.ca/film/pas_de_deux_and_the_dance_of_time",
+      "accessed": "2026-12-10",
+      "medium": "official NFB related film catalogue",
+      "notes": "Identifies Chiriaeff as choreographer of the original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Light contours radiate around two central figure positions on black in the small jacket artwork.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "McLaren describes staggering reused frames after photography and limiting edge illumination to avoid visual clutter.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A primary pose can remain readable if old contours primarily show where an action has been, instead of making every position equally salient.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TIME-ECHO-WITH-CURRENT-POSE-ANCHOR",
+    "REF-BEGONE-DULL-CARE-PHRASE-AND-ACCENT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the technique as a temporal grouping example for original footage. Compare a clean pose and repeated contour without copying the showpiece art, mise-en-scène, subject or motion.",
+  "limitations": [
+    "No frame playback, number of visible exposures, exact section timing or music examined. Key art is not a feature frame."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

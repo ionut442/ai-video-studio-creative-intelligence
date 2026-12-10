@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-152",
+  "queue": [
+    {
+      "id": "Q-20261210-152-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PAS-DE-DEUX-TEMPORAL-CONTOUR-ECHO"
+      ],
+      "reason": "No continuous sequence reviewed.",
+      "completionEvidence": "Authorized version and locators distinguishing initial hold, moving separation, and later convergence."
+    },
+    {
+      "id": "Q-20261210-152-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TIME-ECHO-WITH-CURRENT-POSE-ANCHOR"
+      ],
+      "reason": "No output rendered.",
+      "completionEvidence": "Three matched original variants plus continuity and pose readability at cuts and deliberate holds."
+    }
+  ]
+}

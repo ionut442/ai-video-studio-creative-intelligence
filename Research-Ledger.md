@@ -923,3 +923,9 @@
 - Added 1 candidates and improved 1. Library total: 364 unique records.
 - Used original notes and a credited process photograph; linked a historical case to the existing cue-table alternative without claiming film or audio playback.
 - [Batch manifest](Manifests/2026-12-10-151.json) · [Local validation queue](Research-Queue/2026-12-10-151.json)
+
+## CI-20261210-152 · 2026-12-10 · Time echoes in motion design: separate past contours from blur
+
+- Added 2 candidates and improved 0. Library total: 366 unique records.
+- Used McLaren’s primary account and NFB key art rather than attributing playback; added a frame-aware, original compositor comparison.
+- [Batch manifest](Manifests/2026-12-10-152.json) · [Local validation queue](Research-Queue/2026-12-10-152.json)

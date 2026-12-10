@@ -1,0 +1,70 @@
+{
+  "id": "TEC-TIME-ECHO-WITH-CURRENT-POSE-ANCHOR",
+  "recordType": "technique",
+  "title": "Make a motion echo read as earlier positions without burying the present pose",
+  "summary": "Separate discrete time samples from blur. Choose sample direction, opacity behavior, source bounds and relative ordering to carry movement history instead of creating visual residue.",
+  "categories": [
+    "motion design",
+    "compositing",
+    "kinetic effects"
+  ],
+  "dimensions": [
+    "temporal replicas",
+    "offset",
+    "alpha",
+    "silhouette hierarchy"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Use an owned, high-contrast move with a still start, distinct acceleration and repeated hold. Make a clean original, shallow echo with two or three deliberately separate past positions, and simulated blur at similar duration.",
+      "Anchor the current position near the top of the compositing hierarchy. Shorten spacing or remove copies where gesture becomes hard to parse; check loops and cuts so samples do not reach irrelevant prior scenes.",
+      "Document the sampled time offset in frames at the delivery rate, opacity/decay, composite ordering and edge transparency. Avoid multiplying the entire lit background if only the moving shape should echo."
+    ],
+    "afterEffects": "Adobe documents Echo as compositing multiple sampled frames. If the motion is a layer transform rather than internal footage motion, put that motion inside a precomp and apply Echo outside it; preserve handles and test before using it across nested comps.",
+    "qa": "A paused output still clearly identifies the current pose and movement direction where needed. Moving playback remains coherent at the entry, stop and cut; no unwanted tail from unrelated frames."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html",
+      "accessed": "2026-12-10",
+      "medium": "Adobe After Effects official time-effects reference",
+      "notes": "Echo time offsets, count, compositing order, interaction with layer transforms and distinction from Pixel Motion Blur."
+    },
+    {
+      "id": "S2",
+      "url": "https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=44",
+      "accessed": "2026-12-10",
+      "medium": "film artist’s archival technical note",
+      "notes": "Historical reference on readable contours and staggered exposure; no modern setting implied."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes native layer-motion handling from time changes inside a rendered layer and describes separately sampled Echo frames.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the current pose prominent while reducing temporal history near edits can make echoes readable without treating them as natural motion blur.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PAS-DE-DEUX-TEMPORAL-CONTOUR-ECHO",
+    "RES-AE-PIXEL-MOTION-BLUR-ISOLATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Start with a short, reversible test in an available compositor before choosing a whole treatment. Compare one clean, one deliberately sampled, and one blur-only version.",
+  "limitations": [
+    "No compositor or frames executed. Copy counts are fixture starts, not reconstructed historical parameters."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
