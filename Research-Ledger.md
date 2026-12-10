@@ -335,3 +335,9 @@
 - Added 3 candidates and improved 0. Library total: 199 unique records.
 - Compared three Mank gallery stills and a public Roma image against practitioner accounts, then proposed an original tonal-separation test.
 - [Batch manifest](Manifests/2026-12-10-53.json) · [Local validation queue](Research-Queue/2026-12-10-53.json)
+
+## CI-20261210-54 · 2026-12-10 · Keyframes: distinguish a waypoint from a readable stop
+
+- Added 2 candidates and improved 1. Library total: 201 unique records.
+- Adds a vendor-backed failure mode and original easing comparison, plus an improvement to the anticipation technique.
+- [Batch manifest](Manifests/2026-12-10-54.json) · [Local validation queue](Research-Queue/2026-12-10-54.json)

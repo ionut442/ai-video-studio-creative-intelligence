@@ -1,0 +1,62 @@
+{
+  "id": "RES-AE-INTERPOLATION-EQUAL-POSITION-QA",
+  "recordType": "resource",
+  "title": "After Effects: equal position keys can still drift",
+  "summary": "Inspect both motion path and speed when an animation unexpectedly budges during a supposed hold.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "spatial interpolation",
+    "hold",
+    "keyframes"
+  ],
+  "knowledge": {
+    "symptom": "A layer moves between two position keys with equal endpoint values.",
+    "diagnosis": [
+      "Verify Position rather than Parent or Anchor Point first.",
+      "Inspect spatial tangents for excursion between equal keys.",
+      "Compare with an explicit Hold where a step is intended, or linear spatial interpolation as applicable."
+    ],
+    "verification": "Frame-step at least the held interval, not just its equal endpoints."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html",
+      "medium": "vendor documentation text",
+      "notes": "Temporal versus spatial interpolation, direction handles, and equal-position Auto Bezier drift.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+      "medium": "vendor documentation text",
+      "notes": "Graph Editor, incoming/outgoing velocity and influence, and differences among ease controls.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes spatial from temporal interpolation and gives an example where Auto Bezier position keys with equal values produce an unwanted back-and-forth path.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOTION-PASS-THROUGH-OR-LAND"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Prepare a duplicate animation with three waypoints and two shoulder keys at the same position; check for drift in the duplicate rather than changing editor-wide defaults as a first step.",
+  "limitations": [
+    "Read product documentation; no After Effects project opened or tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

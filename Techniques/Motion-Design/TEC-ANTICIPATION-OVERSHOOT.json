@@ -31,7 +31,8 @@
     "commonMistakes": "Distracting reversals, motion collisions, clipping springs too early or bouncing opacity.",
     "qualityChecks": [
       "Compare to a no-overshoot baseline at normal speed; check the intended action reads sooner.",
-      "Verify a clean settle with no edge or adjacent element collisions."
+      "Verify a clean settle with no edge or adjacent element collisions.",
+      "Distinguish a deliberate settle from an intermediate pass-through, and inspect equal-position hold intervals for drift rather than only checking endpoints."
     ]
   },
   "sources": [
@@ -67,7 +68,8 @@
   ],
   "relatedIds": [
     "TEC-STAGGER-CHOREOGRAPHY",
-    "REF-DIA-SMLXL"
+    "REF-DIA-SMLXL",
+    "TEC-MOTION-PASS-THROUGH-OR-LAND"
   ],
   "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
   "implementation": "Separate prep, travel, overshoot and settle in a clamped piecewise progress curve. Begin with small movements; tune prep and overshoot separately. A spring can replace travel/settle for expressive motion; verify the rendered settle and keep opacity independently bounded.",
@@ -78,5 +80,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

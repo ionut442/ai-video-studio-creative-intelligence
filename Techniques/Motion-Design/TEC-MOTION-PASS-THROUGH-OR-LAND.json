@@ -1,0 +1,75 @@
+{
+  "id": "TEC-MOTION-PASS-THROUGH-OR-LAND",
+  "recordType": "technique",
+  "title": "Mark a motion waypoint as pass-through or landing",
+  "summary": "An internal point that continues motion should not automatically receive the same speed treatment as a readable stop.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "timing",
+    "velocity",
+    "motion paths"
+  ],
+  "knowledge": {
+    "design": [
+      "Mark each point as pass-through, handoff, impact or reading hold.",
+      "Set shape/direction on the spatial path; set timing and rate on the temporal curve.",
+      "For a continuous handoff, compare the last two outgoing and first two incoming frame deltas for a visible direction or speed kink.",
+      "For a true landing use an explicit held interval, then check for excursions between equal position keys.",
+      "Treat a deliberate reversal or impact as contrast, not an interpolation bug."
+    ],
+    "acceptance": [
+      "A through-point does not appear to pause without intent.",
+      "Text lands and stays readable until the next movement.",
+      "Any retiming preserves the intended pass-through or stop rather than introducing a hitch."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html",
+      "medium": "vendor documentation text",
+      "notes": "Temporal versus spatial interpolation, direction handles, and equal-position Auto Bezier drift.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+      "medium": "vendor documentation text",
+      "notes": "Graph Editor, incoming/outgoing velocity and influence, and differences among ease controls.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe separates interpolation in space from interpolation in time and offers independently adjustable incoming and outgoing motion behavior.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Label a waypoint’s dramatic job before applying easing, and compare a stopping version against a through-version at the same duration.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-INTERPOLATION-EQUAL-POSITION-QA",
+    "TEC-ANTICIPATION-OVERSHOOT",
+    "TEC-WHIP-POSE-BLUR-JOIN"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Make a simple original card move with a corner and a text landing. Compare blanket easing, an intentional through-point and an explicit hold. Keep endpoints and duration fixed and review at playback speed and frame by frame.",
+  "limitations": [
+    "No render or application test; no universal speed thresholds asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

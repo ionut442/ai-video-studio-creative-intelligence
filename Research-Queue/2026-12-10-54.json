@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-54",
+  "queue": [
+    {
+      "id": "Q-20261210-54-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOTION-PASS-THROUGH-OR-LAND",
+        "RES-AE-INTERPOLATION-EQUAL-POSITION-QA",
+        "TEC-ANTICIPATION-OVERSHOOT"
+      ],
+      "reason": "Render three matched interpolation variants and inspect between-frame motion.",
+      "completionEvidence": "Original timeline, tested keyframes, playback notes and measured frame deltas."
+    }
+  ]
+}
