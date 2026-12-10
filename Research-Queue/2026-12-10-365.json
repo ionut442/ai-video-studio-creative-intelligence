@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-365",
+  "queue": [
+    {
+      "id": "Q-20261210-365-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LULINA-AND-THE-MOON-DRAWING-SHARED-BETWEEN-WORLDS",
+        "REF-PUERTO-PAPEL-VISUAL-SHELL-AND-INTERNAL-RIG"
+      ],
+      "reason": "Verify story cue and procedural silhouette evidence from authorized streaming or maker-available footage.",
+      "completionEvidence": "Document exact file/edition and temporal or still class; do not infer mechanics from footage alone."
+    },
+    {
+      "id": "Q-20261210-365-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LULINA-AND-THE-MOON-DRAWING-SHARED-BETWEEN-WORLDS",
+        "REF-PUERTO-PAPEL-VISUAL-SHELL-AND-INTERNAL-RIG"
+      ],
+      "reason": "Create original shared-mark and internal-structure pose tests, preserving context and style while changing one controlled element.",
+      "completionEvidence": "Save blind comparison, approved art manifest and contact/silhouette checks."
+    }
+  ]
+}

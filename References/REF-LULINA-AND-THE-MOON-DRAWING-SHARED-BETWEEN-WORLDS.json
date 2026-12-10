@@ -1,0 +1,91 @@
+{
+  "id": "REF-LULINA-AND-THE-MOON-DRAWING-SHARED-BETWEEN-WORLDS",
+  "recordType": "reference",
+  "title": "Lulina and the Moon: share the drawing language across imagined and ordinary space",
+  "summary": "Marcus Vinícius Vasconcelos describes treating a child's drawing as a shared graphic vocabulary across Earth and the Moon, avoiding a wholesale style switch while allowing the imagined passages to loosen their marks.",
+  "categories": [
+    "animation",
+    "colour",
+    "motion design"
+  ],
+  "dimensions": [
+    "character point of view",
+    "shared mark grammar",
+    "drawing-as-action",
+    "whole-film coherence"
+  ],
+  "knowledge": {
+    "documented": "The producer describes drawings made on the lunar ground coming alive. Vasconcelos says he discussed a pencil-like treatment with art director Shun Izumi so the Earth and what Lulina draws would not feel like entirely different visual languages, even where mark-making becomes looser.",
+    "observed": "The first interview still centers an outlined figure with orange and yellow hair accents, chalky bright strokes and colored pencil-shaped objects against deep blue. The second shows a group of closely framed figures, energetic multicolor marks and deep blue faces with small bright eye/contour accents. The origin or sequence of these stills was not certified by visual inspection.",
+    "contrast": "Compare Sultana's Dream, where documented material changes classify the narrative worlds. Here common marks preserve a character's interpretation across places even as density or scale changes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://estudioteremim.com.br/project/lulina-e-a-lua-lulina-and-the-moon/",
+      "accessed": "2026-12-10",
+      "medium": "official producer synopsis and crew",
+      "notes": "Art direction Shun Izumi; animation direction Henrique Lobato; edits Alois Di Leo and Pedro Lemmi."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.zippyframes.com/interviews/lulina-and-the-moon-the-childhood-world",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview and linked gallery",
+      "notes": "Vasconcelos on pencil-like continuity and two published stills."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.zippyframes.com/media/plg_system_easyspeed/cache/img/fddf5d8cb629cb010602-800.webp",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected credited interview still",
+      "notes": "First film example; not a calibrated picture master."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.zippyframes.com/media/plg_system_easyspeed/cache/img/971307f0e6dc9bd5acc1-800.webp",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected credited interview still",
+      "notes": "Second film example, no exact placement in release inferred."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Vasconcelos describes aiming for a pencil-like visual grammar in both worlds and a freer trace in the Moon sections.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two published stills feature vivid textured gestures and local bright accents against broadly dark blue imagery; they differ in composition and placement of those marks.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Vary mark density or scale more than graphic family when one perspective should still own both worlds.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PUERTO-PAPEL-VISUAL-SHELL-AND-INTERNAL-RIG",
+    "REF-SULTANAS-DREAM-MATERIAL-AS-NARRATIVE-REGISTER",
+    "STY-VISUAL-MATERIAL-CHANGES-WITH-NARRATIVE-REGISTER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw two fictional views of a room inhabited by the same narrator, sharing a self-authored contour family and handwriting behavior. Change only exaggeration or density. Ask readers which figure owns each view without labeling one authentic and the other fantasy.",
+  "limitations": [
+    "Two nonconsecutive stills and firsthand reports; no playback, timing, named palette recipe, production version or sound condition verified.",
+    "Do not reproduce art, characters or regional cultural motifs."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

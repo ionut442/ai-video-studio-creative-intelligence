@@ -2201,3 +2201,9 @@
 - Added 2 candidates and improved 0. Library total: 650 unique records.
 - Verified the Quirino discovery catalogue and rights note; directly inspected three credited Sultana's Dream stills representing documented material registers. No film timing or external assets published.
 - [Batch manifest](Manifests/2026-12-10-364.json) · [Local validation queue](Research-Queue/2026-12-10-364.json)
+
+## CI-20261210-365 · 2026-12-10 · Compare drawing continuity with hidden articulation in Latin American animation
+
+- Added 2 candidates and improved 0. Library total: 652 unique records.
+- Firsthand Brazilian and Chilean material contrasted using four directly inspected published stills or fabrication specimens. No film timing or fabrication measurements claimed.
+- [Batch manifest](Manifests/2026-12-10-365.json) · [Local validation queue](Research-Queue/2026-12-10-365.json)

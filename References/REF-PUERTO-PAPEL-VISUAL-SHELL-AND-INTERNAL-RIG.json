@@ -1,0 +1,90 @@
+{
+  "id": "REF-PUERTO-PAPEL-VISUAL-SHELL-AND-INTERNAL-RIG",
+  "recordType": "reference",
+  "title": "Puerto Papel: prototype the motion under the paper look",
+  "summary": "ManadaFX describes progressing from a demo puppet to fuller joint movement and then a revised production structure. The maker's images distinguish a folded-looking exterior design from the internal mechanism and fit tests.",
+  "categories": [
+    "animation",
+    "production design",
+    "motion design"
+  ],
+  "dimensions": [
+    "hidden structure",
+    "style silhouette",
+    "prototype progression",
+    "contact and articulation"
+  ],
+  "knowledge": {
+    "documented": "ManadaFX credits Zumbastico Studios and its international co-producers. The supplier describes an early demo stage without full shoulder articulation, a second stage improving articulation and internal parts, and further changes before building the rest of the cast.",
+    "observed": "One case image places three orthographic views of a slim internal skeleton beneath large geometric boards; the second shows a work surface with drawn outlines alongside small pale fitting parts and white folded forms. Neither image establishes which exact fabrication phase or version was later photographed.",
+    "transfer": "Design a separation between visible fold/crease vocabulary and the motion required by story beats. Prove a difficult held pose and contact without silently resolving it by ruining the silhouette or abandoning material identity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://manadafx.cl/wp/wordpress/works/puerto-papel/",
+      "accessed": "2026-12-10",
+      "medium": "credited builder case study",
+      "notes": "Puppet stages, project collaborators and credited internal rig team."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.manadafx.cl/wp/wordpress/wp-content/uploads/2014/10/PP-1.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected credited builder image",
+      "notes": "Design views of puppet structure and silhouette boards."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.manadafx.cl/wp/wordpress/wp-content/uploads/2014/10/PP-2.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected credited builder image",
+      "notes": "Puppet-design desk specimen with outline and parts."
+    },
+    {
+      "id": "S4",
+      "url": "https://premiosquirino.org/en/palmares/",
+      "accessed": "2026-12-10",
+      "medium": "official industry archive",
+      "notes": "Public entry for the series and credited animation roles in a specific season; use maker credit for puppet fabrication."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ManadaFX documents a demo before adding shoulder movement and scaling improved fabrication to other characters.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two builder images show a geometric exterior relationship to an underlying skeleton and a separate process photo with plan and fitted-looking components.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test one simplified physical or virtual joint range before investing in all surface detail.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LULINA-AND-THE-MOON-DRAWING-SHARED-BETWEEN-WORLDS",
+    "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS",
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a simple original paper-like digital character with a fixed crease vocabulary. Use two small pose studies, a reach and a resting pose, and an intentionally restricted negative control. Compare exterior silhouette, visual joint collision and readable hand contact before texturing.",
+  "limitations": [
+    "Two directly observed builder specimens and documented phases; no puppet dimensions, fabrication procedure, manufacturing recommendation, exact material attribution for parts or production motion verified.",
+    "No rights to replicate the characters, layouts or photos implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
