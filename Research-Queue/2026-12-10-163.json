@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-163",
+  "queue": [
+    {
+      "id": "Q-20261210-163-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TETRO-TYPE-ON-MOVING-LIGHT"
+      ],
+      "reason": "Only creator text inspected.",
+      "completionEvidence": "Authorized title sequence, distinguish plate behaviour, type change and verified readable interval."
+    },
+    {
+      "id": "Q-20261210-163-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+      ],
+      "reason": "Silent and finished original prototypes not rendered.",
+      "completionEvidence": "Matched busy-plate fixed-credit and localized-response comparators at delivery size."
+    }
+  ]
+}

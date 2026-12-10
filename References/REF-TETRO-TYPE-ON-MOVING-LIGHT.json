@@ -1,0 +1,68 @@
+{
+  "id": "REF-TETRO-TYPE-ON-MOVING-LIGHT",
+  "recordType": "reference",
+  "title": "Tetro: prototype title interaction with moving light before finish",
+  "summary": "Stephen Faustina used rough light footage to develop a typographic system before final sequence duration and sound were settled. Editorial timing and technical finishing remained separate decisions.",
+  "categories": [
+    "main titles",
+    "typography",
+    "film craft"
+  ],
+  "dimensions": [
+    "footage-led layout",
+    "stable credit hold",
+    "finishing handoff"
+  ],
+  "knowledge": {
+    "contributors": "Faustina names Roman Coppola for the blurred-light photography, Walter Murch for timing feedback, and Vincent Badia at UPP for finishing collaboration.",
+    "process": "Faustina began from rough footage and a list of credits. The sequence then had no sound and no determined final length. He developed options with an application he already knew rather than waiting to acquire a new workflow.",
+    "design": "The maker credits a bulb/moth relationship and defocused light cells as influences on the title form. He describes type responding to the light imagery while preserving a restrained design.",
+    "transfer": "Translate plate-to-type relationships and protect credits; do not copy the light shapes, wavering letter or chosen font."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://sfaustina.com/portfolio/interviews",
+      "accessed": "2026-12-10",
+      "medium": "title designer’s republished first-person Q&A",
+      "notes": "TETRO Movie Titles section. Sketching, plate origin, art direction, hold decisions and finish discussed separately."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Faustina says he tested the title before sound and locked duration, and used rough moving footage to guide design.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch advised on which cards to hold; UPP collaborated on finishing after the direction was largely approved.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A silent proof can establish alignment and readability without pretending to establish final cue timing.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prototype peak-brightness contrast on an owned moving plate. Mark entry, first genuinely readable frame and exit on each original credit. Handoff an editable card, clean plate, anchored interval and a silent review export.",
+  "limitations": [
+    "Firsthand text only; no film, title clip, frame sequence, score or font licensing inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

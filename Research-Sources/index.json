@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 32,
+  "total": 33,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1102,6 +1102,43 @@
         "https://mediaspace.nfb.ca/epk/affairs-of-the-art/",
         "https://help.nfb.ca/terms/",
         "https://blog.nfb.ca/blog/2023/04/17/the-nfb-collection-84-years-of-history-109-years-of-cinema-curators-perspective/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "bratus-vietnam",
+      "name": "Bratus identity and motion portfolio",
+      "url": "https://bratus.co/category/motion/",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "brand identity",
+        "optical motion reference",
+        "Vietnamese design",
+        "print production"
+      ],
+      "contentCategories": "Agency case studies across motion, print, lettering, packaging and identity, with public project galleries.",
+      "searchAndFilters": "Browse by work discipline or sector; Motion archive and Red Cat project were accessible.",
+      "productionCredits": "Maker and commissioning client are named on the Red Cat case; check individual roles and suppliers per project.",
+      "writtenEvidence": "Agency case texts and motion archive browsed; Red Cat describes cut materials and optical inspiration.",
+      "visualEvidence": "Red Cat gallery photo 1 of 22 inspected; one static state only.",
+      "audiovisualEvidence": "No playback sampled.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Public search did not substantiate documented catalogue API; do not infer availability, absence or permission."
+      },
+      "access": "Public case and project gallery verified; no account or fee used. Other media may differ.",
+      "licensing": "The case has a copyright notice. No public media reuse license verified; link and publish original analysis only.",
+      "researchValue": "Find physical-to-digital identity transitions, tactile carriers and local Vietnamese design work.",
+      "limitations": "Case descriptions express design intent. Still photographs are not consecutive frames or operating proofs.",
+      "evidenceUrls": [
+        "https://bratus.co/",
+        "https://bratus.co/about/",
+        "https://bratus.co/category/motion/",
+        "https://bratus.co/sectors/agencies/redcat-motion-identity/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

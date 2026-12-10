@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-163",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-TETRO-TYPE-ON-MOVING-LIGHT",
+      "type": "reference",
+      "path": "References/REF-TETRO-TYPE-ON-MOVING-LIGHT.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    {
+      "id": "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TITLE-HOOK-AND-CREDIT-WINDOW.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-163.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -24,7 +24,8 @@
     "failureModes": [
       "Names are visible but not stable long enough to read.",
       "Background lines cross letterforms; reduced size exacerbates it."
-    ]
+    ],
+    "plateStressTest": "Include a hold over the brightest or busiest part of a moving plate. Compare a static card and a short localized response with fixed text; check silent readability first, then repeat when final sound and edit are available."
   },
   "sources": [
     {
@@ -40,6 +41,13 @@
       "medium": "studio-authored upload description and credits",
       "notes": "Giant Ant documents its gaming-history concept and the speaker-introduction brief; credits Antfood for music and SFX.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://sfaustina.com/portfolio/interviews",
+      "accessed": "2026-12-10",
+      "medium": "title designer’s first-person process account",
+      "notes": "Independent example of prototype-before-sound and editorial hold feedback."
     }
   ],
   "observations": [
@@ -55,12 +63,20 @@
       "classification": "proposed_interpretation",
       "claim": "In a dense opener, protect readable windows rather than measuring credit duration by overall layer length.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Faustina tested Tetro against rough moving light before final sound or timing; Walter Murch later advised on card holds.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-SEVERANCE-TITLE-SYSTEM",
     "REF-FITC-GIANT-ANT-TITLES",
-    "TEC-WIDTH-BUDGET-TYPE"
+    "TEC-WIDTH-BUDGET-TYPE",
+    "REF-TETRO-TYPE-ON-MOVING-LIGHT"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Screen once without pausing or priming. Ask reviewers to recall the intended feeling and transcribe one of the longest names; revise on repeated misses.",
@@ -71,5 +87,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

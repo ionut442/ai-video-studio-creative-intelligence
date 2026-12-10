@@ -989,3 +989,9 @@
 - Added 2 candidates and improved 0. Library total: 381 unique records.
 - Recorded one verified gallery still and maker-described optical inspiration. Cross-linked the physical references and queued a paired original digital proof.
 - [Batch manifest](Manifests/2026-12-10-162.json) · [Local validation queue](Research-Queue/2026-12-10-162.json)
+
+## CI-20261210-163 · 2026-12-10 · Tetro: prototype title interaction before final sound and timing
+
+- Added 1 candidate and improved 1. Library total: 382 unique records.
+- Added Faustina’s firsthand account, upgraded the credit-window proof, and catalogued Bratus with separate evidence and access notes.
+- [Batch manifest](Manifests/2026-12-10-163.json) · [Local validation queue](Research-Queue/2026-12-10-163.json)
