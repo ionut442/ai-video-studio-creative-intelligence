@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-329",
+  "queue": [
+    {
+      "id": "Q-20261210-329-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WELCOME-HOME-SET-DEFORMATION-AND-READABLE-FIGURE",
+        "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR"
+      ],
+      "reason": "Original protected-layer comparison proposed; studio artwork is static.",
+      "completionEvidence": "Render protected versus full warp, sample stable feature and gesture silhouette, then compare muted recognition at screen and phone widths."
+    },
+    {
+      "id": "Q-20261210-329-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WELCOME-HOME-SET-DEFORMATION-AND-READABLE-FIGURE"
+      ],
+      "reason": "Three images do not establish which features shift before or after a gesture.",
+      "completionEvidence": "If an authorized video plays, log which object or pose gives stable orientation across an actual viewed short interval."
+    }
+  ]
+}

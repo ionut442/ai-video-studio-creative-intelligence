@@ -1,0 +1,88 @@
+{
+  "id": "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR",
+  "recordType": "technique",
+  "title": "Deform the environment while protecting the performance anchor",
+  "summary": "Animate a spatial distortion as one editable layer family, then protect one familiar object and the meaningful motion in a separate envelope.",
+  "categories": [
+    "motion design",
+    "compositing",
+    "choreography"
+  ],
+  "dimensions": [
+    "effect containment",
+    "phase separation",
+    "spatial anchor"
+  ],
+  "knowledge": {
+    "setup": [
+      "Divide scene into moving environment, stable context and controlled subject silhouette.",
+      "Choose where the environment cue starts, which face/hand/contact gesture must read, and when normal object scale becomes legible again.",
+      "Compare stretch along a declared axis versus a uniform scale. Keep contact relation readable at the chosen cue and label any state intentionally impossible."
+    ],
+    "variants": [
+      "Hold object landmark and deform region around it.",
+      "Deform the whole scene as a control.",
+      "Reduce shape movement and let texture streaks do the work."
+    ],
+    "acceptance": "The main action and one object used to understand the room remain identifiable in moving and static versions. Inspect beginning/end and maximum distortion separately, with actual deliverable crops and less motion where appropriate."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.johnberube.com/commercials",
+      "accessed": "2026-12-10",
+      "medium": "firsthand concept designer portfolio",
+      "notes": "Jonathan Berube describes preproduction key illustrations; credits production designer Christopher Glass."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.britisharrows.com/films/british-arrows/2019/welcome-home-apple",
+      "accessed": "2026-12-10",
+      "medium": "official awards case and credits",
+      "notes": "Credits Spike Jonze, Ryan Heffington, FKA Twigs, Hoyte van Hoytema, editor Jeff Buchanan, Beau Leon and Framestore roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.framestore.com/news/ves-win-2019",
+      "accessed": "2026-12-10",
+      "medium": "firsthand visual effects studio account",
+      "notes": "Documents credited compositing participation; not a precise technique breakdown."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production case distinguishes concept illustration, choreographic work and film compositing as credited decisions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Retain those distinctions in a layered previsualization so a timing change does not accidentally move the point the audience reads.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WELCOME-HOME-SET-DEFORMATION-AND-READABLE-FIGURE",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short 2D layer-only synthetic scene with neutral original graphics. Record effect progress, protected mask and scene landmark. Inspect maximum stretch and transitions against a known unwarped test mark and check if readers can say which gesture triggered the change.",
+  "limitations": [
+    "Proposed graphical workflow, not a reconstruction of actual commercial set methods.",
+    "No test or motion validation in this publication."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

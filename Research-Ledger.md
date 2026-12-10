@@ -1985,3 +1985,9 @@
 - Added 2 candidates and improved 0. Library total: 599 unique records.
 - Added a primary-source interactive performance case and credited profile linking music-video roles with audience agency.
 - [Batch manifest](Manifests/2026-12-10-328.json) · [Local validation queue](Research-Queue/2026-12-10-328.json)
+
+## CI-20261210-329 · 2026-12-10 · Separate a stretch effect from the performance it supports
+
+- Added 2 candidates and improved 0. Library total: 601 unique records.
+- Used directly compared concept and studio stills to document geometric scale versus readable performance; proposed a safe original layer-only rendering check.
+- [Batch manifest](Manifests/2026-12-10-329.json) · [Local validation queue](Research-Queue/2026-12-10-329.json)

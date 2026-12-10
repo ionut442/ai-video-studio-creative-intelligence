@@ -1,0 +1,111 @@
+{
+  "id": "REF-WELCOME-HOME-SET-DEFORMATION-AND-READABLE-FIGURE",
+  "recordType": "reference",
+  "title": "Welcome Home: stretch the world without flattening the performance",
+  "summary": "Concept frames compare extreme room deformation while retaining a familiar room anchor; a separate studio portfolio image gives a framed performer a protected role within a distorted furnished setting.",
+  "categories": [
+    "advertising",
+    "production design",
+    "visual effects"
+  ],
+  "dimensions": [
+    "environment deformation",
+    "recognition anchor",
+    "performer isolation"
+  ],
+  "knowledge": {
+    "distinction": "A concept image can sell how far an idea can go. The shot must also let the audience read what the person did. Treat geometry exploration and narrative contact proof as separate production submissions.",
+    "visualContrast": "Two concept artworks converge around a distant recognizable bed, using substantially different colour families. The studio sample uses near-frontal framing, a widened sofa and directional banding while the figure appears distinct on frame right.",
+    "handoff": "Keep a source label for sketch, previsualization and studio still. Credits do not specify which layers were altered practically or digitally in a given frame."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.johnberube.com/commercials",
+      "accessed": "2026-12-10",
+      "medium": "firsthand concept designer portfolio",
+      "notes": "Jonathan Berube describes preproduction key illustrations; credits production designer Christopher Glass."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.britisharrows.com/films/british-arrows/2019/welcome-home-apple",
+      "accessed": "2026-12-10",
+      "medium": "official awards case and credits",
+      "notes": "Credits Spike Jonze, Ryan Heffington, FKA Twigs, Hoyte van Hoytema, editor Jeff Buchanan, Beau Leon and Framestore roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.framestore.com/news/ves-win-2019",
+      "accessed": "2026-12-10",
+      "medium": "firsthand visual effects studio account",
+      "notes": "Documents credited compositing participation; not a precise technique breakdown."
+    },
+    {
+      "id": "S4",
+      "url": "https://framerusercontent.com/images/RlkeSt5dSrIi0pth52CjfkJq4.jpg?height=2802&width=5012",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected creator concept frame",
+      "notes": "Overhead frame, narrow distant bed, converging streaks."
+    },
+    {
+      "id": "S5",
+      "url": "https://framerusercontent.com/images/9RS4Ui97ZoQ7baQ44iJ16Z6hzEQ.jpg?height=2802&width=5012",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected creator concept frame",
+      "notes": "Related overhead idea in neutral/warmer colors accented with pink."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.framestore.com/sites/default/files/styles/image_gallery_mob_688x_387_/public/2024-04/Airpod-Homepod.png?h=c456073f&itok=b8FVbNS1",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio portfolio still",
+      "notes": "Near frontal view, broad sofa and concealed background band, performer visible separately."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Berube designed key illustrations for the environmental stretch; official credits identify design/choreography/edit craft roles, and Framestore documents its photoreal compositing contribution.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two concept artworks use texture lines converging toward the bed while differing in colour. The separate studio still shows elongated furnishings and a relatively undistorted standing figure with head, arm and feet discernible.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Map a stable room fixture and a protected performer separately so visual deformation can expand one without rewriting the other.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4",
+        "S6"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR",
+    "TEC-CHOREOGRAPHY-FIRST-PASS",
+    "REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up original figures and room blocks as flat layers. Compare wide environment warp and bounded background-only stretch, using one stable room cue and a distinct action gesture. No moving structures, rigging or performer interactions required.",
+  "limitations": [
+    "Two concept images and one studio still, not verified consecutive frames or an exact matching shot. No camera movement, effect timing or audio inferred.",
+    "No materials copied and no powered set recreation or construction specified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
