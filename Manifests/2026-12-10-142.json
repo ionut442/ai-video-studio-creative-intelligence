@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-142",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-WEB-MOTION-VARIANT-FALLBACK-QA",
+      "type": "resource",
+      "path": "Resources/RES-WEB-MOTION-VARIANT-FALLBACK-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REDUCED-MOTION-EXPORT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-REDUCED-MOTION-EXPORT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "queue": "Research-Queue/2026-12-10-142.json",
+  "schema": "Schemas/record.schema.json"
+}

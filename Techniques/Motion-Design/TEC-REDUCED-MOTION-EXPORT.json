@@ -18,7 +18,11 @@
       "Replace long parallax moves, spinning cards and large zooms with direct cuts or fixed framing; retain required process steps and labels.",
       "When publishing through an owned web interface, use the operating-system preference as a hint and provide an explicit alternative when practical."
     ],
-    "qa": "Test interactive behavior with the preference enabled, separately viewing the reduced-motion exported file. Check headings, temporal continuity and cue parity."
+    "qa": "Test interactive behavior with the preference enabled, separately viewing the reduced-motion exported file. Check headings, temporal continuity and cue parity.",
+    "contentParity": [
+      "When changing movement, reserve the same required comprehension cues, not necessarily identical export timings. If cue times do differ, recheck captions or narration against their own asset and version labels.",
+      "After the alternate file renders, inspect a distinct owned player path and a no-video fallback. Do not equate CSS transforms or a muted default with the variant actually served."
+    ]
   },
   "sources": [
     {
@@ -53,7 +57,8 @@
   ],
   "relatedIds": [
     "TEC-ESSENTIAL-MOTION-MAP",
-    "REF-WEBFLOW-ECOMMERCE"
+    "REF-WEBFLOW-ECOMMERCE",
+    "RES-WEB-MOTION-VARIANT-FALLBACK-QA"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Produce a lower-motion alternate when decorative camera travel or stacking affects readability, while keeping the same information.",
@@ -64,5 +69,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

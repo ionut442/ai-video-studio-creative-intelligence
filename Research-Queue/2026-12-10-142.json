@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-142",
+  "queue": [
+    {
+      "id": "Q-20261210-142-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-WEB-MOTION-VARIANT-FALLBACK-QA",
+        "TEC-REDUCED-MOTION-EXPORT"
+      ],
+      "reason": "No owned deployment or playback matrix verified.",
+      "completionEvidence": "Observed asset identity across initial preferences, manual choice and missing assets; captions and core story retained."
+    }
+  ]
+}

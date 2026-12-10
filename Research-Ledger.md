@@ -863,3 +863,9 @@
 - Added 2 candidates and improved 1. Library total: 349 unique records.
 - Compared two maker-led forms using official materials, inspected one production still, and extended the existing provenance register without claiming playback.
 - [Batch manifest](Manifests/2026-12-10-141.json) · [Local validation queue](Research-Queue/2026-12-10-141.json)
+
+## CI-20261210-142 · 2026-12-10 · Reduced-motion QA: verify the actual served file and its fallback
+
+- Added 1 candidates and improved 1. Library total: 350 unique records.
+- Separated encoded video, player selection, static fallback and interface motion. No player or deliverables modified.
+- [Batch manifest](Manifests/2026-12-10-142.json) · [Local validation queue](Research-Queue/2026-12-10-142.json)

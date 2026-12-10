@@ -1,0 +1,84 @@
+{
+  "id": "RES-WEB-MOTION-VARIANT-FALLBACK-QA",
+  "recordType": "resource",
+  "title": "Verify that a player actually serves the reduced-motion variant",
+  "summary": "Treat media asset selection, UI animation and the static fallback as separate delivery decisions. A preference or CSS rule is not proof of which video the viewer sees.",
+  "categories": [
+    "delivery QA",
+    "motion design",
+    "accessibility"
+  ],
+  "dimensions": [
+    "video variant",
+    "poster",
+    "player states",
+    "asset identity"
+  ],
+  "knowledge": {
+    "implementationBoundary": [
+      "Bake reduced-motion changes into a separately identifiable asset when the motion is part of encoded frames. In an owned player, keep the static or minimal-motion initial state for a reduced-motion preference and provide an intentional choice to play or select an alternate.",
+      "Keep equivalent captions and story content. If playback is unavailable, state what the poster/transcript covers: a poster can retain orientation, not convey every temporal step.",
+      "Treat third-party placements as separate deliverables and keep their behavior unknown until tested. Avoid relying on automatic asset switches in uninterrupted playback without actual verification."
+    ],
+    "matrix": [
+      "Preference off/on at initial load; then change preference during a session and check confirmed behavior.",
+      "Missing/unsupported variant, no autoplay permission, and transfer failure: verify the available poster/short text and a usable control without surprising motion.",
+      "Test motion caused by the page independently from the uploaded bytes; confirm which actual asset was served, not just which label was set.",
+      "Keep a release matrix with variant ID, duration/outline, poster ID, caption roles, expected control behavior and last verified destination."
+    ],
+    "criteria": "Required information and controls survive all viewer paths; the intended variant or explicit fallback is visible; no unexpected dynamic content begins while the page is in its reduced state."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://html.spec.whatwg.org/multipage/media.html",
+      "accessed": "2026-12-10",
+      "medium": "WHATWG media element specification",
+      "notes": "Defines the video, poster and playback model; actual implementation variation is not tested here."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide",
+      "accessed": "2026-12-10",
+      "medium": "W3C accessibility understanding material",
+      "notes": "Explains conditions for automatically moving information, separate from interaction-triggered animation."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions",
+      "accessed": "2026-12-10",
+      "medium": "W3C accessibility understanding material",
+      "notes": "Explains scope for interaction-triggered nonessential motion."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "HTML defines poster and video rendering separately; W3C discusses automatic and interaction-triggered motion under different criteria and conditions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A presence label for an alternate is insufficient without player selection and failure-mode checks.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-REDUCED-MOTION-EXPORT",
+    "TEC-ESSENTIAL-MOTION-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Make a minimal-owned fixture with deliberately distinguishable motion and reduced-motion states, and a valid poster fallback. Record the observed asset and user control on the intended platforms.",
+  "limitations": [
+    "No browser matrix, app-level compliance determination, autoplay guarantee or real release tested. WCAG materials cited for scope, not as certification."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
