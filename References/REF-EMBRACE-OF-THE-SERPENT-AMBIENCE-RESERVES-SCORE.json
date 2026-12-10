@@ -1,0 +1,80 @@
+{
+  "id": "REF-EMBRACE-OF-THE-SERPENT-AMBIENCE-RESERVES-SCORE",
+  "recordType": "reference",
+  "title": "Embrace of the Serpent: let environmental rhythm earn places where the score can stay out",
+  "summary": "Ciro Guerra and Nascuy Linares describe a soundtrack in which designed environmental sound and intentional score absence were part of the musical decisions.",
+  "categories": [
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "ambient rhythm",
+    "score restraint",
+    "sound hierarchy"
+  ],
+  "knowledge": {
+    "distinction": "The director says sound designer Carlos García shaped location sound rhythmically. Composer Nascuy Linares describes leaving space for the environment and adding music only where it had a distinct job.",
+    "productionScope": "Written interviews describe the choices, not exact cue entry or the origin of any particular layer audible in the final mix. Regional or community recordings mentioned by a source are not a reuse opportunity.",
+    "transfer": "Build a spotting sheet that marks where an environment already carries place, pattern or tension. Score only the transition or perspective change the environment cannot express on its own."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/interviews/books-films-trance-rhythms-inspired-embrace-serpent",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Ciro Guerra describes García organizing ambient sound rhythmically and the perceptual functions he wanted sound to carry."
+    },
+    {
+      "id": "S2",
+      "url": "https://crackmagazine.net/article/long-reads/nascuy-linares-interview-embrace-of-the-serpent-score/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer interview",
+      "notes": "Nascuy Linares describes minimal scoring and deliberately allowing environmental sound to lead."
+    },
+    {
+      "id": "S3",
+      "url": "https://proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2106&lang=en",
+      "accessed": "2026-12-10",
+      "medium": "official Colombian film catalogue",
+      "notes": "Corroborates sound design and wider crew roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Guerra credits García’s rhythmic sound design with extending the perceptual world of the monochrome image.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Linares says the sparse score and sense of silence were deliberate.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A slate marking the intended leader may make cue subtraction as reviewable as adding music.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ENVIRONMENT-FIRST-SCORE-SPOTTING",
+    "TEC-LOCATION-TIMBRE-TO-SCORE",
+    "REF-THE-TERRITORY-AMBIENCE-CUTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use safe, ordinary owned recordings such as a ventilation hum and natural room transients. Build one environment-led version and compare it with a scored version at matched comfortable level. Discuss whether music changed story perspective or merely repeated the existing pattern.",
+  "limitations": [
+    "No audition or waveform analysis. Do not copy, sample or recreate community ceremonies, culturally specific recordings or score."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

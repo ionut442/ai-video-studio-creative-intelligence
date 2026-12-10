@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-213",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-EMBRACE-OF-THE-SERPENT-AMBIENCE-RESERVES-SCORE",
+      "type": "reference",
+      "path": "References/REF-EMBRACE-OF-THE-SERPENT-AMBIENCE-RESERVES-SCORE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ENVIRONMENT-FIRST-SCORE-SPOTTING",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ENVIRONMENT-FIRST-SCORE-SPOTTING.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-213.json",
+  "schema": "Schemas/record.schema.json"
+}

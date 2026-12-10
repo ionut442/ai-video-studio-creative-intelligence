@@ -1289,3 +1289,9 @@
 - Added 2 candidates and improved 0. Library total: 457 unique records.
 - Added Chilean editorial research from two firsthand interviews and two credited BFI stills; documented a controlled cross-source edit comparison.
 - [Batch manifest](Manifests/2026-12-10-212.json) · [Local validation queue](Research-Queue/2026-12-10-212.json)
+
+## CI-20261210-213 · 2026-12-10 · Embrace of the Serpent: spot sound from an environment-first pass
+
+- Added 2 candidates and improved 0. Library total: 459 unique records.
+- Added Colombian sound research, an original score/no-score comparison, and verified Proimágenes for specialist credits. No audio heard.
+- [Batch manifest](Manifests/2026-12-10-213.json) · [Local validation queue](Research-Queue/2026-12-10-213.json)

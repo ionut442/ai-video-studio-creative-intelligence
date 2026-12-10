@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 42,
+  "total": 43,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1477,6 +1477,43 @@
         "https://longsummerdays.com/design/",
         "https://longsummerdays.com/about/",
         "https://longsummerdays.com/projects/toros-neza-a-reflection-of-mexican-football/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "proimagenes-colombia-craft-credit-catalogue",
+      "name": "Proimágenes Colombia film catalogue and craft credits",
+      "url": "https://www.proimagenescolombia.com/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "Colombian cinema",
+        "sound crew",
+        "editing credits",
+        "production research"
+      ],
+      "contentCategories": "Public film entries and contributor profiles, with industry bodies and catalogues described in the institutional overview.",
+      "searchAndFilters": "Browse film entries and profiles; records can be cross-checked by title and credited role. No formal API verified.",
+      "productionCredits": "Use project entry for exact role, profile for discovery; corroborate further where contributor credits disagree.",
+      "writtenEvidence": "Reviewed institution overview, film credit, contributor profile and site's data terms page.",
+      "visualEvidence": "No catalogue stills sampled in this pass.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official catalogue API substantiated through targeted search."
+      },
+      "access": "Credits and public profiles viewed without sign-in; active screenings and material acquisition not attempted.",
+      "licensing": "Data terms are not a reuse grant for screen imagery or audio. Link credit metadata and do not republish assets.",
+      "researchValue": "Find primary Colombian production and specialist credits that precede case-specific interviews and maker sources.",
+      "limitations": "Screen credits don't prove the exact authored treatment or access to the finished film.",
+      "evidenceUrls": [
+        "https://www.proimagenescolombia.com/secciones/proimagenes/interna.php?nt=5",
+        "https://proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2106&lang=en",
+        "https://proimagenescolombia.com/secciones/cine_colombiano/perfiles/perfil_persona.php?id_perfil=4024&lang=en",
+        "https://www.proimagenescolombia.com/secciones/buzon/terminosycondiciones.php"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

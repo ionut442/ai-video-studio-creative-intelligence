@@ -1,0 +1,69 @@
+{
+  "id": "PLB-ENVIRONMENT-FIRST-SCORE-SPOTTING",
+  "recordType": "playbook",
+  "title": "Spot the score only after proving the ambience can carry a beat",
+  "summary": "Listen to a short scene without temp music, write down what the depicted world already communicates, then reserve a new cue for a named gap.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "score spotting",
+    "ambient sound",
+    "mix comparison"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Lay an owned ambience bed with room continuity and one recurring source. Add the picture and identify when perspective or expectation changes.",
+      "Divide the cue sheet into environment leads, no new music, and music earns entry. Name a distinct extra meaning for each required cue.",
+      "Return a no-score and a selective-score version, keeping dialogue placement, monitoring level, cut and sound perspective constant."
+    ],
+    "review": "Ask a cold viewer what changed in place, point of view and emotional expectation. Keep a cue only if it improves the intended change without hiding a useful environmental source.",
+    "handoff": "Keep environment, new original score, cue notes and any rights review in separate tracks and provenance fields."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/interviews/books-films-trance-rhythms-inspired-embrace-serpent",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Ciro Guerra describes García organizing ambient sound rhythmically and the perceptual functions he wanted sound to carry."
+    },
+    {
+      "id": "S2",
+      "url": "https://crackmagazine.net/article/long-reads/nascuy-linares-interview-embrace-of-the-serpent-score/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer interview",
+      "notes": "Nascuy Linares describes minimal scoring and deliberately allowing environmental sound to lead."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The parties describe musical listening and sparing score placement as different contributions to the sound world.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A no-score pass can reveal where an added cue has an actual editorial function instead of providing continuous fill.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-EMBRACE-OF-THE-SERPENT-AMBIENCE-RESERVES-SCORE",
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS",
+    "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a 20–30 second owned interior scene. Blind compare no score, continuous score and a score only at one declared point of view change, all with matched dialogue and comfortable playback.",
+  "limitations": [
+    "Original audition not run. No score stems or location audio included."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
