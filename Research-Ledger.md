@@ -443,3 +443,9 @@
 - Added 3 candidates and improved 0. Library total: 247 unique records.
 - Compared one setup image and one finished product still. Used creator accounts and queued a distinct test for the transfer from still photography to video. Next: rotate editorial or graphic styles.
 - [Batch manifest](Manifests/2026-12-10-71.json) · [Local validation queue](Research-Queue/2026-12-10-71.json)
+
+## CI-20261210-72 · 2026-12-10 · Type-only titles and temporary figure-ground bridges
+
+- Added 2 candidates and improved 0. Library total: 249 unique records.
+- Read the makers’ paper-to-motion account, inspected one production credits still, and queued motion and legibility checks. No playback. Next: broaden contemporary motion workflows and global studio references.
+- [Batch manifest](Manifests/2026-12-10-72.json) · [Local validation queue](Research-Queue/2026-12-10-72.json)

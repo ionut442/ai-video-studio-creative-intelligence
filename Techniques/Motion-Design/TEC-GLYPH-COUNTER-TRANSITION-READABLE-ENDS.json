@@ -1,0 +1,71 @@
+{
+  "id": "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS",
+  "recordType": "technique",
+  "title": "Use a letter's negative space as a bridge, not the final reading state",
+  "summary": "Choose a contour or counter that can lead the eye into another composition without sacrificing stable typography at either end.",
+  "categories": [
+    "motion typography",
+    "transitions"
+  ],
+  "dimensions": [
+    "figure ground",
+    "glyph counter",
+    "credit readability"
+  ],
+  "knowledge": {
+    "variants": [
+      "Use the interior of a wide letter as a portal to the next credit",
+      "Use positive and negative variants of the same stable edge",
+      "Use a simple cut between matched graphic edges rather than morphing unrelated paths"
+    ],
+    "contrastWithMask": "The test is a temporary figure-ground correspondence between two graphic states, not solely clipping one line into view.",
+    "failure": "A letter is distorted or partially hidden during the interval where its content must be read."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.commarts.com/project/33736/cassandra-title-sequence",
+      "medium": "motion designer and art director interview",
+      "notes": "Leites and Alves on printed layouts, the Rhode family and the role of the transitions, music and legibility.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/adcawards/-award/43176/cassandra-title-sequence/",
+      "medium": "creator description in award entry",
+      "notes": "Documents all-type design and letter-to-letter travel through negative space.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The makers describe designing transitions by traveling through letter detail and negative space while maintaining readable information.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Plan the readable credit states first. A bridge may become nonliteral for a moment as long as it does not consume the actual reading interval.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CASSANDRA-TYPE-ONLY-CREDITS",
+    "TEC-SHAPE-MORPH",
+    "TEC-TYPE-MASK-REVEAL"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create two static credit cards with original names and a licensed font. Pick one counter or edge as a shared graphic structure, align its direction and area at the join and compare mask, morph and cut variants. Read the resulting cards on small screen and repeat with longer names.",
+  "limitations": [
+    "No motion implementation or playthrough tested.",
+    "Do not assume a copied letter outline or source font license is available."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

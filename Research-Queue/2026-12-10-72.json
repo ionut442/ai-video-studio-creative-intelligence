@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-72",
+  "queue": [
+    {
+      "id": "Q-20261210-72-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CASSANDRA-TYPE-ONLY-CREDITS"
+      ],
+      "reason": "The archive still establishes hierarchy but not a specific described transition.",
+      "completionEvidence": "Publicly authorized sequence with verified locators; distinguish credit stills and contiguous frames."
+    },
+    {
+      "id": "Q-20261210-72-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS"
+      ],
+      "reason": "A matched counter can interrupt reading on long names.",
+      "completionEvidence": "Three bridge variants and small-output readback results with short and long credits."
+    }
+  ]
+}

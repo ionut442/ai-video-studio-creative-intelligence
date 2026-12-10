@@ -1,0 +1,78 @@
+{
+  "id": "REF-CASSANDRA-TYPE-ONLY-CREDITS",
+  "recordType": "reference",
+  "title": "Cassandra: one typographic language for several stories",
+  "summary": "A book project with separate compositions became a single television credit sequence with letters carrying both names and abstract graphic transitions.",
+  "categories": [
+    "motion typography",
+    "title sequence"
+  ],
+  "dimensions": [
+    "negative space",
+    "credit hierarchy",
+    "print to motion"
+  ],
+  "knowledge": {
+    "makers": "Atelier d’Alves, art director Sérgio Alves, motion designer Nuno Leites, composers Joana Gama and Luís Fernandes.",
+    "approach": "A flexible type family gives width contrast and abstract shapes while the essential informational text remains legible."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.commarts.com/project/33736/cassandra-title-sequence",
+      "medium": "motion designer and art director interview",
+      "notes": "Leites and Alves on printed layouts, the Rhode family and the role of the transitions, music and legibility.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/adcawards/-award/43176/cassandra-title-sequence/",
+      "medium": "creator description in award entry",
+      "notes": "Documents all-type design and letter-to-letter travel through negative space.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://d2z00kf51ll94q.cloudfront.net/archive/2022/large/ADC101_TYP027M_0.jpg",
+      "medium": "directly inspected award archive still",
+      "notes": "Award asset depicting a static production credit on a dark field.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The designers explain that they went from seven different printed layouts to a single screen system, using letter-to-letter transitions and musical rhythm.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The inspected frame holds two lines of bright uppercase credits against a dark background with extensive surrounding space. The upper production name is broader than the one underneath, while the introductory words are smaller.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A sequence can feel typographically adventurous without making every credit state abstract. This still supports a clear reading hierarchy, not the motion that leads there.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the static credit as an endpoint example rather than a motion timing source. Choose an original title and test how width, negative shapes and minimal copy establish an information hierarchy.",
+  "limitations": [
+    "One still and maker account; no timing, sequence, or sound actually reviewed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
