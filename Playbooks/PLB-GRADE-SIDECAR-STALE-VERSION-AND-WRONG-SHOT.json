@@ -1,0 +1,74 @@
+{
+  "id": "PLB-GRADE-SIDECAR-STALE-VERSION-AND-WRONG-SHOT",
+  "recordType": "playbook",
+  "title": "Reject wrong-shot and stale-version grade sidecars independently",
+  "summary": "A successful import can be wrong in two ways: picked the wrong source or applied a valid but out-of-date grade. Build a review fixture that catches both.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "grade acceptance",
+    "metadata reconciliation",
+    "version control"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Two short owned takes with the same leaf filename but distinct media IDs or camera reels. One has an approved revised look with a visible motivated difference; retain its earlier draft.",
+      "Compare four controls: no sidecar, correct sidecar, stale correct-source sidecar and other-shot sidecar. Make official review references with visible source/version slates.",
+      "Review neutral anchor and one intentional secondary adjustment under the same viewing/output transform. Track each failure as identity, version, unsupported operation or view error."
+    ],
+    "fallback": "When the receiver only consumes a limited look, provide documented display reference and preserve the original adjustable grade with provenance; do not mark it editable in the receiver."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/products/blgtools/overview_bt.php",
+      "accessed": "2026-12-10",
+      "medium": "official FilmLight BLG documentation",
+      "notes": "Describes grade stack, working and display context, clip name and source-time metadata."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmlight.ltd.uk/products/blgtools/integrations_bt.php",
+      "accessed": "2026-12-10",
+      "medium": "official FilmLight integration outline",
+      "notes": "Describes shot-specific BLG export with CDL offsets and associated metadata."
+    },
+    {
+      "id": "S3",
+      "url": "https://docs.acescentral.com/amf/specification/",
+      "accessed": "2026-12-10",
+      "medium": "official ACES metadata spec",
+      "notes": "ACEs sidecar input/look/output semantics are related but not the same as BLG."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The vendor describes storing look and shot metadata in the same BLG package.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Injecting a stale correct-shot version as well as a wrong-shot version distinguishes the two failures.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-BLG-SHOT-MATCH-BEFORE-GRADE-ROUNDTRIP",
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+    "RES-ACES-AMF-PLATE-VIEW-RECIPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Run in an already authorized stack using benign original material; log policy, accepted shot/grade IDs, visual match and whether unsupported layers were preserved or deliberately flattened.",
+  "limitations": [
+    "Original fixture not run; the sidecar formats are not asserted to be interchangeable or to preserve every adjustment."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

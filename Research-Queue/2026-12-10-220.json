@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-220",
+  "queue": [
+    {
+      "id": "Q-20261210-220-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-BLG-SHOT-MATCH-BEFORE-GRADE-ROUNDTRIP",
+        "PLB-GRADE-SIDECAR-STALE-VERSION-AND-WRONG-SHOT"
+      ],
+      "reason": "Check identity, grade revision and preserved operations on receipt.",
+      "completionEvidence": "Four controlled returns with labeled source IDs and independent review frames."
+    }
+  ]
+}

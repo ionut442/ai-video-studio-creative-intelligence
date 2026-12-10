@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-220",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "RES-BLG-SHOT-MATCH-BEFORE-GRADE-ROUNDTRIP",
+      "type": "resource",
+      "path": "Resources/RES-BLG-SHOT-MATCH-BEFORE-GRADE-ROUNDTRIP.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-GRADE-SIDECAR-STALE-VERSION-AND-WRONG-SHOT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-GRADE-SIDECAR-STALE-VERSION-AND-WRONG-SHOT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-220.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "RES-BLG-SHOT-MATCH-BEFORE-GRADE-ROUNDTRIP",
+  "recordType": "resource",
+  "title": "Baselight Linked Grade: match the shot before judging a grade round trip",
+  "summary": "The documented format links color decisions with clip metadata. Treat a plausible-looking grade as unverified until the exact source clip, time and version match.",
+  "categories": [
+    "Colour",
+    "Resources"
+  ],
+  "dimensions": [
+    "dailies",
+    "metadata handoff",
+    "shot identity"
+  ],
+  "knowledge": {
+    "data": [
+      "Separate original source reference, current approved review picture, creative grade/offset, working encoding and display rendering.",
+      "The documented BLG workflow can include clip name, source timecode and editable operations. A look-only fallback may not preserve spatial/secondary controls; label it as such.",
+      "Verify the return with shots that share a comparable filename while differing in identity, using known alternatives to detect wrong associations."
+    ],
+    "example": "Oxido colorist Fernando Medellin describes using the format to carry set decisions from dailies into grading, not as evidence it interoperates with every NLE."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/products/blgtools/overview_bt.php",
+      "accessed": "2026-12-10",
+      "medium": "official FilmLight BLG documentation",
+      "notes": "Describes grade stack, working and display context, clip name and source-time metadata."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmlight.ltd.uk/products/blgtools/integrations_bt.php",
+      "accessed": "2026-12-10",
+      "medium": "official FilmLight integration outline",
+      "notes": "Describes shot-specific BLG export with CDL offsets and associated metadata."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/fernando_medellin.php",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Oxido colourist interview on FilmLight’s site",
+      "notes": "Fernando Medellin describes using Daylight-to-Baselight BLG exchange to bring set looks forward."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FilmLight says shot-specific BLG can carry source-time/name metadata and layers while integrations can include CDL offsets.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Medellin describes Daylight-to-Baselight use in his studio.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A near-duplicate filename test is useful even where the receiving software claims automatic matching.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-GRADE-SIDECAR-STALE-VERSION-AND-WRONG-SHOT",
+    "RES-ACES-AMF-PLATE-VIEW-RECIPE",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "If both compatible tools are already authorized and available, round-trip a pair of owned shots with distinct grade versions and auxiliary adjustments. Compare media identity, active layers and independently rendered review frames.",
+  "limitations": [
+    "No software accessed, purchase suggested, interchange tested or licensing interpretation made.",
+    "Metadata existence does not guarantee unique association or identical behavior in arbitrary tools."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

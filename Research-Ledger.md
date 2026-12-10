@@ -1331,3 +1331,9 @@
 - Added 2 candidates and improved 0. Library total: 469 unique records.
 - Reviewed a museum serigraph and a workshop host’s account, added a comparative native lettering proof and did not borrow artwork.
 - [Batch manifest](Manifests/2026-12-10-219.json) · [Local validation queue](Research-Queue/2026-12-10-219.json)
+
+## CI-20261210-220 · 2026-12-10 · Oxido and FilmLight BLG: distinguish a wrong shot from an old grade
+
+- Added 2 candidates and improved 0. Library total: 471 unique records.
+- Added a Mexican colour workflow and a negative-control handoff fixture grounded in official documentation. No applications or paid services used.
+- [Batch manifest](Manifests/2026-12-10-220.json) · [Local validation queue](Research-Queue/2026-12-10-220.json)
