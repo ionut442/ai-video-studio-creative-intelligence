@@ -1,0 +1,91 @@
+{
+  "id": "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+  "recordType": "playbook",
+  "title": "Make provenance survive a cutdown",
+  "summary": "A derivative must not remove the label or context that prevents an illustrative or altered shot from being read as direct evidence.",
+  "categories": [
+    "documentary",
+    "editing"
+  ],
+  "dimensions": [
+    "documentary editing",
+    "derivative delivery",
+    "source continuity"
+  ],
+  "knowledge": {
+    "assetRoles": [
+      "verified primary evidence",
+      "archival context only",
+      "reconstruction or synthetic illustration",
+      "materially altered document",
+      "unverified: do not present as evidence"
+    ],
+    "versionChecks": [
+      "Mark each cut where viewers could infer that an illustrative shot recorded the actual event.",
+      "Place necessary context close to the questionable inference, not solely after the sequence.",
+      "Recheck crop, captions, silent autoplay and clip extracts: does the qualifier remain visible or audible?",
+      "Do not use a split edit or surrounding picture to make an interviewee appear to say something materially different."
+    ],
+    "acceptance": [
+      "A cold viewer distinguishes actual footage from illustration and identifies meaningful uncertainty.",
+      "No derivative drops a necessary qualifier at the relevant shot.",
+      "Quoted claims retain original scope and context."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.archivalproducersalliance.com/tool-kit-for-documentaries/transparency",
+      "medium": "guideline author’s public text",
+      "notes": "Point-of-use and credits disclosure choices depend on distribution and risk of confusion.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.archivalproducersalliance.com/tool-kit-for-documentaries/workflow",
+      "medium": "guideline author’s public text",
+      "notes": "Tracking responsibility and evaluating primary sources before synthetic imagery.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ap.org/about/news-values-and-principles/telling-the-story/",
+      "medium": "primary newsroom standards text",
+      "notes": "AP attribution of file material and protection of quote meaning.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "AP’s own newsroom standards require identifying file or archive material and preserving the meaning of shortened soundbites.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Re-run every short derivative independently: a transparent full-length cut can become misleading when its original caption, context or end credits disappear.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-APA-NONFICTION-TRANSPARENCY-TOOLKIT",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "TEC-SOUND-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create a fictional two-shot test, one primary and one labeled illustration. Compare full-length and portrait extracts, then ask a cold reviewer what each shot seems to document.",
+  "limitations": [
+    "No real footage used. AP rules are newsroom-specific; establish the applicable editorial and rights requirements before actual release."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

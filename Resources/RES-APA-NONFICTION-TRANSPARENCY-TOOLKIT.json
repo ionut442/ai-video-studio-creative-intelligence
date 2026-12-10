@@ -1,0 +1,67 @@
+{
+  "id": "RES-APA-NONFICTION-TRANSPARENCY-TOOLKIT",
+  "recordType": "resource",
+  "title": "Archival Producers Alliance: track disclosures from edit through delivery",
+  "summary": "The toolkit treats documentary transparency as a workflow problem, with internal records and audience-facing disclosure serving distinct jobs.",
+  "categories": [
+    "documentary",
+    "editing"
+  ],
+  "dimensions": [
+    "provenance",
+    "synthetic media",
+    "editorial disclosure"
+  ],
+  "knowledge": {
+    "scope": "Production guidance for nonfiction, not blanket permission to use synthetic material.",
+    "productionFields": [
+      "source ID and exact segment",
+      "synthetic or materially altered content",
+      "what evidence an image can and cannot stand for",
+      "rights/consent status",
+      "owner for the disclosure decision",
+      "where the audience sees the disclosure"
+    ],
+    "handoff": "Check each derivative separately, including versions with no end credits."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.archivalproducersalliance.com/tool-kit-for-documentaries/transparency",
+      "medium": "guideline author’s public text",
+      "notes": "Point-of-use and credits disclosure choices depend on distribution and risk of confusion.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.archivalproducersalliance.com/tool-kit-for-documentaries/workflow",
+      "medium": "guideline author’s public text",
+      "notes": "Tracking responsibility and evaluating primary sources before synthetic imagery.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The APA guidance discusses production-wide tracking and documentation, encourages considering primary material before synthetic media, and varies disclosure method by platform and risk of confusing audiences.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Start from the toolkit to choose a review path. Keep raw production notes separate from what must appear inside the audience-facing version.",
+  "limitations": [
+    "Toolkit text reviewed. No real asset clearance, license review or audience test performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

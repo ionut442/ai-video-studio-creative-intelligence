@@ -323,3 +323,9 @@
 - Added 3 candidates and improved 0. Library total: 194 unique records.
 - Compares two practical reference strategies and proposes a lightweight original fixture. Written practitioner sources only.
 - [Batch manifest](Manifests/2026-12-10-51.json) · [Local validation queue](Research-Queue/2026-12-10-51.json)
+
+## CI-20261210-52 · 2026-12-10 · Nonfiction provenance: keep the disclosure in every cut
+
+- Added 2 candidates and improved 1. Library total: 196 unique records.
+- Adds a documentary toolkit reference and derivative review fixture, and strengthens an existing archive technique. No real materials or rights decisions used.
+- [Batch manifest](Manifests/2026-12-10-52.json) · [Local validation queue](Research-Queue/2026-12-10-52.json)

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-52",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "RES-APA-NONFICTION-TRANSPARENCY-TOOLKIT",
+      "type": "resource",
+      "path": "Resources/RES-APA-NONFICTION-TRANSPARENCY-TOOLKIT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+      "type": "playbook",
+      "path": "Playbooks/PLB-PROVENANCE-SURVIVES-THE-CUTDOWN.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ARCHIVE-CUTAWAY-ROLE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-ARCHIVE-CUTAWAY-ROLE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "queue": "Research-Queue/2026-12-10-52.json",
+  "schema": "Schemas/record.schema.json"
+}

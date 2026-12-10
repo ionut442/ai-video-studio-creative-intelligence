@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-52",
+  "queue": [
+    {
+      "id": "Q-20261210-52-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+        "RES-APA-NONFICTION-TRANSPARENCY-TOOLKIT",
+        "TEC-ARCHIVE-CUTAWAY-ROLE"
+      ],
+      "reason": "Run a labeled original fixture through the short and vertical delivery variants.",
+      "completionEvidence": "End-to-end source role log, render checks and cold-viewer responses."
+    }
+  ]
+}
