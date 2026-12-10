@@ -1649,3 +1649,9 @@
 - Added 1 candidate and improved 0. Library total: 542 unique records.
 - Inspected two static project visuals and added the official regional awards archive as a discovery lead.
 - [Batch manifest](Manifests/2026-12-10-272.json) · [Local validation queue](Research-Queue/2026-12-10-272.json)
+
+## CI-20261210-273 · 2026-12-10 · Tselinny portraits: track a shared production method at the individual-output level
+
+- Added 1 candidate and improved 0. Library total: 543 unique records.
+- Commissioning institution and editor-published credits; no live film or audio evidence claimed.
+- [Batch manifest](Manifests/2026-12-10-273.json) · [Local validation queue](Research-Queue/2026-12-10-273.json)

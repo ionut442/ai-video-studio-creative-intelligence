@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-273",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM",
+      "type": "reference",
+      "path": "References/REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-273.json",
+  "schema": "Schemas/record.schema.json"
+}

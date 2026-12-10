@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-273",
+  "queue": [
+    {
+      "id": "Q-20261210-273-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM"
+      ],
+      "reason": "Review authorized individual portraits and opening film as separate assets.",
+      "completionEvidence": "Versioned notes on observation, shared features and confirmed credit where available."
+    },
+    {
+      "id": "Q-20261210-273-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM"
+      ],
+      "reason": "Check original portrait and umbrella functions plus source-specific credit survival.",
+      "completionEvidence": "Approved rights/credits list, two standalone cuts and a thematically recomposed comparison."
+    }
+  ]
+}

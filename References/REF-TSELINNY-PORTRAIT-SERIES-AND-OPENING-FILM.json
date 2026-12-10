@@ -1,0 +1,86 @@
+{
+  "id": "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM",
+  "recordType": "reference",
+  "title": "Tselinny: credit the artist portraits separately from the opening film",
+  "summary": "The project uses individual subjects and a wider institutional film; record shared crew and capture claims at the unit level rather than copying all credits across a series.",
+  "categories": [
+    "Editing",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "series architecture",
+    "individual portrait",
+    "unit-specific provenance"
+  ],
+  "knowledge": {
+    "documented": "Tselinny describes an opening short featuring multiple creative practices, including Evgenia Kim. In separate editor portfolio entries the J.Kim and Marat Raimkulov portraits list Aisultan Seit, cinematographer Andrei Krauzov, editor Konstantin Syromyatnikov, composer Akmaral Mergen, colorist Yerlan Tanay and 35mm acquisition. The entries do not establish that the wider film inherits every portrait credit or contains the same shots.",
+    "transfer": "Plan both an individual subject payoff and a thematic series statement. Record output-level rights, first-name/role strings, intentional repeats and source footage links before mixing crew records or exporting a compilation.",
+    "review": "Decide what the umbrella film uniquely does. Repetition can build cohesion when one physical approach recurs with a new meaning, but repeated biography cards may make a compilation feel like the episodes pasted together."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.tselinny.org/en/event/artist-talk-aisultan-seitov",
+      "accessed": "2026-12-10",
+      "medium": "commissioning institution project notice",
+      "notes": "Opening-film context and named participants."
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/1139786012",
+      "accessed": "2026-12-10",
+      "medium": "editor’s public J.KIM credits text",
+      "notes": "Credits and 35mm claim for that individual portrait; visual playback not inspected."
+    },
+    {
+      "id": "S3",
+      "url": "https://vimeo.com/1140321281",
+      "accessed": "2026-12-10",
+      "medium": "editor’s public Marat Raimkulov credits text",
+      "notes": "Credits and 35mm claim for that individual portrait; visual playback not inspected."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2025/entry/582/?list_type=longlist",
+      "accessed": "2026-12-10",
+      "medium": "submitted case archived by event organizer",
+      "notes": "Series scope distinct from verification of individual film content."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Two posted portraits list the same directors-of-craft roles and document acquisition independently of the institution's opening-film description.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Cross-credit by evidence unit before transferring creative facts to a series or its umbrella film.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-OYU-FESTIVAL-RADIAL-VARIATION-BOUNDED",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With two consenting adult craft producers make short standalone segments with one approved personal action each. Construct a third short around a common theme using separately authorized excerpts. Audition distinct labels, confirm source-level permission and credits and check that viewers identify each person and the larger theme without implying one person made another's work.",
+  "limitations": [
+    "Written credits and project metadata only. Public playback review could not be completed; no grain, edit, grade, music or series-wide crew extrapolation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
