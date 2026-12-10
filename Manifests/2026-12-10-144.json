@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-144",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE",
+      "type": "reference",
+      "path": "References/REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES",
+      "type": "playbook",
+      "path": "Playbooks/PLB-STAGE-MOTION-FLEXIBLE-SET-CUES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-144.json",
+  "schema": "Schemas/record.schema.json"
+}

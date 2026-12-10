@@ -1,0 +1,78 @@
+{
+  "id": "REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE",
+  "recordType": "reference",
+  "title": "W(N)K for Damons Year: stage visuals can change across songs while geometry stays fixed",
+  "summary": "The studio’s Grand Mint Festival project pairs a documented red-to-monochrome direction with gallery images that keep the same three-band stage geometry recognizable.",
+  "categories": [
+    "South Korean motion design",
+    "stage motion",
+    "live music"
+  ],
+  "dimensions": [
+    "set-scale palette",
+    "stage zones",
+    "pose silhouette",
+    "lighting spill"
+  ],
+  "knowledge": {
+    "locators": [
+      "First full red wide stage image below the bilingual project description: three red-orange bands and dark figures.",
+      "Later near-monochrome wide image: same three staggered widths, audience visible and a dark soft mark on the middle screen."
+    ],
+    "distinction": "The two photographs show a presentation contrast, not cue chronology; the producer’s written note gives the intended change from red at the opener toward monochrome. ADOY is another W(N)K project with repetitive neon shape graphics according to the portfolio, not firsthand playback evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://w-n-k.org/gmf",
+      "accessed": "2026-12-10",
+      "medium": "first-party account and two directly inspected stage photographs",
+      "notes": "Documented overall palette direction; images show three horizontal display bands in red and near-monochrome settings."
+    },
+    {
+      "id": "S2",
+      "url": "https://w-n-k.org/adoy",
+      "accessed": "2026-12-10",
+      "medium": "first-party written project description",
+      "notes": "Contrasting approach described as repeated neon shapes; browser media controls unable to play."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three stacked bright bands of differing widths dominate both photographs. People and instruments silhouette across the lower band; a dark vertical mark is visible in the central area.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a movement from a red starting song toward a monochrome stage atmosphere and a distinct repeat-shape approach on ADOY.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Stable venue geometry and shape anchors let slower changes in palette accumulate across songs without making every transition a new identity.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES",
+    "PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Scout with three panel masks and one stand-in silhouette before animating. Decide what needs to read in person and what can be captured for a separate short-form edit.",
+  "limitations": [
+    "Two portfolio photos are not a playback record. No running order, in-room levels, audience response, cue timing or control system verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

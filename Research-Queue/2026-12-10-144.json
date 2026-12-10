@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-144",
+  "queue": [
+    {
+      "id": "Q-20261210-144-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE"
+      ],
+      "reason": "No authorized set recording observed; the ADOY embed did not play.",
+      "completionEvidence": "Verified set version and locators distinguishing graphic changes, stage lights and operator timing."
+    },
+    {
+      "id": "Q-20261210-144-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+      ],
+      "reason": "No rehearsed cue sheet or venue fallback test.",
+      "completionEvidence": "Original three-phase delayed/skip/restart proof and sightline check."
+    }
+  ]
+}

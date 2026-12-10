@@ -875,3 +875,9 @@
 - Added 2 candidates and improved 0. Library total: 352 unique records.
 - Compared two maker-gallery panels and documented an original readable-stop test. No playback accessed, matching frames measured or test rendered.
 - [Batch manifest](Manifests/2026-12-10-143.json) · [Local validation queue](Research-Queue/2026-12-10-143.json)
+
+## CI-20261210-144 · 2026-12-10 · Live stage motion: let palette change at set scale without assuming fixed timing
+
+- Added 2 candidates and improved 0. Library total: 354 unique records.
+- Compared two maker stage photographs, documented a difference from written ADOY notes, and added W(N)K as a rights-reserved discovery source. No playback or timed show verification.
+- [Batch manifest](Manifests/2026-12-10-144.json) · [Local validation queue](Research-Queue/2026-12-10-144.json)

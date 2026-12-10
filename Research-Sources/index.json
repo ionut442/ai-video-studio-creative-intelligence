@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 30,
+  "total": 31,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1027,6 +1027,43 @@
         "https://www.afcinema.com/Presentation-de-l-AFC-12869.html",
         "https://www.afcinema.com/spip.php?page=films",
         "https://www.afcinema.com/Les-entretiens-au-Festival-de-Cannes-2023.html"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "wnk-seoul-studio",
+      "name": "W(N)K Seoul studio portfolio",
+      "url": "https://w-n-k.org/",
+      "groups": [
+        "craft",
+        "curated"
+      ],
+      "disciplines": [
+        "live stage graphics",
+        "motion identity",
+        "album design",
+        "Korean graphic design"
+      ],
+      "contentCategories": "Concert motion, artist graphics, brand design, cultural work and selected editorial cases.",
+      "searchAndFilters": "Browse named projects; no filtered asset index verified.",
+      "productionCredits": "Portfolio identifies clients and medium; individual graphic and documentation credits vary by project.",
+      "writtenEvidence": "Direct bilingual project notes checked for GMF and ADOY; MFAC also indexed.",
+      "visualEvidence": "Red and monochrome photographs on GMF directly inspected; not a cue sequence.",
+      "audiovisualEvidence": "No hearing or continuous motion observed. The ADOY page loaded, but rendered media controls reported inability to play in this browser.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio catalogue API substantiated in targeted public search; do not infer availability, absence or permission."
+      },
+      "access": "Public project and gallery pages; individual clips vary. No login, purchase or cookie changes.",
+      "licensing": "GMF page states rights reserved. Link and cite original commentary only; display documentation and work media remain with their holders. No media copied.",
+      "researchValue": "Compare commissioned concert atmosphere, music-linked graphics and cultural identities from a Seoul-based maker.",
+      "limitations": "Written project descriptions and set photos are distinct from audience footage, screen brightness measurements and confirmed set order.",
+      "evidenceUrls": [
+        "https://w-n-k.org/",
+        "https://w-n-k.org/gmf",
+        "https://w-n-k.org/adoy",
+        "https://w-n-k.org/mfac"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

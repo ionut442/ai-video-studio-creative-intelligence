@@ -1,0 +1,69 @@
+{
+  "id": "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES",
+  "recordType": "playbook",
+  "title": "Cue live-stage chapter changes without assuming a fixed set duration",
+  "summary": "Define a stable visual holding state, transition intent and manual escape for a live set where a speech, pause or song can run longer than the rehearsal.",
+  "categories": [
+    "show graphics",
+    "motion design",
+    "live workflow"
+  ],
+  "dimensions": [
+    "hold state",
+    "trigger ownership",
+    "failover",
+    "stage readability"
+  ],
+  "knowledge": {
+    "sheet": [
+      "Make rows for phase ID, visual intent, preview, output geometry, sound relation, primary trigger, owner, safe fallback and optional tails.",
+      "Keep intentional variable moments on an agreed cue such as an operator or musical landmark. Automate only internal transitions with timing known in the chosen asset; distinguish start-delay chaining from finishing the prior cue.",
+      "At rehearsal keep a coherent neutral hold, then exercise delayed start, skipped chapter and restart from a known cue. Check performers remain readable and tones do not interfere with in-room safety and access instructions."
+    ],
+    "comparison": "Test single fixed movie, operator-triggered changes and a hybrid. Favor a fixed sequence only if the performance really shares the same timing and recovery has been rehearsed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://w-n-k.org/gmf",
+      "accessed": "2026-12-10",
+      "medium": "stage motion studio case study",
+      "notes": "Design idea exists at set scale; no claimed show control settings."
+    },
+    {
+      "id": "S2",
+      "url": "https://reference.qlab.app/docs/v5/fundamentals/cue-sequences/",
+      "accessed": "2026-12-10",
+      "medium": "show control software’s official cue sequence documentation",
+      "notes": "Defines differences between starting via a delay and following completion; example only, no installation required."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The QLab manual distinguishes delay-after-start and duration-dependent follow behavior.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Manually timed set-level shifts and separately bounded internal animation offers an original testable balance between cohesion and performance flexibility.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE",
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Rehearse with three original stills or clips in any available player. Record when a meaningful cue starts and what was visible before the operator advanced, without requiring new software.",
+  "limitations": [
+    "No show cues, equipment, venue standards or audience conditions tested. Specific software named only to illustrate cue concepts; there was no purchase or installation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
