@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-182",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST",
+      "type": "reference",
+      "path": "References/REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-182.json",
+  "schema": "Schemas/record.schema.json"
+}

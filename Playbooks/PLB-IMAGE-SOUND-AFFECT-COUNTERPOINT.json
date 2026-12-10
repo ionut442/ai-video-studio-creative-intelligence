@@ -1,0 +1,58 @@
+{
+  "id": "PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT",
+  "recordType": "playbook",
+  "title": "Compare a visual mood and an opposing sonic suggestion before using either as shorthand",
+  "summary": "A calm image plus a questioning sound can make a scene feel ambiguous instead of doubly atmospheric. Measure audience inference with a silent and a congruent audio control.",
+  "categories": [
+    "editing",
+    "sound design",
+    "colour"
+  ],
+  "dimensions": [
+    "counterpoint",
+    "subjective perspective",
+    "original A/B",
+    "narrative restraint"
+  ],
+  "knowledge": {
+    "fixture": "An owned nonviolent scene of a person arranging objects before an unknown visitor arrives. Keep framing, accent colour and performance unchanged.",
+    "variants": [
+      "Silence/room bed: preserve only intelligible events and let the scene establish a baseline.",
+      "Congruent: one modest texture that reinforces the surface mood.",
+      "Counterpoint: same length and perceptual loudness but different musical implication; let affect suggest uncertainty without specifying an event the image does not show."
+    ],
+    "criteria": "In blinded order ask what the person did, what the audience expects next, and what they believe already happened. Keep a version only if desired interpretation changes without viewers asserting an invented fact or ignoring an important spoken line.",
+    "failure": "If counterpoint announces its genre before the character registers, bring it later, reduce its bandwidth or use no music. If the scene requires explanation, clarify the action before trying another score."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.eyeforfilm.co.uk/feature/2022-06-19-manuela-martelli-on-revisiting-the-past-in-1976-feature-story-by-amber-wilkinson",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Model for intentionally contrastive sound; proposed fixture and selection rules are original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding picture constant and comparing silent, congruent and opposing moods separates a genuine shift in interpretation from undirected extra intensity.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST",
+    "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original or authorized stems and mix at a comfortable listening level. Keep event data and optional score on separate overlapping layers, then capture first-view reactions.",
+  "limitations": [
+    "No listening or original clip created; contrast should never substitute for evidence in a factual scene."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

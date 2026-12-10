@@ -1,0 +1,84 @@
+{
+  "id": "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST",
+  "recordType": "reference",
+  "title": "Chile ’76: let colour recur across surfaces while music questions the visible calm",
+  "summary": "Two distributor gallery images show saturated blue in different material roles. Director Manuela Martelli describes character-led colour and a period-era synth idea that contrasts with the apparently composed setting.",
+  "categories": [
+    "colour design",
+    "score reference",
+    "Chile"
+  ],
+  "dimensions": [
+    "changing colour carrier",
+    "picture-sound counterpoint",
+    "period texture"
+  ],
+  "knowledge": {
+    "contributors": "Trigon lists director Manuela Martelli, cinematographer Soledad «Yarará» Rodríguez and soundtrack by Mariá Portugal.",
+    "locators": "Trigon title page → gallery just below genre tags, two upper thumbnails. Left: blue-clad figure in a room; right: the character beside an open blue car door.",
+    "distinction": "The report of audio contrast is from Martelli’s written interview. The screenshots do not prove which score plays, which blue is numerically matched, or that the images are in narrative order.",
+    "transfer": "Decide what each recurrence contributes, then choose independently whether the audio should agree with the surface mood or introduce uncertainty."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://trigon-film.org/en/films/1976/",
+      "accessed": "2026-12-10",
+      "medium": "distributor credit text and two directly inspected upper gallery thumbnails",
+      "notes": "Static web images sampled independently."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.eyeforfilm.co.uk/feature/2022-06-19-manuela-martelli-on-revisiting-the-past-in-1976-feature-story-by-amber-wilkinson",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Martelli discusses plot-led pink and blue, material/costume and period synth as contrast."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Upper-left gallery image: a person in a deep saturated blue garment and a light necklace stands in a warm, softly blurred gathering.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Upper-right gallery image: a person wears a warm earth-toned coat and stands by an open glossy blue vehicle door against amber surroundings.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Martelli relates colour choices to character and discusses using period-era synths to introduce disquiet against the visible surface rather than using an expected period orchestral idiom.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A colour can shift from wardrobe to environment without requiring the audio to preserve the same emotional sign.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP",
+    "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an original two-shot fixture move a stable accent from a garment to an object. Compare quiet and counterpoint mixes while keeping the picture, story cue and volume constant.",
+  "limitations": [
+    "Two discrete distributor gallery images only. No audio heard, release order, historical sound sourcing, camera settings or grade asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

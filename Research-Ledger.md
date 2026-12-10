@@ -1103,3 +1103,9 @@
 - Added 1 candidate and improved 0. Library total: 408 unique records.
 - Researched the official matte and colour controls and queued an original fixture with screen-coloured opaque detail and translucent edges.
 - [Batch manifest](Manifests/2026-12-10-181.json) · [Local validation queue](Research-Queue/2026-12-10-181.json)
+
+## CI-20261210-182 · 2026-12-10 · Chile ’76: move a colour cue and test an opposing sound treatment
+
+- Added 2 candidates and improved 0. Library total: 410 unique records.
+- Compared two published pictures and the director’s firsthand sound account; added an original counterpoint exercise and a world-cinema discovery source.
+- [Batch manifest](Manifests/2026-12-10-182.json) · [Local validation queue](Research-Queue/2026-12-10-182.json)

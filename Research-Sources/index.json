@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 35,
+  "total": 36,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1215,6 +1215,44 @@
         "https://tatil.com.br/cases/canal-brasil",
         "https://tatil.com.br/cases/rio-carnaval-2022",
         "https://tatil.com.br/privacy-policies"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "trigon-film-world-cinema-catalogue",
+      "name": "trigon-film world cinema catalogue",
+      "url": "https://trigon-film.org/en/films/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "independent cinema",
+        "cinematography",
+        "colour",
+        "production credits"
+      ],
+      "contentCategories": "World cinema film and distributor credits, stills, selected trailer, press resources and territory information.",
+      "searchAndFilters": "Catalog shows title, director, country, year, format, territories and language fields. Public varied title pages verified.",
+      "productionCredits": "Use title-specific credits for cinematography, editing, design and sound; lists vary by title.",
+      "writtenEvidence": "Distribution scope and credits on Before, Now & Then and 1976 inspected.",
+      "visualEvidence": "Separate upper gallery images from the two projects inspected. Do not mix artwork and stills.",
+      "audiovisualEvidence": "No playback sampled.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API substantiated in targeted public search."
+      },
+      "access": "Catalogue and selected title materials are public. Streaming and screening rights depend on title, territory and service; no paid or licensed operation used.",
+      "licensing": "No public portfolio still reuse licence independently verified. Professional materials and browse access do not grant publication or commercial rights.",
+      "researchValue": "Find less-represented crews and carefully curated visual references across Latin America and Asia.",
+      "limitations": "Treat stills and publicity photos as uncalibrated single samples. Confirm format and territorial conditions directly for future legal viewing.",
+      "evidenceUrls": [
+        "https://trigon-film.org/en/films/",
+        "https://trigon-film.org/en/about/",
+        "https://trigon-film.org/en/films/before-now-then/",
+        "https://trigon-film.org/en/films/1976/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-182",
+  "queue": [
+    {
+      "id": "Q-20261210-182-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST"
+      ],
+      "reason": "Stills and written score intent only.",
+      "completionEvidence": "Authorized audiovisual locator with independently described visible and audible cues."
+    },
+    {
+      "id": "Q-20261210-182-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT"
+      ],
+      "reason": "Owned silent, congruent and counterpoint variants not tested.",
+      "completionEvidence": "First-view narrative and emotional inference notes from level-matched variants."
+    }
+  ]
+}
