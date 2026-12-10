@@ -1475,3 +1475,9 @@
 - Added 2 candidates and improved 0. Library total: 512 unique records.
 - Sampled two first-party showroom photographs and studied the published visual-system case. Added an original light/dark comparison, no footage used.
 - [Batch manifest](Manifests/2026-12-10-243.json) · [Local validation queue](Research-Queue/2026-12-10-243.json)
+
+## CI-20261210-244 · 2026-12-10 · Romanian typography: separate comma-below glyphs from legacy cedilla data
+
+- Added 1 candidate and improved 1. Library total: 513 unique records.
+- Reviewed Unicode and Microsoft’s primary documentation. Added an editable/rendered language fixture and extended the grapheme stagger technique.
+- [Batch manifest](Manifests/2026-12-10-244.json) · [Local validation queue](Research-Queue/2026-12-10-244.json)

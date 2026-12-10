@@ -26,7 +26,8 @@
     ],
     "contract": "Keep source copy in logical order. Test shape and punctuation through the reveal and end state; preserve words or the whole shaped line when smaller unit motion is not proven.",
     "indicScriptGuard": "A general grapheme filter is not sufficient for some scripts. Devanagari conjuncts can require explicit script-appropriate grouping or whole-word animation plus fluent-reader review.",
-    "bengaliAcceptance": "Prepare a fluent-reviewed paired sample with a formed conjunct and a deliberately visible hasant where appropriate, plus a vowel sign rendered to the left of the base. Compare the correct static result with every readable reveal hold. Do not segment by left-to-right screen coordinates. If atomically grouping each complete orthographic syllable is unreliable, animate the whole shaped word."
+    "bengaliAcceptance": "Prepare a fluent-reviewed paired sample with a formed conjunct and a deliberately visible hasant where appropriate, plus a vowel sign rendered to the left of the base. Compare the correct static result with every readable reveal hold. Do not segment by left-to-right screen coordinates. If atomically grouping each complete orthographic syllable is unreliable, animate the whole shaped word.",
+    "romanianLegacyGuard": "For Romanian-approved text, distinguish a decomposed comma-below sequence (normalization check) from separately encoded legacy cedilla (locale/context review). Check that mixed Romanian and Turkish text was not changed by an indiscriminate character replacement."
   },
   "sources": [
     {
@@ -62,6 +63,13 @@
       "url": "https://learn.microsoft.com/en-us/typography/script-development/bengali",
       "medium": "Microsoft OpenType shaping documentation",
       "notes": "Describes cluster mapping, reordering and mark positioning.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S6",
+      "url": "https://unicode.org/versions/Unicode17.0.0/core-spec/chapter-7/",
+      "medium": "Unicode 17 core specification",
+      "notes": "Distinguishes modern Romanian comma-below usage and legacy/Turkish cedilla.",
       "accessed": "2026-12-10"
     }
   ],
@@ -99,7 +107,8 @@
     "TEC-RTL-SHAPED-REVEAL",
     "TEC-STAGGER-CHOREOGRAPHY",
     "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
-    "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE"
+    "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE",
+    "RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Render the identical localized line with each selector base, capture visible transitions around spaces and combining marks, and compare with approved static copy. If the destination font or engine cannot reproduce the sample, record the fallback and use grouped motion.",
@@ -111,5 +120,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 3
+  "version": 4
 }

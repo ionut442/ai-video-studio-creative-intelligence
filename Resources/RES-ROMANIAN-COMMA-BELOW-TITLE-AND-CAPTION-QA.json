@@ -1,0 +1,83 @@
+{
+  "id": "RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA",
+  "recordType": "resource",
+  "title": "Romanian comma-below: verify editable text and actual rendered glyphs separately",
+  "summary": "Check Ș ș Ț ț as approved copy, not only visually similar letters. Legacy cedilla lookalikes and canonical decompositions need different handling.",
+  "categories": [
+    "Typography",
+    "Resources"
+  ],
+  "dimensions": [
+    "Romanian localization",
+    "Unicode normalization",
+    "text shape QA"
+  ],
+  "knowledge": {
+    "cases": [
+      "Prepare approved examples with Ș/ș and Ț/ț, canonically decomposed comma-below variants, legacy cedilla variants and a Turkish negative control in a separate language span.",
+      "Standard normalization can align canonical precomposed/decomposed variants. It does not convert an independently encoded cedilla into a comma below. Evaluate legacy strings using source language and editorial context before changing them.",
+      "Compare exact editable code points plus decoded final pictures and captions. Fonts may render some marks similarly; apparent similarity is not proof of correct text data."
+    ],
+    "acceptance": "The approved title and captions retain the intended language copy, shape and readable lower mark across sizes. Do not silently normalize names or foreign words against the approved source."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://unicode.org/versions/Unicode17.0.0/core-spec/chapter-7/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode core specification",
+      "notes": "Documents comma-below versus cedilla preference and legacy equivalence in the Romanian context."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "accessed": "2026-12-10",
+      "medium": "official Unicode normalization annex",
+      "notes": "Defines canonical decomposition/composition."
+    },
+    {
+      "id": "S3",
+      "url": "https://learn.microsoft.com/en-us/typography/develop/character-design-standards/diacritics",
+      "accessed": "2026-12-10",
+      "medium": "official Microsoft typography documentation",
+      "notes": "Describes the under-comma graphic distinction for Romanian."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Unicode distinguishes preferred modern Romanian encoding from separately encoded cedilla and describes legacy handling.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Microsoft describes Romanian under-comma character design.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pairing text inspection and final render review catches otherwise invisible fallback or data mistakes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "PLB-LEGACY-TITLE-COPY-TO-ACCESSIBLE-MASTER",
+    "RES-AE-MIXED-SCRIPT-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use owned short phrases approved by a fluent reviewer. Compare copy on import/export and glyphs after an existing target tool renders the final state; verify both static text and a safe grouped reveal. No blanket characters replacement across languages.",
+  "limitations": [
+    "Current specifications only; no document conversion, tool execution, font rendering or named user material involved."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

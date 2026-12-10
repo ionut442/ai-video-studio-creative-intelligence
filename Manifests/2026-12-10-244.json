@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-244",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA",
+      "type": "resource",
+      "path": "Resources/RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 4,
+      "previousVersion": 3
+    }
+  ],
+  "improved": [
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-244.json",
+  "schema": "Schemas/record.schema.json"
+}
