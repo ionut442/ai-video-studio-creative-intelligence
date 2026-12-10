@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 52,
+  "total": 53,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1851,6 +1851,44 @@
         "https://www.arri.com/en/company/supporting-talents/international-support-program/city-of-wind",
         "https://www.arri.com/en/company/supporting-talents/international-support-program/girls-will-be-girls/exploring-the-challenges-and-creative-wins",
         "https://www.arri.com/resource/blob/373418/3bb66f1c7445b8237360293be5abc345/terms-for-the-arri-support-program-2024-05-07-data.pdf#page=1"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "nz-on-screen-cultural-screen-archive",
+      "name": "NZ On Screen public screen history and credited references",
+      "url": "https://www.nzonscreen.com/who-we-are/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Aotearoa and Pacific screen works",
+        "sound design",
+        "documentary",
+        "music video"
+      ],
+      "contentCategories": "Public credits, context and selected film, television and music-video clips or entries; separately governed on-demand service.",
+      "searchAndFilters": "Browse by medium, title, contributor and public collection; coverage and playback vary.",
+      "productionCredits": "Use title-specific credits and corroborate via production or commissioning records.",
+      "writtenEvidence": "Reviewed official site purpose, Vai, Voices of the Land and terms pages.",
+      "visualEvidence": "No site visual verified for this new inventory entry. NZ Film Commission stills were separately inspected elsewhere.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official programme/content API verified."
+      },
+      "access": "Public editorial title entries inspected without an account. Some services or programmes have separate access rules.",
+      "licensing": "Viewing and reuse are separate. No underlying clip or image reuse inferred; check the site and rightsholder before adapting assets.",
+      "researchValue": "Find credited Pacific/Aotearoa works and culture-specific approaches, then use firsthand creator/commissioner sources for technical claims.",
+      "limitations": "Metadata and descriptions do not establish the chronology, timing, playback or fidelity of a particular version.",
+      "evidenceUrls": [
+        "https://www.nzonscreen.com/who-we-are/",
+        "https://www.nzonscreen.com/nz-on-screen-nzos-ts-cs-feb-2026/",
+        "https://www.nzonscreen.com/videos/vai-2019/",
+        "https://www.nzonscreen.com/videos/voices-of-the-land-nga-reo-o-te-whenua-2014/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

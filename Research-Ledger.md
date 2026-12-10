@@ -1817,3 +1817,9 @@
 - Added 0 candidates and improved 2. Library total: 567 unique records.
 - Added direct visual observations from two film-commission stills without claiming inheritance of sound or shot timing.
 - [Batch manifest](Manifests/2026-12-10-300.json) · [Local validation queue](Research-Queue/2026-12-10-300.json)
+
+## CI-20261210-301 · 2026-12-10 · Voices of the Land: distinguish actual place response from a generic score bed
+
+- Added 1 candidate and improved 0. Library total: 568 unique records.
+- Programme and credits-based reference; added NZ On Screen public archive to the discovery index.
+- [Batch manifest](Manifests/2026-12-10-301.json) · [Local validation queue](Research-Queue/2026-12-10-301.json)

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-301",
+  "queue": [
+    {
+      "id": "Q-20261210-301-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-VOICES-OF-THE-LAND-PERFORMANCE-AS-PLACE-RESPONSE"
+      ],
+      "reason": "Check site response and source labeling in authorized original audio.",
+      "completionEvidence": "Comparative mixes, clearance record and perception notes."
+    }
+  ]
+}

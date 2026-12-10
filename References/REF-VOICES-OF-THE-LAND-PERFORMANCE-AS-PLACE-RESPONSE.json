@@ -1,0 +1,78 @@
+{
+  "id": "REF-VOICES-OF-THE-LAND-PERFORMANCE-AS-PLACE-RESPONSE",
+  "recordType": "reference",
+  "title": "Voices of the Land: treat a place as a participant in sound, not generic ambience",
+  "summary": "Festival and archive material describe Richard Nunns and Horomona Horo performing in particular locations, with Tim Prebble and Annie Collins credited for sound and edit.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "location response",
+    "documentary sound provenance",
+    "musical dialogue"
+  ],
+  "knowledge": {
+    "documented": "The festival programme and archive describe location performances by Richard Nunns and Horomona Horo in a film by Paul Wolffram. Programme credits also identify editor Annie Collins, cinematographer Alun Bollinger and sound designer Tim Prebble. The production context is Māori instrumental traditions; this entry does not imitate, extract or pass on recordings or practices.",
+    "transfer": "Distinguish a performance that responds to a space from a score pasted onto its picture. If the context requires it, document a pause or the space's response as a cue in its own right; a louder dry performer stem is not a substitute.",
+    "guardrail": "A generic reverb cannot be passed off as a specific site. Record or create only with permission and distinguish production sound, separately captured acoustics and introduced design."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nzonscreen.com/videos/voices-of-the-land-nga-reo-o-te-whenua-2014/",
+      "accessed": "2026-12-10",
+      "medium": "curated screen archive film entry",
+      "notes": "Credits, summary and public title locator; playback not assessed."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nziff.co.nz/2014/archive/voices-of-the-land-nga-reo-o-te-whenua/",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Details locations as part of the musical context and lists creative roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://timprebble.com/film-sound-design",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer portfolio",
+      "notes": "Confirms his role and separately describes collaborative sound process."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Institutional entries describe site-related performance and identify the credited roles.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Giving a location room to respond can create a pause that would disappear in an overlaid score-only edit.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+    "TEC-LOCATION-TIMBRE-TO-SCORE",
+    "REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an authorized normal room, record a consenting performer playing an original unpitched gesture on an owned tabletop object. Leave a short safe pause after the gesture. Compare a location response followed by quiet with a generic score overdub, and store source/tail permissions separately. Ask whether the scene feels situated, not whether one sounds like the source film.",
+  "limitations": [
+    "Written sources only. No local or original performance auditioned, instrument recreation, exact timing, measured room acoustics, or independent effect claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
