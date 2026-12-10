@@ -1,0 +1,71 @@
+{
+  "id": "TEC-CREDIT-ROLL-READABLE-TRAVEL-WINDOW",
+  "recordType": "technique",
+  "title": "Set credit roll speed from the readable travel window, not the clip length alone",
+  "summary": "Choose progress speed together with the text scale, usable screen area, approved credits and delivery cadence. Consider card batches if the required roll is unreadable.",
+  "categories": [
+    "end credits",
+    "typography",
+    "finishing"
+  ],
+  "dimensions": [
+    "reading time",
+    "vertical movement",
+    "fields",
+    "safe framing"
+  ],
+  "knowledge": {
+    "budget": [
+      "Define the readable vertical zone after captions, masking and destination crops; separately consider type height and lower edge clipping. For constant speed, a point has roughly zone height divided by screen travel speed of availability, but an entire text line has less time once its full height and safety margin are factored in.",
+      "Use the final names and category hierarchy. Test long names, accents and small horizontal strokes at the real emitted size. Preview at playback speed, not solely frame-by-frame or at 200% zoom.",
+      "Compare constant roll, static credit cards and a segmented respaced roll at the real delivery cadence. Keep the approved ordering and all mandatory text before changing artistic spacing.",
+      "If final output uses interlaced fields, test vertical movement and thin strokes on that actual output path. Do not copy field-based speed guidance into a progressive mobile export. Compare final encode and source master to find the first failing stage."
+    ],
+    "failure": "The version that fits the allotted slot but nobody can read is not approved by default. Change layout, duration or delivery expectations rather than quietly truncating or omitting names."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+      "accessed": "2026-12-10",
+      "medium": "Adobe text-in-video technical guide",
+      "notes": "Describes thin-stroke loss and a field rate relationship for vertical movement; offers text blocks as an alternative."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/International/klreq/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Korean layout guidance",
+      "notes": "Illustrates why real line-break and typography layouts depend on the language and typographic policy; no recommendation on credit-roll duration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe treats field-induced flicker and thin lines as special issues in interlaced vertical text, not as the same problem as establishing sufficient time for a viewer to read.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a simple visible-window estimate as a starting budget and confirm the outcome by first-read testing; screen availability alone does not establish comprehension.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+    "TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use an original credit list to compare the final scroll and equivalent grouped cards. Check sample rows near beginning, middle and end in the actual frame-rate, crop and caption state.",
+  "limitations": [
+    "No player or credit approval authored. Formula is a planning estimate, not a reading threshold, universal setting or contractual requirement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

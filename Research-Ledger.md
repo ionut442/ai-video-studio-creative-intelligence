@@ -899,3 +899,9 @@
 - Added 2 candidates and improved 0. Library total: 358 unique records.
 - Compared a foundry title card and supplied cast still; used designer testimony without treating stills or a buffering player as timed playback.
 - [Batch manifest](Manifests/2026-12-10-147.json) · [Local validation queue](Research-Queue/2026-12-10-147.json)
+
+## CI-20261210-148 · 2026-12-10 · Credit roll QA: budget readable travel and compare against stable cards
+
+- Added 1 candidates and improved 0. Library total: 359 unique records.
+- Used official typography and field guidance, separated interlaced output from progressive playback, and queued a realistic credit-list comparison.
+- [Batch manifest](Manifests/2026-12-10-148.json) · [Local validation queue](Research-Queue/2026-12-10-148.json)

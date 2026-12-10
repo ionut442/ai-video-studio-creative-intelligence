@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-148",
+  "queue": [
+    {
+      "id": "Q-20261210-148-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CREDIT-ROLL-READABLE-TRAVEL-WINDOW"
+      ],
+      "reason": "No approved list or output fixture tested.",
+      "completionEvidence": "Readable-zone measurements and blind sampling of unchanged credited names in scroll and card versions across the intended outputs."
+    }
+  ]
+}
