@@ -1,0 +1,94 @@
+{
+  "id": "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+  "recordType": "playbook",
+  "title": "Separate archive discovery, intended use and clearance before locking an edit",
+  "summary": "Record availability and clearance independently at the asset and segment level. Keep an editable alternative until the project's responsible reviewer approves the exact use.",
+  "categories": [
+    "documentary editing",
+    "archive workflow",
+    "deliverables"
+  ],
+  "dimensions": [
+    "provenance",
+    "rights verification",
+    "editable fallback",
+    "deliverable scope"
+  ],
+  "knowledge": {
+    "fields": [
+      "Repository, collection, item ID, exact version, intended in/out points.",
+      "Public viewing or request channel versus documented authority to reuse.",
+      "Exact statement or terms link and check date; note if only a collection-level advisory applies.",
+      "Separate component questions for music, performance, embedded imagery and publicity when relevant.",
+      "Intended distribution surfaces, territories, duration and permitted transformations as provided by reviewer.",
+      "Person or team responsible for clearance, evidence location, status and alternate shot."
+    ],
+    "status": [
+      "Reference link only",
+      "Access confirmed, use not checked",
+      "Item-level review pending",
+      "Approved for specified use",
+      "Replace or do not use"
+    ],
+    "editorialFallbacks": [
+      "Cleared approximate substitute clearly labeled as illustrative when relevant.",
+      "Original typography or location footage with appropriate factual attribution.",
+      "Omit the insert or adjust narration if the evidence cannot be substituted without changing the claim."
+    ],
+    "gate": "A rights notice, archival credit instruction, obtainable copy, and public streaming page should not silently transition an item to cleared. Keep required labels linked to the exact asset mapping in cutdowns."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.archives.gov/research/motion-pictures/permissions",
+      "medium": "US National Archives special media guidance",
+      "notes": "Separates reproduction availability, item/component restrictions, credit and the repository's lack of a licensing grant.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/",
+      "medium": "indexed Library of Congress collection advisory",
+      "notes": "Collection-level guidance notes additional restrictions can apply to some items.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://pro.europeana.eu/index.php/page/available-rights-statements",
+      "medium": "Europeana institutional guidance",
+      "notes": "Explains object rights statements, including a not-evaluated label that must not be interpreted as approval.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "NARA distinguishes supplying reproductions from granting usage rights; Europeana provides a designation for items whose rights status was not evaluated.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A two-field availability-and-clearance ledger with an editorial fallback prevents an unresolved insert from becoming a de facto approval.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use fictional item identifiers in a practice timeline. Place one approved item, one unresolved insert and one required attribution label, then cut a second delivery version. Verify unresolved never becomes approved, backups remain findable and approved labels do not orphan.",
+  "limitations": [
+    "Production tracking recommendation, not a rights clearance, legal opinion, or cross-jurisdiction interpretation. Escalate actual rights decisions to the authorized reviewer."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

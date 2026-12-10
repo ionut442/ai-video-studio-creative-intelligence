@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-87",
+  "queue": [
+    {
+      "id": "Q-20261210-87-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+        "REF-NATIONAL-WAKE-ARCHIVAL-TITLES"
+      ],
+      "reason": "Process not exercised with local records or a cutdown.",
+      "completionEvidence": "Fictional practice ledger, two edit variants, reviewer assignment and intact provenance labels."
+    }
+  ]
+}

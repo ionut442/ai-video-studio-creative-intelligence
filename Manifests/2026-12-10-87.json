@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-87",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
+      "type": "reference",
+      "path": "References/REF-NATIONAL-WAKE-ARCHIVAL-TITLES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-NATIONAL-WAKE-ARCHIVAL-TITLES"
+  ],
+  "queue": "Research-Queue/2026-12-10-87.json",
+  "schema": "Schemas/record.schema.json"
+}

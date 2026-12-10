@@ -21,7 +21,8 @@
       "inFilm": "Contact sheets, printed articles and other ephemera provide a different job: recognizable, potentially readable source objects.",
       "campaign": "Studio reports reuse of the film mark in poster/marketing and the motion approach in the trailer."
     },
-    "editorialGuard": "Keep added texture in a separate layer so archival source detail and provenance can be preserved in documentary and deliverable review."
+    "editorialGuard": "Keep added texture in a separate layer so archival source detail and provenance can be preserved in documentary and deliverable review.",
+    "clearanceBoundary": "The published case credits multiple archival media types, not their permitted terms. Track underlying pieces by exact intended use and retain an editorial replacement plan."
   },
   "sources": [
     {
@@ -56,7 +57,8 @@
   "relatedIds": [
     "TEC-ARCHIVE-CUTAWAY-ROLE",
     "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
-    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+    "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Using a cleared sample, make a mood-led opener and a source-led in-film card from the same material; give the latter an independently approved read state.",
@@ -68,5 +70,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

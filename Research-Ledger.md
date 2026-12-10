@@ -533,3 +533,9 @@
 - Added 1 candidate and improved 1. Library total: 271 unique records.
 - Used manufacturer documentation to add a locked-camera focus-breathing comparison and improved the existing focus selection guide. No gear tested. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-86.json) · [Local validation queue](Research-Queue/2026-12-10-86.json)
+
+## CI-20261210-87 · 2026-12-10 · Archive production: separate reference access from item-level clearance
+
+- Added 1 candidate and improved 1. Library total: 272 unique records.
+- Built an archive edit-state checklist from institutional advisories, added fallback options, and improved the National Wake record’s clearance handoff. No assets licensed or acquired. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-87.json) · [Local validation queue](Research-Queue/2026-12-10-87.json)
