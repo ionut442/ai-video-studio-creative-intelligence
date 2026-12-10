@@ -1,0 +1,67 @@
+{
+  "id": "REF-CITY-OF-WIND-CHARACTER-CENTRE-AGAINST-MAP",
+  "recordType": "reference",
+  "title": "City of Wind: make the character's daily place the story centre",
+  "summary": "Lkhagvadulam Purev-Ochir describes positioning the character's familiar neighbourhood at the centre of the story even when it lies beyond the geographic centre.",
+  "categories": [
+    "Editing",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "character geography",
+    "relative centre",
+    "non-binary visual structure"
+  ],
+  "knowledge": {
+    "documented": "In the film pressbook, Purev-Ochir says the districts usually treated as peripheral are the character’s ordinary world, while the central city can appear distant or unfamiliar. She also describes choosing a mosaic of coexistence rather than conflict-by-juxtaposition as the default. ARRI lists Vasco Carvalho Viana as cinematographer.",
+    "transfer": "Start with a scene that tells viewers what a place is for and who feels at home there. A landmark can orient the wider map once, but repeated subjective establishing images can recenter the story on where the protagonist acts and listens.",
+    "guardrail": "A community is not visual shorthand for one mood. Frame intended contradictions without asking viewers to infer stereotypes from a location or imitating local ceremonial forms."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://artifilm.nl/wp-content/uploads/2023/11/Persdossier-City-of-Wind.pdf#page=5",
+      "accessed": "2026-12-10",
+      "medium": "distributor pressbook, firsthand director interview",
+      "notes": "Discusses urban centre and familiar neighbourhood from the character’s vantage."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/en/company/supporting-talents/international-support-program/city-of-wind",
+      "accessed": "2026-12-10",
+      "medium": "programme production credit",
+      "notes": "Confirms director of photography; no technical shooting conclusions drawn."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes a role reversal: familiar neighbourhood as the centre of lived experience and the formal city centre as background or escape.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An establishment shot can assign point of view, not only physical orientation.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LAST-SCREENING-PERSONAL-AND-COLLECTIVE-SCREEN",
+    "TEC-DOCUMENTARY-RETURN-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Shoot original footage following a consenting adult between a familiar art workspace and a public landmark. Make a landmark-first and a workspace-first edit with the same events. Ask viewers what belongs to daily life, what reads as new, and which details establish that. Do not prescribe a location aesthetic from the reference.",
+  "limitations": [
+    "Written firsthand statements and credits only, no playback, timing, contemporary statistical or geography claims beyond the director's story framing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

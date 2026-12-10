@@ -1,0 +1,76 @@
+{
+  "id": "REF-IF-ONLY-I-COULD-HIBERNATE-COLOUR-ACCENT-AND-THRESHOLD",
+  "recordType": "reference",
+  "title": "If Only I Could Hibernate: compare two ways to frame faces against barriers",
+  "summary": "Two festival stills use a barrier to organize the group but differ in orientation, foreground space and competition from surrounding colour.",
+  "categories": [
+    "Cinematography",
+    "Colour",
+    "References"
+  ],
+  "dimensions": [
+    "framing threshold",
+    "group hierarchy",
+    "accent colour"
+  ],
+  "knowledge": {
+    "directComparison": "The Cannes interview still has two figures separated horizontally behind a pale low wall, against a muted painted background. The NZIFF still uses a near-vertical weathered gate filling much of the left side with three faces grouped inside the opening; a saturated pink garment is a clear local accent.",
+    "documented": "Director Zoljargal Purevdash describes wanting the setting to be seen from familiarity with the community. The NZIFF credits Davaanyam Delgerjargal for cinematography. The stills can support a composition study, not any claim about their sequence or intentional grade settings.",
+    "transfer": "Use what hides a figure as part of the frame grammar. A low horizontal obstruction can place two people on one shared foreground line. An upright opening collects faces and isolates them from a broad surface. Decide if an accent helps the audience find the group or masks a speaking face."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2023/if-only-i-could-hibernate-zoljargal-purevdash-s-vision/",
+      "accessed": "2026-12-10",
+      "medium": "Cannes director interview with directly inspected article lead image",
+      "notes": "Two people behind a wall and muted painted background; image linked within the article."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nziff.co.nz/2023/te-whanga-nui-a-tara-wellington/if-only-i-could-hibernate/",
+      "accessed": "2026-12-10",
+      "medium": "festival film guide and directly inspected lead image",
+      "notes": "Three figures grouped at a vertical opening; credits and gallery locator."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still spreads the visual group along a horizontal lower barrier; the other concentrates faces beside a vertical divider and uses a much more saturated accent.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Purevdash frames the depiction around lived familiarity with the setting.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clearly authored local accent can support a group without needing saturation over the entire image.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+    "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With consenting adults in a room you control, build a horizontal edge and a vertical opening using harmless existing set elements. Photograph the same group under constant light, first without accent and then with a single colored accessory. Compare who reads first at wide and vertical thumbnail sizes, and where the group is perceived in each.",
+  "limitations": [
+    "Two independent publicity stills, not necessarily movie frames or adjacent; no lens, camera movement, grade data or playback independently checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-286",
+  "queue": [
+    {
+      "id": "Q-20261210-286-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-IF-ONLY-I-COULD-HIBERNATE-COLOUR-ACCENT-AND-THRESHOLD",
+        "REF-CITY-OF-WIND-CHARACTER-CENTRE-AGAINST-MAP"
+      ],
+      "reason": "Compare compositional barriers and viewer-inferred story geography on two original work samples.",
+      "completionEvidence": "Still comparison and two cuts with anonymous hierarchy, sequence and place comprehension notes."
+    }
+  ]
+}

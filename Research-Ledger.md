@@ -1727,3 +1727,9 @@
 - Added 1 candidate and improved 0. Library total: 554 unique records.
 - Four synthetic paths tested against a protected rectangular region; direct visual playbacks of production paths not claimed.
 - [Batch manifest](Manifests/2026-12-10-285.json) · [Local validation queue](Research-Queue/2026-12-10-285.json)
+
+## CI-20261210-286 · 2026-12-10 · Mongolian film craft: compare group thresholds and lived-centre geography
+
+- Added 2 candidates and improved 0. Library total: 556 unique records.
+- Two direct festival stills and an independent firsthand pressbook context; no soundtrack or full playback inferred.
+- [Batch manifest](Manifests/2026-12-10-286.json) · [Local validation queue](Research-Queue/2026-12-10-286.json)

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-286",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-IF-ONLY-I-COULD-HIBERNATE-COLOUR-ACCENT-AND-THRESHOLD",
+      "type": "reference",
+      "path": "References/REF-IF-ONLY-I-COULD-HIBERNATE-COLOUR-ACCENT-AND-THRESHOLD.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CITY-OF-WIND-CHARACTER-CENTRE-AGAINST-MAP",
+      "type": "reference",
+      "path": "References/REF-CITY-OF-WIND-CHARACTER-CENTRE-AGAINST-MAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-286.json",
+  "schema": "Schemas/record.schema.json"
+}
