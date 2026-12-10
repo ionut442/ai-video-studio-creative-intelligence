@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-340",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
+      "type": "reference",
+      "path": "References/REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+      "type": "reference",
+      "path": "References/REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-340.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+  "recordType": "reference",
+  "title": "Long Day’s Journey Into Night: make the exhibition-format shift itself a story threshold",
+  "summary": "Bi Gan describes choosing a stereo presentation for a memory sequence, but reports using a single capture camera before post-conversion. Presentation grammar and acquisition method are separate decisions.",
+  "categories": [
+    "cinematography",
+    "finishing",
+    "narrative form"
+  ],
+  "dimensions": [
+    "format transition",
+    "capture versus presentation",
+    "audience orientation"
+  ],
+  "knowledge": {
+    "distinction": "A change in how the audience sees, not just what it sees, can signal a new story register. It need not expose the acquisition or finishing technology that made it possible.",
+    "production": "Bi Gan discusses low-light testing, single-camera acquisition for the eventual stereo passage, and post-conversion. Cannes credits three cinematographers; the director describes reviewing work across successive production stages.",
+    "transfer": "Prototype a 2D version of a designed perspective shift: establish normal depth rules, name the viewer-facing cue marking the threshold, and verify a valid flat fallback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinema-scope.com/cinema-scope-magazine/apt-pupil-bi-gan-on-long-days-journey-into-night/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Documents the single-camera origin, post-conversion, night conditions and production continuity across contributors."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/di-qiu-zui-hou-de-ye-wan/",
+      "accessed": "2026-12-10",
+      "medium": "official festival credits",
+      "notes": "Confirms director and separately credited cinematographers, sound, editor, music."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.slantmagazine.com/film/bi-gan-interview-long-days-journey-into-night/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director feature",
+      "notes": "Context for the mid-film viewing-format change and its relationship to the story."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bi Gan distinguishes the three-dimensional viewing effect from the single-camera source and conversion process, and discusses how consecutive cinematography teams oriented themselves to previous work.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The interview feature describes the transition as an explicit event in the audience's presentation, not merely a color treatment.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep a viewer-facing threshold cue independent from product format and choose one compositional anchor for alternative deliveries.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
+    "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original flat and layered mockups of an invented interior. At the narrative threshold hold a stable action or boundary, reveal a depth relationship, and compare with a quiet captioned fallback. Use safe graphic layers only, not physical camera rigs or stereo equipment.",
+  "limitations": [
+    "Written source only. No stereo viewing, alignment, physical staging, normalized duration, audio, or comfort verified.",
+    "No attempt to reproduce the shot, route, rigging, or original material."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

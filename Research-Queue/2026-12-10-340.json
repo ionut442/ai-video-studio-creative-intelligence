@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-340",
+  "queue": [
+    {
+      "id": "Q-20261210-340-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
+        "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD"
+      ],
+      "reason": "Original 2D transition and continuity test not performed.",
+      "completionEvidence": "Render clear and deliberately ambiguous versions plus a no-parallax fallback; review intended place and time inferences separately."
+    },
+    {
+      "id": "Q-20261210-340-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
+        "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD"
+      ],
+      "reason": "Maker sources only, no viewed actual transitions.",
+      "completionEvidence": "Use precisely identified legal release; distinguish timing of a 2D-to-stereo change from 2D trailer or footage-only evidence."
+    }
+  ]
+}

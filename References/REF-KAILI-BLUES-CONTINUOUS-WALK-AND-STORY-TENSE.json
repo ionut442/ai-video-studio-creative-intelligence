@@ -1,0 +1,84 @@
+{
+  "id": "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
+  "recordType": "reference",
+  "title": "Kaili Blues: location continuity does not require chronology to stay literal",
+  "summary": "Bi Gan distinguishes the felt rhythm of a sustained passage from a simple record of events. A continuous viewing experience can carry changes in story tense rather than explain every change by cutting.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "narrative time"
+  ],
+  "dimensions": [
+    "spatial orientation",
+    "subjective story time",
+    "duration and internal rhythm"
+  ],
+  "knowledge": {
+    "distinction": "Track where attention travels, what period or state each beat belongs to, and how long the audience has experienced the route. A smooth route can coexist with a nonliteral chronology.",
+    "productionBoundary": "The distributor's interview supports creative intent and reported duration, but not a shot-accurate timeline, optical effects or a construction plan.",
+    "proof": "Use a short 2D tabletop walk through two fictional rooms with a repeated doorway landmark and one meaningful change in object state; compare using just the route with interrupting it for a title card."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://grasshopperfilm.com/wp-content/uploads/2016/02/Kaili-Blues-Press-Kit.pdf#page=5",
+      "accessed": "2026-12-10",
+      "medium": "distributor press kit with director Q&A",
+      "notes": "Bi Gan discusses what a long experience can convey and the rhythm he wanted from the Dangmai passage."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=55129&pyear=2021",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Corroborates the nonliteral time-space relation in the passage and cites contributors."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmcomment.com/interview-bi-gan-on-resurrection/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand comparative filmmaker interview",
+      "notes": "Bi Gan reflects on the difference between how his films build atmosphere and approach temporal form."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "In the press kit Bi Gan relates the long take to remembered rhythms and to making reality boundaries uncertain.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The festival account describes characters diverging and rejoining within a spatially continuous passage; the later filmmaker interview discusses the relationship between sustained shots and atmosphere.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Plot story tense and the experience of continuous camera or viewpoint separately.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+    "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
+    "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Animate a safe original gallery route with a remembered prop and a changed lighting state. Keep one landmark identity stable through a planned subject shift; ask whether viewers retain where they are and whether chronology is clear or uncertain.",
+  "limitations": [
+    "Written sources only; no shot measurement, excerpt viewing, real physical tracking workflow or age/actor directions offered."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -2051,3 +2051,9 @@
 - Added 0 candidates and improved 1. Library total: 612 unique records.
 - Compared three original decoded fixtures and logged both planes so foreground enhancement doesn't conceal a secondary-cue failure.
 - [Batch manifest](Manifests/2026-12-10-339.json) · [Local validation queue](Research-Queue/2026-12-10-339.json)
+
+## CI-20261210-340 · 2026-12-10 · Compare continuous space with an explicit viewing-format threshold
+
+- Added 2 candidates and improved 0. Library total: 614 unique records.
+- Two Bi Gan references turn distinct narrative-time choices into safe 2D proofs and separate source capture from delivered presentation.
+- [Batch manifest](Manifests/2026-12-10-340.json) · [Local validation queue](Research-Queue/2026-12-10-340.json)
