@@ -737,3 +737,9 @@
 - Added 1 candidate and improved 0. Library total: 318 unique records.
 - Used current first-party platform help and general creative guidance; queued a closing-card layout comparison without publishing media.
 - [Batch manifest](Manifests/2026-12-10-120.json) · [Local validation queue](Research-Queue/2026-12-10-120.json)
+
+## CI-20261210-121 · 2026-12-10 · The Quiet Girl: character-height framing and controlled omission
+
+- Added 2 candidates and improved 0. Library total: 320 unique records.
+- Inspected a distributor still and used first-person accounts to distinguish character alignment from literal POV. Queued local and playback checks.
+- [Batch manifest](Manifests/2026-12-10-121.json) · [Local validation queue](Research-Queue/2026-12-10-121.json)

@@ -1,0 +1,76 @@
+{
+  "id": "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV",
+  "recordType": "technique",
+  "title": "Align the audience with a subject without using a literal eye view",
+  "summary": "Choose a camera height and what to omit based on the story person’s experience. Keep them visible when reactions matter; reserve a literal POV cut for information only their view can deliver.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "production methodology"
+  ],
+  "dimensions": [
+    "viewpoint",
+    "height",
+    "offscreen cues",
+    "reaction"
+  ],
+  "knowledge": {
+    "variants": [
+      "Neutral overview: establish the whole space and relevant actors.",
+      "Aligned third person: choose a position proximate to the subject’s height and keep the subject's observable response in frame.",
+      "Literal POV: reserve for a new view that this character specifically sees or believes."
+    ],
+    "setup": [
+      "Write down which information the subject knows now, what the audience should notice and what should remain inferred.",
+      "Rehearse safely with adult participants, varying standing or seated positions. Keep the same line and event while changing framing height and offscreen coverage.",
+      "Check if informative eyelines, nearby bodies or direction of a sound guide the audience without announcing every unknown."
+    ],
+    "acceptance": "The audience can identify whose experience leads and still understand the immediate action. Withholding context creates a useful question, not accidental confusion."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://britishcinematographer.co.uk/supplement_posts/kate-mccullough-isc-the-quiet-girl/",
+      "medium": "indexed firsthand DP interview",
+      "notes": "Documented height and offscreen information choices.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filminrevolt.org/colmbairead/",
+      "medium": "firsthand director interview",
+      "notes": "Provides the account of perspective and participant imagination.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers describe choosing a position and pace tied to the protagonist’s knowledge and physical perspective.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat point of view as control over available information and reaction, not solely camera position.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION",
+    "REF-DRIVE-MY-CAR-MOVING-BACKGROUND"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create a short original exchange with consenting adults, using standing and seated blocking. Compare neutral overview, height-aligned third person and literal point of view with the dialogue held fixed.",
+  "limitations": [
+    "No camera setup, audience test or protected footage used. Effect of angle depends on performance and scene intent."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

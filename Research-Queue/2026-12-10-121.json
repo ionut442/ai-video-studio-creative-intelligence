@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-121",
+  "queue": [
+    {
+      "id": "Q-20261210-121-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION"
+      ],
+      "reason": "No episode/film shot progression or sound checked.",
+      "completionEvidence": "Authorized frame locators and exact distinction between angle, height, subject information and offscreen cues."
+    },
+    {
+      "id": "Q-20261210-121-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV"
+      ],
+      "reason": "No original positioning comparison completed.",
+      "completionEvidence": "Three variants and audience answers about whose experience and knowledge leads."
+    }
+  ]
+}
