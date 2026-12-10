@@ -485,3 +485,9 @@
 - Added 1 candidate and improved 0. Library total: 261 unique records.
 - Converted Adobe’s render-order guidance into a focused reusable template audit. No After Effects project touched. Next: rotate into other creative toolchains.
 - [Batch manifest](Manifests/2026-12-10-78.json) · [Local validation queue](Research-Queue/2026-12-10-78.json)
+
+## CI-20261210-79 · 2026-12-10 · Japanese broadcast title references: expressive marks and anonymous objects
+
+- Added 2 candidates and improved 0. Library total: 263 unique records.
+- Inspected four EDP case visuals and used the maker credits and rationale without inferring temporal order. Queued local silhouette and design tests. Next: rotate into practical production craft.
+- [Batch manifest](Manifests/2026-12-10-79.json) · [Local validation queue](Research-Queue/2026-12-10-79.json)

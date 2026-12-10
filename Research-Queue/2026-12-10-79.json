@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-79",
+  "queue": [
+    {
+      "id": "Q-20261210-79-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE"
+      ],
+      "reason": "Gallery scenes are not verified motion samples.",
+      "completionEvidence": "Authorized playback with exact version and locators, separately tagged for still and motion facts."
+    },
+    {
+      "id": "Q-20261210-79-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "STY-ANONYMOUS-OBJECT-INVENTORY"
+      ],
+      "reason": "No original graphic package rendered.",
+      "completionEvidence": "Original widescreen and tall storyboard or render plus category-recognition and title-hierarchy check."
+    }
+  ]
+}

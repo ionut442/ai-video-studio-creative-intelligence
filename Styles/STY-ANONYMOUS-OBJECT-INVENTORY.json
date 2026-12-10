@@ -1,0 +1,73 @@
+{
+  "id": "STY-ANONYMOUS-OBJECT-INVENTORY",
+  "recordType": "style",
+  "title": "Anonymous object inventory for design-led editorial titles",
+  "summary": "Make object categories recognizable at silhouette scale without creating inadvertent product endorsements. Let attention move between specimen, connecting logic and breadth of collection.",
+  "categories": [
+    "motion style",
+    "title design",
+    "editorial graphics"
+  ],
+  "dimensions": [
+    "object silhouette",
+    "density",
+    "hierarchy",
+    "graphic abstraction"
+  ],
+  "knowledge": {
+    "use": "Museum, design, craft and product-history stories when categories matter more than specific item brands.",
+    "poses": {
+      "specimen": "One generic object or simple pairing on a largely clear field.",
+      "connection": "Use clean schematic paths only when a relationship matters; graphic density alone is not information.",
+      "collection": "Pack multiple recognizable silhouettes into intentional rows or classes, leaving an uncluttered pose for the show title."
+    },
+    "workflow": [
+      "Block silhouettes from everyday object categories with original shapes, removing distinctive marks and trade dress by design.",
+      "Test recognition at intended crop and actual playback size before adding motion.",
+      "Add motion to guide the eye between changes of density, not to animate every item by default.",
+      "Offer a reduced-motion cut that still carries the specimen-to-collection concept."
+    ],
+    "acceptance": [
+      "Viewer can identify object type without recognizing a specific brand.",
+      "Dense state describes breadth but is not the only readable title state.",
+      "Schematic paths do not falsely suggest an evidence-backed relationship."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.edp.jp/works/design-museum-wo-dsign-suru-title-sequence/",
+      "medium": "maker case text and inspected gallery",
+      "notes": "EDP describes deliberately anonymous forms; three public gallery compositions were inspected.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The museum project used anonymous product silhouettes to establish a neutral design world.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat isolated, schematic and inventory pictures as optional composition jobs and choose which ones serve a specific brief.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE",
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Draft original specimen, connection and inventory boards; have two reviewers name the object category before being told it, then test a separate readable title beat in wide and tall crops.",
+  "limitations": [
+    "Proposed style, not the maker’s internal method or sequence chronology. No local render or rights analysis performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

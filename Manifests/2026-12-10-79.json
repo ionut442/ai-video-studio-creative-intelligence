@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-79",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE",
+      "type": "reference",
+      "path": "References/REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE.json",
+      "version": 1
+    },
+    {
+      "id": "STY-ANONYMOUS-OBJECT-INVENTORY",
+      "type": "style",
+      "path": "Styles/STY-ANONYMOUS-OBJECT-INVENTORY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-79.json",
+  "schema": "Schemas/record.schema.json"
+}
