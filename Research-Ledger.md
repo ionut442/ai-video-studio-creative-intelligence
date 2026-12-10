@@ -293,3 +293,9 @@
 - Added 3 candidates and improved 0. Library total: 180 unique records.
 - Compares two editor-led workflows and adds an original UI insert test. Written practitioner accounts only; no footage or private screen content used.
 - [Batch manifest](Manifests/2026-12-10-46.json) · [Local validation queue](Research-Queue/2026-12-10-46.json)
+
+## CI-20261210-47 · 2026-12-10 · Live events: protect the primary thread and earn each insert
+
+- Added 3 candidates and improved 0. Library total: 183 unique records.
+- Combines organizer production guidance with a concert editor’s first-person workflow. Adds a small capture-to-edit exercise; no live test performed.
+- [Batch manifest](Manifests/2026-12-10-47.json) · [Local validation queue](Research-Queue/2026-12-10-47.json)

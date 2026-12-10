@@ -1,0 +1,68 @@
+{
+  "id": "RES-TEDX-SPEAKER-AND-DECK-COVERAGE",
+  "recordType": "resource",
+  "title": "TEDx coverage planning: clean camera, direct microphone, recoverable deck",
+  "summary": "Record source feeds that let an editor reconstruct the talk rather than relying solely on the live cut.",
+  "categories": [
+    "editing",
+    "event production"
+  ],
+  "dimensions": [
+    "coverage",
+    "source integrity",
+    "slides"
+  ],
+  "knowledge": {
+    "sourceRoles": [
+      "At least one clean speaker view while another adjusts",
+      "Direct speaker audio",
+      "Slide feed or wide timing reference and a separate deck"
+    ],
+    "scope": "TEDx rules for overlays, credits and slides are publisher-specific, not universal creative standards."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ted.com/tedx/organizer-guide/film-photograph-and-stream",
+      "medium": "event organizer production guide text",
+      "notes": "Coverage while refocusing, direct microphone and slide feeds, and TEDx-specific edit rules.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.ted.com/about/our-organization/our-work/ted-talks",
+      "medium": "publisher editorial policy text",
+      "notes": "TED's light editing practice and stated aim not to change a speaker’s meaning.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The organizer guide recommends retaining a clean camera view while another adjusts, recording a direct microphone feed, collecting decks and recording slides as shown where possible.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "TED says it lightly edits many talks without changing the intended meaning.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-EVENT-PRIMARY-THREAD-AND-INSERTS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Practice one slide advance, one camera reset and one fallback-audio check in rehearsal. Verify the ISO views, deck and selected presentation feed agree on the beat.",
+  "limitations": [
+    "Official guidance read; no live recording performed. Confirm current publisher requirements before any actual TEDx delivery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

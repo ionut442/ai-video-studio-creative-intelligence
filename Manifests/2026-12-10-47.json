@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-47",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "RES-TEDX-SPEAKER-AND-DECK-COVERAGE",
+      "type": "resource",
+      "path": "Resources/RES-TEDX-SPEAKER-AND-DECK-COVERAGE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CONCERT-MULTICAM-JACOBSON",
+      "type": "reference",
+      "path": "References/REF-CONCERT-MULTICAM-JACOBSON.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-EVENT-PRIMARY-THREAD-AND-INSERTS",
+      "type": "playbook",
+      "path": "Playbooks/PLB-EVENT-PRIMARY-THREAD-AND-INSERTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-47.json",
+  "schema": "Schemas/record.schema.json"
+}

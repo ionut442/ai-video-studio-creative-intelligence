@@ -1,0 +1,54 @@
+{
+  "id": "REF-CONCERT-MULTICAM-JACOBSON",
+  "recordType": "reference",
+  "title": "Mitch Jacobson: organize multicam coverage by shot role",
+  "summary": "A veteran concert editor describes prioritizing main cameras in his working layout and feeding complete song edits into a separate program edit.",
+  "categories": [
+    "editing",
+    "event production"
+  ],
+  "dimensions": [
+    "concert editing",
+    "multicam roles"
+  ],
+  "knowledge": {
+    "editor": "Mitch Jacobson",
+    "alternateEditor": "Zoran Jevromov (documentary structure on the Aerosmith example)",
+    "layers": [
+      "Isolated concert performances",
+      "Documentary connective tissue",
+      "Master finishing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/concertmaster-mitch-jacobson/",
+      "medium": "guild publication interview text",
+      "notes": "Editor Mitch Jacobson on camera roles, concert sequences and program structure.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jacobson describes cutting concert tracks while Jevromov handled documentary structure on the Aerosmith project. On a separate McCartney production he grouped angles and prioritized them by role instead of treating all cameras equally.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-EVENT-PRIMARY-THREAD-AND-INSERTS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Label the main performance, detail and room-establishing angles. Start with a useful subset of views and consult others when a beat needs them.",
+  "limitations": [
+    "Interview describes a historical workflow; quoted tool-era stream counts do not establish current limits. No playback inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

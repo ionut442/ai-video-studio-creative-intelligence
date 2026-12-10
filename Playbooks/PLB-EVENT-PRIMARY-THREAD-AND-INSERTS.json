@@ -1,0 +1,82 @@
+{
+  "id": "PLB-EVENT-PRIMARY-THREAD-AND-INSERTS",
+  "recordType": "playbook",
+  "title": "Build the event edit around a protected primary thread",
+  "summary": "Capture continuous speech or performance, then choose inserts only when they help the viewer understand or feel the moment.",
+  "categories": [
+    "editing",
+    "event production"
+  ],
+  "dimensions": [
+    "event production",
+    "slides",
+    "story integrity"
+  ],
+  "knowledge": {
+    "capture": [
+      "Maintain a clean wide or medium ISO and continuous direct speech/performance audio.",
+      "Record separate slides/playback and, when feasible, room audio on its own track.",
+      "Keep the live cut for reference; verify sync near the start and end, not just at ingest."
+    ],
+    "assembly": [
+      "Mark assertions, qualifications, key reactions and exact slide references.",
+      "Cut full-frame to the actual visual evidence when its detail would otherwise be too small; bring the speaker back when delivery or gesture matters.",
+      "Use audience reactions from the actual time/context; avoid manufacturing approval or altering a speaker’s meaning.",
+      "For a concert, favor entrances, performance exchanges and real crowd energy over a mechanically uniform cut cadence."
+    ],
+    "acceptance": [
+      "A viewer can identify the claim and read the referenced detail.",
+      "No clipped word, unsupported reaction or missing qualification.",
+      "Slide position remains readable in the actual final aspect ratio and with captions."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ted.com/tedx/organizer-guide/film-photograph-and-stream",
+      "medium": "event organizer production guide text",
+      "notes": "Coverage while refocusing, direct microphone and slide feeds, and TEDx-specific edit rules.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/concertmaster-mitch-jacobson/",
+      "medium": "guild publication interview text",
+      "notes": "Editor Mitch Jacobson on camera roles, concert sequences and program structure.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ted.com/about/our-organization/our-work/ted-talks",
+      "medium": "publisher editorial policy text",
+      "notes": "TED's light editing practice and stated aim not to change a speaker’s meaning.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The indispensable track differs by program: for a talk preserve speech and referents; for a performance preserve the live musical and gestural relationship. Pick the best angle by that job.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-TEDX-SPEAKER-AND-DECK-COVERAGE",
+    "REF-CONCERT-MULTICAM-JACOBSON",
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record a rights-cleared original 60-second segment with two cameras, direct audio and a slide. Simulate an angle reset and compare a raw line cut with a corrections pass; log sync, slide-read and meaning checks.",
+  "limitations": [
+    "No fixture recorded or rendered. TEDx-specific delivery rules do not automatically apply to other venues."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

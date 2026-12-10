@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-47",
+  "queue": [
+    {
+      "id": "Q-20261210-47-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CONCERT-MULTICAM-JACOBSON"
+      ],
+      "reason": "Review an authorized concert example for angle roles, without generalizing from the interview alone.",
+      "completionEvidence": "Source edition and exact segment observations."
+    },
+    {
+      "id": "Q-20261210-47-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TEDX-SPEAKER-AND-DECK-COVERAGE",
+        "PLB-EVENT-PRIMARY-THREAD-AND-INSERTS"
+      ],
+      "reason": "Run original capture-to-edit fixture with real slide timing.",
+      "completionEvidence": "Camera reset, audio sync and slide-read evidence from two cuts."
+    }
+  ]
+}
