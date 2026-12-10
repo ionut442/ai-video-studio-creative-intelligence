@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-110",
+  "queue": [
+    {
+      "id": "Q-20261210-110-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SCAVENGERS-REIGN-MATERIAL-AND-SCORE"
+      ],
+      "reason": "No episode sequence or album passage played.",
+      "completionEvidence": "Exact version and locators with independent picture, soundtrack and album attribution."
+    },
+    {
+      "id": "Q-20261210-110-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INVENTED-MATERIAL-VISUAL-SOUND-TEST"
+      ],
+      "reason": "No original surface readback or mix tested.",
+      "completionEvidence": "Two surface response designs and muted/dry/full-mix recognition notes."
+    }
+  ]
+}

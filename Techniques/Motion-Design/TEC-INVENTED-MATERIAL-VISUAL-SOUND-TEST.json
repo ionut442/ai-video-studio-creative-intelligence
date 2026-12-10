@@ -1,0 +1,71 @@
+{
+  "id": "TEC-INVENTED-MATERIAL-VISUAL-SOUND-TEST",
+  "recordType": "technique",
+  "title": "Test whether an invented surface feels readable before the sound explains it",
+  "summary": "Give a fictional material a consistent deformation, recovery and contact signature. Compare whether its behavior still reads when the mix and music are changed.",
+  "categories": [
+    "animation",
+    "sound design",
+    "art direction"
+  ],
+  "dimensions": [
+    "material response",
+    "cross-modal coherence",
+    "sound spotting",
+    "worldbuilding"
+  ],
+  "knowledge": {
+    "design": [
+      "Specify one visual expectation before contact: brittle, springy, waxy or soft, shown by edges, sag, stretch or surface markings.",
+      "Animate contact and recovery in a plain view; decide one acoustic property to reinforce or intentionally contradict.",
+      "Compare dry movement, movement plus material cue, and movement with score/background restored. If the audience requires all layers to tell what happened, improve the visual relationship or key contact first.",
+      "Keep the invented rule consistent when different characters touch the object, unless the story establishes a reason for change."
+    ],
+    "test": "Ask a viewer to name the expected surface action before contact; after seeing it, check if perceived material and action matched the brief. If a cue intentionally contradicts the image, verify it reads as surprise, not accidental mismatch."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.awn.com/animationworld/scavengers-reign-unpacking-free-spirited-asmr-mind-trip",
+      "medium": "firsthand creator interviews",
+      "notes": "Documents tactile visual intent and the decision to balance environmental detail with character storytelling.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.milanrecords.com/release/scavengers-reign/",
+      "medium": "composer’s published notes",
+      "notes": "Shows an explicit intent to coordinate musical and environmental roles.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The creative accounts describe visual texture and sound atmosphere as intentionally related but distinct roles.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An expected-contact test before and after the cue can distinguish a coherent material suggestion from decorative sensory clutter.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SCAVENGERS-REIGN-MATERIAL-AND-SCORE",
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Model or draw one original fictional surface. Animate the same approach and touch in two material variants, make one safe Foley cue each and rerun the comparison with muted, dry and full-mix cases.",
+  "limitations": [
+    "No local render, playthrough or sound mix tested. Cue-response patterns are creative hypotheses, not perceptual guarantees."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

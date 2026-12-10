@@ -671,3 +671,9 @@
 - Added 1 candidate and improved 0. Library total: 305 unique records.
 - Used provider and license-maintainer guidance to define a no-binary font handoff and fallback preflight.
 - [Batch manifest](Manifests/2026-12-10-109.json) · [Local validation queue](Research-Queue/2026-12-10-109.json)
+
+## CI-20261210-110 · 2026-12-10 · Invented materials: make visual response, sound and score agree where it matters
+
+- Added 2 candidates and improved 0. Library total: 307 unique records.
+- Used animation-team and composer testimony. Queued local material expectation and sound-versus-score comparisons without claiming playback.
+- [Batch manifest](Manifests/2026-12-10-110.json) · [Local validation queue](Research-Queue/2026-12-10-110.json)

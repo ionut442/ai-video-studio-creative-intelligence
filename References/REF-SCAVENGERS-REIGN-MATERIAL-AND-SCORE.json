@@ -1,0 +1,68 @@
+{
+  "id": "REF-SCAVENGERS-REIGN-MATERIAL-AND-SCORE",
+  "recordType": "reference",
+  "title": "Scavengers Reign — tactile design and music that belongs to the world",
+  "summary": "The animation team describes materials whose physical qualities viewers can imagine from their appearance. Separately, composer Nicolas Snyder discusses writing character music in relation to the environment, and threading selected atmosphere into the soundtrack album.",
+  "categories": [
+    "animation",
+    "sound design",
+    "music"
+  ],
+  "dimensions": [
+    "material affordance",
+    "worldbuilding",
+    "score",
+    "sensory contrast"
+  ],
+  "knowledge": {
+    "imageIntent": "Supervising director Benjy Brooke describes tactile detail that suggests how contact with a plant could sound, before any sound is specified. Charles Huettner describes reducing emphasis on novel nature details when character drama needed priority.",
+    "musicIntent": "Snyder describes the score expressing inner lives and belonging alongside the fictional landscape. He names sound designer Axel Steichen in the context of incorporating atmosphere into the soundtrack release, not evidence that an album cue matches the in-show mix.",
+    "transfer": "Design a distinct sensory role for the setting, one treatment for the focal action, and a reason for music to support or defer. More detail does not necessarily serve every beat."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.awn.com/animationworld/scavengers-reign-unpacking-free-spirited-asmr-mind-trip",
+      "medium": "firsthand animation-team interview",
+      "notes": "Huettner and Brooke discuss tactile visual design and the balance between world detail and story.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.milanrecords.com/release/scavengers-reign/",
+      "medium": "official soundtrack label with composer statement",
+      "notes": "Nicolas Snyder describes musical intention, character focus and album collaboration.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The animation team discusses tactile cues and restraint; the composer distinguishes emotional expression from the world atmosphere he asked the sound designer to thread into the album.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A scene can have rich world cues while late details yield to a clearer character action.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INVENTED-MATERIAL-VISUAL-SOUND-TEST",
+    "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM",
+    "TEC-LOCATION-TIMBRE-TO-SCORE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the interviews as a prompt to storyboard an original surface encounter and choose a material vocabulary before choosing score intensity.",
+  "limitations": [
+    "No episode or soundtrack track listened to here. Album note is not a claim about a specific in-show placement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
