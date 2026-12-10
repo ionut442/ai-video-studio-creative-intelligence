@@ -1,0 +1,84 @@
+{
+  "id": "RES-TRANSPARENT-MOTION-MASTER-VERSUS-PLAYBACK",
+  "recordType": "resource",
+  "title": "Separate a transparent motion master from web playback derivatives",
+  "summary": "A clip can contain an alpha channel yet fail to compose transparently in the target application. Prove the master and the decoded playback path separately before handing off reusable motion graphics.",
+  "categories": [
+    "motion design",
+    "compositing",
+    "web delivery"
+  ],
+  "dimensions": [
+    "alpha",
+    "master/derivative",
+    "browser QA",
+    "format support"
+  ],
+  "knowledge": {
+    "paths": [
+      "Editable alpha master: keep a render format and profile documented to carry alpha, plus the source project where appropriate.",
+      "Web derivative: choose per target player and software version rather than assuming any `.mov` or `.webm` file is transparent.",
+      "Fallback: a composition with its own intended backing, or another approved asset for environments where transparent playback isn't verified."
+    ],
+    "checks": [
+      "Ensure background transparency in the composition before rendering, then confirm the exported file has the expected alpha-bearing format/profile.",
+      "Decode in the actual delivery app/browser and compare over both pale and dark backplates. Inspect soft edges and glow, not just hard solid shapes.",
+      "Record exact file, codec/profile, decoder/version and supported fallback. If it looks good only over one specific backing, it may have a fringe or hidden matte."
+    ],
+    "acceptance": "The transparency and soft edge match design intent in the intended environment, or viewers reliably get the reviewed fallback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.remotion.dev/docs/transparent-videos",
+      "medium": "Remotion tool documentation",
+      "notes": "Describes alpha-bearing render settings for specific profiles and formats.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://developer.apple.com/documentation/avfoundation/using-hevc-video-with-alpha",
+      "medium": "Apple AVFoundation documentation",
+      "notes": "Documents a specific HEVC auxiliary alpha workflow for supported Apple tools, not general platform coverage.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://developer.chrome.com/blog/alpha-transparency-in-chrome-video?hl=en",
+      "medium": "historical Chrome engineering documentation",
+      "notes": "Describes the introduction of WebM video alpha on Chrome, not a current cross-browser support matrix.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Different documented alpha-bearing workflows exist for editing and playback environments.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check both file alpha and rendered compositing before declaring a reusable motion asset compatible.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "RES-OPENEXR-ALPHA-HANDOFF",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original transparent title with one soft edge, prepare an alpha master and supported derivatives using existing tools, and inspect them in intended players over both sample backgrounds.",
+  "limitations": [
+    "No player, codec or platform checked at runtime. Compatibility is release and playback dependent; keep the supported delivery path explicit."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-130",
+  "queue": [
+    {
+      "id": "Q-20261210-130-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TRANSPARENT-MOTION-MASTER-VERSUS-PLAYBACK"
+      ],
+      "reason": "No original transparent file or player test run.",
+      "completionEvidence": "Alpha master, approved derivatives and fallback with dark/light backplate comparisons in intended players."
+    }
+  ]
+}

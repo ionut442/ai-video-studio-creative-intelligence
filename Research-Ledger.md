@@ -791,3 +791,9 @@
 - Added 1 candidate and improved 0. Library total: 330 unique records.
 - Used Adobe and destination guidance to define visual and metadata checks before reframing. No asset or player configuration changed.
 - [Batch manifest](Manifests/2026-12-10-129.json) · [Local validation queue](Research-Queue/2026-12-10-129.json)
+
+## CI-20261210-130 · 2026-12-10 · Transparent motion delivery: verify the alpha file and its actual player
+
+- Added 1 candidate and improved 0. Library total: 331 unique records.
+- Used official tooling documentation without claiming a cross-browser matrix. Queued original alpha and fallback checks.
+- [Batch manifest](Manifests/2026-12-10-130.json) · [Local validation queue](Research-Queue/2026-12-10-130.json)
