@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-30",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-TERRITORY-AMBIENCE-CUTS",
+      "type": "reference",
+      "path": "References/REF-THE-TERRITORY-AMBIENCE-CUTS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CHRISTOPHER-AT-SEA-SHIP-PULSE",
+      "type": "reference",
+      "path": "References/REF-CHRISTOPHER-AT-SEA-SHIP-PULSE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-30.json",
+  "schema": "Schemas/record.schema.json"
+}

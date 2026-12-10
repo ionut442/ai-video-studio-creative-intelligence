@@ -1,0 +1,61 @@
+{
+  "id": "REF-CHRISTOPHER-AT-SEA-SHIP-PULSE",
+  "recordType": "reference",
+  "title": "Christopher at Sea: a ship’s pulse as a persistent anchor",
+  "summary": "Field recordings became a recurring signature for an animated environment.",
+  "categories": [
+    "sound",
+    "animation"
+  ],
+  "dimensions": [
+    "ambience",
+    "location motif",
+    "subjectivity"
+  ],
+  "knowledge": {
+    "director": "Tom Brown",
+    "soundTeam": [
+      "Rory White",
+      "Bennett Eiferman",
+      "Zac Greenberg"
+    ],
+    "sourceDistinction": "Field sources are design ingredients, not proof of the depicted ship."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.antfood.com/labs/making-of-christopher-at-sea",
+      "medium": "maker case study text",
+      "notes": "Engine Room section on source recordings; embedded audio not played.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Antfood describes recording diesel engines and sounds on the Staten Island Ferry. A distorted ferry vent supplied the basis of the ship's heartbeat motif, developed in relation to the character's pulse.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A recognizable gesture can carry location identity across visual changes even while its subjective treatment changes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-TERRITORY-AMBIENCE-CUTS",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Make two treatments of a rights-cleared location sound that suggest different points of audition but keep one recognizable cue.",
+  "limitations": [
+    "Written studio case; embedded examples and final film not auditioned."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,64 @@
+{
+  "id": "REF-THE-TERRITORY-AMBIENCE-CUTS",
+  "recordType": "reference",
+  "title": "The Territory: ambience edits as location evidence",
+  "summary": "Documentary sound editorial can distinguish changes in place and time when adjacent shots look similar.",
+  "categories": [
+    "sound",
+    "documentary"
+  ],
+  "dimensions": [
+    "ambience",
+    "geography",
+    "time"
+  ],
+  "knowledge": {
+    "soundTeam": [
+      "Peter Albrechtsen",
+      "Rune Klausen",
+      "Tim Nielsen"
+    ],
+    "sourceRoles": [
+      "production audio reworked into the foundation",
+      "field recordings and libraries as layers",
+      "bed variation between selected cuts"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/the-territory-sound/",
+      "medium": "sound-team interview transcript",
+      "notes": "Production recordings, ambience changes between cuts and recording contributions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The sound team describes reworking production audio into ambience and changing backgrounds across some cuts to make shifts in place or time intelligible.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A continuous generic bed may accidentally imply continuity across a nonfiction edit.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CHRISTOPHER-AT-SEA-SHIP-PULSE",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Mark cuts as continuous, relocation, time jump or uncertain. Compare a continuous bed with a source-logged reset only where that distinction matters.",
+  "limitations": [
+    "Maker account only; exact edits and audibility not independently checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

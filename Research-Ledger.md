@@ -191,3 +191,9 @@
 - Added 3 candidates and improved 0. Library total: 136 unique records.
 - Compares a counterfactual scene with dual-performance framing and adds a controlled editorial test. Written evidence only; direct viewing remains queued.
 - [Batch manifest](Manifests/2026-12-10-29.json) · [Local validation queue](Research-Queue/2026-12-10-29.json)
+
+## CI-20261210-30 · 2026-12-10 · Environmental sound: preserve or reset a place signature
+
+- Added 3 candidates and improved 0. Library total: 139 unique records.
+- Contrasts documentary ambience changes with a persistent animated location cue. Adds a provenance-aware listening test; direct audio remains queued.
+- [Batch manifest](Manifests/2026-12-10-30.json) · [Local validation queue](Research-Queue/2026-12-10-30.json)

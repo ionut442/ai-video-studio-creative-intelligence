@@ -1,0 +1,73 @@
+{
+  "id": "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+  "recordType": "technique",
+  "title": "Environment bed: carry an anchor or reset it",
+  "summary": "Separate a persistent place signature from changes that tell the audience the edit jumped.",
+  "categories": [
+    "sound",
+    "editing"
+  ],
+  "dimensions": [
+    "timeline continuity",
+    "ambience",
+    "provenance"
+  ],
+  "knowledge": {
+    "trackRoles": [
+      "source-logged world bed",
+      "identifying event or pulse",
+      "texture used only as interpretation"
+    ],
+    "cutRules": [
+      "Carry one signature for continuous geography, but let the point of audition change.",
+      "Reset one recognizable feature when a verified place/time jump must read.",
+      "In nonfiction, do not imply an unrecorded event through a designed replacement."
+    ],
+    "acceptance": [
+      "Listener recognizes intended change or continuity without a label.",
+      "Dialogue stays intelligible at matched monitoring levels.",
+      "The identifying cue survives mono and a small speaker without relying on subs or extreme panning."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/the-territory-sound/",
+      "medium": "sound-team interview transcript",
+      "notes": "Production recordings, ambience changes between cuts and recording contributions.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.antfood.com/labs/making-of-christopher-at-sea",
+      "medium": "maker case study text",
+      "notes": "Engine Room section on source recordings; embedded audio not played.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test location comprehension against the same picture and dialogue; distinguish confusion about where and when from aesthetic preference.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-TERRITORY-AMBIENCE-CUTS",
+    "REF-CHRISTOPHER-AT-SEA-SHIP-PULSE",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Build an original three-shot fixture with one within-location cut and one relocation. Compare uniform and selective beds against identical dialogue and picture; log sources and sync.",
+  "limitations": [
+    "No comparison rendered or auditioned; speaker checks are proposed acceptance criteria."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
