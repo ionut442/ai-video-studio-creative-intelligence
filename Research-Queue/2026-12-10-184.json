@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-184",
+  "queue": [
+    {
+      "id": "Q-20261210-184-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GLOBOTIPO-TERMINALS-IDENTITY-AND-TINY-READS"
+      ],
+      "reason": "Only maker case text inspected.",
+      "completionEvidence": "Authorized broadcast samples identified by exact role, version and still or video locator."
+    },
+    {
+      "id": "Q-20261210-184-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE"
+      ],
+      "reason": "Owned typography fixture not rendered.",
+      "completionEvidence": "Matched role sizes with similar glyph and smallest-delivery checks."
+    }
+  ]
+}

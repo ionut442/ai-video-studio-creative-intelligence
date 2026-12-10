@@ -28,7 +28,8 @@
       "First viewers read the role-critical words on the smallest delivery.",
       "No intended strokes vanish or names reflow mid-shot.",
       "Renderer/load substitution and chosen font license are documented."
-    ]
+    ],
+    "lookalikeCheck": "Include mixed letter/digit strings an audience actually needs to identify. Test narrow and utility variants with the same largest expected subtitle or ticker overlay and note if ambiguity comes from size, terminal shape or spacing."
   },
   "sources": [
     {
@@ -51,6 +52,13 @@
       "medium": "official font project documentation text",
       "notes": "Source Serif history and optical-size contributors.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://plau.design/en/custom-fonts/globotipo",
+      "accessed": "2026-12-10",
+      "medium": "first-party type design case",
+      "notes": "Distinguishes terminal treatment, width and deliberate lookalike character legibility."
     }
   ],
   "observations": [
@@ -69,12 +77,20 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare purpose-built text widths and distinguishing letter features separately from optical-size axis settings.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-TYPOTHEQUE-OPTICAL-CUT-SPECIMENS",
     "TEC-BOUNDED-FONT-AXIS",
-    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID",
+    "REF-GLOBOTIPO-TERMINALS-IDENTITY-AND-TINY-READS"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use original copy over one high-detail and one quiet background. Compare a display cut and text cut in the smallest delivery, keeping duration stable; review reflow and a final encoded sample.",
@@ -85,5 +101,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

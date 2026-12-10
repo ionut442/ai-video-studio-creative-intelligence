@@ -1115,3 +1115,9 @@
 - Added 1 candidate and improved 0. Library total: 411 unique records.
 - Read two vendor descriptions and proposed a controlled, duration-matched contact proof without assuming renderer equivalence.
 - [Batch manifest](Manifests/2026-12-10-183.json) · [Local validation queue](Research-Queue/2026-12-10-183.json)
+
+## CI-20261210-184 · 2026-12-10 · Globotipo: test small broadcast characters separately from the hero wordmark
+
+- Added 1 candidate and improved 1. Library total: 412 unique records.
+- Reviewed Plau’s design, role and hinting account, and added a lookalike-glyph proof to the optical-type technique. No fonts acquired.
+- [Batch manifest](Manifests/2026-12-10-184.json) · [Local validation queue](Research-Queue/2026-12-10-184.json)

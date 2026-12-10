@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-184",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-GLOBOTIPO-TERMINALS-IDENTITY-AND-TINY-READS",
+      "type": "reference",
+      "path": "References/REF-GLOBOTIPO-TERMINALS-IDENTITY-AND-TINY-READS.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    {
+      "id": "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-184.json",
+  "schema": "Schemas/record.schema.json"
+}

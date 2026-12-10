@@ -1,0 +1,62 @@
+{
+  "id": "REF-GLOBOTIPO-TERMINALS-IDENTITY-AND-TINY-READS",
+  "recordType": "reference",
+  "title": "Globotipo: preserve a broadcast family’s voice without forcing one font on every role",
+  "summary": "Plau separates the heritage rounded look, a quieter text cut and a condensed option. Familiar structure survives changes in terminals and width, while distinguishing similar characters remains a practical requirement.",
+  "categories": [
+    "broadcast typography",
+    "type design",
+    "Brazil"
+  ],
+  "dimensions": [
+    "family roles",
+    "glyph disambiguation",
+    "width budget",
+    "small-screen proof"
+  ],
+  "knowledge": {
+    "contributors": "Plau attributes the original Globoface roots to Hans Donner’s broadcast-era work. The custom family case credits specialist hinting by Monika Bartels and team.",
+    "publishedCuts": "Rounded is described as closest to the established type voice, Text uses subtler rounding and related proportions, and Condensed saves width. Plau describes 30 fonts across the design family, not a guarantee of available font files or an optical axis.",
+    "testFocus": "A recognizable terminal or letter ending can be retained as a large-scale cue even when tiny labels need stronger differentiation between one, capital I and lower-case l."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://plau.design/en/custom-fonts/globotipo",
+      "accessed": "2026-12-10",
+      "medium": "first-party type studio design account",
+      "notes": "Named cuts, similar-look glyph distinctions, hinting and newsroom/broadcast stress testing."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Plau describes related Rounded, Text and Condensed styles with separate output uses and documents the importance of differentiating similar glyphs.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A quality test should compare character identity as well as silhouette and line-fit, particularly for number-like strings.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-OPTICAL-TYPE-BY-OUTPUT-ROLE",
+    "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original broadcast system compare separate hero, schedule and dense-locator cuts with the same copy. Check lookalike glyphs in real time at final size and preserve a narrower option only where space matters.",
+  "limitations": [
+    "Firsthand text only; no specimens or title animation observed here, no proprietary font obtained, no local hinting or reading test conducted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
