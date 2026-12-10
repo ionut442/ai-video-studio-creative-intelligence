@@ -1,0 +1,68 @@
+{
+  "id": "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT",
+  "recordType": "reference",
+  "title": "All That Jazz: use performed step sounds while picture is still being cut",
+  "summary": "Maurice Schell recalls handing Bob Fosse and Alan Heim revised Foley pre-mixes as they edited, with Fosse ultimately providing a particular soft-shoe performance in Foley.",
+  "categories": [
+    "editing",
+    "sound",
+    "choreography"
+  ],
+  "dimensions": [
+    "specific performed foley",
+    "picture sound iteration",
+    "replacement authorship",
+    "movement anchors"
+  ],
+  "knowledge": {
+    "documented": "Schell recounts continual fresh Foley pre-mixes during picture editorial. For a particular soft-shoe flashback, he recalls Fosse performed the replacement. This does not imply the remaining dance Foley was performed by the director or that every cut follows that soundtrack.",
+    "comparison": "Whiplash combines different recordings to protect musical and visible performance; the All That Jazz account highlights Foley as a new performed resource before picture lock, allowing a different cut to be considered early.",
+    "adapt": "Version the action map and record which step or beat the pre-mix is meant to preserve. Keep wild sound and alternate character versions separate. If the editor moves an image after Foley, mark which dependent audio has to be reconformed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/maurice-schell-jazz/",
+      "accessed": "2026-12-10",
+      "medium": "supervising sound editor interview via Editors Guild",
+      "notes": "Schell identifies the specific performed Foley and workflow with Heim and Fosse."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.criterion.com/films/28561-all-that-jazz",
+      "accessed": "2026-12-10",
+      "medium": "official distributor and edition description",
+      "notes": "Film, credited editorial materials and release edition context; supplements not played."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Schell recalls Fosse performing the sound for one soft-shoe scene and supplying fresh Foley composites to picture editors as they progressed.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat temporary contact sound as a changeable, documented performance input to cutting, not wallpaper added after the picture is frozen.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+    "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE",
+    "REF-RODEN-ASYMMETRIC-FOLEY-WALK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short approved unforced movement or handmade prop performance. Keep the corresponding picture contact list, two Foley takes and versioned pre-mix. Revise picture once and mark which contact anchors moved rather than reconforming every sound to a dense beat grid.",
+  "limitations": [
+    "No originals or licensed feature excerpts directly played; no exact final cue choices, sync, footstep variant audibility or temporal inference.",
+    "Archive and credited interviews do not imply performer/asset reuse rights."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

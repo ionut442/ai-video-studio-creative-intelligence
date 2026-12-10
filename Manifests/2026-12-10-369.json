@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-369",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+      "type": "reference",
+      "path": "References/REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC.json",
+      "version": 1
+    },
+    {
+      "id": "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT",
+      "type": "reference",
+      "path": "References/REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-369.json",
+  "schema": "Schemas/record.schema.json"
+}

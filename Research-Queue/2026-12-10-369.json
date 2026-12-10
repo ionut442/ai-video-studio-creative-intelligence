@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-369",
+  "queue": [
+    {
+      "id": "Q-20261210-369-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+        "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT"
+      ],
+      "reason": "Check authorized editions for visible performance landmarks, contact sounds and relationship transitions.",
+      "completionEvidence": "Identify exact edition and observations; do not identify separate source takes by ear without evidence."
+    },
+    {
+      "id": "Q-20261210-369-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+        "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT"
+      ],
+      "reason": "Build original movement and music variants with distinct contact and story gates.",
+      "completionEvidence": "Provide consented material, sync map, character-beat review and preferably raw and premix references."
+    }
+  ]
+}

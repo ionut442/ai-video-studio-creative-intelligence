@@ -1,0 +1,84 @@
+{
+  "id": "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC",
+  "recordType": "reference",
+  "title": "Whiplash: treat playable music and readable relationships as two gates",
+  "summary": "Tom Cross describes initially assembling a prepared musical animatic, then finding that it needed character looks and changing relationships. The sound team separately managed live, prerecord and replacement sound.",
+  "categories": [
+    "editing",
+    "music and sound",
+    "performance"
+  ],
+  "dimensions": [
+    "musical synchronization",
+    "character turn",
+    "animatic boundary",
+    "contact sound"
+  ],
+  "knowledge": {
+    "picture": "A detailed performance plan helps maintain continuity, but Cross describes finding emotionally necessary looks after the first assembly. This is a separate editorial job from selecting instrument coverage that matches the music.",
+    "sound": "Accounts from Mann, Wilkins and Cross distinguish prerecord and actual production drums, additional synchronized drum replacement/Foley, and finding room for incidental textures under substantial music. No exact source allocation is claimed for a particular beat.",
+    "adapt": "Prepare two evidence maps: visible contacts that require accurate audio (or a clear alternate choice) and dramatic beats that require a readable character shift. Keep both when a beautiful fast montage would otherwise replace the scene."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bafta.org/media-centre/press-releases/whiplash-winners-press-conference-interview-sound-ee-british-academy-film/",
+      "accessed": "2026-12-10",
+      "medium": "official BAFTA transcript with editor and sound team",
+      "notes": "Cross on animatic and relationship work; Mann/Wilkins on production audio and Foley."
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/oscars-favorite-film-editors-2015/",
+      "accessed": "2026-12-10",
+      "medium": "editors guild interview",
+      "notes": "Cross on synchronizing production performance with prerecorded pieces and overlapping picture/sound work."
+    },
+    {
+      "id": "S3",
+      "url": "https://audiomediainternational.com/interview-whiplash-sound-editor-ben-wilkins/",
+      "accessed": "2026-12-10",
+      "medium": "sound editor firsthand interview",
+      "notes": "Wilkins on finding room for non-drum textures and shaping sections around music."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cross identifies performance looks and change over the scene as missing in the first assembly, despite the detailed animatic.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The credited team describes combining more than one sound source and rebuilding select material around visible performance.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check musical verisimilitude and dramatic cause-and-effect separately before both are declared approved.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-THAT-JAZZ-PERFORMED-FOLEY-IN-THE-CUT",
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Cut a rights-cleared original rehearsal of two consenting instrumentalists performing a quiet four-bar pattern. Keep pre-recorded music length fixed, compare instrument-coverage-only against a version preserving clearly timed reactions, and identify which close-up contact must match audio. Check at normal speed and without audio independently.",
+  "limitations": [
+    "Firsthand testimony, no film playback or sound inspected; no measured shot lengths, synchronization or exact cue sources in the feature.",
+    "Original safe exercise is not a reenactment or intensive rehearsal."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

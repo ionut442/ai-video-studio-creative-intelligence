@@ -2225,3 +2225,9 @@
 - Added 1 candidate and improved 1. Library total: 656 unique records.
 - Four original decoded corner-marker MOVs distinguish unrotated, metadata-only, baked and accidentally re-tagged cases. Verified exact pixels; no NLE or device claims.
 - [Batch manifest](Manifests/2026-12-10-368.json) · [Local validation queue](Research-Queue/2026-12-10-368.json)
+
+## CI-20261210-369 · 2026-12-10 · Separate instrument synchronization from performance and Foley choices
+
+- Added 2 candidates and improved 0. Library total: 658 unique records.
+- Two first-person music-film cases distinguish dramatic beats after a prepared assembly from performed contact sound that informs picture while it is still changing. No playback claimed.
+- [Batch manifest](Manifests/2026-12-10-369.json) · [Local validation queue](Research-Queue/2026-12-10-369.json)
