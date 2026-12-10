@@ -1,0 +1,94 @@
+{
+  "id": "STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN",
+  "recordType": "style",
+  "title": "Speculative material with a recognizable prior life",
+  "summary": "A reusable visual grammar for invented objects: retain enough of the original material to infer what it used to be, while changing what it does in the story.",
+  "categories": [
+    "creative style",
+    "production design",
+    "motion design"
+  ],
+  "dimensions": [
+    "material legibility",
+    "role reassignment",
+    "motion priority"
+  ],
+  "knowledge": {
+    "invariants": [
+      "One clue to the previous use remains visible at action scale.",
+      "The transformed object's new role is explained by performance or silhouette, not by set dressing alone.",
+      "Appearance, movement and sound give a coordinated clue before any elaborate reveal."
+    ],
+    "parameters": {
+      "recognizability": "literal outline, surface trace, or an assembly rhythm",
+      "transform": "reuse, attach, fold, or replace a meaningful slot; avoid arbitrary decoration",
+      "layering": "reserve a readable face, hand or silhouette for the beat",
+      "tone": "tactile realism through highly legible surfaces versus abstraction through partial continuity"
+    },
+    "differentiator": "Unlike a material morph that rewards the moment of change between media, this style asks the previous and current functions to remain inferable in one held view.",
+    "avoid": [
+      "Generic reclaimed-tech dressing as a substitute for story or community authorship.",
+      "Repurposing recognizable brands, hazardous hardware or culturally restricted designs.",
+      "Crowding the narrative action with textured layers that do not change anyone's choices."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmmakermagazine.com/114090-interview-neptune-frost-saul-williams-anisia-uzeyman/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview",
+      "notes": "Interview reports design team prototype using repurposed material and describes its relation to the story."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.walkerart.org/reader/ten-rules-animating-the-wolf-house-cristobal-leon-and-joaquin-cocina/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmakers' account",
+      "notes": "Contrast case on preserving specific anchors between painted and sculptural media; not a claim that the films share a style."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.okayafrica.com/how-neptune-frost-costume-designer-cedric-mizero-sees-the-future/199836",
+      "accessed": "2026-12-10",
+      "medium": "firsthand artist interview",
+      "notes": "Mizero discusses working from material availability and interpreting composition and colour."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The co-directors and designer describe prior-life objects and available materials contributing directly to a speculative screen world.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The proposed grammar converts material history into visible story information and distinguishes it from treating a changing texture as a purely graphical effect.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT",
+    "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an original six-second proof, make a prop from cardstock and wood-texture offcuts to avoid electronics. Show a held anticipation pose, a clear use and a readable return. Compare pristine material against a recognizable old use; ask viewers what it came from and what it does, without telling them.",
+  "limitations": [
+    "The style taxonomy is original synthesis, not a label claimed by the artists.",
+    "No finished material substitutions or audience comprehension tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

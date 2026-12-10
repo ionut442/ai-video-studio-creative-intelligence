@@ -75,7 +75,9 @@
   ],
   "relatedIds": [
     "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
-    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME",
+    "CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT",
+    "STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Photograph an original, non-wearable prop pattern between a camera and a dummy card face; adjust the pattern independently of palette and camera position. Render wide and tall. Reject the design if the eye cue disappears or the prop detail overpowers the expression.",
@@ -87,5 +89,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

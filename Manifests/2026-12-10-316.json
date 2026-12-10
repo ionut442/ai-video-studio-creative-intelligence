@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-316",
+  "updated": "2026-12-10",
+  "counts": {
+    "creator": 1,
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT",
+      "type": "creator",
+      "path": "Creators/CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT.json",
+      "version": 1
+    },
+    {
+      "id": "STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN",
+      "type": "style",
+      "path": "Styles/STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS",
+      "type": "reference",
+      "path": "References/REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS"
+  ],
+  "queue": "Research-Queue/2026-12-10-316.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-316",
+  "queue": [
+    {
+      "id": "Q-20261210-316-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT",
+        "STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN",
+        "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS"
+      ],
+      "reason": "The style grammar and proof are original proposals; authorship and work context are documented.",
+      "completionEvidence": "Render safe original art with pristine and traceable materials and compare prior/new use recognition without supplying the answers."
+    }
+  ]
+}

@@ -1907,3 +1907,9 @@
 - Added 1 candidate and improved 1. Library total: 584 unique records.
 - Added a programmatically verified paired-scenario counterexample plus a distinct fourth data-motion state.
 - [Batch manifest](Manifests/2026-12-10-315.json) · [Local validation queue](Research-Queue/2026-12-10-315.json)
+
+## CI-20261210-316 · 2026-12-10 · Grow the style and creator sections with actionable profiles
+
+- Added 2 candidates and improved 1. Library total: 586 unique records.
+- Added a credited Mizero craft profile and a materially grounded visual grammar, then linked both to the inspected film reference.
+- [Batch manifest](Manifests/2026-12-10-316.json) · [Local validation queue](Research-Queue/2026-12-10-316.json)

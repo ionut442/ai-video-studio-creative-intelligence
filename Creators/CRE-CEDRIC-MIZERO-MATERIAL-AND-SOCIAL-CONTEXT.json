@@ -1,0 +1,104 @@
+{
+  "id": "CRE-CEDRIC-MIZERO-MATERIAL-AND-SOCIAL-CONTEXT",
+  "recordType": "creator",
+  "title": "Cedric Mizero: material, place and a role for real communities",
+  "summary": "A role-specific reference profile for costume and spatial design. The designer demonstrates a way to prototype a future world from local material and a story concern without separating the work from its communities.",
+  "categories": [
+    "creator profile",
+    "costume design",
+    "production design"
+  ],
+  "dimensions": [
+    "material prototyping",
+    "community-centered authorship",
+    "cross-disciplinary references"
+  ],
+  "knowledge": {
+    "publicWork": [
+      {
+        "title": "Fashion for All",
+        "role": "artist's own project",
+        "study": "How the participant is centered rather than serving as a material backdrop."
+      },
+      {
+        "title": "Neptune Frost",
+        "role": "costume design; host also credits production design and artistic direction",
+        "study": "How meaningful found-material specificity survives its on-screen transformation."
+      }
+    ],
+    "comparison": "Keep role and work boundaries explicit. A costume treatment from one film does not define a whole artist or community.",
+    "researchCue": "When selecting references, record creator words about who should be seen and why a material matters before making a palette board."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cedricmizero.com/fashion-for-all",
+      "accessed": "2026-12-10",
+      "medium": "creator portfolio",
+      "notes": "Artist describes Fashion for All as an ongoing local and social practice."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.crenshawdairymart.com/exhibitions/openstudio/cedricmizero",
+      "accessed": "2026-12-10",
+      "medium": "exhibition host documentation",
+      "notes": "Documents practice across performance and film and credits separate functions on Neptune Frost."
+    },
+    {
+      "id": "S3",
+      "url": "https://filmmakermagazine.com/114090-interview-neptune-frost-saul-williams-anisia-uzeyman/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview",
+      "notes": "Interview reports design team prototype using repurposed material and describes its relation to the story."
+    },
+    {
+      "id": "S4",
+      "url": "https://kinolorber.com/film/neptune-frost",
+      "accessed": "2026-12-10",
+      "medium": "film distributor",
+      "notes": "Independently confirms credited costume role."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mizero describes Fashion for All through rural Rwandan participants and applies multi-disciplinary practice across fashion, exhibition, film and performance per the exhibition host.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The distributor credits costume design; the exhibition host reports additional production-design and artistic roles. Co-directors describe collaboratively developed costumes rooted in repurposed material.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Study how an individual object prototype communicates the whole project's relationship to material origin without generalizing an aesthetic to a culture.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "STY-SPECULATIVE-MATERIAL-WITH-RECOGNIZABLE-ORIGIN",
+    "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a material-and-purpose reference sheet for the project's own brief. Select three available, safe substrates tied to that fictional world; prototype one story-relevant change in use and record what characterization, place or action it actually supports.",
+  "limitations": [
+    "Role-specific public profile only; not exhaustive and no outreach, asset extraction or costume recreation.",
+    "No implication that material reuse alone represents Afrofuturism, the artist, or any particular local community."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
