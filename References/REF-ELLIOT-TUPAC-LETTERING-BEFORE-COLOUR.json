@@ -1,0 +1,78 @@
+{
+  "id": "REF-ELLIOT-TUPAC-LETTERING-BEFORE-COLOUR",
+  "recordType": "reference",
+  "title": "Elliot Tupac: inspect what the letters do before abstracting the palette",
+  "summary": "In a university workshop the artist drew attention to type design beyond his pieces’ colours. A single museum-displayed serigraph offers a static probe, not a generic preset for Peru or for Chicha graphic culture.",
+  "categories": [
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "Peruvian lettering",
+    "serigraphy",
+    "display hierarchy"
+  ],
+  "knowledge": {
+    "view": "The Erie Art Museum labels the 2018 Tupac work as a serigraph. The viewed image places strongly coloured text on a blue field; the phrase is the graphic subject rather than supporting picture caption.",
+    "context": "The museum presents Chicha through multiple Peruvian artists and collectives. The Universidad de Lima account describes the artist asking participants to choose a phrase and design their own lettering before printing.",
+    "transfer": "Translate a functional relationship such as phrase structure or an inviting silhouette. Do not copy the piece’s letterforms, colour arrangement, wording or position as a shortcut to cultural authenticity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.erieartmuseum.org/revolucion-chicha",
+      "accessed": "2026-12-10",
+      "medium": "exhibiting institution’s case and attribution",
+      "notes": "Identifies the maker, title, year and print medium."
+    },
+    {
+      "id": "S2",
+      "url": "https://images.squarespace-cdn.com/content/v1/614f78940a777f16df22dfd6/deb69450-f0aa-4aaa-b444-6fedf85ce799/tu%2Bindiferencia%2Btambien%2Bcontamina",
+      "accessed": "2026-12-10",
+      "medium": "museum’s public object photograph",
+      "notes": "One colour static poster image sampled."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ulima.edu.pe/pregrado/comunicacion/noticias/elliot-tupac-imprimio-afiches-de-estilo-chicha-disenados-por-alumnos",
+      "accessed": "2026-12-10",
+      "medium": "workshop host’s primary account",
+      "notes": "Reports Túpac emphasizing lettering work in addition to colour and guiding phrase-specific original design."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One museum image shows the work with coloured lettering as the graphic focus on blue.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The workshop host reports that Túpac wanted his letter design noticed separately from the colour and had participants set their own phrase and type.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating phrase hierarchy from palette can prevent a motion adaptation from reducing lettering history to colour styling.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR",
+    "REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Letter an original, unrelated three-word event phrase. Test it as one-color and with an alternate accessible palette, preserving which word leads. Add a mask reveal only after the static phrase’s order is clear.",
+  "limitations": [
+    "One museum image, no motion footage or anything reproduced. The read is specific to one work, not an attribution of a universal Chicha style."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

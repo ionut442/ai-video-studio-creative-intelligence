@@ -1,0 +1,69 @@
+{
+  "id": "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR",
+  "recordType": "technique",
+  "title": "Test lettering rhythm before asking color and motion to do all the work",
+  "summary": "Switch between a uniform-color shape test and a palette-only control. Change the reveal only after spacing and proportions give the copy a stable reading order.",
+  "categories": [
+    "Typography",
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "lettering hierarchy",
+    "non-color cue",
+    "read hold"
+  ],
+  "knowledge": {
+    "variants": [
+      "Original forms under one accessible foreground/background contrast.",
+      "Default typographic forms with proposed colors but same copy and viewing time.",
+      "Original forms and color with a single motion change; hold whole wordforms while they must be read."
+    ],
+    "acceptance": "The intended first word and entire phrase survive the one-color test. Motion may then carry emotional tone or pacing, but cannot be the only mechanism of hierarchy.",
+    "review": "At minimum delivery scale ask a reader to repeat the phrase, identify the first word and say whether reshaping changed the impression. Use safe smooth motion without flicker or animation that makes required text inaccessible."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ulima.edu.pe/pregrado/comunicacion/noticias/elliot-tupac-imprimio-afiches-de-estilo-chicha-disenados-por-alumnos",
+      "accessed": "2026-12-10",
+      "medium": "workshop host’s primary account",
+      "notes": "Reports Túpac emphasizing lettering work in addition to colour and guiding phrase-specific original design."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+      "accessed": "2026-12-10",
+      "medium": "official W3C understanding guidance",
+      "notes": "Separates necessary information from color-only distinctions in applicable web content."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The workshop account distinguishes Tupac’s interest in letter design from praise of colour.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding copy, timing and viewing scale constant makes it easier to isolate the contribution of lettering shape.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ELLIOT-TUPAC-LETTERING-BEFORE-COLOUR",
+    "RES-W3C-FLASH-REVIEW",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original phrase and two still proofs, then add a single shape-preserving reveal. Compare read order with normal color, uniformly tinted type and the reduced-motion version.",
+  "limitations": [
+    "The fixture is unrun and not an accessibility conformance conclusion; no typography licensed or copied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

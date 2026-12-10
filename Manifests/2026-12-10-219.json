@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-219",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ELLIOT-TUPAC-LETTERING-BEFORE-COLOUR",
+      "type": "reference",
+      "path": "References/REF-ELLIOT-TUPAC-LETTERING-BEFORE-COLOUR.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-219.json",
+  "schema": "Schemas/record.schema.json"
+}

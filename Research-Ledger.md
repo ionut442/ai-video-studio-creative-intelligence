@@ -1325,3 +1325,9 @@
 - Added 1 candidate and improved 1. Library total: 467 unique records.
 - Added a Peruvian motion-reference record and improved final-output workflow guidance from W3C; did not assess the campaign’s motion or compliance.
 - [Batch manifest](Manifests/2026-12-10-218.json) · [Local validation queue](Research-Queue/2026-12-10-218.json)
+
+## CI-20261210-219 · 2026-12-10 · Elliot Tupac: prove lettering hierarchy before adding colour and motion
+
+- Added 2 candidates and improved 0. Library total: 469 unique records.
+- Reviewed a museum serigraph and a workshop host’s account, added a comparative native lettering proof and did not borrow artwork.
+- [Batch manifest](Manifests/2026-12-10-219.json) · [Local validation queue](Research-Queue/2026-12-10-219.json)
