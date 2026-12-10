@@ -1,0 +1,100 @@
+{
+  "id": "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE",
+  "recordType": "playbook",
+  "title": "Specify what a scenic display contributes before choosing the method",
+  "summary": "Break the screen brief into visible scenery, environment illumination or reflection, and a live performance cue; each role gets a different acceptance test.",
+  "categories": [
+    "production",
+    "cinematography",
+    "compositing"
+  ],
+  "dimensions": [
+    "independent screen roles",
+    "colour and geometry continuity",
+    "actor-facing feedback"
+  ],
+  "knowledge": {
+    "brief": [
+      {
+        "role": "camera-facing plate",
+        "acceptance": "The main spatial cue reads at frame size after exposure, texture and replacement choices."
+      },
+      {
+        "role": "set light and reflection",
+        "acceptance": "A salient lighting cue still has consistent direction and hue on intended material; record the exceptions instead of grading them out automatically."
+      },
+      {
+        "role": "performer cue",
+        "acceptance": "The performer can time a gesture from a repeatable reference even if the final plate is changed."
+      }
+    ],
+    "countertest": "Create on-set cue but hold the image look static, then show a version with correct exterior but mismatched simulated reflected light. This makes failure source explicit to the creative team.",
+    "fallback": "Use printed or abstract cue card plus separate light in a prototype, or a separately authored layer in compositing. Do not assume sync or HDR/color compatibility from manufacturer's general feature list."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.fdtimes.com/2013/03/29/claudio-miranda-asc-on-oblivion/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Miranda discusses projection allowing the glass set to retain reflections and changing placement of sky imagery as a lighting input."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cca.qc.ca/en/articles/issues/4/origins-of-the-digital/49449/seeing-the-digital-world-in-hollywood",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Kosinski describes the projection-surrounded Sky Tower as a specific case, not a fully post-free production."
+    },
+    {
+      "id": "S3",
+      "url": "https://britishcinematographer.co.uk/linus-sandgren-fsf-first-man/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Sandgren describes collaborating with design and VFX early on set-facing exterior content."
+    },
+    {
+      "id": "S4",
+      "url": "https://theasc.com/article/moon-walk-first-man/",
+      "accessed": "2026-12-10",
+      "medium": "professional guild article with participant account",
+      "notes": "Corroborates use of display-based scenic imagery for interactive lighting and in-camera exterior plates."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Firsthand production accounts distinguish background projection/plate, lighting, and the actors' perception of the environment.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Independent acceptance tests allow a modest production to retain the role it needs without imitating the full scale of the reference.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
+    "RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA",
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a safe original proof with static graphic layers and, optionally, non-flashing soft lighting from approved ordinary equipment. Track the direction of the same bright shape from source to reflection, and the separate arrival of a performer cue. Compare against a background replacement-only version.",
+  "limitations": [
+    "Original proposed checklist, not hardware QA, a reflection or colour calibration standard, or a facility-specific procedure.",
+    "Do not build, hang, rig, or operate large equipment using this record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

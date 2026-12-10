@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-343",
+  "queue": [
+    {
+      "id": "Q-20261210-343-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
+        "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE"
+      ],
+      "reason": "Original background/lighting/actor-cue split not yet tested.",
+      "completionEvidence": "Use safe original assets, separate cue time from reflected direction, and compare identifiability at final display size."
+    }
+  ]
+}

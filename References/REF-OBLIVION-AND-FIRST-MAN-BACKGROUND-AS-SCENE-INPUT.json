@@ -1,0 +1,94 @@
+{
+  "id": "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
+  "recordType": "reference",
+  "title": "Oblivion and First Man: a background can light a set and guide a performance",
+  "summary": "Two cinematographers treat a playing exterior plate as more than an image to replace later. Their accounts separate background presentation, reflected light, and what the performer actually sees.",
+  "categories": [
+    "virtual production",
+    "cinematography",
+    "production design"
+  ],
+  "dimensions": [
+    "practical reflection",
+    "actor-oriented environment",
+    "lighting versus background output"
+  ],
+  "knowledge": {
+    "distinction": "A behind-window image may be required for the camera, useful as a real cue for performers, and simultaneously a light/reflection source. Each role can fail separately.",
+    "contrast": "Miranda describes changing the position of pictured cloud and horizon elements to support the reflections in a glass-heavy environment. Sandgren describes preproduction with design and VFX so performers could react to intended exterior states in the scene.",
+    "guardrail": "A projection backdrop and an LED volume are not interchangeable. This is a distinction about scene design roles, not about building an aircraft replica, screen or lighting system."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.fdtimes.com/2013/03/29/claudio-miranda-asc-on-oblivion/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Miranda discusses projection allowing the glass set to retain reflections and changing placement of sky imagery as a lighting input."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cca.qc.ca/en/articles/issues/4/origins-of-the-digital/49449/seeing-the-digital-world-in-hollywood",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Kosinski describes the projection-surrounded Sky Tower as a specific case, not a fully post-free production."
+    },
+    {
+      "id": "S3",
+      "url": "https://britishcinematographer.co.uk/linus-sandgren-fsf-first-man/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Sandgren describes collaborating with design and VFX early on set-facing exterior content."
+    },
+    {
+      "id": "S4",
+      "url": "https://theasc.com/article/moon-walk-first-man/",
+      "accessed": "2026-12-10",
+      "medium": "professional guild article with participant account",
+      "notes": "Corroborates use of display-based scenic imagery for interactive lighting and in-camera exterior plates."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Miranda says moving or rotating projected scenery helped control reflected features and illumination as well as actor context.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Sandgren describes collaboration with the design and effects leads on display content used as on-set context and lighting; guild coverage confirms the separate lighting contribution.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "During previsualization approve environment cue, light response and framing independently before deciding which portions must be live and which may be replaced.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE",
+    "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
+    "REF-THE-MARTIAN-ACTOR-CUE-AND-SCREEN-LANGUAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a non-identifying static scene with an original bright rectangular patch, a matte object, and an acrylic rather than glass swatch on a table. Compare matching and deliberately mismatched lighting and image directions in a safe 2D composite. Do not buy, assemble or run a display system for this exercise.",
+  "limitations": [
+    "Firsthand testimony only; no release playback or device results measured. No universal display setup, gear prescriptions or consequential practical construction details."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

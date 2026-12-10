@@ -2069,3 +2069,9 @@
 - Added 1 candidate and improved 0. Library total: 616 unique records.
 - Added a manufacturer-grounded QA resource and a safe numerical fixture with no generated flashing media.
 - [Batch manifest](Manifests/2026-12-10-342.json) · [Local validation queue](Research-Queue/2026-12-10-342.json)
+
+## CI-20261210-343 · 2026-12-10 · Separate scenic imagery from its lighting and performance jobs
+
+- Added 2 candidates and improved 0. Library total: 618 unique records.
+- Compared two maker-documented scenic-display decisions and added a modest layer-only acceptance brief.
+- [Batch manifest](Manifests/2026-12-10-343.json) · [Local validation queue](Research-Queue/2026-12-10-343.json)

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-343",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
+      "type": "reference",
+      "path": "References/REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-343.json",
+  "schema": "Schemas/record.schema.json"
+}
