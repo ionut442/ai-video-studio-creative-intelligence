@@ -1,0 +1,150 @@
+{
+  "id": "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES",
+  "recordType": "technique",
+  "title": "Animate paired possibilities without implying that time passed",
+  "summary": "Show each scenario as one preserved pair. Two sets of possibilities with identical individual ranges can imply opposite decisions when pairing changes.",
+  "categories": [
+    "motion design",
+    "data visualization",
+    "editorial accuracy"
+  ],
+  "dimensions": [
+    "joint uncertainty",
+    "semantic labeling",
+    "reduced-motion fallback"
+  ],
+  "knowledge": {
+    "distinction": "A scenario is a draw from a defined joint distribution or one specified model run. It is not a new real-world observation, time step, or transition to the next future.",
+    "fixture": {
+      "units": "invented waiting-time units, no real service forecast",
+      "first": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "second": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "validation": "Both displays have the same individual A and B multisets {1…8}; A<B in 7/8 in the first pairing and 1/8 in the second. Equal ranges alone obscure the difference.",
+      "orderingRule": "Render one whole row at a time; don't sample independent A/B rows unless the model specifies independence. Caption what the slot represents. When a fixed sample order can bias the first seconds, add a static frequency and show complete counts rather than trusting a loop."
+    },
+    "fallback": "Provide a static order-count bar or eight paired small multiples with the same model assumptions and denominator. If the filmed chart is shown silently or cropped, keep the scenario label and denominator in frame.",
+    "decisionRule": "If the question is overall uncertainty of one value, a fixed dotplot may be simpler. If it is how often or under what joint assumptions one value beats another, preserve the paired draw."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0142444",
+      "accessed": "2026-12-10",
+      "medium": "primary perceptual study",
+      "notes": "Hullman, Resnick and Adar define HOPs and test multivariate ordering in specified tasks; no universal animation preference asserted."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.hullmanlab.northwestern.edu/paper%20discrete-outcome/2016/01/01/when-ish-is-my-bus.html",
+      "accessed": "2026-12-10",
+      "medium": "primary research project",
+      "notes": "Discrete small-screen encodings of uncertainty provide a static counterproposal rather than showing every result as motion."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The HOP study investigates animating hypothetical draws and reports advantages for certain variable-ordering tasks under its study conditions.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Computed two original finite lists with identical marginal multisets and A<B in seven versus one case. The counts were verified programmatically, but not tested on viewers.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Show the static paired/order comparison beside or after the moving preview so the final published output does not depend on the audience watching an entire loop.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-MOTION-TIME-OR-METHOD",
+    "TEC-DATA-ENTITY-CONSTANCY",
+    "PLB-DATA-MOTION-A-B"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Write one deterministic data file with scenarioId, A, B and context; use identical axis extent, different fixed objects, and a visible 'possible scenario, not time' label. Render the animated pair, manual step-through and reduced-motion count display. Ask how often A beats B and whether anything was recorded in the real world.",
+  "limitations": [
+    "Original arithmetic check only; no motion audience test or professional chart implementation performed.",
+    "Do not generalize a small invented sample to a calibrated probability forecast, or add interpolated observations between draws."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

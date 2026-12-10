@@ -16,7 +16,8 @@
     "stateContract": [
       "Time: visible date, units and mark identity.",
       "Method: visible operation, cohort/filter, denominator and evidence snapshot.",
-      "Editorial emphasis: no apparent data-state change if values are unchanged."
+      "Editorial emphasis: no apparent data-state change if values are unchanged.",
+      "Scenario: a joint draw or deliberately specified counterfactual. Display a scenario label and never imply advancing chronology when the display advances only through possible outcomes."
     ],
     "variants": [
       "Motion: prime a single comparison, play it once, hold a trace.",
@@ -72,7 +73,8 @@
   "relatedIds": [
     "REF-GAPMINDER-TIME-TRAILS",
     "RES-DATAMATIONS-PIPELINE-EXPLANATION",
-    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
+    "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES"
   ],
   "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
   "implementation": "Build a short original clip with a real time change followed by a filter operation. Compare with a static frame and require first-time reviewers to identify both transitions separately.",
@@ -83,5 +85,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

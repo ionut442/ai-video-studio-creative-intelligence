@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-315",
+  "queue": [
+    {
+      "id": "Q-20261210-315-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES",
+        "TEC-DATA-MOTION-TIME-OR-METHOD"
+      ],
+      "reason": "Finite input lists and counts verified, not rendering or interpretation.",
+      "completionEvidence": "Make paired animation and static small-multiple versions at intended sizes, then compare correct order counts, model interpretation and time/observation confusion."
+    }
+  ]
+}

@@ -1901,3 +1901,9 @@
 - Added 0 candidates and improved 1. Library total: 583 unique records.
 - Extended stereo-to-mono story checking with two reproducible delayed-copy FFT controls and clear audition limits.
 - [Batch manifest](Manifests/2026-12-10-314.json) · [Local validation queue](Research-Queue/2026-12-10-314.json)
+
+## CI-20261210-315 · 2026-12-10 · Distinguish possible outcomes from observed time
+
+- Added 1 candidate and improved 1. Library total: 584 unique records.
+- Added a programmatically verified paired-scenario counterexample plus a distinct fourth data-motion state.
+- [Batch manifest](Manifests/2026-12-10-315.json) · [Local validation queue](Research-Queue/2026-12-10-315.json)
