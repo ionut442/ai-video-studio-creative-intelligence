@@ -1799,3 +1799,9 @@
 - Added 1 candidate and improved 0. Library total: 564 unique records.
 - Firsthand director and composer comments; original proof queued and no playback or reuse claimed.
 - [Batch manifest](Manifests/2026-12-10-297.json) · [Local validation queue](Research-Queue/2026-12-10-297.json)
+
+## CI-20261210-298 · 2026-12-10 · Pacific film craft: separate sensory time and maintain anthology continuity
+
+- Added 2 candidates and improved 0. Library total: 566 unique records.
+- Firsthand Samoan and Pacific filmmaker accounts with credit checks and two safe original adaptation tests.
+- [Batch manifest](Manifests/2026-12-10-298.json) · [Local validation queue](Research-Queue/2026-12-10-298.json)

@@ -1,0 +1,76 @@
+{
+  "id": "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY",
+  "recordType": "reference",
+  "title": "Vai: preserve a shared motif without making every chapter identical",
+  "summary": "A multi-director Pacific feature links locally told chapters through a shared water theme. A participant describes constructing one apparently continuous passage from more than one filming session.",
+  "categories": [
+    "Editing",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "anthology coherence",
+    "continuity versus recording",
+    "shared motif"
+  ],
+  "knowledge": {
+    "documented": "The New Zealand Film Commission describes the shared name and water theme across several distinct Pacific locations. In a directors’ interview, Matasila Freshwater explains that the Solomon Islands passage that appeared to be continuous to the interviewer was assembled from multiple filming sessions.",
+    "transfer": "Keep a stable series promise and use local teams to decide geography, detail and emphasis. If using a continuous-looking join, preserve its actual capture provenance. Test emotional continuity rather than require identical lensing or blocking across chapters.",
+    "guardrail": "A viewer's impression of continuity is not proof of an uninterrupted take. Do not recreate any environmental conditions or flatten the distinct Pacific authorship into one generic look."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nzfilm.co.nz/films/vai",
+      "accessed": "2026-12-10",
+      "medium": "film commission catalogue",
+      "notes": "Credits and shared anthology motif."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmfestivaltoday.com/interviews/interview-with-directors-of-vai",
+      "accessed": "2026-12-10",
+      "medium": "firsthand multi-director interview",
+      "notes": "Freshwater discusses an apparently continuous segment assembled from multiple sessions."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The commissioning catalogue and filmmakers identify a shared journey/motif across separately authored local chapters.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director reports that one apparent continuous passage was not a single take.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable chapter promise can coexist with different tools and continuity construction within each unit.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM",
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original tabletop footage from two consenting adult teams with a shared motif such as colored string, and allow each to interpret scale and placement independently. Test one honest hard join and one staged continuous-looking version. Log recorded takes and changing cues, and request unaided notes on cohesion and authorship.",
+  "limitations": [
+    "Written film metadata and firsthand accounts only. No underwater activity, source recreation, footage timing, audio or exact cuts verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

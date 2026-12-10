@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-298",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+      "type": "reference",
+      "path": "References/REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY",
+      "type": "reference",
+      "path": "References/REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-298.json",
+  "schema": "Schemas/record.schema.json"
+}

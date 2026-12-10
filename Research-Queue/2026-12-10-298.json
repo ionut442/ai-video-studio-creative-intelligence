@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-298",
+  "queue": [
+    {
+      "id": "Q-20261210-298-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+        "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY"
+      ],
+      "reason": "Use independent original proofs for sensory time and anthology continuity.",
+      "completionEvidence": "Rights-cleared samples, time/provenance notes and unprompted clarity assessment."
+    }
+  ]
+}

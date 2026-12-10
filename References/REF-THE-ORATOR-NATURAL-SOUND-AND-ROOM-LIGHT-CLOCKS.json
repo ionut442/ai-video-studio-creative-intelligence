@@ -1,0 +1,77 @@
+{
+  "id": "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+  "recordType": "reference",
+  "title": "The Orator: give a room’s light and its environmental sound separate clocks",
+  "summary": "Tusi Tamasese's production notes distinguish daytime and night sound, quiet interpersonal space and light migrating across an interior.",
+  "categories": [
+    "Sound",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "environmental time",
+    "room light cues",
+    "perceptual silence"
+  ],
+  "knowledge": {
+    "documented": "Tamasese describes naturalistic light moving through a room, with window or door light and visible shadows. He also describes daytime and night sound as different and identifies roof and weather ambience as part of place. NZFC's press kit credits Tim Prebble for both music and sound design.",
+    "transfer": "Define how the background changes with the scene's time and how a foreground event relates to that change. Light and sound can both carry time once independently tested, but do not reset both every edit unless there is a reason. Keep quiet space for expressions rather than padding a mix with music.",
+    "ethics": "This is a way to plan sensory time, not a way to synthesize Samoan ambience, language, music or location identity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.nzfilm.co.nz/assets/resources/Orator_press_kit_International.pdf#page=7",
+      "accessed": "2026-12-10",
+      "medium": "firsthand writer/director production notes",
+      "notes": "Discusses lighting, changing interior and local ambience."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nzfilm.co.nz/films/orator-o-le-tulafale",
+      "accessed": "2026-12-10",
+      "medium": "commission catalogue credits",
+      "notes": "Confirms under The Orator the relevant craft credit."
+    },
+    {
+      "id": "S3",
+      "url": "https://timprebble.com/film-sound-design",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer portfolio",
+      "notes": "Confirms role and describes his approach to evolving temp mixes and composed sounds."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director describes naturalistic room lighting, environment changing with time, and some quiet moments letting people remain nonverbal.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Audience time orientation can be tested independently for sound and light before locking the edit.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
+    "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an owned room set up two benign original activities and capture the familiar room during distinct ordinary light states. Cut first with audio held stable, then with only a local layer changing, then with both. Ask viewers what changed in time and what feeling came from foreground performance. Do not copy chants, instruments or weather from the source reference.",
+  "limitations": [
+    "Primary written notes and credits only. No film or audio heard, measured timings or local setup inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
