@@ -11,9 +11,7 @@
       "type": "resource",
       "path": "Resources/RES-EBU-CINEMATIC-PROGRAMME-DIALOGUE-DIFFERENCE.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
       "type": "resource",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "RES-EBU-SHORT-FORM-LOUDNESS-CHECK"
   ],
   "queue": "Research-Queue/2026-12-10-179.json",
   "schema": "Schemas/record.schema.json"

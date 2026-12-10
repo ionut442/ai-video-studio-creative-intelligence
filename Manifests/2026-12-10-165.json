@@ -11,9 +11,7 @@
       "type": "reference",
       "path": "References/REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
       "type": "technique",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
   ],
   "queue": "Research-Queue/2026-12-10-165.json",
   "schema": "Schemas/record.schema.json"

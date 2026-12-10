@@ -11,9 +11,7 @@
       "type": "reference",
       "path": "References/REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
       "type": "technique",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
   ],
   "queue": "Research-Queue/2026-12-10-167.json",
   "schema": "Schemas/record.schema.json"

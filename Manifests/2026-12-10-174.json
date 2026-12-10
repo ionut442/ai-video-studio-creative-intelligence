@@ -11,9 +11,7 @@
       "type": "resource",
       "path": "Resources/RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
       "type": "technique",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
   ],
   "queue": "Research-Queue/2026-12-10-174.json",
   "schema": "Schemas/record.schema.json"

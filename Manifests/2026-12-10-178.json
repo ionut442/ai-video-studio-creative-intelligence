@@ -11,9 +11,7 @@
       "type": "reference",
       "path": "References/REF-DIATIPO-SP23-EXPANSION-WITH-TWO-MODULES.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "TEC-MODULAR-DENSITY-STATE",
       "type": "technique",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "TEC-MODULAR-DENSITY-STATE"
   ],
   "queue": "Research-Queue/2026-12-10-178.json",
   "schema": "Schemas/record.schema.json"

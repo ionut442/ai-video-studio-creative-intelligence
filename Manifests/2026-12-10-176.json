@@ -11,9 +11,7 @@
       "type": "playbook",
       "path": "Playbooks/PLB-MATERIAL-SOUND-EXCHANGE-WITH-EXCEPTIONS.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF",
       "type": "reference",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
   ],
   "queue": "Research-Queue/2026-12-10-176.json",
   "schema": "Schemas/record.schema.json"

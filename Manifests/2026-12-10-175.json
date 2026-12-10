@@ -11,9 +11,7 @@
       "type": "resource",
       "path": "Resources/RES-CRYPTOMATTE-ID-COVERAGE-HANDOFF.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "RES-OPENEXR-ALPHA-HANDOFF",
       "type": "resource",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "RES-OPENEXR-ALPHA-HANDOFF"
   ],
   "queue": "Research-Queue/2026-12-10-175.json",
   "schema": "Schemas/record.schema.json"

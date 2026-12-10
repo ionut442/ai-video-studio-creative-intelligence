@@ -11,9 +11,7 @@
       "type": "reference",
       "path": "References/REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE.json",
       "version": 1
-    }
-  ],
-  "improved": [
+    },
     {
       "id": "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
       "type": "playbook",
@@ -21,6 +19,9 @@
       "version": 2,
       "previousVersion": 1
     }
+  ],
+  "improved": [
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
   ],
   "queue": "Research-Queue/2026-12-10-168.json",
   "schema": "Schemas/record.schema.json"
