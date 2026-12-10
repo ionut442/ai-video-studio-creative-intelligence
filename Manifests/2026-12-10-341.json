@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-341",
+  "updated": "2026-12-10",
+  "counts": {
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES",
+      "type": "style",
+      "path": "Styles/STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+      "type": "reference",
+      "path": "References/REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD"
+  ],
+  "queue": "Research-Queue/2026-12-10-341.json",
+  "schema": "Schemas/record.schema.json"
+}

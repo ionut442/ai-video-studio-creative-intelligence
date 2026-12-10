@@ -2057,3 +2057,9 @@
 - Added 2 candidates and improved 0. Library total: 614 unique records.
 - Two Bi Gan references turn distinct narrative-time choices into safe 2D proofs and separate source capture from delivered presentation.
 - [Batch manifest](Manifests/2026-12-10-340.json) · [Local validation queue](Research-Queue/2026-12-10-340.json)
+
+## CI-20261210-341 · 2026-12-10 · Use distinct materials to carry a visual motif through a sequence
+
+- Added 1 candidate and improved 1. Library total: 615 unique records.
+- Inspected two static examples directly and linked an actionable style on recurring colour without a uniform scene tint.
+- [Batch manifest](Manifests/2026-12-10-341.json) · [Local validation queue](Research-Queue/2026-12-10-341.json)

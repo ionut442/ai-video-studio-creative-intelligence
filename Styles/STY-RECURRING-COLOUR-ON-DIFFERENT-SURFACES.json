@@ -1,0 +1,95 @@
+{
+  "id": "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES",
+  "recordType": "style",
+  "title": "A recurring colour on different surfaces, not a constant scene tint",
+  "summary": "Carry a story colour across distinct materials and framing scales while leaving each locale's main palette intact.",
+  "categories": [
+    "creative style",
+    "cinematography",
+    "colour"
+  ],
+  "dimensions": [
+    "migrating motif carrier",
+    "colour function across scenes",
+    "cropping and motif continuity"
+  ],
+  "knowledge": {
+    "invariants": [
+      "One relationship the accent carries must be recognizable even as its material or size changes.",
+      "The cue can be missing or muted when the intended relationship is absent. A scene-wide cast is not an adequate stand-in for a specified object.",
+      "The edit must still be understandable to a viewer who cannot distinguish the hue; reinforce meaning with composition, shape or action."
+    ],
+    "sequence": [
+      "Assign separate fields for carrier (textile, painted surface, held object), event meaning, and exposure/crop risk.",
+      "Capture one neutral reference per setup and map motif instances by location and frame size. Do not isolate skin or complexion by generic saturation assumptions.",
+      "Test the motif in a new form at final aspect ratios and in grayscale, noting where the carrier or a substitute cue continues to read."
+    ],
+    "contrast": "Different from enforcing a consistent event-brand swatch: choose intentional departures in colour strength, surface brightness or focal role while preserving the sensible identity of the cue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinema-scope.com/cinema-scope-magazine/apt-pupil-bi-gan-on-long-days-journey-into-night/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Bi Gan discusses green as a recurring motif across distinct carriers."
+    },
+    {
+      "id": "S2",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTgyMy1zY2FsZWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected public still",
+      "notes": "One chosen material and scale example, not motion."
+    },
+    {
+      "id": "S3",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTgyMC1zY2FsZWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected public still",
+      "notes": "Second material and scale example, not a measured hue match."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cinematography.world/claire-mathon-afc-saint-omer/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Comparison case: protecting colours outside a dominant palette."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two unrelated published sample stills contain green as a surface detail at different composition scales.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Rather than use one full-frame grade, preserve controlled accents and change their carrier as the sequence moves between places.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+    "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Produce original safe tabletop scenes carrying one colour through a shape, a textile and a surface; ask unprimed viewers in colour and monochrome which cue they recognized and what it communicated. Maintain native caption readability throughout.",
+  "limitations": [
+    "Original style synthesis with two bounded visual observations. No film playback, calibrated values, sequencing, audience response or film asset use."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

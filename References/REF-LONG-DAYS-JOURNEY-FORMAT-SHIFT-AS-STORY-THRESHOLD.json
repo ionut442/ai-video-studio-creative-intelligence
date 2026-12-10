@@ -39,6 +39,20 @@
       "accessed": "2026-12-10",
       "medium": "firsthand director feature",
       "notes": "Context for the mid-film viewing-format change and its relationship to the story."
+    },
+    {
+      "id": "S4",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTgyMy1zY2FsZWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected Cannes-published still credited Zhao Tao",
+      "notes": "Wide bright interior divided by a dark vertical wood post; green is visible on the left wall."
+    },
+    {
+      "id": "S5",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTgyMC1zY2FsZWQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected Cannes-published still credited Liu Hongyu",
+      "notes": "Dark closer composition with green upper garment and background opening; not stereoscopic viewing."
     }
   ],
   "observations": [
@@ -64,22 +78,38 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One published image uses textured surroundings and a strong dark foreground divider; the other places closely overlapping figures ahead of a background opening. Green is visible in different material carriers, wall and garment.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director describes green as a motif in specific locations, props, and clothing, apart from the presentation-format discussion.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
     "REF-KAILI-BLUES-CONTINUOUS-WALK-AND-STORY-TENSE",
     "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
-    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Build original flat and layered mockups of an invented interior. At the narrative threshold hold a stable action or boundary, reveal a depth relationship, and compare with a quiet captioned fallback. Use safe graphic layers only, not physical camera rigs or stereo equipment.",
   "limitations": [
-    "Written source only. No stereo viewing, alignment, physical staging, normalized duration, audio, or comfort verified.",
+    "Written sources plus two static Cannes stills. No stereo viewing, alignment, physical staging, normalized duration, audio, or comfort verified. The stills are not assigned to a story chapter or interpreted as actual cut-adjacent frames.",
     "No attempt to reproduce the shot, route, rigging, or original material."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

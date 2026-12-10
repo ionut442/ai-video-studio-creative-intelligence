@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-341",
+  "queue": [
+    {
+      "id": "Q-20261210-341-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LONG-DAYS-JOURNEY-FORMAT-SHIFT-AS-STORY-THRESHOLD",
+        "STY-RECURRING-COLOUR-ON-DIFFERENT-SURFACES"
+      ],
+      "reason": "Public stills prove only the indicated visual relationships.",
+      "completionEvidence": "Stage approved original motif carriers, compare colour and grayscale reads after export, and record separate recognition/meaning results."
+    }
+  ]
+}
