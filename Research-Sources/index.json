@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 20,
+  "total": 23,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -671,6 +671,112 @@
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
+    },
+    {
+      "groups": [
+        "craft"
+      ],
+      "visualEvidence": "No direct visual sample inspected for this inventory entry.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented editorial access API substantiated in targeted public search; do not infer absence or permission."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "id": "cinemontage",
+      "name": "CineMontage",
+      "url": "https://cinemontage.org/",
+      "disciplines": [
+        "editing",
+        "music editorial",
+        "sound",
+        "colour",
+        "VFX"
+      ],
+      "contentCategories": "Guild interviews, issue archive, practitioner profiles, credits and production craft features.",
+      "searchAndFilters": "Issue and category navigation plus visible role tags such as Foley Artist and Music Editor.",
+      "productionCredits": "Practitioner profiles name direct roles; compare credited production and contractor roles on the specific story.",
+      "writtenEvidence": "Public interview and article text checked, including cue handoff examples.",
+      "audiovisualEvidence": "No playback checked.",
+      "access": "Public editorial examples opened; linked off-site media may vary.",
+      "licensing": "Use links and original analysis. Neither text nor production imagery is offered here as reusable production material.",
+      "researchValue": "Find picture editors, music editors and finishing crew with first-person workflow accounts.",
+      "limitations": "Republished or reported production details are not automatically interviews; distinguish firsthand statements.",
+      "evidenceUrls": [
+        "https://cinemontage.org/",
+        "https://cinemontage.org/contact-us/",
+        "https://cinemontage.org/harmonic-convergence/"
+      ]
+    },
+    {
+      "groups": [
+        "craft"
+      ],
+      "visualEvidence": "No direct visual sample inspected for this inventory entry.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented editorial access API substantiated in targeted public search; do not infer absence or permission."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "id": "designing-sound",
+      "name": "Designing Sound",
+      "url": "https://designingsound.org/",
+      "disciplines": [
+        "sound design",
+        "music editorial",
+        "field recording",
+        "game audio"
+      ],
+      "contentCategories": "Historical interviews, tutorials, featured sound designers, category archives and selected webinars.",
+      "searchAndFilters": "Public archive by series, topics, interviews and featured sound designers.",
+      "productionCredits": "Selected entries identify named recordists, designers and music editors; check each contributor interview.",
+      "writtenEvidence": "Public archive and Jim Harrison’s interview inspected.",
+      "audiovisualEvidence": "Webinar entries listed; playback and current availability not tested.",
+      "access": "Self-described not-for-profit archive; the site says it is in Archive Mode.",
+      "licensing": "Free reading is not blanket reuse permission. Link to evidence, do not republish media or article text.",
+      "researchValue": "Historical depth and detailed practitioner methods unavailable in portfolio grids.",
+      "limitations": "Archive status limits freshness, links and tool instructions may have aged.",
+      "evidenceUrls": [
+        "https://designingsound.org/archives/",
+        "https://designingsound.org/contact-2/contact/",
+        "https://designingsound.org/2018/08/30/creating-fluidity-with-music-editing-an-interview-with-jim-harrison/"
+      ]
+    },
+    {
+      "groups": [
+        "craft"
+      ],
+      "visualEvidence": "No direct visual sample inspected for this inventory entry.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented editorial access API substantiated in targeted public search; do not infer absence or permission."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "id": "a-sound-effect",
+      "name": "A Sound Effect",
+      "url": "https://www.asoundeffect.com/",
+      "disciplines": [
+        "sound design",
+        "sound editorial",
+        "field recording",
+        "mixing"
+      ],
+      "contentCategories": "Sound-craft articles and interviews, plus a separate commercial library catalogue.",
+      "searchAndFilters": "Site identifies a search and preview capability for products; discover craft pieces through its editorial section or publisher-specific search.",
+      "productionCredits": "Interviews can identify location recordists, editors and mixers. Library sellers differ by asset.",
+      "writtenEvidence": "Public home/about material, specialist articles and The Territory interview checked.",
+      "audiovisualEvidence": "Marketplace previews advertised; none auditioned for this entry.",
+      "access": "Public reading checked; commercial asset access is separate and may require purchase or sign-in.",
+      "licensing": "Research only. Product preview is not a production license; verify the exact asset terms and attribution before any authorized use. No purchase authorized.",
+      "researchValue": "Follow maker credits, field-recording methods, metadata and post-production cases.",
+      "limitations": "Treat vendor claims and partner interviews as distinct sources; commercial assets are outside this research workflow.",
+      "evidenceUrls": [
+        "https://www.asoundeffect.com/",
+        "https://www.asoundeffect.com/about/",
+        "https://www.asoundeffect.com/the-territory-sound/"
+      ]
     }
   ]
 }

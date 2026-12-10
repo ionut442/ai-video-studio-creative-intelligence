@@ -1,0 +1,70 @@
+{
+  "id": "RES-UCS-SOUND-PROVENANCE-SEARCH",
+  "recordType": "resource",
+  "title": "Use UCS for categories, not as the whole sound record",
+  "summary": "Sound category helps sorting; production eligibility still depends on the specific recording’s source and rights.",
+  "categories": [
+    "sound",
+    "asset management"
+  ],
+  "dimensions": [
+    "search",
+    "metadata",
+    "provenance"
+  ],
+  "knowledge": {
+    "retain": [
+      "taxonomy version",
+      "category ID if known",
+      "original filename",
+      "stable asset ID",
+      "creator and provenance",
+      "license status",
+      "source/action and perspective"
+    ],
+    "guards": [
+      "Leave unknown IDs unresolved.",
+      "Keep original metadata and filenames when enriching a copy.",
+      "Public taxonomy is not permission to use a sound."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://universalcategorysystem.com/",
+      "medium": "maintainer documentation text",
+      "notes": "Organizing sound effects, stable category identifiers and release notes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.asoundeffect.com/metadata-style-guide/",
+      "medium": "practitioner style guide text",
+      "notes": "Kai Paquin's examples distinguish descriptions, keywords and mic perspective.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The UCS project defines an organizational system and publishes release-specific category identifiers. Paquin distinguishes descriptive content, keyword support and recording perspective.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SFX-DESCRIBE-SEPARATE-FROM-USES"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Ingest synthetic test entries with an unrecognized category and verify the original source and ID remain recoverable.",
+  "limitations": [
+    "No import, retrieval test, or clearance performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

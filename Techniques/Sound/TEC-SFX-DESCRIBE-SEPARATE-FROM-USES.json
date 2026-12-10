@@ -1,0 +1,73 @@
+{
+  "id": "TEC-SFX-DESCRIBE-SEPARATE-FROM-USES",
+  "recordType": "technique",
+  "title": "Describe what a sound is separately from where it might work",
+  "summary": "Keep factual description of a recording distinct from transformations, creative placement tags and permission.",
+  "categories": [
+    "sound",
+    "asset management"
+  ],
+  "dimensions": [
+    "sound search",
+    "recording provenance",
+    "creative reuse"
+  ],
+  "knowledge": {
+    "layers": [
+      "Factual: source, action, perspective and recordist when known.",
+      "Derived: parent clip, treatment description and version.",
+      "Editorial: suggest transition, bed or accent as reversible tags.",
+      "Rights: confirm owner, specific permission and allowed output separately."
+    ],
+    "fixture": [
+      "Same rattle recorded near and far",
+      "Processed version used as an accent",
+      "Unknown third-party preview eligible only as reference"
+    ],
+    "acceptance": [
+      "Search shows differences between source, perspective and derivative.",
+      "Creative placement does not replace factual classification.",
+      "Unknown-rights or preview-only item is never treated as ready-to-use."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://universalcategorysystem.com/",
+      "medium": "maintainer documentation text",
+      "notes": "Organizing sound effects, stable category identifiers and release notes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.asoundeffect.com/metadata-style-guide/",
+      "medium": "practitioner style guide text",
+      "notes": "Kai Paquin's examples distinguish descriptions, keywords and mic perspective.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Put creative roles in an independently editable layer so suggestions never overwrite evidence about what was actually recorded.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-UCS-SOUND-PROVENANCE-SEARCH",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original test sounds with one source and three treatments; check the origin, retrieval accuracy and the permission gate.",
+  "limitations": [
+    "No import, retrieval test, or clearance performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

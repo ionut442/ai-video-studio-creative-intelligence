@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-41",
+  "queue": [
+    {
+      "id": "Q-20261210-41-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-UCS-SOUND-PROVENANCE-SEARCH",
+        "TEC-SFX-DESCRIBE-SEPARATE-FROM-USES"
+      ],
+      "reason": "Verify source/role separation and the rights gate on synthetic entries.",
+      "completionEvidence": "Original and derivative lineage, search outputs and license-state checks."
+    }
+  ]
+}
