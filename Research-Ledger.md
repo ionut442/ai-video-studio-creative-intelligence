@@ -1643,3 +1643,9 @@
 - Added 1 candidate and improved 0. Library total: 541 unique records.
 - Documented description and separate firsthand autobiographical context. Exact source patterns and original exercise remain queued.
 - [Batch manifest](Manifests/2026-12-10-271.json) · [Local validation queue](Research-Queue/2026-12-10-271.json)
+
+## CI-20261210-272 · 2026-12-10 · OYU Festival: compare modular motif density with invariant name placement
+
+- Added 1 candidate and improved 0. Library total: 542 unique records.
+- Inspected two static project visuals and added the official regional awards archive as a discovery lead.
+- [Batch manifest](Manifests/2026-12-10-272.json) · [Local validation queue](Research-Queue/2026-12-10-272.json)

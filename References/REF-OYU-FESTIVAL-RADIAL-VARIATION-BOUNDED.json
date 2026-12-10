@@ -1,0 +1,92 @@
+{
+  "id": "REF-OYU-FESTIVAL-RADIAL-VARIATION-BOUNDED",
+  "recordType": "reference",
+  "title": "OYU Festival: make a shape family flexible without changing the wordmark job",
+  "summary": "The 2025 Almaty/Kazakh festival design pairs a variable library of radial forms with a fixed reading area for the festival name.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "bounded variation",
+    "formation library",
+    "wordmark containment"
+  ],
+  "knowledge": {
+    "documented": "The submitted OYU 2025 case credits Paritet Buro in the title and concept, and QARA Studios in the team and award listings. It describes the flower as a flexible motif. Jolbors independently lists the shortlisted entry under branding and art direction.",
+    "directComparison": "A square composition centers blue wording against one dominant yellow form, with numerous separately coloured, cropped motifs around the edge. A distinct eight-column presentation sheet shows varied radial figures, including stacked motifs, cut-out centers and differing radial complexity. These are portfolio variants, not sampled animation frames.",
+    "transfer": "Build a small invariant/variable table before animating. Keep the primary text backing and shape clear around the name. Allow the peripheral forms to vary in orientation, scale and silhouette under a density cap. Choose authored hold poses instead of letting all variation peak together."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ratings.sostav.ru/works/2389",
+      "accessed": "2026-12-10",
+      "medium": "submitted project case and credits",
+      "notes": "Concept and role labels; marketing metrics not independently verified or used."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2025/archive/shortlist/",
+      "accessed": "2026-12-10",
+      "medium": "official shortlist",
+      "notes": "Confirms entry title, company and category."
+    },
+    {
+      "id": "S3",
+      "url": "https://ratings.sostav.ru/sapi/media/view?h=8f8dc8e7ba9de48f20c8b660b5a2e752&s=m",
+      "accessed": "2026-12-10",
+      "medium": "case still directly inspected",
+      "notes": "Square public key visual."
+    },
+    {
+      "id": "S4",
+      "url": "https://ratings.sostav.ru/sapi/media/view?h=ce7d8e8faae183a518f5ff943f387651&s=m",
+      "accessed": "2026-12-10",
+      "medium": "case still directly inspected",
+      "notes": "Public landscape presentation of variant forms."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One key visual reserves the center while the reference shape sheet demonstrates many non-identical radiating forms in repeated grid cells.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The submitted case identifies the flexible flower premise and the award archive lists the project.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable type containment can preserve name recall even when the decorative form family varies under motion.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MODULAR-DENSITY-STATE",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build six completely original geometric variants using a nonfloral motif. Select one static name backing, then animate edge-layer forms with different scale phases but no overlap into the type area. Test largest display and thumbnail, plus a two-color fallback. Compare a busy frozen frame, a low-density state and still print application with the same wordmark.",
+  "limitations": [
+    "Two stills only, no verified trajectory/easing, actual rhythm relation, campaign performance or participant attribution beyond the cited listings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-272",
+  "queue": [
+    {
+      "id": "Q-20261210-272-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-OYU-FESTIVAL-RADIAL-VARIATION-BOUNDED"
+      ],
+      "reason": "Check recognition in distinct original identity states and one colour-restricted view.",
+      "completionEvidence": "Static typography hold, duty cycle of clear area, visual comparison and unaided name reading."
+    }
+  ]
+}

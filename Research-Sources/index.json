@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 49,
+  "total": 50,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1739,6 +1739,43 @@
         "https://film.iksv.org/en/news/discovering-the-film-within-a-film-about-ayhan-ergursel",
         "https://tasarimbienali.iksv.org/en/archive/biennial-archive",
         "https://empathyrevisited.iksv.org/en/programme"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "jolbors-central-asia-creative-awards-archive",
+      "name": "Jolbors Central Asia creative awards archive",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2025/archive/shortlist/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Central Asian film and art direction",
+        "brand design",
+        "campaigns",
+        "production credits"
+      ],
+      "contentCategories": "Public award shortlist, programme and entrant-provided cases.",
+      "searchAndFilters": "Browse by year, competition and craft categories; archive terms and current specs can change.",
+      "productionCredits": "Use listing company names as entry credits; cross-check named production roles on creator/client project pages.",
+      "writtenEvidence": "Reviewed official event and shortlist with OYU and Tselinny cases.",
+      "visualEvidence": "Two OYU public stills from the indexed submitted case inspected.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official archive API verified."
+      },
+      "access": "Public indexed pages viewed without registration; ticketing/entry services were not used.",
+      "licensing": "No blanket reuse rights verified. Link and independently analyze, treating submission assets as rights-holder material.",
+      "researchValue": "Find award-submitted media/craft with regional voices and creator leads.",
+      "limitations": "A shortlist is not proof of quality, production claims or campaign performance, and award archives are selective.",
+      "evidenceUrls": [
+        "https://www.jolbors.com/en/festival/",
+        "https://www.jolbors.com/en/awards/awards-central-asia-2025/archive/shortlist/",
+        "https://ratings.sostav.ru/works/2389"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
