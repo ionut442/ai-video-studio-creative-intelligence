@@ -1,0 +1,78 @@
+{
+  "id": "TEC-LOCK-SCENIC-REGISTER-AND-WARP-ATMOSPHERE",
+  "recordType": "technique",
+  "title": "Hold the scenic register while displacing an atmosphere-only pass",
+  "summary": "In a synthetic decoded 42-frame A/B fixture, a sky-only feather preserved an exact edge and the entire lower plate while preserving the upper texture motion of the global displacement version.",
+  "categories": [
+    "motion design",
+    "compositing",
+    "validation"
+  ],
+  "dimensions": [
+    "layer isolation",
+    "displacement",
+    "scenic register",
+    "mask guard"
+  ],
+  "knowledge": {
+    "fixture": "Two 21-frame 160×112 25 fps synthetic grey plates. Sky pixels <140, lower plate >140; horizon y=72. Use the same vertically sampled rounded sine shift (±6 px) for both variants. Feather the displacement back to the original between y=48 and y=61 for the isolated version; keep the horizon and lower plate unchanged. Encode each as FFV1, decode and compare every pixel.",
+    "results": "Both variants changed 7242 pixels in the top 48 rows between first and last frame. Masked variant displaced horizon 0 px and left all lower-plate pixels unchanged. Global variant displaced the threshold-measured horizon by up to 6 px and changed 125712 lower-plate pixel samples across the sequence.",
+    "productionUse": "Map critical frame edges from original shot before setting up displacement. In shots with forced reframing or actual camera perspective changes, measure relative to shot-specific anchors, not a universal fixed horizontal position."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unionvfx.com/work/poor-things/",
+      "accessed": "2026-12-10",
+      "medium": "credited VFX studio case study",
+      "notes": "Union on distinct sky/ocean elements, Chris Parks as reference, and matching scale between sky/ocean/miniatures and sets."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awn.com/vfxworld/perfectly-imperfect-vfx-poor-things",
+      "accessed": "2026-12-10",
+      "medium": "firsthand VFX supervisor interview",
+      "notes": "Simon Hughes describes horizon-fixed rendered content, 2D and displacement movement, and keeping deliberate anomalies."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ffmpeg.org/ffmpeg-codecs.html#FFV1",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation",
+      "notes": "Original results come from independent FFV1 render/decode readback, not the feature film or documentation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Union and its supervisor distinguish stylized material motion from horizon registration in the referenced account.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original FFV1 frame bytes matched and the selected anchor was displaced up to 6 px only in the global negative control; upper change matched between variants.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-POOR-THINGS-FIXED-HORIZON-UNCANNY-SKY",
+    "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Render three treatments including a no-warp baseline. On color material use a manually tracked edge or precomputed label mask, and check moving shot, occlusion and foreground interaction before review. Include first, midpoint and last frame plus peak displacement.",
+  "limitations": [
+    "High-contrast synthetic proxy; results quantify pixel protection, not believability or viewer orientation.",
+    "No reconstruction of production footage, in-camera practical equipment setup or Studio validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

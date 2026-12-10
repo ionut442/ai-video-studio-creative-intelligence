@@ -2117,3 +2117,9 @@
 - Added 1 candidate and improved 1. Library total: 628 unique records.
 - Four original FFV1 frame-ID renders measured drift from per-duration rounding, while one separate sub-frame marker demonstrated that a low drift result can still lose an event.
 - [Batch manifest](Manifests/2026-12-10-350.json) · [Local validation queue](Research-Queue/2026-12-10-350.json)
+
+## CI-20261210-351 · 2026-12-10 · Separate a stable scenic register from atmospheric distortion
+
+- Added 2 candidates and improved 0. Library total: 630 unique records.
+- Union's firsthand Poor Things case and interviews paired with 42 decoded original frames; the masked warp preserved the horizon and lower plate while the global negative control moved the edge. No original playback claimed.
+- [Batch manifest](Manifests/2026-12-10-351.json) · [Local validation queue](Research-Queue/2026-12-10-351.json)

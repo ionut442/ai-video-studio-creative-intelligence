@@ -1,0 +1,83 @@
+{
+  "id": "REF-POOR-THINGS-FIXED-HORIZON-UNCANNY-SKY",
+  "recordType": "reference",
+  "title": "Poor Things: a stable scenic register can carry uncanny motion",
+  "summary": "The design and VFX teams combined different scenic methods, including painted backdrops, miniature environments and designed moving skies. Union's supervisor describes a fixed-horizon setup with separately animated atmospheric material.",
+  "categories": [
+    "cinematography",
+    "compositing",
+    "production design"
+  ],
+  "dimensions": [
+    "stylized atmosphere",
+    "register",
+    "miniature integration",
+    "controlled imperfection"
+  ],
+  "knowledge": {
+    "distinguish": "The projects cited in scenic-display references use display backgrounds for light and context. This case is specifically about deciding which visual cues must stay geometrically anchored and which can visibly depart from realism.",
+    "attribution": "Production designers Shona Heath and James Price; cinematographer Robbie Ryan; Union supervisor Simon Hughes. Union credits the inky stylistic references to artist Chris Parks in its case study.",
+    "creativeDecision": "A horizon or architectural baseline supports orientation, even if the chromatic or fluid atmosphere deliberately feels physically unusual. A fixed horizon in a supplied plate does not prove that the horizon never moves in the photographed scene or final film."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unionvfx.com/work/poor-things/",
+      "accessed": "2026-12-10",
+      "medium": "credited VFX studio case study",
+      "notes": "Union on distinct sky/ocean elements, Chris Parks as reference, and matching scale between sky/ocean/miniatures and sets."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awn.com/vfxworld/perfectly-imperfect-vfx-poor-things",
+      "accessed": "2026-12-10",
+      "medium": "firsthand VFX supervisor interview",
+      "notes": "Simon Hughes describes horizon-fixed rendered content, 2D and displacement movement, and keeping deliberate anomalies."
+    },
+    {
+      "id": "S3",
+      "url": "https://mande.net/btl/awards/poor-things-james-price-shona-heath-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production designers interview",
+      "notes": "Shona Heath and James Price distinguish painted, spatial practical and illuminated surfaces and designed skies."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hughes describes standing up horizon-fixed renders with separate abstract movement and the creative choice to retain some visible irregularity.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The production designers describe different scenic techniques for Lisbon and the ship and treating sky design as a separate task.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Ways to make a filmed or synthetic environment surreal without losing spatial orientation include varying atmospheric texture while protecting chosen registration marks.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOCK-SCENIC-REGISTER-AND-WARP-ATMOSPHERE",
+    "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For a brand-neutral original miniature or rotoscoped stage, designate the horizon, feet and one push-in edge as anchors before designing a cloud field. Compare same base with no motion, controlled background-only undulation and a global warp negative control. Review across intended shots before building a bigger setup.",
+  "limitations": [
+    "Firsthand reports, no film, BTS footage or stills directly viewed in this pass.",
+    "No verified production measurements, shot timings, layer masks, installation instructions or inferential claims about the finished compositing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

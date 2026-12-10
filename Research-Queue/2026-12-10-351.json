@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-351",
+  "queue": [
+    {
+      "id": "Q-20261210-351-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-POOR-THINGS-FIXED-HORIZON-UNCANNY-SKY"
+      ],
+      "reason": "Check scenery and stylized sky motion on an authorized presentation without inferring compositing methods from frames alone.",
+      "completionEvidence": "Note edition and shot-specific direct observations independently of studio testimony."
+    },
+    {
+      "id": "Q-20261210-351-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LOCK-SCENIC-REGISTER-AND-WARP-ATMOSPHERE"
+      ],
+      "reason": "Compare tracked visual anchors and background motion in a moving shot from an original miniature or animation.",
+      "completionEvidence": "Save decoded debug masks, A/B contact sheets and reviewer notes."
+    }
+  ]
+}
