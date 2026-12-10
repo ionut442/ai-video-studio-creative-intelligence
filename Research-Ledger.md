@@ -869,3 +869,9 @@
 - Added 1 candidates and improved 1. Library total: 350 unique records.
 - Separated encoded video, player selection, static fallback and interface motion. No player or deliverables modified.
 - [Batch manifest](Manifests/2026-12-10-142.json) · [Local validation queue](Research-Queue/2026-12-10-142.json)
+
+## CI-20261210-143 · 2026-12-10 · Bait: keep the type grid recognizable while changing what reads
+
+- Added 2 candidates and improved 0. Library total: 352 unique records.
+- Compared two maker-gallery panels and documented an original readable-stop test. No playback accessed, matching frames measured or test rendered.
+- [Batch manifest](Manifests/2026-12-10-143.json) · [Local validation queue](Research-Queue/2026-12-10-143.json)

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-143",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BAIT-LAYERED-TITLE-VISIBILITY",
+      "type": "reference",
+      "path": "References/REF-BAIT-LAYERED-TITLE-VISIBILITY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FILTERED-GRID-READ-STATE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-FILTERED-GRID-READ-STATE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-143.json",
+  "schema": "Schemas/record.schema.json"
+}

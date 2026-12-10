@@ -1,0 +1,71 @@
+{
+  "id": "REF-BAIT-LAYERED-TITLE-VISIBILITY",
+  "recordType": "reference",
+  "title": "Bait: one title field, different readable identities",
+  "summary": "Pentagram describes a single coded type layout in which a changing filter exposes selected words. In public gallery states, a distinct high-contrast message coexists with suppressed letters.",
+  "categories": [
+    "main titles",
+    "motion design",
+    "multilingual graphics"
+  ],
+  "dimensions": [
+    "type grid",
+    "colour filtration",
+    "semantic selection",
+    "release variants"
+  ],
+  "knowledge": {
+    "credits": "Pentagram partners Luke Powell and Jody Hudson-Powell with Alice Sherwin, Harrie Yoo and Ceri Stock; collaboration with Riz Ahmed and Left Handed Films, per studio page.",
+    "locators": [
+      "Lime/gray-green diagonal gallery image; dark spaced series name at the right of the lime field above the diagonal.",
+      "Pale/orange diagonal gallery image immediately before the single-composition pull quote; dark prominent row on the orange side and still-multicolour shapes in the row above."
+    ],
+    "design": "Track identity and information separately. The design keeps the grid as a recognisable setting while changing which message the contrast directs the audience to read. Pentagram also describes adapting the language to locator cards."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/bait",
+      "accessed": "2026-12-10",
+      "medium": "first-party credit and two directly inspected still states",
+      "notes": "Case text plus lime and orange diagonal gallery panels; no motion player accessed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One lime panel makes the spaced title read dark against a bright layer while other letters are faint or overlapped. An orange panel gives a short letter sequence dark visual priority while other characters remain part of the background grid.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Pentagram explains that colour filters and a shared composition select episode terminology, referencing theatre colour scrollers and secret-message reveals.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Changing foreground intelligibility while spatial structure stays recognizable can communicate a change of interpretation rather than a brand reset.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-FILTERED-GRID-READ-STATE",
+    "TEC-RTL-SHAPED-REVEAL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use separate isolated studies for the low-contrast field and the fully legible phrase. Retain the same spatial grammar across title and functional locator, but prefer a clean locator if wayfinding is at risk.",
+  "limitations": [
+    "Two published still states only, not consecutive frames. Embedded playback asked for additional cookies and was not accessed; no exact filtering implementation, subtitle timing or music inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,73 @@
+{
+  "id": "TEC-FILTERED-GRID-READ-STATE",
+  "recordType": "technique",
+  "title": "Give a filtered type grid a non-ambiguous reading state",
+  "summary": "Build an optional conceal/reveal treatment around one properly legible phrase rather than relying on chromatic noise and a lucky viewing condition.",
+  "categories": [
+    "motion typography",
+    "title design",
+    "delivery QA"
+  ],
+  "dimensions": [
+    "contrast hierarchy",
+    "letter collision",
+    "retained text",
+    "filter design"
+  ],
+  "knowledge": {
+    "stages": [
+      "Write an independent clean phrase before making the coded composite; title and location content go in distinct properties. Put competing letters in a decorative layer with no essential content. Shape any actual Arabic or other joining script before revealing it as a block.",
+      "Keep position fixed while changing foreground prominence. Compare a masked wash with a simple opacity reveal, keeping the final state identical. Use only one readable priority at the resting pose.",
+      "Check color master, a grayscale viewing simulation and final compressed preview at minimum size. Compare whether adjacent decorative letters accidentally combine into a misleading word. Supply a direct, lower-motion or no-filter clean state when decorative steps compete with reading."
+    ],
+    "acceptance": "At first view, readers repeat the intended phrase rather than reporting the random grid, confirm the relevant script remains intact, and still identify the information when the colour-coded cue is absent."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/bait",
+      "accessed": "2026-12-10",
+      "medium": "title designer case study",
+      "notes": "One layout can host multiple selective readings."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color",
+      "accessed": "2026-12-10",
+      "medium": "W3C web understanding document",
+      "notes": "Use-of-colour principle; applied here as an original graphic test, not a video compliance assertion."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a filter and lettering system that can move information between concealed and exposed states.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean-title control and a compressed output comparison can identify when the reveal is visual ornament rather than a useful semantic transition.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BAIT-LAYERED-TITLE-VISIBILITY",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+    "TEC-MOVING-PLATE-TITLE-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Start with a still A/B for exact phrase recognition before trying movement. If low contrast in the non-reading layer causes bleed at the final bitrate, reduce it or omit decorative characters around the required phrase.",
+  "limitations": [
+    "No demo, color-vision simulation or encoded output reviewed here. This is not a reenactment of the studio’s method or claim about quantitative thresholds."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

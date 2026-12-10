@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-143",
+  "queue": [
+    {
+      "id": "Q-20261210-143-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BAIT-LAYERED-TITLE-VISIBILITY"
+      ],
+      "reason": "No consent-gated embed accessed.",
+      "completionEvidence": "Permitted version and timestamps documenting actual transitions and stable states."
+    },
+    {
+      "id": "Q-20261210-143-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FILTERED-GRID-READ-STATE"
+      ],
+      "reason": "No original grid rendered or reader study run.",
+      "completionEvidence": "Direct and filtered versions with matched read state, grayscale/low-bandwidth checks and fluent-reader review where applicable."
+    }
+  ]
+}
