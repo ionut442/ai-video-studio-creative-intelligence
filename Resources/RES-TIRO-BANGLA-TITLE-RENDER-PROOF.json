@@ -1,0 +1,81 @@
+{
+  "id": "RES-TIRO-BANGLA-TITLE-RENDER-PROOF",
+  "recordType": "resource",
+  "title": "Tiro Bangla: a pinned font fixture for Bangla title renders",
+  "summary": "Use a versioned Bengali family to expose clipping, fallback and native shaping differences across screen graphics; verify the exact package rather than judging by a browser specimen.",
+  "categories": [
+    "Typography",
+    "Resources"
+  ],
+  "dimensions": [
+    "Bangla fonts",
+    "title preflight",
+    "font deployment"
+  ],
+  "knowledge": {
+    "choice": "Tiro Typeworks describes a literary design based on historical type proportions and manuscript construction, with upright and italic variants. A text/display fit is a creative hypothesis, not a guarantee of tiny-caption performance.",
+    "package": "Record the exact distribution, release, file checksum, variant and licensing notice separately from the rendered MP4. An editable template or bundled font is a separate deliverable from burned-in text.",
+    "proof": "Use a fluent-reader-approved title set with a conjunct, pre-base vowel sign, above and below marks, numerals and a Latin brand fragment. Render in the final title engine at actual display size. Duplicate with an allowed fallback to see whether box and line breaks stay stable.",
+    "failure": "If two engines shape differently, do not rasterize all copy by default. Keep the approved source copy and tool-specific rendered references, and accept a baked graphic only where editability is not required."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.tiro.com/fonts/tiro-bangla",
+      "accessed": "2026-12-10",
+      "medium": "type designer specimen and provenance",
+      "notes": "Foundry documents design origins and upright/italic companion."
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/google/fonts/blob/main/ofl/tirobangla/OFL.txt",
+      "accessed": "2026-12-10",
+      "medium": "distributed font license text",
+      "notes": "Font-specific Google Fonts package notice states SIL OFL 1.1."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/2024/DNOTE-beng-lreq-20240709/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Bengali layout draft note",
+      "notes": "Grounds the planned orthographic grouping cases."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The foundry documents the family’s literary origins and its italic companion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "This checked package identifies SIL Open Font License 1.1.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A font-specific final-engine test can expose unexpected fallback and clipping before a motion title is delivered.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE",
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "RES-AE-MIXED-SCRIPT-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Pin the actual file revision and preserve the matching license notice. Compare static title and motion hold in target engines, at both target aspect ratios. Log glyph fallback, mark clipping, paragraph reflow and a fluent reviewer’s acceptance.",
+  "limitations": [
+    "No font installed or rendered in this pass. Foundry specimen and license text were inspected; compatibility, version parity and quality are unverified.",
+    "Record is not a license grant or a recommendation about an actual modified redistribution."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

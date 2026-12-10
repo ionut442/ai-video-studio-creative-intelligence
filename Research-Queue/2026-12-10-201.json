@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-201",
+  "queue": [
+    {
+      "id": "Q-20261210-201-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TIRO-BANGLA-TITLE-RENDER-PROOF"
+      ],
+      "reason": "Check the pinned font in a real title export across target engines.",
+      "completionEvidence": "Versioned font notice, cross-engine frame pairs and fluent review at display size."
+    }
+  ]
+}

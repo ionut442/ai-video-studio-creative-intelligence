@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 39,
+  "total": 40,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1365,6 +1365,42 @@
         "https://mochachailab.com/portfolio/decalcomania/",
         "https://mochachailab.com/about/",
         "https://mochachailab.com/terms-of-use/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "bangla-type-foundry-dhaka",
+      "name": "Bangla Type Foundry type research and terminology",
+      "url": "https://banglatypefoundry.com/",
+      "groups": [
+        "craft",
+        "curated"
+      ],
+      "disciplines": [
+        "Bangla typography",
+        "type design",
+        "lettering",
+        "creative research"
+      ],
+      "contentCategories": "Foundry site, Bengali and English letterform terminology, type research and custom branding context.",
+      "searchAndFilters": "Browse named articles and category pages; no specialized research API verified.",
+      "productionCredits": "Use the individual article byline or project credit instead of attributing all work to the same person.",
+      "writtenEvidence": "Reviewed the official studio overview, terminology article and existence of a separate foundry EULA.",
+      "visualEvidence": "No shaped specimen visually inspected in this pass.",
+      "audiovisualEvidence": "No clips played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API substantiated through targeted search."
+      },
+      "access": "Public references, no font downloads, paid service or customer account used.",
+      "licensing": "Foundry terms and per-font license are distinct from article access. Review exact intended delivery; don't infer asset reuse from public viewing.",
+      "researchValue": "Find firsthand Bengali design vocabulary and culturally specific candidate type systems without treating one foundry's choice as a universal rule.",
+      "limitations": "Not a universal nomenclature standard, bundling authorization or repository of cleared footage.",
+      "evidenceUrls": [
+        "https://banglatypefoundry.com/",
+        "https://banglatypefoundry.com/letterform-nomenclature/",
+        "https://banglatypefoundry.com/eula/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

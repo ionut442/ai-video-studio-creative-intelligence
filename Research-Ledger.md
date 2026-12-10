@@ -1217,3 +1217,9 @@
 - Added 2 candidates and improved 0. Library total: 439 unique records.
 - Added a short pickup-window playbook and a replacement dialogue placement test based on a firsthand Bangladesh production-sound interview and official Adobe controls. No audio inspected.
 - [Batch manifest](Manifests/2026-12-10-200.json) · [Local validation queue](Research-Queue/2026-12-10-200.json)
+
+## CI-20261210-201 · 2026-12-10 · Tiro Bangla: pin font versions and check shaped motion titles
+
+- Added 1 candidate and improved 0. Library total: 440 unique records.
+- Added a documented open-font fixture and verified Bangla Type Foundry for research discovery, separating unrelated licensing and source evidence. No downloads or renders.
+- [Batch manifest](Manifests/2026-12-10-201.json) · [Local validation queue](Research-Queue/2026-12-10-201.json)
