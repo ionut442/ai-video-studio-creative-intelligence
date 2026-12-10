@@ -1073,3 +1073,9 @@
 - Added 1 candidate and improved 1. Library total: 401 unique records.
 - Added an original cross-department playbook grounded in first-person sound and director accounts; the film reference now distinguishes material and auditory workflows.
 - [Batch manifest](Manifests/2026-12-10-176.json) · [Local validation queue](Research-Queue/2026-12-10-176.json)
+
+## CI-20261210-177 · 2026-12-10 · Before, Now & Then: test character access independently from colour
+
+- Added 2 candidates and improved 0. Library total: 403 unique records.
+- Compared two published compositions with firsthand camera and design accounts; queued a controlled foreground-versus-grade fixture.
+- [Batch manifest](Manifests/2026-12-10-177.json) · [Local validation queue](Research-Queue/2026-12-10-177.json)

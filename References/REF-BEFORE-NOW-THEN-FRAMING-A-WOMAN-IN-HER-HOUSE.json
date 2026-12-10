@@ -1,0 +1,95 @@
+{
+  "id": "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE",
+  "recordType": "reference",
+  "title": "Before, Now & Then: frame domestic closeness through layers that withhold access",
+  "summary": "Kamila Andini and Batara Goempar describe contrasting the protagonist’s apparent comfort with a sense of enclosure, using composition and layered materials rather than a blanket loss of colour.",
+  "categories": [
+    "cinematography",
+    "production design",
+    "Indonesia",
+    "character viewpoint"
+  ],
+  "dimensions": [
+    "frame-within-frame",
+    "domestic geography",
+    "texture",
+    "character access"
+  ],
+  "knowledge": {
+    "contributors": "Trigon lists director Kamila Andini, cinematographer Batara Goempar, production designer Vida Sylvia and editor Ahmad Fesdi Anggoro.",
+    "locators": "Trigon title page → 2×2 gallery between genres and credits, upper-left and upper-right thumbnails. No playing trailer or opening images from the adjacent product material.",
+    "intent": "Andini describes internal conflict, domestic enclosure through added frames, and feeling close while retaining some distance. Goempar describes choosing translucent curtaining, coloured production design and wardrobe rather than simply desaturating.",
+    "transfer": "Use a line, frame edge or reflected layer to create distance only when it serves character access. Keep the surface or gesture needed for plot legible."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/kamila-andini-before-now-and-then/",
+      "accessed": "2026-12-10",
+      "medium": "first-person director interview",
+      "notes": "Andini discusses reframing the house around Nana and conversation with design/camera."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/news-en/arris-large-format-system-magnifies-before-now-then/301112-301112",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer Q&A published by the camera maker",
+      "notes": "Goempar describes textural and colour contrast and predominantly static capture."
+    },
+    {
+      "id": "S3",
+      "url": "https://trigon-film.org/en/films/before-now-then/",
+      "accessed": "2026-12-10",
+      "medium": "public distributor credits and two directly inspected gallery thumbnails",
+      "notes": "Film credits and top-row examples; web presentation is not a calibrated image."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Upper-left gallery image: a pale foreground edge frames a seated person in white, with a second person and the darker interior behind.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Upper-right gallery image: repeated nearby faces appear across vertical divisions, with a blurred foreground figure at one edge.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Andini and Goempar both describe building emotional distance through composition and tactile layers rather than a lone post colour effect.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A decorative foreground can become a story constraint, but its effect depends on where it sits relative to information the viewer must recover.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DOMESTIC-FRAME-ACCESS-VERSUS-DECOR",
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give an original doorway scene the same base colours in two treatments. Add enclosure with framing layers in one; change only grade in the other. Compare perceived access and clarity.",
+  "limitations": [
+    "Two static gallery thumbnails only; no time, lens choice for these specific shots, exact reflection method, release grade or audio inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

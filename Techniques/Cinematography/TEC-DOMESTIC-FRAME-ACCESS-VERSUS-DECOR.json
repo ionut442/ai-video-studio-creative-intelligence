@@ -1,0 +1,64 @@
+{
+  "id": "TEC-DOMESTIC-FRAME-ACCESS-VERSUS-DECOR",
+  "recordType": "technique",
+  "title": "Show less access to a character without simply draining the scene’s colour",
+  "summary": "A foreground plane can make a comfortable interior feel less accessible even when faces and props are still legible. Test compositional distance separately from technical exposure or grading.",
+  "categories": [
+    "cinematography",
+    "production design",
+    "creative proof"
+  ],
+  "dimensions": [
+    "layering",
+    "emotion without symbolism defaults",
+    "foreground occupancy",
+    "coverage"
+  ],
+  "knowledge": {
+    "setup": "Stage a benign original greeting inside a room that is meant to look inviting. Use a door jamb or cloth edge and one readable expression or meaningful hand action; avoid using real likenesses without authority.",
+    "passes": [
+      "A: clean camera angle at the same intended subject size, without foreground obstruction.",
+      "B: retain a visible foreground frame with the same base exposure, costume and action; reposition slightly to retain the key expression.",
+      "C: if desired, repeat A with a muted grade to see whether it changes atmosphere without producing the same distance."
+    ],
+    "pass": "An unprompted reviewer can name the action in all versions but describes a different level of intimacy or permeability in B. If they only say the frame looks blocked, reduce foreground weight or allow a clearer emergence near the desired moment.",
+    "tradeoff": "In a dense room, props, reflection and foreground can all become equal competitors. Use one dominant enclosure cue, preserve a readable face or gesture, and declutter the other layers."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/kamila-andini-before-now-and-then/",
+      "accessed": "2026-12-10",
+      "medium": "first-person framing discussion",
+      "notes": "The original project’s design question motivates the controlled comparison."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/news-en/arris-large-format-system-magnifies-before-now-then/301112-301112",
+      "accessed": "2026-12-10",
+      "medium": "first-person cinematographer colour/texture discussion",
+      "notes": "Small differences in real layering versus desaturation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two matched compositions and an optional grade-only control help separate perceived distance from lack of scene brightness or colour.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE",
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Keep screen positions and lighting notes per pass. Compare in story order and as isolated stills; record whether an audience needs an unobstructed coverage shot to retain clarity.",
+  "limitations": [
+    "Original prompt and QA, no fixture or optical setup measured. This is not a claim that the reference used the three-pass test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

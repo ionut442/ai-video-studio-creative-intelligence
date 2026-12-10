@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-177",
+  "queue": [
+    {
+      "id": "Q-20261210-177-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE"
+      ],
+      "reason": "Only two static distributor images and documentation.",
+      "completionEvidence": "Authorized release locators and comparison of access, movement and tone."
+    },
+    {
+      "id": "Q-20261210-177-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DOMESTIC-FRAME-ACCESS-VERSUS-DECOR"
+      ],
+      "reason": "No owned camera test.",
+      "completionEvidence": "Same blocking and lighting with clean, layered and grade-only variants, scored separately."
+    }
+  ]
+}

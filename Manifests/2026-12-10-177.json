@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-177",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE",
+      "type": "reference",
+      "path": "References/REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DOMESTIC-FRAME-ACCESS-VERSUS-DECOR",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-DOMESTIC-FRAME-ACCESS-VERSUS-DECOR.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-177.json",
+  "schema": "Schemas/record.schema.json"
+}
