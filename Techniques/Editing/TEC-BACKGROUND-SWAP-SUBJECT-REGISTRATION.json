@@ -1,0 +1,73 @@
+{
+  "id": "TEC-BACKGROUND-SWAP-SUBJECT-REGISTRATION",
+  "recordType": "technique",
+  "title": "Register a subject while deliberately changing its world",
+  "summary": "Preserve a chosen subject pose anchor across a hard cut, while making scene identity unmistakably different. Distinguish this from hiding a cut or matching everything.",
+  "categories": [
+    "editing",
+    "motion design",
+    "cinematography"
+  ],
+  "dimensions": [
+    "spatial registration",
+    "designed discontinuity",
+    "gesture",
+    "background"
+  ],
+  "knowledge": {
+    "shotPlan": [
+      "Before filming or drawing, identify the main anchor: eye level, a hand silhouette or the center of a distinctive object.",
+      "Use a locked safe camera or original layered illustration; compare anchor location, size, rotation and orientation in the outgoing and incoming crop.",
+      "Preserve enough subject relationship to make the background change deliberate. Make the environmental difference readable using one high-level difference rather than adding three competing effects.",
+      "Compare a deliberately offset anchor to see what the continuity cue contributes. Check the first and last frame around the join with frame stepping and at playback speed."
+    ],
+    "limitsOfMatch": "Do not force alignment if it trims an expression, distorts posture, or changes the direction of an intended movement. A slight deliberate offset may be better when the goal is alarm or change of viewpoint.",
+    "acceptance": "The viewer identifies the same subject and cleanly observes the changed surrounding state instead of describing an arbitrary posture jump."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://letterboxd.com/sightsoundmag/film/sherlock-jr/",
+      "medium": "firsthand Keaton interview",
+      "notes": "Describes preserving one performer registration across different settings.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Sherlock-Jr_Vance.pdf#page=1",
+      "medium": "institutional film essay",
+      "notes": "Places the documented device in a film built around a shifting screen environment.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Keaton describes one set-change gag structured around matching the same subject position.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Anchor an identifiable shape and let that continuity support a revealing environment mismatch.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SHERLOCK-JR-POSE-REGISTRATION",
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a tabletop figurine or original animation. Create three environments, match a safe inert subject across a cut, and compare matched versus consciously offset variants.",
+  "limitations": [
+    "No local renders or subject-response tests. Exact alignment is scene-specific and does not imply perfect continuity."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

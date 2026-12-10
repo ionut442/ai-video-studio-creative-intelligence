@@ -713,3 +713,9 @@
 - Added 1 candidate and improved 1. Library total: 312 unique records.
 - Used Adobe's matte source and polarity documentation, added a coverage fixture, and improved the traveling-edge handoff.
 - [Batch manifest](Manifests/2026-12-10-116.json) · [Local validation queue](Research-Queue/2026-12-10-116.json)
+
+## CI-20261210-117 · 2026-12-10 · Registered subject, changing world: a safe practical Keaton comparison
+
+- Added 2 candidates and improved 0. Library total: 314 unique records.
+- Used a republished firsthand interview and registry context to document the registration premise. Queued local safe examples without replicating physical set action.
+- [Batch manifest](Manifests/2026-12-10-117.json) · [Local validation queue](Research-Queue/2026-12-10-117.json)

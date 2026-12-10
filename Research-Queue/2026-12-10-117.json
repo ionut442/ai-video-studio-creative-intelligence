@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-117",
+  "queue": [
+    {
+      "id": "Q-20261210-117-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SHERLOCK-JR-POSE-REGISTRATION"
+      ],
+      "reason": "No authorized version was played.",
+      "completionEvidence": "Exact version and directly observed adjacent registration samples."
+    },
+    {
+      "id": "Q-20261210-117-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-BACKGROUND-SWAP-SUBJECT-REGISTRATION"
+      ],
+      "reason": "No original figure or background swap rendered.",
+      "completionEvidence": "Original matched and offset variants plus first-viewer identification of subject continuity and change."
+    }
+  ]
+}

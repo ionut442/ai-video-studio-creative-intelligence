@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-117",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-SHERLOCK-JR-POSE-REGISTRATION",
+      "type": "reference",
+      "path": "References/REF-SHERLOCK-JR-POSE-REGISTRATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-BACKGROUND-SWAP-SUBJECT-REGISTRATION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-BACKGROUND-SWAP-SUBJECT-REGISTRATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-117.json",
+  "schema": "Schemas/record.schema.json"
+}

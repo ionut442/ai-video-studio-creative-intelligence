@@ -1,0 +1,68 @@
+{
+  "id": "REF-SHERLOCK-JR-POSE-REGISTRATION",
+  "recordType": "reference",
+  "title": "Sherlock Jr. — make the subject the stable layer during a world change",
+  "summary": "In a republished firsthand interview, Buster Keaton describes measuring his position relative to camera so the scenery could change while the on-screen performer remained visually registered.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "film history"
+  ],
+  "dimensions": [
+    "match cut",
+    "character registration",
+    "spatial discontinuity",
+    "visual gag"
+  ],
+  "knowledge": {
+    "documented": "Keaton described securing the same on-screen body location and height between separate sets, using marks and physical measurement. The archival essay identifies Elgin Lessley and Byron Houck as cinematography collaborators.",
+    "reading": "The productive mismatch is in the surroundings. The viewer's ability to recognize the same figure and gesture makes the background jump intelligible.",
+    "scope": "This is a non-stunt compositional study, not a reconstruction of other sequences or performances in the film."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://letterboxd.com/sightsoundmag/film/sherlock-jr/",
+      "medium": "publisher-reposted first-person interview",
+      "notes": "Sight and Sound account republishes Gillett and Blue's Winter 1965/66 exchange with Keaton on the position match.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Sherlock-Jr_Vance.pdf#page=1",
+      "medium": "Library of Congress film registry essay",
+      "notes": "Provides film setup and cinematography credits. No print or on-screen sequence examined here.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Keaton reports measuring the performer’s on-screen registration so the set could change while the figure occupied the same position.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable performer can turn a dramatic spatial discontinuity into a coherent event rather than a continuity error.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-BACKGROUND-SWAP-SUBJECT-REGISTRATION",
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the concept in an original stationary tabletop animation or safe studio exercise, with designed world changes behind a neutral figure. Do not copy film scenarios or physical action.",
+  "limitations": [
+    "No motion, duration, soundtrack or actual offset measured; reference describes attributed method, not camera diagnostics."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
