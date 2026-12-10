@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-45",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "RES-ATENTIONAL-CONTINUITY-TEST",
+      "type": "resource",
+      "path": "Resources/RES-ATENTIONAL-CONTINUITY-TEST.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CUT-ATTENTION-HANDOFF",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CUT-ATTENTION-HANDOFF.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOVEMENT-MATCH",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MOVEMENT-MATCH.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "queue": "Research-Queue/2026-12-10-45.json",
+  "schema": "Schemas/record.schema.json"
+}

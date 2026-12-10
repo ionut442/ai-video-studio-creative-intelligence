@@ -1,0 +1,64 @@
+{
+  "id": "RES-ATENTIONAL-CONTINUITY-TEST",
+  "recordType": "resource",
+  "title": "Smith’s attentional continuity theory as an editorial test lens",
+  "summary": "Attention and expectation can connect discontinuous viewpoints, but perceived continuity is not proof of accurate geography.",
+  "categories": [
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "attention",
+    "continuity",
+    "research"
+  ],
+  "knowledge": {
+    "author": "Tim J. Smith",
+    "scope": [
+      "match action",
+      "entrances/exits",
+      "shot/reverse shot",
+      "point-of-view editing"
+    ],
+    "usefulDistinction": "Whether a viewer predicts the incoming subject is separable from whether they accurately reconstruct the surrounding space."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ualresearchonline.arts.ac.uk/id/eprint/21187/",
+      "medium": "original research repository abstract",
+      "notes": "Tim J. Smith’s theory and scope.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://era.ed.ac.uk/items/c87b95f9-4f49-4ce1-8989-5c8e36f35358",
+      "medium": "author’s doctoral abstract",
+      "notes": "Experimental example of edge occlusion and anticipated reappearance.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Smith argues that perceptual expectations can be matched across a cut without a fully coherent spatial representation. His thesis abstract describes an edge-occlusion study and the role of expected reappearance.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the research to form a testable editorial hypothesis, not a rule that requires all salient action to be centred.",
+  "limitations": [
+    "Abstracts inspected; no full replication, shot analysis or eye tracking."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

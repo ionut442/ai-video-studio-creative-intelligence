@@ -281,3 +281,9 @@
 - Added 3 candidates and improved 0. Library total: 175 unique records.
 - Inspected three process or film images across two creator accounts. Separates short title cycles from whole-film loops; no artifact timing inferred.
 - [Batch manifest](Manifests/2026-12-10-44.json) · [Local validation queue](Research-Queue/2026-12-10-44.json)
+
+## CI-20261210-45 · 2026-12-10 · Cutting attention: a readable handoff is not a map
+
+- Added 2 candidates and improved 1. Library total: 177 unique records.
+- Adds a research resource and first-view fixture, and strengthens movement-match QA without treating viewer reports as eye tracking.
+- [Batch manifest](Manifests/2026-12-10-45.json) · [Local validation queue](Research-Queue/2026-12-10-45.json)

@@ -31,7 +31,8 @@
     "commonMistakes": "Repeated contact, doubled beats, stray jumps in position; using a wipe to mask a poor join.",
     "qualityChecks": [
       "Watch muted at 1×, then frame-step the cut.",
-      "Confirm the gaze lands on the intended subject without recoil."
+      "Confirm the gaze lands on the intended subject without recoil.",
+      "Ask what the viewer noticed first and, if geography matters to the edit, separately verify their spatial understanding. Do not equate reported noticing with measured gaze."
     ]
   },
   "sources": [
@@ -60,7 +61,8 @@
   "relatedIds": [
     "REF-JAPAN-NEONS-SAKURAS",
     "REF-NIKE-AIR-MAX",
-    "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "TEC-CUT-ATTENTION-HANDOFF"
   ],
   "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
   "implementation": "Mark a physical phase in both takes, such as hand contact with a handle. Match the tracked subject's position and direction; cut during action and slip the incoming clip to audition overlap. Keep this a hard cut before evaluating whether additional transition work is necessary.",
@@ -71,5 +73,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

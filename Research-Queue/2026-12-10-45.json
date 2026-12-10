@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-45",
+  "queue": [
+    {
+      "id": "Q-20261210-45-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-ATENTIONAL-CONTINUITY-TEST",
+        "TEC-CUT-ATTENTION-HANDOFF",
+        "TEC-MOVEMENT-MATCH"
+      ],
+      "reason": "Run a three-variant object handoff screening with separate comprehension and geography questions.",
+      "completionEvidence": "Three original clips, marked focal handoff and independent first-view responses."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "TEC-CUT-ATTENTION-HANDOFF",
+  "recordType": "technique",
+  "title": "Edit the next thing to notice, not just the next shot",
+  "summary": "Decide whether each cut should carry attention forward or visibly redirect it, and test that the fact the viewer needs survives the change.",
+  "categories": [
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "gaze guidance",
+    "edit test",
+    "plot clarity"
+  ],
+  "knowledge": {
+    "fields": [
+      "outgoing subject and cue",
+      "incoming subject and position",
+      "expected location/time or intentional mismatch",
+      "required fact",
+      "distraction competing for the first read"
+    ],
+    "variants": [
+      "Continue: place the reappearing subject where the motion or offscreen cue prepares viewers to look.",
+      "Redirect: prepare a new focal region with an eyeline, geometry, sound or a quiet hold.",
+      "Reset: if actual spatial understanding is needed, add a reference view instead of relying on attention alone."
+    ],
+    "acceptance": [
+      "First-time viewer reports the intended fact without frame stepping.",
+      "If scene geography matters, reviewer can place actors or objects after watching.",
+      "When surprise is intentional, the viewer can separate surprise from confusion."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ualresearchonline.arts.ac.uk/id/eprint/21187/",
+      "medium": "original research repository abstract",
+      "notes": "Tim J. Smith’s theory and scope.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://era.ed.ac.uk/items/c87b95f9-4f49-4ce1-8989-5c8e36f35358",
+      "medium": "author’s doctoral abstract",
+      "notes": "Experimental example of edge occlusion and anticipated reappearance.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An action can continue cleanly even if the viewer cannot reconstruct where it happened. Assess visual attention and geography separately.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-ATENTIONAL-CONTINUITY-TEST",
+    "TEC-MOVEMENT-MATCH",
+    "TEC-SPORTS-DIRECTION-RESET"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Film a simple hand passing an object across two angles. Compare expected-position continuity, a deliberately cued attention redirect and a reset with a wider frame. Keep story and audio identical; score the noticed fact and spatial recall separately.",
+  "limitations": [
+    "First-view reports are comprehension evidence, not measurements of eye position. No fixture run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
