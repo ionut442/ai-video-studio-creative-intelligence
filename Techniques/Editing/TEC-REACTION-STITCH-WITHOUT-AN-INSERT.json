@@ -1,0 +1,70 @@
+{
+  "id": "TEC-REACTION-STITCH-WITHOUT-AN-INSERT",
+  "recordType": "technique",
+  "title": "Test a reaction stitch before adding a coverage cut",
+  "summary": "Use a short temporary composite to see whether a stronger reaction can fit the exact staging of the chosen base take, then compare it against an honest alternative.",
+  "categories": [
+    "editing",
+    "production",
+    "compositing QA"
+  ],
+  "dimensions": [
+    "performance",
+    "occlusion",
+    "continuity",
+    "dialogue sync"
+  ],
+  "knowledge": {
+    "setup": [
+      "Record two original takes with the same camera placement, fixed exposure and one narrow change in the observer’s reaction. Start with a locked camera and clean division; keep original sync and source IDs.",
+      "Mark the cue, reaction onset and return to neutral, and align by those events rather than by slate alone. Prefer a seam through stationary negative space; do not sever shared shadows, touch, reflections or overlapping bodies.",
+      "Screen three cuts: base take, stitch and a real motivated cutaway if available. Keep dialogue/source bed constant as far as the fixture allows."
+    ],
+    "failure": "Abandon the stitch when handheld parallax is mismatched, an object or shadow crosses the seam, a visible mouth contradicts the soundtrack, or the new reaction changes what a viewer thinks was heard.",
+    "acceptance": "Blind reviewers identify the intended shift with no perceived split, repeated gesture or sync error, and the assembly retains source takes, timing, temp status and handoff note."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.frame.io/2020/01/13/parasite-design-and-vfx/",
+      "accessed": "2026-12-10",
+      "medium": "production editor interview",
+      "notes": "Yang explains selective performance composites and temp VFX references."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/using/track-mattes-and-traveling-mattes.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe help",
+      "notes": "Matte dependencies and coverage mechanics; not a claim about a specific film shot."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Published production testimony describes selective blending of performances.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched three-way review can separate improvement in acting from novelty or the relief of adding a cut.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PARASITE-EDITORIAL-PERFORMANCE-STITCH",
+    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Make the smallest reversible temp on owned rushes. Supply base and donor take IDs, a marked contact/eye trace and the unchanged reference, then permit a normal cut when it tells the story better.",
+  "limitations": [
+    "Unexecuted test. Not a substitute for adequate coverage, performance consent, or source verification; no guaranteed recovery for moving shots."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

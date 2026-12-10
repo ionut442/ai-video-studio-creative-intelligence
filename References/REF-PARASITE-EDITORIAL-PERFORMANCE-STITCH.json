@@ -1,0 +1,87 @@
+{
+  "id": "REF-PARASITE-EDITORIAL-PERFORMANCE-STITCH",
+  "recordType": "reference",
+  "title": "Parasite: use an editorial composite to preserve the stronger reaction",
+  "summary": "Jinmo Yang describes a selective alternative to depending on one entirely ideal take: preview a within-shot performance stitch only when it preserves the intended staging.",
+  "categories": [
+    "South Korean cinema",
+    "film editing",
+    "invisible visual effects"
+  ],
+  "dimensions": [
+    "reaction selection",
+    "performance direction",
+    "coverage",
+    "handoff"
+  ],
+  "knowledge": {
+    "film": "Parasite (2019), directed by Bong Joon Ho; editor Yang Jinmo; DP Hong Kyung Pyo; production design Lee Ha Jun; VFX supervision Hong Jeong Ho, as credited by Criterion.",
+    "decision": [
+      "The most technically complete take may not contain the strongest performance for each member of an ensemble.",
+      "A temporary comp tells VFX what timing and reaction the cut needs. It is not approval of the matte, continuity or production image.",
+      "Treat storyboards as shot intent. Verify the footage and the dramatic turn rather than copying the board timing mechanically."
+    ],
+    "contrast": "Shot selection changes the cut; a performance stitch keeps the chosen shot but changes a localized action. An insert remains a legitimate answer when it clarifies information rather than hiding a seam."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.frame.io/2020/01/13/parasite-design-and-vfx/",
+      "accessed": "2026-12-10",
+      "medium": "editor interview at Frame.io",
+      "notes": "The tools are only as good as the user; Yang discusses selective stitches and sending a rough After Effects reference to the VFX facility."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.slashfilm.com/571929/parasite-editor-interview/",
+      "accessed": "2026-12-10",
+      "medium": "first-person editor Q&A",
+      "notes": "Yang discusses shot-level storyboarding, dailies and searching for emotional material within the supplied takes."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/films/30619-parasite",
+      "accessed": "2026-12-10",
+      "medium": "official distributor credit page",
+      "notes": "Credits and format; no feature or supplement viewed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Yang reports that an earlier performance can be combined with a take otherwise suited to the planned setup, and that he used such effects sparingly.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Yang describes differences in the details and available length of shots compared to boards, even when the sequence of setups tracks closely.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A preview should show the intended reaction and uninterrupted staging to VFX, not just identify a preferred alternate take.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-REACTION-STITCH-WITHOUT-AN-INSERT",
+    "PLB-BLOCKING-PERSPECTIVE-AB"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Before trying a stitch, write the one change to the story beat, such as a delayed reaction. Compare the selected take with the proposed comp at identical framing, then confirm the resulting interaction still reads.",
+  "limitations": [
+    "No feature frames, take histories or final stitch inspected. No identification of individual stitched shots, frame counts, or proprietary settings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

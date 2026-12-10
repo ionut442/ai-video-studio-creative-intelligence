@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-132",
+  "queue": [
+    {
+      "id": "Q-20261210-132-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PARASITE-EDITORIAL-PERFORMANCE-STITCH"
+      ],
+      "reason": "No authorized commentary or final sequence compared.",
+      "completionEvidence": "Source/version and locators with documented shot attribution; do not infer stitching from invisibility."
+    },
+    {
+      "id": "Q-20261210-132-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REACTION-STITCH-WITHOUT-AN-INSERT"
+      ],
+      "reason": "No composite rendered.",
+      "completionEvidence": "Blind notes and matched base/stitched/cutaway exports; no visible or audible seam."
+    }
+  ]
+}

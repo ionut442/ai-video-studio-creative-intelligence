@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-132",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PARASITE-EDITORIAL-PERFORMANCE-STITCH",
+      "type": "reference",
+      "path": "References/REF-PARASITE-EDITORIAL-PERFORMANCE-STITCH.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REACTION-STITCH-WITHOUT-AN-INSERT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-REACTION-STITCH-WITHOUT-AN-INSERT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-132.json",
+  "schema": "Schemas/record.schema.json"
+}

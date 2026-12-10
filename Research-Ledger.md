@@ -803,3 +803,9 @@
 - Added 1 candidate and improved 0. Library total: 332 unique records.
 - Used first-party delivery documentation to distinguish menu labels from decoded content. Queued local and permitted preview checks only.
 - [Batch manifest](Manifests/2026-12-10-131.json) · [Local validation queue](Research-Queue/2026-12-10-131.json)
+
+## CI-20261210-132 · 2026-12-10 · Parasite: build a temporary composite around an editorial decision
+
+- Added 2 candidates and improved 0. Library total: 334 unique records.
+- Used Yang’s first-person accounts and distributor credits; queued an original continuity test. No feature playback, audio or executed comps.
+- [Batch manifest](Manifests/2026-12-10-132.json) · [Local validation queue](Research-Queue/2026-12-10-132.json)
