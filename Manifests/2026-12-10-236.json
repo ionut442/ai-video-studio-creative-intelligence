@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-236",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-RIGAS-LILAC-SENSORY-REACTION-AND-SOURCE-VOICE",
+      "type": "reference",
+      "path": "References/REF-RIGAS-LILAC-SENSORY-REACTION-AND-SOURCE-VOICE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-UNRECORDABLE-SENSE-REACTION-TEST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-UNRECORDABLE-SENSE-REACTION-TEST.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-236.json",
+  "schema": "Schemas/record.schema.json"
+}

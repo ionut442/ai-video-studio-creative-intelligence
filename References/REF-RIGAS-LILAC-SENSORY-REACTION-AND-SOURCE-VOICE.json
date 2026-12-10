@@ -1,0 +1,76 @@
+{
+  "id": "REF-RIGAS-LILAC-SENSORY-REACTION-AND-SOURCE-VOICE",
+  "recordType": "reference",
+  "title": "Riga’s Lilac: depict a sense the medium cannot record directly",
+  "summary": "Lizete Upīte’s interview-based drawn docufiction focuses on responses to smell. Its credited performance, real place audio and designed sound are useful reminders that sensory evocation does not have to mean literal capture.",
+  "categories": [
+    "Motion-Design",
+    "Editing",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "sensory storytelling",
+    "docufiction",
+    "source and performance"
+  ],
+  "knowledge": {
+    "fact": "The producer describes interviews underlying the film, and the filmmaker labels it docufiction. Credits separately name voice performers, field audio and post-production roles; those lists do not establish which exact words came from an interview or a performed line.",
+    "transfer": "Design reactions, spacing and scene perspective to imply a sensory event safely. Distinguish whose perception is being dramatized from what the world objectively proves.",
+    "status": "Keep records of authorial drawings, consenting performers and sound bed sources rather than claiming an on-location recording captured a non-recordable sensation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://atomart.lv/en/rigas-lilac",
+      "accessed": "2026-12-10",
+      "medium": "first-party co-producer project notes",
+      "notes": "Describes interview-based animation on how people react to smell."
+    },
+    {
+      "id": "S2",
+      "url": "https://lizete.berta.me/riga-s-lilac/team/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director’s team listing",
+      "notes": "Separately identifies actors, location recording, Foley and sound design."
+    },
+    {
+      "id": "S3",
+      "url": "https://atomart.lv/assets/rigas-cerini/presskit_rigas_lilac_eng.pdf#page=3",
+      "accessed": "2026-12-10",
+      "medium": "first-party press kit credits, page 3",
+      "notes": "Corroborates roles for Riga ambient recordings, voice recording, Foley and mix."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The project describes a sensory subject based on interviews and published credits identify separate performers and sound roles.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A changing reaction can establish that a character senses something before a graphic or line identifies it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-UNRECORDABLE-SENSE-REACTION-TEST",
+    "PLB-PLACE-CHARACTER-THREE-RECOGNITION-CUES",
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With owned animation or consenting performers, make a scene suggesting the aroma of a fictional kettle without releasing any scent. Compare a staged reaction with an optional designed audio cue and a purely descriptive title.",
+  "limitations": [
+    "Written sources only; no timing, film, sound samples, interview permissions or quote-to-actor mappings verified. No scent, irritant or exposure needed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

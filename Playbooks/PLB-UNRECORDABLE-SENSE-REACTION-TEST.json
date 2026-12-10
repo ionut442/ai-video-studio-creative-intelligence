@@ -1,0 +1,76 @@
+{
+  "id": "PLB-UNRECORDABLE-SENSE-REACTION-TEST",
+  "recordType": "playbook",
+  "title": "Test a sensory event through reactions, not literal representation",
+  "summary": "For smell, warmth or texture implied through a screen, compare whether a reaction, an environmental clue or a graphic gets the intended idea across without presenting subjective perception as fact.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "performance",
+    "motion language",
+    "sound design"
+  ],
+  "knowledge": {
+    "versions": [
+      "Keep one neutral environment, subject path and overall time. Version A uses reaction only; B adds an innocuous original sound or scene clue; C uses a plainly labeled illustrative graphic.",
+      "Do not synthesize physical exposure. Use original sketches and safe objects as the whole exercise.",
+      "Review the intended sensation first, then whether the viewer thought it was the character’s perspective, verified part of the world or illustration."
+    ],
+    "gate": "If the viewer dismisses the sensory reaction as arbitrary or reads a metaphor as documented fact, change performance perspective or disclosure before adding effects."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://atomart.lv/en/rigas-lilac",
+      "accessed": "2026-12-10",
+      "medium": "first-party co-producer project notes",
+      "notes": "Describes interview-based animation on how people react to smell."
+    },
+    {
+      "id": "S2",
+      "url": "https://lizete.berta.me/riga-s-lilac/team/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director’s team listing",
+      "notes": "Separately identifies actors, location recording, Foley and sound design."
+    },
+    {
+      "id": "S3",
+      "url": "https://atomart.lv/assets/rigas-cerini/presskit_rigas_lilac_eng.pdf#page=3",
+      "accessed": "2026-12-10",
+      "medium": "first-party press kit credits, page 3",
+      "notes": "Corroborates roles for Riga ambient recordings, voice recording, Foley and mix."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The film’s documentation distinguishes interview basis from visibly constructed animation and separately credited sound work.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A short A/B/C comparison distinguishes affect and proof when the medium cannot provide a literal sensory channel.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RIGAS-LILAC-SENSORY-REACTION-AND-SOURCE-VOICE",
+    "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a simple original series of three experimental outputs. At comfortable volume, compare audience descriptions of cause, sensation and viewpoint in each; give equivalent compact text or description where the intended use needs it.",
+  "limitations": [
+    "Original fixture unrun and no physical analog exposure or misleading quote attribution involved."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

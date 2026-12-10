@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-236",
+  "queue": [
+    {
+      "id": "Q-20261210-236-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-RIGAS-LILAC-SENSORY-REACTION-AND-SOURCE-VOICE",
+        "PLB-UNRECORDABLE-SENSE-REACTION-TEST"
+      ],
+      "reason": "Check whether viewer reads sensation and viewpoint independently.",
+      "completionEvidence": "Safe original staged variants, consented source map and listener/reader notes."
+    }
+  ]
+}

@@ -1427,3 +1427,9 @@
 - Added 2 candidates and improved 0. Library total: 498 unique records.
 - Read producer and filmmaker sources and inspected one labeled publicity still. Added an original place-recognition proof; no film or sound played.
 - [Batch manifest](Manifests/2026-12-10-235.json) · [Local validation queue](Research-Queue/2026-12-10-235.json)
+
+## CI-20261210-236 · 2026-12-10 · Riga’s Lilac: separate sensory evocation from source evidence
+
+- Added 2 candidates and improved 0. Library total: 500 unique records.
+- Added a documented Latvian audiovisual case and harmless original perception fixture. Written sources only; no images or audio claimed.
+- [Batch manifest](Manifests/2026-12-10-236.json) · [Local validation queue](Research-Queue/2026-12-10-236.json)
