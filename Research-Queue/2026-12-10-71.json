@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-71",
+  "queue": [
+    {
+      "id": "Q-20261210-71-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-URS-RECHER-LOCAL-CAP-FILL",
+        "REF-PAPARO-PRECISION-IN-BLACK",
+        "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+      ],
+      "reason": "Still highlights cannot validate label readability during a product move.",
+      "completionEvidence": "Three time-stamped frames from a matched video move and a play-through for reflection continuity."
+    }
+  ]
+}

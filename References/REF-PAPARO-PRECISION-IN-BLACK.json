@@ -1,0 +1,72 @@
+{
+  "id": "REF-PAPARO-PRECISION-IN-BLACK",
+  "recordType": "reference",
+  "title": "Precision in Black: sculpt a watch with selective highlights",
+  "summary": "A dark product can remain largely dark while carefully placed reflections describe its profile, face and crown.",
+  "categories": [
+    "product cinematography",
+    "lighting",
+    "still photography"
+  ],
+  "dimensions": [
+    "rim separation",
+    "specular highlight",
+    "macro depth"
+  ],
+  "knowledge": {
+    "maker": "Aquilino Paparo; Next Studio 77.",
+    "stillOnly": "The photographer describes focus stacking to extend usable focus in one still, not a way to film a moving shot."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://broncolor.swiss/news/how-to-precision-in-black",
+      "medium": "photographer's process text",
+      "notes": "Aquilino Paparo on sculpting individual edges and using a still-photography focus stack.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://broncolor.swiss/assets/img/Learn-articles/How-to-photos/Aquilino-Paparo-Precision-in-black/_contentWithShareBar13/AP_Precision_in_black_Final.jpeg?site=default&transformId=4568",
+      "medium": "directly inspected finished photo",
+      "notes": "Watch hero image, credited to Aquilino Paparo.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Paparo describes a side/rear main light, a restrained edge highlight and separate local accents.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The photo shows a bright border on the left of the dark face, a lighter diagonal band across the dial, and a small bright circular crown to the right.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The brightest edge is allowed to give dimension without requiring the whole dark surface to lift.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-URS-RECHER-LOCAL-CAP-FILL",
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the still as a balance of contour, readable face and component accent. For practical moving shots, test depth and follow-focus independently rather than promising still-image focus stacking.",
+  "limitations": [
+    "Selected still, not replayed action.",
+    "No measured exposure or video rig test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

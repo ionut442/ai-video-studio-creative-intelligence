@@ -1,0 +1,78 @@
+{
+  "id": "TEC-REFLECTIVE-HERO-SHOT-SWEEP",
+  "recordType": "technique",
+  "title": "Check the entire reflection sweep, not just the product hero frame",
+  "summary": "For a reflective product, assign a continuous source to the surface shape and a separate control for any label or component that must stay readable.",
+  "categories": [
+    "product cinematography",
+    "lighting"
+  ],
+  "dimensions": [
+    "highlight path",
+    "surface definition",
+    "label legibility"
+  ],
+  "knowledge": {
+    "testVariants": [
+      "Keep exposure and angle fixed; change rectangle orientation",
+      "Keep the best reflector position; move subject or camera through planned endpoints",
+      "Replace broad fill with a small localized accent only if necessary"
+    ],
+    "accept": "No highlight crosses essential lettering at the wrong moment, no unintended reflection gives away the set, and the surface still reads as glossy."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://thesocieties.net/blog/2024/04/18/how-to-light-glass-bottles-photography-lighting-for-shiny-surfaces/",
+      "medium": "photographer's first-person tutorial",
+      "notes": "Shows why rotating a rectangular source changes highlight placement on a curved surface.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://broncolor.us/stories/how-to-photograph-a-black-object-on-a-dark-background/",
+      "medium": "photographer's process text",
+      "notes": "Urs Recher on separating body gradation, background treatment and a targeted cap fill.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://broncolor.swiss/news/how-to-precision-in-black",
+      "medium": "photographer's process text",
+      "notes": "Aquilino Paparo on sculpting individual edges and using a still-photography focus stack.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The still-photo examples show that source orientation and tightly targeted accents change reflected shapes or brightness differently from broad exposure changes.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Transfer by testing timed trajectories with a stable continuous source, not by copying still-light power or focus stacking.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-URS-RECHER-LOCAL-CAP-FILL",
+    "REF-PAPARO-PRECISION-IN-BLACK",
+    "PLB-PRODUCT-METAPHOR-PROOF"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Shoot a short controlled motion with an owned glossy item and a generic mark. Log baseline, mid-sweep and endpoint at fixed exposure. Compare before and after the smallest necessary source adjustment, and check encoded highlight and label detail.",
+  "limitations": [
+    "Still-photo sources do not validate movement recipes.",
+    "No purchase, specific light fixture or laboratory is required for a small test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

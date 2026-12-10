@@ -437,3 +437,9 @@
 - Added 3 candidates and improved 0. Library total: 244 unique records.
 - Compared two stills with primary cinematographer, creator and set-designer accounts. Separated stylized perceived scale from joining physical miniature and live-action layers. Next: rotate craft references and production flows.
 - [Batch manifest](Manifests/2026-12-10-70.json) · [Local validation queue](Research-Queue/2026-12-10-70.json)
+
+## CI-20261210-71 · 2026-12-10 · Reflective product lighting: contour, accents and highlight travel
+
+- Added 3 candidates and improved 0. Library total: 247 unique records.
+- Compared one setup image and one finished product still. Used creator accounts and queued a distinct test for the transfer from still photography to video. Next: rotate editorial or graphic styles.
+- [Batch manifest](Manifests/2026-12-10-71.json) · [Local validation queue](Research-Queue/2026-12-10-71.json)

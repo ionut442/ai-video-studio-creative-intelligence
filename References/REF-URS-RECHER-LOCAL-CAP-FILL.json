@@ -1,0 +1,76 @@
+{
+  "id": "REF-URS-RECHER-LOCAL-CAP-FILL",
+  "recordType": "reference",
+  "title": "Urs Recher: reflect fill into one component",
+  "summary": "A black perfume bottle is described with separate decisions for the background glow, the curve of the body and the cap.",
+  "categories": [
+    "product cinematography",
+    "lighting",
+    "still photography"
+  ],
+  "dimensions": [
+    "reflection geometry",
+    "localized fill",
+    "background separation"
+  ],
+  "knowledge": {
+    "roles": [
+      "Background pool",
+      "diffused body reflection",
+      "small mirror returning main light to the cap"
+    ],
+    "constraint": "Do not flood the side intended to remain black when the cap alone lacks definition."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://broncolor.us/stories/how-to-photograph-a-black-object-on-a-dark-background/",
+      "medium": "photographer's process text",
+      "notes": "Urs Recher on separating body gradation, background treatment and a targeted cap fill.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://broncolor.us/product_images/uploaded_images/how-to-photograph-a-black-object-on-a-dark-background-bts.jpg",
+      "medium": "directly inspected setup still",
+      "notes": "Narrow process image of diffuser, object, panel and table illumination.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Recher reports using a precisely positioned flat mirror for the cap instead of broader white fill.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The setup photo shows a large bright source and translucent panel at left, a dark small object on a low support above an illuminated spot, and a narrow upright panel near it.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For a moving shot, a fill that is precise at the hero frame should be checked for edge pop or loss during the move.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PAPARO-PRECISION-IN-BLACK",
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Assign a separate role to background, body and label or cap. Use a card or shaped reflected source for accents, then assess movement on the brightest local area without changing the grade.",
+  "limitations": [
+    "Setup still only, not the finished photo or a video lighting test.",
+    "Original reference uses still photography."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
