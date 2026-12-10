@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-214",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING",
+      "type": "reference",
+      "path": "References/REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING.json",
+      "version": 1
+    },
+    {
+      "id": "RES-CAVALRY-SEED-CONTEXT-REVIEW",
+      "type": "resource",
+      "path": "Resources/RES-CAVALRY-SEED-CONTEXT-REVIEW.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-214.json",
+  "schema": "Schemas/record.schema.json"
+}

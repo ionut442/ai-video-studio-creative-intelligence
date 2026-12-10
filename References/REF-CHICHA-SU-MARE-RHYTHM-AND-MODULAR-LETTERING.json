@@ -1,0 +1,72 @@
+{
+  "id": "REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING",
+  "recordType": "reference",
+  "title": "Chicha Su Mare: separate the festival’s rhythm from its graphic variation",
+  "summary": "Henri Barrett Studio’s Peruvian festival identity links expressive lettering and modular surfaces to musical energy. Use that as a prompt to separate authored rhythmic accents from replaceable visual variation.",
+  "categories": [
+    "Motion-Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "festival identity",
+    "kinetic typography",
+    "pattern systems"
+  ],
+  "knowledge": {
+    "documented": "The maker portfolio identifies a motion-led festival language and credits Darwin Pacheco. In the indexed award-entry text, the team describes using Cavalry for randomized patterns and gradients, with text deformation coupled to sound design.",
+    "transfer": "Keep the readable hold and major phrase changes fixed. Vary texture, gradient or accent shape between approved instances, rather than allowing all letters to wander independently.",
+    "scope": "The publicity text describes what the team intended; it is not evidence that any exact frame, beat, seed, deformation amount or software node made it to the final delivery."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.behance.net/gallery/242653929/Chicha-Su-Mare-Festival",
+      "accessed": "2026-12-10",
+      "medium": "studio-published portfolio metadata",
+      "notes": "Credits Henri Barrett Studio and motion designer Darwin Pacheco; describes the Peruvian festival’s approach."
+    },
+    {
+      "id": "S2",
+      "url": "https://ladawards.org/2026/en/page/ganadores-profesionales-2025?nomination=3169-modelo-cero",
+      "accessed": "2026-12-10",
+      "medium": "indexed organizer catalogue text for Festival Chicha Su Mare",
+      "notes": "The index contains the named team’s submission account of music-led motion, randomized pattern/gradient workflow and kinetic type; the live catalogue sometimes redirects."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio identifies the modular typography-led identity and the motion designer.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The indexed entry attributes procedural patterns and music-informed timing to the producer, without exposing project controls.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Anchoring readable text while varying subordinate graphics can retain a musical identity across a festival’s repeated formats.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-CAVALRY-SEED-CONTEXT-REVIEW",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design an original wordmark/track pair with an approved reading window, an accented transformation and one subordinate variable. Compare aligned and unaligned accents plus multiple subordinate variants without changing the core timing.",
+  "limitations": [
+    "Written maker and indexed organizer evidence only; no visuals/audio inspected. Organizer live page may redirect. No copying of cultural graphics, letterforms or music."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

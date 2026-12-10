@@ -1,0 +1,76 @@
+{
+  "id": "RES-CAVALRY-SEED-CONTEXT-REVIEW",
+  "recordType": "resource",
+  "title": "Cavalry: record random seeds and context before approving a reusable motion variant",
+  "summary": "A seed is one part of reproducibility: indexed inputs, connected layers and the allowed ranges also decide what a procedural system outputs.",
+  "categories": [
+    "Motion-Design",
+    "Resources"
+  ],
+  "dimensions": [
+    "procedural motion",
+    "seeded variation",
+    "handoff QA"
+  ],
+  "knowledge": {
+    "controls": [
+      "Define which assets are fixed: readable name, landing position and duration. Limit randomized values to subordinate patterns or other reviewed ranges.",
+      "Record render/tool version, seed, layer-seed toggle, duplicate count and the mapping/order of input shapes.",
+      "Compare the same seed with the same graph twice, then with one reorder and one changed count. Treat context-induced changes as expected until intentionally frozen or remapped."
+    ],
+    "failures": "Reject a seed that collides with protected text, obscures safe areas, or makes old approved output impossible to reproduce. Archive exact approved renders independently of further graph edits."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cavalry.studio/docs/nodes/behaviours/random/",
+      "accessed": "2026-12-10",
+      "medium": "official Cavalry node documentation",
+      "notes": "Documents seed, layer-dependent variation and ranges."
+    },
+    {
+      "id": "S2",
+      "url": "https://cavalry.studio/docs/getting-started/key-concepts/context/",
+      "accessed": "2026-12-10",
+      "medium": "official Cavalry documentation",
+      "notes": "Describes how Duplicator index feeds the random behavior and changes outcomes."
+    },
+    {
+      "id": "S3",
+      "url": "https://cavalry.studio/docs/nodes/utilities/layer-seed/",
+      "accessed": "2026-12-10",
+      "medium": "official Cavalry layer seed documentation",
+      "notes": "Explains that per-layer values can vary through a connected utility."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cavalry documents that duplicate index can alter seed behavior and that layer-specific seed handling changes values across connections.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched-seed export after rearranging inputs is a useful context-drift test, not a determinism guarantee.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "If an authorized existing copy is available, set up an original pattern behind protected text, export twice without changes, then vary context while pinning the seed. Compare rendered frames and save a seed/context manifest.",
+  "limitations": [
+    "No software installed or run and no subscription or particular edition assumed. Project/version portability is unverified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

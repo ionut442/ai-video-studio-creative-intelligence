@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-214",
+  "queue": [
+    {
+      "id": "Q-20261210-214-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-CHICHA-SU-MARE-RHYTHM-AND-MODULAR-LETTERING",
+        "RES-CAVALRY-SEED-CONTEXT-REVIEW"
+      ],
+      "reason": "Check that the read window and approved variation survive graph changes.",
+      "completionEvidence": "Two matching renders, changed-context comparison, fixed typography markers and a seed/context note."
+    }
+  ]
+}

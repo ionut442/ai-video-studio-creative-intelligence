@@ -1295,3 +1295,9 @@
 - Added 2 candidates and improved 0. Library total: 459 unique records.
 - Added Colombian sound research, an original score/no-score comparison, and verified Proimágenes for specialist credits. No audio heard.
 - [Batch manifest](Manifests/2026-12-10-213.json) · [Local validation queue](Research-Queue/2026-12-10-213.json)
+
+## CI-20261210-214 · 2026-12-10 · Chicha Su Mare: fix the rhythmic read and vary the modular field
+
+- Added 2 candidates and improved 0. Library total: 461 unique records.
+- Added Peruvian motion-typography research and a documented Cavalry variant handoff; written/metadata evidence only, no software use or media playback.
+- [Batch manifest](Manifests/2026-12-10-214.json) · [Local validation queue](Research-Queue/2026-12-10-214.json)
