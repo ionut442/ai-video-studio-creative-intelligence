@@ -1,0 +1,83 @@
+{
+  "id": "PLB-MOTION-IDENTITY-TWO-TREATMENTS",
+  "recordType": "playbook",
+  "title": "Choose a motion-identity treatment: sound or system",
+  "summary": "On the same 12-second original brief, prototype phrase-responsive type and silent grid-constrained type, then choose based on viewing conditions and message comprehension.",
+  "categories": [
+    "motion identity",
+    "production methodology"
+  ],
+  "dimensions": [
+    "creative direction",
+    "typography",
+    "sound",
+    "composition"
+  ],
+  "knowledge": {
+    "brief": "One title, one location/date, and a 16:9 plus 9:16 end deliverable. Use original assets and a cleared track.",
+    "workflow": [
+      "Define fixed information hierarchy and static key art before motion.",
+      "A: hold informational type; respond only during two authored musical phrases.",
+      "B: retain the family grid; shift dividers while preserving glyphs; return to stable lockup.",
+      "Compare muted and with sound, at small size and from arbitrary entry points. Score recall, brand coherence, reading continuity and render repeatability."
+    ],
+    "decisionRule": "Choose A when the score is available and meaningful; prefer B when playback is silent, interrupted or location-specific. Reject both if a static control has materially better recall.",
+    "delivery": "Capture editable cue map and grid parameters, safe stills and constraints for handoff."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wearecollins.com/case-studies/san-francisco-symphony/",
+      "medium": "studio case study",
+      "notes": "Art direction and sound-responsive typography",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://studiodumbar.com/work/cities-in-motion",
+      "medium": "studio case study",
+      "notes": "Grid and custom type construction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.pentagram.com/work/mit-media-lab/story",
+      "medium": "studio case study",
+      "notes": "Grid and family of monograms",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The cases document distinct creative triggers: musical response, a changing typographic grid, and a fixed construction shared across institutional marks.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "On the same 12-second original brief, prototype phrase-responsive type and silent grid-constrained type, then choose based on viewing conditions and message comprehension.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-PHRASE-RESPONSIVE-TYPE",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "REF-SF-SYMPHONY",
+    "REF-CITIES-IN-MOTION",
+    "REF-MIT-MEDIA-LAB"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "On the same 12-second original brief, prototype phrase-responsive type and silent grid-constrained type, then choose based on viewing conditions and message comprehension.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

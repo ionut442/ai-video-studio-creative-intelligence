@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1.0",
+  "updated": "2026-12-10",
+  "totalUniqueRecords": 33,
+  "counts": {
+    "reference": 8,
+    "technique": 15,
+    "resource": 7,
+    "style": 2,
+    "playbook": 1
+  },
+  "batches": [
+    {
+      "id": "PILOT-001",
+      "path": "Manifests/pilot.json"
+    },
+    {
+      "id": "CI-20261210-01",
+      "path": "Manifests/2026-12-10-01.json"
+    }
+  ]
+}

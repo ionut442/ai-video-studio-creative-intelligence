@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-01",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 3,
+    "technique": 5,
+    "resource": 2,
+    "style": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-SF-SYMPHONY",
+      "type": "reference",
+      "path": "References/REF-SF-SYMPHONY.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CITIES-IN-MOTION",
+      "type": "reference",
+      "path": "References/REF-CITIES-IN-MOTION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-MIT-MEDIA-LAB",
+      "type": "reference",
+      "path": "References/REF-MIT-MEDIA-LAB.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-BOUNDED-FONT-AXIS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-BOUNDED-FONT-AXIS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-AUDIO-ENVELOPE-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-AUDIO-ENVELOPE-TYPE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOVING-GRID-GLYPHS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MOVING-GRID-GLYPHS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-IDENTITY-STATE-GATES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-IDENTITY-STATE-GATES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WIDTH-BUDGET-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-WIDTH-BUDGET-TYPE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-ROBOTO-FLEX-AXES",
+      "type": "resource",
+      "path": "Resources/RES-ROBOTO-FLEX-AXES.json",
+      "version": 1
+    },
+    {
+      "id": "RES-REMOTION-AUDIO-AXES",
+      "type": "resource",
+      "path": "Resources/RES-REMOTION-AUDIO-AXES.json",
+      "version": 1
+    },
+    {
+      "id": "STY-PHRASE-RESPONSIVE-TYPE",
+      "type": "style",
+      "path": "Styles/STY-PHRASE-RESPONSIVE-TYPE.json",
+      "version": 1
+    },
+    {
+      "id": "STY-GRID-CONSTRAINED-IDENTITY",
+      "type": "style",
+      "path": "Styles/STY-GRID-CONSTRAINED-IDENTITY.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-MOTION-IDENTITY-TWO-TREATMENTS",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MOTION-IDENTITY-TWO-TREATMENTS.json",
+      "version": 1
+    }
+  ],
+  "updatedRecords": [
+    {
+      "id": "REF-DIA-SMLXL",
+      "type": "reference",
+      "path": "References/REF-DIA-SMLXL.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-01.json",
+  "schema": "Schemas/record.schema.json"
+}

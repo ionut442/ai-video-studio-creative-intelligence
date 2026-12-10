@@ -8,4 +8,13 @@
 - Source-inspected code and documentation were assessed for practical use without running external scripts. Open Edits assets are not needed, Remotion skills reuse rights remain unverified, and locally installed APIs and privacy behavior were not tested.
 - Duplicates: no duplicate IDs within the pilot; overlap with the authoritative studio catalog is unknown until dry-run mapping. No examples from the local studio were imported.
 - Priorities: local schema mapping and deduplication, Webflow and Tomorrowland playback logs, original three-card and editing A/B fixtures. Then validate the remaining references and widen the palette of makers and production approaches.
-- Recurring work: not scheduled.
+- No recurring work during the pilot.
+
+## CI-20261210-01 · 2026-12-10 · Responsive and grid-led typography
+
+- Added 13 candidates: 3 references, 5 techniques, 2 resources, 2 styles and 1 comparative playbook. Improved 1 record, DIA Studio's smlXL, with a clearly labeled comparison and cross-links. Library total: 33 unique records.
+- Contrasts: San Francisco Symphony (sound-responsive expression); Cities in Motion (changing letter/grid relationships); MIT Media Lab (a fixed construction reused across a family). The latter is a static design comparator, not a verified video.
+- Investigated CSS/OpenType axis behavior, Roboto Flex's published axes and licensing, and Remotion's audio visualization APIs. Added a silent-vs-musical production decision playbook.
+- First-party written evidence only for this batch. No new audiovisual observations, measured render timings, downloaded media or executed external code.
+- Six local checks queued, including matched-brief A/B comparisons. Continue next with less-represented sound and documentary editing practices; revisit eclectic motion later through shape systems and mixed media.
+- Batch: [manifest](Manifests/2026-12-10-01.json) · [validation queue](Research-Queue/2026-12-10-01.json)

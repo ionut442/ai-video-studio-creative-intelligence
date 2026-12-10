@@ -1,0 +1,56 @@
+{
+  "id": "REF-MIT-MEDIA-LAB",
+  "recordType": "reference",
+  "title": "Pentagram: MIT Media Lab identity",
+  "summary": "Use a fixed grid to diversify a family without losing the system; add timing as a separate layer for an original motion adaptation.",
+  "categories": [
+    "research institution identity",
+    "graphic system"
+  ],
+  "dimensions": [
+    "grid",
+    "typography",
+    "brand family"
+  ],
+  "knowledge": {
+    "focus": "Static comparator for variable typography: geometry can be the identity while movement remains optional.",
+    "localReview": "Review original still applications for shared topology, visual mass and marker uniqueness. Do not present this record as a verified motion example."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/mit-media-lab/story",
+      "medium": "studio case study",
+      "notes": "Grid and family of monograms",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Pentagram reports deriving a monogram and marks for 23 research groups from the same seven-by-seven grid.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a fixed grid to diversify a family without losing the system; add timing as a separate layer for an original motion adaptation.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "TEC-IDENTITY-STATE-GATES"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "Use a fixed grid to diversify a family without losing the system; add timing as a separate layer for an original motion adaptation.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

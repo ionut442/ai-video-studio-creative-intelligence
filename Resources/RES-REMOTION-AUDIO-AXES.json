@@ -1,0 +1,71 @@
+{
+  "id": "RES-REMOTION-AUDIO-AXES",
+  "recordType": "resource",
+  "title": "Remotion audio data to variable-type controls",
+  "summary": "Use the existing Remotion installation to generate an original one-axis motion test. Store an editable cue list and sampled or smoothed response values separately.",
+  "categories": [
+    "implementation",
+    "audio motion"
+  ],
+  "dimensions": [
+    "audio spectrum",
+    "deterministic timing"
+  ],
+  "knowledge": {
+    "material": "Audio Visualization bar-spectrum example; adapt data mapping, not the appearance.",
+    "success": "Use privately cleared music, ensure rest frames and check repeatability across render FPS; if version APIs differ, supply the envelope as authored JSON."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.remotion.dev/docs/audio/visualization",
+      "medium": "official tool docs",
+      "notes": "Frame-local spectrum and audio data loading",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/visualize-audio",
+      "medium": "official API docs",
+      "notes": "Frame-indexed spectrum inputs",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.remotion.dev/license",
+      "medium": "official terms",
+      "notes": "Separate runtime terms to evaluate",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Remotion documents loading audio data and deriving a frame-local spectrum, which can drive a parameter other than a chart.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use the existing Remotion installation to generate an original one-axis motion test. Store an editable cue list and sampled or smoothed response values separately.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-AUDIO-ENVELOPE-TYPE",
+    "STY-PHRASE-RESPONSIVE-TYPE"
+  ],
+  "licensing": "Link only; verify runtime terms and music/font rights before production.",
+  "implementation": "Use the existing Remotion installation to generate an original one-axis motion test. Store an editable cue list and sampled or smoothed response values separately.",
+  "limitations": [
+    "Documentation reviewed independently; no source code reused or executed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

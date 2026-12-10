@@ -1,0 +1,77 @@
+{
+  "id": "STY-GRID-CONSTRAINED-IDENTITY",
+  "recordType": "style",
+  "title": "Grid-constrained generative identity",
+  "summary": "Produce related identity variants from a small set of grid rules; expand expression by changing the grid or variant rule, not by adding decoration.",
+  "categories": [
+    "motion identity",
+    "out of home",
+    "event graphics"
+  ],
+  "dimensions": [
+    "grid",
+    "typography",
+    "motion",
+    "rhythm",
+    "art direction"
+  ],
+  "knowledge": {
+    "creativeDimensions": {
+      "layout": "Common coordinate model, fixed margins",
+      "type": "Modular stroke relationships and protected counters",
+      "rhythm": "Unhurried lockup, bounded variation, unobtrusive seam",
+      "colour": "Stable contrast across variants",
+      "sound": "Optional; identification must work silently"
+    },
+    "use": "Multi-location identity, conference tracks, event signage and interstitials.",
+    "avoid": "Long text, complex scripts without bespoke support and contexts where a flexible lockup harms recognition.",
+    "quality": "Nine different inputs still read as one family; odd-length words fit; static crops retain the visual logic."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://studiodumbar.com/work/cities-in-motion",
+      "medium": "studio case study",
+      "notes": "Grid and custom type construction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.pentagram.com/work/mit-media-lab/story",
+      "medium": "studio case study",
+      "notes": "Grid and family of monograms",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cities in Motion uses a mutable grid with adapted letters; MIT uses one grid as the invariant basis of a static family.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Produce related identity variants from a small set of grid rules; expand expression by changing the grid or variant rule, not by adding decoration.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CITIES-IN-MOTION",
+    "REF-MIT-MEDIA-LAB",
+    "TEC-MOVING-GRID-GLYPHS",
+    "TEC-IDENTITY-STATE-GATES"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "Produce related identity variants from a small set of grid rules; expand expression by changing the grid or variant rule, not by adding decoration.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

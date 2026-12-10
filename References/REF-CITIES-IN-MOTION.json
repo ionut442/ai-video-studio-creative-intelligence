@@ -1,0 +1,56 @@
+{
+  "id": "REF-CITIES-IN-MOTION",
+  "recordType": "reference",
+  "title": "Studio Dumbar: Cities in Motion",
+  "summary": "Animate the typographic constraints rather than stretching finished artwork; preserve a familiar name as the system changes.",
+  "categories": [
+    "public screen",
+    "motion typography"
+  ],
+  "dimensions": [
+    "typography",
+    "grid",
+    "generative motion"
+  ],
+  "knowledge": {
+    "focus": "A glanceable, usually uncontrolled viewing situation where the graphic must work without an explanatory voice-over.",
+    "localReview": "On permitted playback, log readable states with displayed timestamps; compare short/long names and portrait/landscape if official variants are available."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://studiodumbar.com/work/cities-in-motion",
+      "medium": "studio case study",
+      "notes": "Grid and custom type construction",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker describes transport-platform screens showing local city names, with a script-driven variable typeface designed to adapt to a moving grid without generic distortion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Animate the typographic constraints rather than stretching finished artwork; preserve a familiar name as the system changes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "TEC-MOVING-GRID-GLYPHS"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "Animate the typographic constraints rather than stretching finished artwork; preserve a familiar name as the system changes.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "RES-ROBOTO-FLEX-AXES",
+  "recordType": "resource",
+  "title": "Roboto Flex: versioned variable-axis test type",
+  "summary": "Use the exact licensed file and record its version; test baseline and fit under two axes, then compare to the actual project's font.",
+  "categories": [
+    "implementation",
+    "typography"
+  ],
+  "dimensions": [
+    "font axes",
+    "readability"
+  ],
+  "knowledge": {
+    "material": "METADATA.pb axes and source fields; check the installed file's fvar table rather than assuming every package exposes every listed axis.",
+    "success": "A matrix of widths and weights under real renderer, short/long copy and aspect ratios with no reflow."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/google/fonts/blob/main/ofl/robotoflex/METADATA.pb",
+      "medium": "official package metadata",
+      "notes": "Axis tags, ranges and pinned source details",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/google/fonts/blob/main/ofl/robotoflex/OFL.txt",
+      "medium": "license text",
+      "notes": "SIL Open Font License for the font distribution",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Google's package metadata lists variation tags and ranges, including width and weight, and documents the packaged font/source.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use the exact licensed file and record its version; test baseline and fit under two axes, then compare to the actual project's font.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-BOUNDED-FONT-AXIS",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "SIL OFL applies to the font distribution; review notice and name requirements before any redistribution. No font file included.",
+  "implementation": "Use the exact licensed file and record its version; test baseline and fit under two axes, then compare to the actual project's font.",
+  "limitations": [
+    "Metadata and license reviewed; no font loaded and no rendering verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

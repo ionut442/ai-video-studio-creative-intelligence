@@ -14,7 +14,8 @@
   ],
   "knowledge": {
     "productionFocus": "DIA describes five characters and a motion-first tool using image, video and live inputs to express scale, exponential growth and momentum across outputs.",
-    "codexAnalysis": "Identify invariant glyph relationships, test readability over variants and compare print stills to the motion system. Do not assume original curves, type or source code."
+    "codexAnalysis": "Identify invariant glyph relationships, test readability over variants and compare print stills to the motion system. Do not assume original curves, type or source code.",
+    "comparativeUse": "Compare smlXL's documented concept of exponential scale with sound-driven axis animation and moving-grid typography. The same type-led category admits different control signals. Do not imply these projects shared a tool, font or technique."
   },
   "sources": [
     {
@@ -39,12 +40,21 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare smlXL's documented concept of exponential scale with sound-driven axis animation and moving-grid typography. The same type-led category admits different control signals. Do not imply these projects shared a tool, font or technique.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-STAGGER-CHOREOGRAPHY",
     "TEC-TYPE-MASK-REVEAL",
-    "TEC-ANTICIPATION-OVERSHOOT"
+    "TEC-ANTICIPATION-OVERSHOOT",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "STY-PHRASE-RESPONSIVE-TYPE"
   ],
   "licensing": "Link and independently written notes only; no redistribution rights verified for film, frames, music or graphics.",
   "implementation": "Prototype a type system with stable anchors and parameterized character scale and phase while keeping the name legible.",
@@ -55,5 +65,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

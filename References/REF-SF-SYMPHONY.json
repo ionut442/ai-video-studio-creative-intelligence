@@ -1,0 +1,65 @@
+{
+  "id": "REF-SF-SYMPHONY",
+  "recordType": "reference",
+  "title": "San Francisco Symphony: responsive type identity",
+  "summary": "Let the typographic material respond to music while fixed hierarchy preserves the institution's voice.",
+  "categories": [
+    "cultural motion identity",
+    "music"
+  ],
+  "dimensions": [
+    "typography",
+    "art direction",
+    "music response"
+  ],
+  "knowledge": {
+    "focus": "Useful alternative to stock audio visualizers; movement is in the letterform, not a separate graph.",
+    "localReview": "Compare static and motion assets and identify stable elements, approximate response lag and reading holds. Confirm what audio features are genuinely observable; do not infer proprietary axes or code."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wearecollins.com/case-studies/san-francisco-symphony/",
+      "medium": "studio case study",
+      "notes": "Art direction and sound-responsive typography",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://abcdinamo.com/custom/sf-symphony",
+      "medium": "type foundry case study",
+      "notes": "Bespoke font and in-house modulator",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "COLLINS describes variable typography that responds to sound. Dinamo identifies a commissioned font and a modulator for making moving design assets.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Let the typographic material respond to music while fixed hierarchy preserves the institution's voice.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-PHRASE-RESPONSIVE-TYPE",
+    "TEC-AUDIO-ENVELOPE-TYPE",
+    "TEC-BOUNDED-FONT-AXIS"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "Let the typographic material respond to music while fixed hierarchy preserves the institution's voice.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

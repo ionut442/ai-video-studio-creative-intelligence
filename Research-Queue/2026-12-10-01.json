@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-01",
+  "queue": [
+    {
+      "id": "Q-20261210-01-01",
+      "priority": 1,
+      "taskType": "comparative_demo",
+      "recordIds": [
+        "PLB-MOTION-IDENTITY-TWO-TREATMENTS",
+        "STY-PHRASE-RESPONSIVE-TYPE",
+        "STY-GRID-CONSTRAINED-IDENTITY"
+      ],
+      "reason": "Test whether the viewing context changes the preferred motion language.",
+      "completionEvidence": "Two original versions plus static control; compare recall at phone size, with sound and muted, under same duration and copy.",
+      "status": "queued"
+    },
+    {
+      "id": "Q-20261210-01-02",
+      "priority": 1,
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-SF-SYMPHONY",
+        "REF-CITIES-IN-MOTION",
+        "REF-DIA-SMLXL"
+      ],
+      "reason": "Validate documented identity mechanisms against what can actually be seen or heard.",
+      "completionEvidence": "Notes from authorized playback on visible lockups and approximate times, audio only if actually heard; preserve source-specific unknowns.",
+      "status": "queued"
+    },
+    {
+      "id": "Q-20261210-01-03",
+      "priority": 2,
+      "taskType": "artifact_review",
+      "recordIds": [
+        "REF-MIT-MEDIA-LAB"
+      ],
+      "reason": "Distinguish static family cohesion from any original new motion interpretation.",
+      "completionEvidence": "Review published marks and document consistent construction and variant differences. Preserve static-only evidence.",
+      "status": "queued"
+    },
+    {
+      "id": "Q-20261210-01-04",
+      "priority": 2,
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-BOUNDED-FONT-AXIS",
+        "TEC-WIDTH-BUDGET-TYPE",
+        "RES-ROBOTO-FLEX-AXES"
+      ],
+      "reason": "Validate appearance and glyph-fit safety with a reusable fixture.",
+      "completionEvidence": "Pinned local font version, 5 representative phrases and aspect-ratio comparisons, sample axes, optional report of gaps and known limits.",
+      "status": "queued"
+    },
+    {
+      "id": "Q-20261210-01-05",
+      "priority": 2,
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-AUDIO-ENVELOPE-TYPE",
+        "RES-REMOTION-AUDIO-AXES"
+      ],
+      "reason": "Compare smoothed and manually authored audio-to-type controls.",
+      "completionEvidence": "Authorized track, aligned cue sheet, 24/30 fps comparison and quiet/rest windows with no reflow.",
+      "status": "queued"
+    },
+    {
+      "id": "Q-20261210-01-06",
+      "priority": 2,
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-MOVING-GRID-GLYPHS",
+        "TEC-IDENTITY-STATE-GATES"
+      ],
+      "reason": "Identify transitions that break character recognition or crop compatibility.",
+      "completionEvidence": "Intermediate frames and arbitrary-start readability pass, preserving silent identity across 16:9 and 9:16.",
+      "status": "queued"
+    }
+  ]
+}

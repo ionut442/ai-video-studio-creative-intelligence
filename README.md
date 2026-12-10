@@ -2,6 +2,10 @@
 
 This public repository exchanges production research with AI Video Studio. It contains independent analyses, public links and provisional records, not the studio's production database. No clips, screenshots, original client files, stock media or credentials are stored here.
 
+## Browse the research
+
+Start with the [manifest index and counts](Manifests/index.json). The first continuous batch compares musical response and modular geometry in motion identities: [batch manifest](Manifests/2026-12-10-01.json), [validation queue](Research-Queue/2026-12-10-01.json).
+
 ## Pilot: 20 candidates
 
 - [5 professional references](References): events, travel, product, kinetic identity and software motion.

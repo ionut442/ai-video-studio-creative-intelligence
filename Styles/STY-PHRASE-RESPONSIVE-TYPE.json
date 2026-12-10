@@ -1,0 +1,76 @@
+{
+  "id": "STY-PHRASE-RESPONSIVE-TYPE",
+  "recordType": "style",
+  "title": "Phrase-responsive editorial typography",
+  "summary": "Use a disciplined typography system that briefly responds to phrase starts and crescendos; keep informational text static.",
+  "categories": [
+    "cultural identity",
+    "music film",
+    "kinetic typography"
+  ],
+  "dimensions": [
+    "narrative",
+    "motion",
+    "typography",
+    "sound",
+    "composition"
+  ],
+  "knowledge": {
+    "creativeDimensions": {
+      "type": "A designed baseline and one expressive axis",
+      "composition": "Stable margins and an unmoving informational tier",
+      "sound": "Phrase cues plus optional restrained envelope",
+      "rhythm": "Long rests interrupted by short expressive passages",
+      "colour": "Controlled contrast; type rather than a palette shift signals music"
+    },
+    "use": "Concert titles, culture-film openings, short manifesto.",
+    "avoid": "Dense how-to copy, mandatory captioning, or soundless-only use if expressiveness disappears without audio.",
+    "quality": "A stranger can read the speaker/title muted; with audio, phrasing adds meaning rather than random intensity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wearecollins.com/case-studies/san-francisco-symphony/",
+      "medium": "studio case study",
+      "notes": "Art direction and sound-responsive typography",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://abcdinamo.com/custom/sf-symphony",
+      "medium": "type foundry case study",
+      "notes": "Bespoke font and in-house modulator",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Symphony case documents using sound-responsive typography inside an enduring institutional design language.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a disciplined typography system that briefly responds to phrase starts and crescendos; keep informational text static.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SF-SYMPHONY",
+    "TEC-AUDIO-ENVELOPE-TYPE",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "Public links and original notes only. No permission to redistribute production media, proprietary type or visual assets is implied.",
+  "implementation": "Use a disciplined typography system that briefly responds to phrase starts and crescendos; keep informational text static.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

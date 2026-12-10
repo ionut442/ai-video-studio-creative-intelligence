@@ -1,0 +1,78 @@
+{
+  "id": "TEC-MOVING-GRID-GLYPHS",
+  "recordType": "technique",
+  "title": "Grid-first glyph recomposition",
+  "summary": "Move a small number of shared grid dividers and reconstruct glyph strokes from those same nodes.",
+  "categories": [
+    "motion design",
+    "typographic identity"
+  ],
+  "dimensions": [
+    "grid",
+    "typography",
+    "procedural motion"
+  ],
+  "knowledge": {
+    "inputs": "Original modular lettering, fixed stroke-width rule, normalized grid and per-glyph occupancy specs.",
+    "steps": [
+      "Define which normalized cells and edges constitute each glyph. Specify minimum counters, gaps and margins before animating.",
+      "Vary one divider group using positive minimum-spaced coordinates. Build explicit strokes or shapes anchored to the moving nodes.",
+      "Keep reading order fixed and remap layout for each target aspect ratio instead of scaling the finished word."
+    ],
+    "controls": [
+      "Start with two grid states, minimum 12% of cell scale as a draft clearance, and a readable rest state."
+    ],
+    "variants": [
+      "Move one axis only; use a contrasting static label for long place names or public signs."
+    ],
+    "avoidAndErrors": "Generic skew/stretch, collapsed counters, rotating the entire system when the brief asks for clear identification, and false matches between similar glyphs.",
+    "qualityChecks": [
+      "Inspect intermediates and font/glyph ambiguity at expected output size; ask viewers to transcribe an unprompted word."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://studiodumbar.com/work/cities-in-motion",
+      "medium": "studio case study",
+      "notes": "Grid and custom type construction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/SVG/coords.html",
+      "medium": "W3C technical standard",
+      "notes": "Logical coordinate system and viewBox",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Studio Dumbar describes a moving grid whose custom letters were designed for changing layouts. SVG defines how logical coordinates map to a viewport.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Move a small number of shared grid dividers and reconstruct glyph strokes from those same nodes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CITIES-IN-MOTION",
+    "STY-GRID-CONSTRAINED-IDENTITY"
+  ],
+  "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
+  "implementation": "Move a small number of shared grid dividers and reconstruct glyph strokes from those same nodes.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

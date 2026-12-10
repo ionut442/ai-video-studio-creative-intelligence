@@ -1,0 +1,79 @@
+{
+  "id": "TEC-IDENTITY-STATE-GATES",
+  "recordType": "technique",
+  "title": "Legible identity states with expression windows",
+  "summary": "Treat every loop or edit as a sequence of lockup, expression, and lockup so captured stills and interrupted playback remain usable.",
+  "categories": [
+    "motion design",
+    "typographic identity"
+  ],
+  "dimensions": [
+    "identity",
+    "motion hierarchy",
+    "readability"
+  ],
+  "knowledge": {
+    "inputs": "Approved lockups, protected labels, expression presets, display widths and a defined loop duration.",
+    "steps": [
+      "Declare invariant word order, baseline, margin and stable palette contrast.",
+      "Specify a quiet start/end state; expose variation only inside a scheduled expression window.",
+      "For 1:1 and 9:16, keep the same invariants but shorten or move the expressive window if the text does not read."
+    ],
+    "controls": [
+      "Test 6–8 seconds total with a 1–2 second reading window first; judge by actual copy length and placement."
+    ],
+    "variants": [
+      "For screens entered mid-loop, repeat a stable state once per loop or place a persistent identifier outside the moving region."
+    ],
+    "avoidAndErrors": "Never tie message correctness to a viewer seeing the entire animation; avoid long periods with no stable label.",
+    "qualityChecks": [
+      "Review arbitrary entry points, first/last frame, a still export and a loop seam; check the name can be read without audio."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/mit-media-lab/story",
+      "medium": "studio case study",
+      "notes": "Grid and family of monograms",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://studiodumbar.com/work/cities-in-motion",
+      "medium": "studio case study",
+      "notes": "Grid and custom type construction",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The MIT case documents a fixed geometry across a family; Cities in Motion documents adaptable forms in a public display context. The state model below is original.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat every loop or edit as a sequence of lockup, expression, and lockup so captured stills and interrupted playback remain usable.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MIT-MEDIA-LAB",
+    "REF-CITIES-IN-MOTION",
+    "TEC-AUDIO-ENVELOPE-TYPE"
+  ],
+  "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
+  "implementation": "Treat every loop or edit as a sequence of lockup, expression, and lockup so captured stills and interrupted playback remain usable.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

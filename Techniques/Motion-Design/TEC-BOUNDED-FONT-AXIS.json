@@ -1,0 +1,78 @@
+{
+  "id": "TEC-BOUNDED-FONT-AXIS",
+  "recordType": "technique",
+  "title": "Bounded font-axis animation",
+  "summary": "Animate width or grade within a calibrated band to convey tension without treating type as rubber.",
+  "categories": [
+    "motion design",
+    "typographic identity"
+  ],
+  "dimensions": [
+    "typography",
+    "controlled deformation"
+  ],
+  "knowledge": {
+    "inputs": "Licensed variable font with inspected axes, explicit text lines and a baseline grid.",
+    "steps": [
+      "Load the font before measuring or rendering; confirm the actual shipped face exposes the selected axis.",
+      "Compare extremes and midpoint with a fixed baseline; pin line breaks while testing advance widths for each line.",
+      "Animate one axis with frame-indexed values; use registered properties where supported and reserve low-level settings for custom axes."
+    ],
+    "controls": [
+      "Start inside the middle 30–60% of the supported axis range; calibrate each word by rendered fit, not numerical symmetry."
+    ],
+    "variants": [
+      "Use width for spatial expansion; test grade on a font with a compatible axis when emphasis is desired without noticeable reflow."
+    ],
+    "avoidAndErrors": "Do not substitute non-uniform scale, split shaped words into glyph DOM nodes, assume axis presence or allow viewport reflow during motion.",
+    "qualityChecks": [
+      "Inspect widest/narrowest frames and diacritics; compare with font fallback disabled and review stable end states."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "medium": "W3C technical standard",
+      "notes": "Registered properties, custom axes and fallback",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/fvar",
+      "medium": "OpenType specification",
+      "notes": "Axis ranges and named instances",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "OpenType defines variation axes with minimum, default and maximum values. W3C recommends dedicated CSS properties for common axes where possible.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Animate width or grade within a calibrated band to convey tension without treating type as rubber.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-ROBOTO-FLEX-AXES",
+    "REF-SF-SYMPHONY",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
+  "implementation": "Animate width or grade within a calibrated band to convey tension without treating type as rubber.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

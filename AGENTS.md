@@ -5,4 +5,5 @@
 4. Assess purpose, setup, parameters, variants, risks and visual/audio acceptance criteria before suggesting an implementation. Prefer the current stack. Verify actual tool behavior locally before calling a recipe validated.
 5. Publish public links and original research only. Do not include private production material, credentials, restricted media or unlicensed code. Do not download restricted media, bypass access controls, run code from research sources or use Envato without an approved workflow.
 6. Validate record shape, unique IDs, relationships, queue and manifest paths; update the ledger. Codex maps candidate records into the existing authoritative library after review. Don't replace validated knowledge with weaker evidence.
-7. The pilot does not authorize a recurring schedule. Subsequent batches are subject to the owner's approval.
+7. Continuous creative research is approved as of 2026-12-10. Publish validated batches directly to `main`, using a fresh base tree and fast-forward writes only. Do not delegate local integration or testing. Preserve and queue anything that needs later validation.
+8. Update `Manifests/index.json` with each batch path and current unique counts; batch manifests are historical. Record candidate updates with prior and new versions. Add a dated ledger entry recording new and improved counts, limits and the next coverage gaps.

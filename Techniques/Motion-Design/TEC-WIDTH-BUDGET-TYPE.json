@@ -1,0 +1,79 @@
+{
+  "id": "TEC-WIDTH-BUDGET-TYPE",
+  "recordType": "technique",
+  "title": "Width-budgeted responsive headlines",
+  "summary": "Create format-specific width budgets so copy remains identifiable at all stages of expressive type.",
+  "categories": [
+    "motion design",
+    "typographic identity"
+  ],
+  "dimensions": [
+    "typography",
+    "format adaptation",
+    "measurement"
+  ],
+  "knowledge": {
+    "inputs": "Licensed font, multilingual sample copy, safe area, approved rest-state size and renderer that matches output fonts.",
+    "steps": [
+      "Record final-size text advances at representative axis positions, under real shaping and letter spacing.",
+      "Find the largest usable band with sampled whole-line advances; if widths are not monotonic, use a sampled table instead of blind binary search.",
+      "When long copy cannot fit, switch to an approved alternate line break or layout, not excessive compression."
+    ],
+    "controls": [
+      "Include short, long, accented, punctuation-heavy and near-wrap cases. Re-use the baseline between variants."
+    ],
+    "variants": [
+      "Reserve extra width for translated content; use separate static subtitles while the hero animates."
+    ],
+    "avoidAndErrors": "Measuring individual letters independently, relying on another rendering engine's metrics, or hiding clipped letterforms.",
+    "qualityChecks": [
+      "Render endpoints and midpoints at true output size. Confirm no wrapping flips and test with an alternative authorized face or fallback if required."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-fonts-4/",
+      "medium": "W3C technical standard",
+      "notes": "Registered properties, custom axes and fallback",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/fvar",
+      "medium": "OpenType specification",
+      "notes": "Axis ranges and named instances",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The type specifications identify width as a variation axis with a font-defined range; neither standard guarantees a text width for a given value.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Create format-specific width budgets so copy remains identifiable at all stages of expressive type.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-BOUNDED-FONT-AXIS",
+    "RES-ROBOTO-FLEX-AXES",
+    "STY-PHRASE-RESPONSIVE-TYPE"
+  ],
+  "licensing": "Original recipes only. Use cleared text fonts and assets in any demonstration.",
+  "implementation": "Create format-specific width budgets so copy remains identifiable at all stages of expressive type.",
+  "limitations": [
+    "Written first-party sources only. No audiovisual inspection, timing measurement or local render validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
