@@ -1,0 +1,76 @@
+{
+  "id": "REF-REDCAT-PRINT-KINETIC-LEOPARD",
+  "recordType": "reference",
+  "title": "Red Cat Motion: a physical identity that presents its own motion metaphor",
+  "summary": "Bratus’s stationery turns an animation studio’s proposition into a handheld physical object. An inspected photograph shows a single cut-paper state, not the animated effect.",
+  "categories": [
+    "motion identity",
+    "print identity",
+    "Vietnam"
+  ],
+  "dimensions": [
+    "physical layers",
+    "silhouette",
+    "interaction"
+  ],
+  "knowledge": {
+    "credits": "Bratus identifies itself as the designer and printer for Red Cat Motion in Ho Chi Minh City.",
+    "locator": "Bratus project page → Slide show → photo 1 of 22. Inspect the holder and insert, not inferred neighbouring frames.",
+    "distinction": "The Criterion package opens a window onto different image material; here the maker associates the cut structure itself with perceived motion. Both are physical references, not verified footage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bratus.co/sectors/agencies/redcat-motion-identity/",
+      "accessed": "2026-12-10",
+      "medium": "first-party case text and directly inspected public gallery photo 1 of 22",
+      "notes": "Studio describes optical-animation inspiration. Photo 1 shows one extended insert configuration."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dannyrutledge.com/parasite",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio text",
+      "notes": "Independent physical comparator for exposed imagery."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two hands hold a red carrier with narrow vertical slits arranged into a leaping animal silhouette. A pale insert extends on the right against a plain backdrop.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Bratus describes die-cut stationery, light and shadow, tactile interaction and inspiration from a six-frame optical illusion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "The carrier can signal physical activation at rest, before a visitor has seen any animation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "STY-SELECTIVE-READING-IDENTITY",
+    "REF-PARASITE-CRITERION-CODED-APERTURES",
+    "TEC-ACTIVATED-CARRIER-AND-REST-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Brief an original object with an unchanging recognition mark, a meaningful change and a still image that is understandable without performing the action. Compare the function rather than replicating the animal or print structure.",
+  "limitations": [
+    "One public still directly inspected during the preceding session; no six separate states, distances, print tolerances or continuous playback confirmed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

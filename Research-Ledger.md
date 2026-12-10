@@ -983,3 +983,9 @@
 - Added 2 candidates and improved 0. Library total: 379 unique records.
 - Distinguished cue invention, quiet context and performance; queued a low-level matched listening test without audio or release claims.
 - [Batch manifest](Manifests/2026-12-10-161.json) · [Local validation queue](Research-Queue/2026-12-10-161.json)
+
+## CI-20261210-162 · 2026-12-10 · Red Cat Motion: design a readable rest state and a separate activation
+
+- Added 2 candidates and improved 0. Library total: 381 unique records.
+- Recorded one verified gallery still and maker-described optical inspiration. Cross-linked the physical references and queued a paired original digital proof.
+- [Batch manifest](Manifests/2026-12-10-162.json) · [Local validation queue](Research-Queue/2026-12-10-162.json)

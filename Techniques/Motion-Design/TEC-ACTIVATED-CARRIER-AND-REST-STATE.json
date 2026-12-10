@@ -1,0 +1,74 @@
+{
+  "id": "TEC-ACTIVATED-CARRIER-AND-REST-STATE",
+  "recordType": "technique",
+  "title": "Activated carrier: separate apparent motion from reliable reading",
+  "summary": "Prototype what changes during a reveal independently of what must stay readable. A moving aperture and a sequence of pose states solve different communication problems.",
+  "categories": [
+    "motion design",
+    "identity",
+    "graphics QA"
+  ],
+  "dimensions": [
+    "masking",
+    "silhouette",
+    "continuous versus stepped state",
+    "fallback"
+  ],
+  "knowledge": {
+    "setup": "Make one owned symbol, fixed functional title and separate optional image layer, all inside the same layout. Choose a hero and the smallest real delivery layout.",
+    "variants": [
+      "Moving window: translate one bounded matte over a fixed image. Keep the mark and title independent.",
+      "Swapping states: step through original distinct silhouette poses under an unchanged layout. Compare with the window version before combining effects.",
+      "Reduced-motion/print: use the clearest still and keep the function identifiable without interaction."
+    ],
+    "acceptance": "At entry, highest busyness, final and rest, verify copy is readable independently. Check actual delivery resolution and encode for fine-pattern crawl. If choosing a flashing treatment, assess applicable media accessibility; if no test is available, remove flashing and show the static fallback.",
+    "failure": "If the pose breaks at small sizes, simplify or collapse it to the static lockup. If reveal meaning is dependent on hidden content, add an unmasked label."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bratus.co/sectors/agencies/redcat-motion-identity/",
+      "accessed": "2026-12-10",
+      "medium": "first-party project text and single printed state",
+      "notes": "Inspiration for separating physical stimulus from baseline silhouette."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dannyrutledge.com/parasite",
+      "accessed": "2026-12-10",
+      "medium": "first-party design case text",
+      "notes": "Comparator in which a foreground carrier selects fragments of an image."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "inferred",
+      "claim": "Revealing a different image region and revealing successive pose states impose different QA risks.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two matched original variants isolate whether the cue needs changing geometry or merely changing exposure.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-REDCAT-PRINT-KINETIC-LEOPARD",
+    "REF-PARASITE-CRITERION-CODED-APERTURES",
+    "STY-SELECTIVE-READING-IDENTITY",
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an existing shape or matte editor, keep functional text above both modes. Export paired still strips and a reduced-motion state, then test clear title recall, obvious action and absence of distracting crawl at target sizes.",
+  "limitations": [
+    "No recreated printing mechanism, playback or render tests. Motion details are original candidate variants, not claims about the Bratus identity."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

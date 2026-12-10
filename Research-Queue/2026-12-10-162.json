@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-162",
+  "queue": [
+    {
+      "id": "Q-20261210-162-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-REDCAT-PRINT-KINETIC-LEOPARD"
+      ],
+      "reason": "Only one static gallery image inspected; optical effect unverified.",
+      "completionEvidence": "Authorized demonstration or physical inspection with explicitly sampled states."
+    },
+    {
+      "id": "Q-20261210-162-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ACTIVATED-CARRIER-AND-REST-STATE"
+      ],
+      "reason": "No original renders or device checks.",
+      "completionEvidence": "Matched aperture, pose and static renders with read-state and delivery-size QA."
+    }
+  ]
+}
