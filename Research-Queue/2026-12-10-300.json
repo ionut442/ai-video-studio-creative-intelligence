@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-300",
+  "queue": [
+    {
+      "id": "Q-20261210-300-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+        "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY"
+      ],
+      "reason": "Compare original interior foreground staging and layered open compositions without implying continuity from stills.",
+      "completionEvidence": "Two owned still or moving proofs, one with local sound carrying time and one with consented chapter transitions."
+    }
+  ]
+}

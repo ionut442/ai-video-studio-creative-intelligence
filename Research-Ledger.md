@@ -1811,3 +1811,9 @@
 - Added 1 candidate and improved 1. Library total: 567 unique records.
 - Four original FFmpeg synthetic audio conditions actually measured; sound quality and DAW cue alignment remain queued.
 - [Batch manifest](Manifests/2026-12-10-299.json) · [Local validation queue](Research-Queue/2026-12-10-299.json)
+
+## CI-20261210-300 · 2026-12-10 · Compare foreground layering in two Pacific festival references
+
+- Added 0 candidates and improved 2. Library total: 567 unique records.
+- Added direct visual observations from two film-commission stills without claiming inheritance of sound or shot timing.
+- [Batch manifest](Manifests/2026-12-10-300.json) · [Local validation queue](Research-Queue/2026-12-10-300.json)

@@ -16,7 +16,8 @@
   "knowledge": {
     "documented": "The New Zealand Film Commission describes the shared name and water theme across several distinct Pacific locations. In a directors’ interview, Matasila Freshwater explains that the Solomon Islands passage that appeared to be continuous to the interviewer was assembled from multiple filming sessions.",
     "transfer": "Keep a stable series promise and use local teams to decide geography, detail and emphasis. If using a continuous-looking join, preserve its actual capture provenance. Test emotional continuity rather than require identical lensing or blocking across chapters.",
-    "guardrail": "A viewer's impression of continuity is not proof of an uninterrupted take. Do not recreate any environmental conditions or flatten the distinct Pacific authorship into one generic look."
+    "guardrail": "A viewer's impression of continuity is not proof of an uninterrupted take. Do not recreate any environmental conditions or flatten the distinct Pacific authorship into one generic look.",
+    "directStill": "The published commission still is a visual example of bodies and water occupying deep layers; it is not evidence that the final shot transitions match the interviewer's recollection."
   },
   "sources": [
     {
@@ -32,6 +33,13 @@
       "accessed": "2026-12-10",
       "medium": "firsthand multi-director interview",
       "notes": "Freshwater discusses an apparently continuous segment assembled from multiple sessions."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.nzfilm.co.nz/assets/transforms/images/_1600xAUTO_crop_center-center_none_ns/43213/Vai20Image2023202.webp",
+      "accessed": "2026-12-10",
+      "medium": "NZ Film Commission promotion still directly inspected",
+      "notes": "Low nearby water plane, boats, two figures and layered vegetation/hills."
     }
   ],
   "observations": [
@@ -57,20 +65,28 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One promotional still frames two people in nearby boats within a broad open landscape, using water as a foreground surface. No chapter or time offset inferred.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM",
-    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+    "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use original tabletop footage from two consenting adult teams with a shared motif such as colored string, and allow each to interpret scale and placement independently. Test one honest hard join and one staged continuous-looking version. Log recorded takes and changing cues, and request unaided notes on cohesion and authorship.",
   "limitations": [
-    "Written film metadata and firsthand accounts only. No underwater activity, source recreation, footage timing, audio or exact cuts verified."
+    "One promotion still and firsthand text only; no chapter inference from the still, tracking movement, visual timeline or played audio."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -16,7 +16,8 @@
   "knowledge": {
     "documented": "Tamasese describes naturalistic light moving through a room, with window or door light and visible shadows. He also describes daytime and night sound as different and identifies roof and weather ambience as part of place. NZFC's press kit credits Tim Prebble for both music and sound design.",
     "transfer": "Define how the background changes with the scene's time and how a foreground event relates to that change. Light and sound can both carry time once independently tested, but do not reset both every edit unless there is a reason. Keep quiet space for expressions rather than padding a mix with music.",
-    "ethics": "This is a way to plan sensory time, not a way to synthesize Samoan ambience, language, music or location identity."
+    "ethics": "This is a way to plan sensory time, not a way to synthesize Samoan ambience, language, music or location identity.",
+    "visualCounterpoint": "Compare the Orator still's vertical interior window and dominant face with the broad exterior staging of the Vai image. Use the first as a close spatial layer exercise and the second as a grouping-under-open-environment exercise, not a reconstruction of cultural practice or actual scenes."
   },
   "sources": [
     {
@@ -39,6 +40,13 @@
       "accessed": "2026-12-10",
       "medium": "firsthand sound designer portfolio",
       "notes": "Confirms role and describes his approach to evolving temp mixes and composed sounds."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.nzfilm.co.nz/assets/transforms/images/_1600xAUTO_crop_center-center_none_ns/26181/The_Orator_Film_Still_2_Fa27afiaula_Sagote_Leon_Narbey.webp",
+      "accessed": "2026-12-10",
+      "medium": "NZ Film Commission promotion still directly inspected",
+      "notes": "Foreground face, vertical window framing, two rear figures and warm interior against bright exterior."
     }
   ],
   "observations": [
@@ -57,21 +65,29 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A published still gives primary emphasis to a face against a bright window margin and allows a second pair of figures and window opening to occupy further layers. This is not a still identified from the living room discussed in the press kit.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
     "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
-    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "In an owned room set up two benign original activities and capture the familiar room during distinct ordinary light states. Cut first with audio held stable, then with only a local layer changing, then with both. Ask viewers what changed in time and what feeling came from foreground performance. Do not copy chants, instruments or weather from the source reference.",
   "limitations": [
-    "Primary written notes and credits only. No film or audio heard, measured timings or local setup inferred."
+    "One commission still and firsthand written notes inspected, not the room as identified in the press kit. No movie or audio playback or local hydro/weather/production conditions inferred."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
