@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-93",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-AE-NESTED-CADENCE-PRESERVATION",
+      "type": "resource",
+      "path": "Resources/RES-AE-NESTED-CADENCE-PRESERVATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SELECTIVE-POSE-CADENCE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SELECTIVE-POSE-CADENCE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-93.json",
+  "schema": "Schemas/record.schema.json"
+}

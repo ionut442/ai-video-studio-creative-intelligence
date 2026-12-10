@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-93",
+  "queue": [
+    {
+      "id": "Q-20261210-93-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-AE-NESTED-CADENCE-PRESERVATION",
+        "TEC-SELECTIVE-POSE-CADENCE"
+      ],
+      "reason": "No nested fixture or delivery pattern verified locally.",
+      "completionEvidence": "Original pose counter and smooth marker, frame-step evidence for three states, and a delivery render."
+    }
+  ]
+}

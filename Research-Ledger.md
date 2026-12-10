@@ -569,3 +569,9 @@
 - Added 2 candidates and improved 0. Library total: 282 unique records.
 - Used Charlotte Wells’s firsthand accounts to distinguish recording provenance from a period texture. No passage played. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-92.json) · [Local validation queue](Research-Queue/2026-12-10-92.json)
+
+## CI-20261210-93 · 2026-12-10 · After Effects: keep authored cadence through nesting and export
+
+- Added 1 candidate and improved 1. Library total: 283 unique records.
+- Added a documented rate-inheritance comparison and improved the stepped-motion technique. No renderer or codec tested. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-93.json) · [Local validation queue](Research-Queue/2026-12-10-93.json)

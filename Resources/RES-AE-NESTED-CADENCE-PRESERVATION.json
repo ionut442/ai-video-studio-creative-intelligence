@@ -1,0 +1,77 @@
+{
+  "id": "RES-AE-NESTED-CADENCE-PRESERVATION",
+  "recordType": "resource",
+  "title": "After Effects: verify deliberate cadence at the nested-comp boundary",
+  "summary": "Record the child’s intended rate and the parent delivery rate separately. Test whether a low-rate child retains authored holds rather than inheriting the containing comp’s sample rate.",
+  "categories": [
+    "After Effects",
+    "motion design",
+    "export QA"
+  ],
+  "dimensions": [
+    "frame cadence",
+    "nested compositions",
+    "motion review"
+  ],
+  "knowledge": {
+    "control": "Adobe documents Preserve frame rate when nested or in render queue under Composition Settings > Advanced. The option lets the child retain its own frame rate rather than inheriting the containing composition’s rate.",
+    "fixture": [
+      "Make an original counter that marks each child pose and a separate, smoothly moving pointer in the parent.",
+      "Use one simple integer-rate ratio to inspect exact repeats, then use an actual project-rate boundary. If the project rates do not divide cleanly, do not declare differing hold lengths defective before checking the intended sample pattern.",
+      "Compare the child alone, parent preserving the child rate, and parent inheriting the rate. Keep motion blur and frame interpolation unchanged while locating the difference.",
+      "Review full-speed shot and frame-step the exported render, especially where a stepped hand contacts a smooth prop.",
+      "Record true delivery frame rate independently; never lower the entire master frame rate just to preserve a local effect."
+    ],
+    "failureSignals": [
+      "Child poses acquire in-between positions not authored.",
+      "Whole frame stutters when only the character should hold.",
+      "Compositing position slips at shared contact or an apparent frame duplicate only appears after export."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html",
+      "medium": "Adobe composition-settings documentation",
+      "notes": "Documents preserving a deliberately low composition frame rate when nesting.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html",
+      "medium": "Adobe nesting and render documentation",
+      "notes": "Describes child rate settings and the distinction between containing and nested compositions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents rate inheritance and a preserve-frame-rate option for nested compositions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A child numbered pose and parent continuous marker distinguish asset cadence from whole-export duplication.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "RES-AE-PRECOMP-BOUNDARY-AUDIT",
+    "RES-REMOTION-POSTERIZATION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Render a short original stepped foreground paired with a continuous parent marker. Compare numbered pose charts before and after nesting and after codec output; note renderer and exact rates.",
+  "limitations": [
+    "No After Effects version, renderer, or sample pattern locally tested. Control availability and effect interactions may differ."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

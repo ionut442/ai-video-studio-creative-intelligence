@@ -19,7 +19,8 @@
       "At 24 fps audition a foreground sample every two frames; keep camera/essential readout independently timed. Compare all-on-ones and all-stepped controls.",
       "Adjust holds around contact and high-speed travel rather than quantizing the entire edit."
     ],
-    "qa": "Check silhouette and edge jitter at 1×; frame-step contact points for sliding; guard readability on small screens."
+    "qa": "Check silhouette and edge jitter at 1×; frame-step contact points for sliding; guard readability on small screens.",
+    "nestingCheck": "Record authored cadence separately from parent delivery cadence. In an AE implementation compare preserving the child's rate and inheriting the parent before judging unexpected smoothness or duplicates."
   },
   "sources": [
     {
@@ -34,6 +35,13 @@
       "url": "https://www.remotion.dev/docs/posterization",
       "medium": "official tool documentation",
       "notes": "Inputs quantized before interpolation",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html",
+      "medium": "Adobe composition settings documentation",
+      "notes": "Documents preserving child frame rate when nested.",
       "accessed": "2026-12-10"
     }
   ],
@@ -54,7 +62,8 @@
   ],
   "relatedIds": [
     "REF-SPIDER-VERSE-ILLUSTRATION",
-    "RES-REMOTION-POSTERIZATION"
+    "RES-REMOTION-POSTERIZATION",
+    "RES-AE-NESTED-CADENCE-PRESERVATION"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Hold designed foreground poses while retaining continuous motion elsewhere only where the spatial relationship still reads.",
@@ -65,5 +74,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
