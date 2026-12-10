@@ -1,0 +1,72 @@
+{
+  "id": "TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION",
+  "recordType": "technique",
+  "title": "Give moving data labels an identity that survives loss of hue",
+  "summary": "Carry a recognizable name, shape or line code through motion, especially when series cross or crop. Keep color useful but not the sole evidence of which item moved.",
+  "categories": [
+    "motion design",
+    "data visualization",
+    "accessibility QA"
+  ],
+  "dimensions": [
+    "entity continuity",
+    "redundant encodings",
+    "direct labels",
+    "small-screen readability"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Choose a secondary identity cue that survives the target output: direct label, stable line pattern, geometric mark or intentional grouping.",
+      "Keep it attached to the intended series during crossings, zooms and rearrangements. Do not have a moving legend key change meaning before the corresponding data change.",
+      "Use pause states chosen for the data, not for the prettiest arrangement; check first, crossing and settled positions in grayscale and intended device view.",
+      "If all series labels cannot remain readable, show a clear focus pass or redesign layout rather than relying solely on hues."
+    ],
+    "acceptance": "A viewer can still say which series or route passes the other without relying on color names, and understands whether a color change represents state or category."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color",
+      "medium": "W3C web accessibility understanding note",
+      "notes": "Explains not relying solely on color for information and the need for other visible signals when hue carries meaning.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-colours-in-charts/",
+      "medium": "UK government data visualization guidance",
+      "notes": "Examples of direct line labeling to remove color-based legend matching.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both sources support visible non-hue cues as part of conveying information.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve the alternative label through intermediate motion states, not only in the first and final frame.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-ENTITY-CONSTANCY",
+    "TEC-DATA-MOTION-TIME-OR-METHOD",
+    "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original fictional data with two crossing series. Compare color-only and direct-label-plus-pattern variants at actual crop and speed, including grayscale. Ask first-viewers which item crossed and where.",
+  "limitations": [
+    "No local animation or user testing executed. Grayscale is a diagnostic, not proof of accessibility or universal colour-vision simulation. Web guidance is used as design input, not a broadcast conformance claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

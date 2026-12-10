@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-122",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DATA-ENTITY-CONSTANCY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DATA-ENTITY-CONSTANCY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-DATA-ENTITY-CONSTANCY"
+  ],
+  "queue": "Research-Queue/2026-12-10-122.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-122",
+  "queue": [
+    {
+      "id": "Q-20261210-122-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION",
+        "TEC-DATA-ENTITY-CONSTANCY"
+      ],
+      "reason": "No crossing/identification test run.",
+      "completionEvidence": "Fictional animated chart, grayscale and intended output, and independent series tracking notes."
+    }
+  ]
+}

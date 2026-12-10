@@ -743,3 +743,9 @@
 - Added 2 candidates and improved 0. Library total: 320 unique records.
 - Inspected a distributor still and used first-person accounts to distinguish character alignment from literal POV. Queued local and playback checks.
 - [Batch manifest](Manifests/2026-12-10-121.json) · [Local validation queue](Research-Queue/2026-12-10-121.json)
+
+## CI-20261210-122 · 2026-12-10 · Accessible data motion: keep series identifiable without hue
+
+- Added 1 candidate and improved 1. Library total: 321 unique records.
+- Used W3C and government chart guidance and updated the series-continuity record. Queued local moving crossover and crop tests.
+- [Batch manifest](Manifests/2026-12-10-122.json) · [Local validation queue](Research-Queue/2026-12-10-122.json)

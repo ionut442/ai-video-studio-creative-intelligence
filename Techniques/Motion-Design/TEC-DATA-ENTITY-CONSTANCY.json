@@ -18,7 +18,8 @@
       "If sorting changes, first show the old and new ordering with a clear reference; stage position and re-encoding separately. Do not morph incomparable units as though a number evolved.",
       "Hold and label the final state. Offer small multiples or a static table for exact lookup."
     ],
-    "qa": "Ask viewers to track a target that moves rank; test duplicate labels, disappearing entities and muted playback."
+    "qa": "Ask viewers to track a target that moves rank; test duplicate labels, disappearing entities and muted playback.",
+    "nonHueIdentity": "Retain a visible non-hue identity cue at crossings, recrops and transitions. Test intermediate frames rather than relying on a color-only legend that works in the final state."
   },
   "sources": [
     {
@@ -33,6 +34,13 @@
       "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/interactive-charts-and-animations",
       "medium": "official data visualization guidance",
       "notes": "Trade-offs and use cases for animation",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-colours-in-charts/",
+      "medium": "government data visualization guidance",
+      "notes": "Direct labeling avoids assigning legend identity via color alone.",
       "accessed": "2026-12-10"
     }
   ],
@@ -49,11 +57,19 @@
       "classification": "proposed_interpretation",
       "claim": "Keep a category attached to the same identity and coordinate story where possible, so the viewer can follow what moved and why.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Government Analysis Function recommends direct series labels so viewers do not need to use color to match a legend to a line.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "RES-HEER-ROBERTSON-TRANSITIONS",
-    "TEC-ESSENTIAL-MOTION-MAP"
+    "TEC-ESSENTIAL-MOTION-MAP",
+    "TEC-DATA-COLOR-REDUNDANCY-DURING-MOTION"
   ],
   "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
   "implementation": "Keep a category attached to the same identity and coordinate story where possible, so the viewer can follow what moved and why.",
@@ -64,5 +80,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
