@@ -1,0 +1,71 @@
+{
+  "id": "REF-THE-SCENE-TRIANGLE-IDENTITY",
+  "recordType": "reference",
+  "title": "The Scene: move the same visual cue from wordmark to small badge",
+  "summary": "A triangular cue lives between stacked words in the main lockup, but becomes a solid field holding a small lockup in a branded video-page example.",
+  "categories": [
+    "motion identity",
+    "digital video",
+    "brand design"
+  ],
+  "dimensions": [
+    "negative space",
+    "scale",
+    "corner badge",
+    "format hierarchy"
+  ],
+  "knowledge": {
+    "credits": "Pentagram, New York; partner Emily Oberman; client Condé Nast Entertainment, per studio page.",
+    "locators": [
+      "Lead artwork immediately under project header: blue stacked wordmark on white.",
+      "First YouTube example under the portal mockup: Gemma Chan’s GLAMOUR Fashion Shoot; look to the bottom-left of the video area."
+    ],
+    "decision": "The role switches from a gap that completes the logo to a strong perimeter that marks footage. Changing role is not the same as simplifying by scaling the complete composition."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/the-scene/story",
+      "accessed": "2026-12-10",
+      "medium": "two directly inspected gallery stills and first-party written account",
+      "notes": "Lead logotype and Gemma Chan YouTube layout still; case study describes window and pointer roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A right-pointing white gap interrupts the central join of the blue stacked words. In the static Gemma Chan layout a solid blue triangle with white type occupies the lower-left of the player image.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Pentagram describes the triangle as a platform play cue, image window and directional device.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A simple fill-backed badge can survive when the negative-space state would lose either its silhouette or the supporting text at a small size.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PARASITE-CRITERION-CODED-APERTURES",
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Separate large wordmark/portrait states from small-corner states. Set a minimum reading test before the actual placement decision, not a threshold copied from this reference.",
+  "limitations": [
+    "No motion played, no footage timing or channel performance measured. No platform session or cookie change made."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -809,3 +809,9 @@
 - Added 2 candidates and improved 0. Library total: 334 unique records.
 - Used Yang’s first-person accounts and distributor credits; queued an original continuity test. No feature playback, audio or executed comps.
 - [Batch manifest](Manifests/2026-12-10-132.json) · [Local validation queue](Research-Queue/2026-12-10-132.json)
+
+## CI-20261210-133 · 2026-12-10 · Identity apertures: separate the reveal from the word that must read
+
+- Added 3 candidates and improved 0. Library total: 337 unique records.
+- Compared Criterion’s packaging photograph and two Pentagram gallery stills; the proposed motion adaptation is not observed playback.
+- [Batch manifest](Manifests/2026-12-10-133.json) · [Local validation queue](Research-Queue/2026-12-10-133.json)

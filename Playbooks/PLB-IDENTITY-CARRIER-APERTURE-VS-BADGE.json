@@ -1,0 +1,76 @@
+{
+  "id": "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE",
+  "recordType": "playbook",
+  "title": "Choose whether an identity shape is a window or a badge",
+  "summary": "Make an identity carry variable subjects without asking a tiny screen to decode the same fine details as the full-screen card.",
+  "categories": [
+    "motion design",
+    "identity systems",
+    "graphic design testing"
+  ],
+  "dimensions": [
+    "recognition",
+    "matte",
+    "reading hierarchy",
+    "multi-format"
+  ],
+  "knowledge": {
+    "variants": {
+      "A": "A stable independent title with an opening revealing a portion of one photograph.",
+      "B": "A solid shape with label in a stable corner; leave the subject image unmasked.",
+      "C": "Use the opening as a transient reveal, then land on a solid or independently legible end state."
+    },
+    "checks": [
+      "Use the same original silhouette, three distinct photographs, fixed words and three intended crops. Cover skin, hard architecture and a bright near-white image to reveal alignment failures.",
+      "Test with sound off at actual minimum thumbnail size and before/after any cut. Ask viewers to name the owner, subject and first point of focus without prompting.",
+      "Make a no-image and a missing-alpha fallback. If the logo only reads when the art happens to be dark or no visual overlay is present, use a solid badge for that placement."
+    ],
+    "decision": "Favor a window when it reveals relevant image content without carrying required information. Favor a badge when quick identification and robustness matter most."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.dannyrutledge.com/parasite",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio",
+      "notes": "Physical coded cutout example."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.pentagram.com/work/the-scene/story",
+      "accessed": "2026-12-10",
+      "medium": "design studio case study",
+      "notes": "One symbol used as a lockup gap, image window or independent marker."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The projects use negative-space geometry for different jobs: a semantic physical cutout and a scalable platform identity cue.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the silhouette constant across window and badge tests distinguishes an identity problem from a fill/background problem.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PARASITE-CRITERION-CODED-APERTURES",
+    "REF-THE-SCENE-TRIANGLE-IDENTITY",
+    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Produce original low-effort still boards first. Test animation only if timing adds something the static examples cannot show.",
+  "limitations": [
+    "Unexecuted test and no borrowed artwork; actual scale and platform safe areas must be reviewed on the intended ad/player."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

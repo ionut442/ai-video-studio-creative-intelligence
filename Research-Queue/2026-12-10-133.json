@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-133",
+  "queue": [
+    {
+      "id": "Q-20261210-133-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PARASITE-CRITERION-CODED-APERTURES",
+        "REF-THE-SCENE-TRIANGLE-IDENTITY",
+        "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+      ],
+      "reason": "No original window/badge fixture tested.",
+      "completionEvidence": "Three distinct backgrounds; verified label recognition on smallest placement; compare masked, solid and fallback states."
+    }
+  ]
+}

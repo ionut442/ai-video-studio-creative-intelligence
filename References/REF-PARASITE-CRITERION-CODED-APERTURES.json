@@ -1,0 +1,83 @@
+{
+  "id": "REF-PARASITE-CRITERION-CODED-APERTURES",
+  "recordType": "reference",
+  "title": "Parasite Criterion packaging: a title that still reads when the apertures are empty",
+  "summary": "The release packaging separates a legible title from shapes that selectively disclose fragments of an underlying image.",
+  "categories": [
+    "graphic design",
+    "cover design",
+    "motion design reference"
+  ],
+  "dimensions": [
+    "negative space",
+    "graphic reveal",
+    "type independence",
+    "physical layers"
+  ],
+  "knowledge": {
+    "credits": "Criterion lists cover by Nessim Higson, based on the original theatrical poster by Kim Sang-man. Danny Rutledge’s project page additionally lists art direction by Sarah Habibi and Erik Skillman.",
+    "locator": "Criterion product photograph: filled slipcover at left and partially pulled sleeve at right. This is printed packaging, not the film’s main titles.",
+    "reading": "The lowercase-size hierarchy isn't dependent on decoding the openings: the main title is still carried by opaque words next to the apertures. The project account attributes the shapes to Morse code."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://images.criterion.com/product_images/2165-0443b5f35cd5785b31e0a9c4109aaef7/oHT3V58mGJmibptwmtUpFiKBBIyOdj_original.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected distributor product photograph",
+      "notes": "Full 1600×900 image: left closed cover, right extended package."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dannyrutledge.com/parasite",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio",
+      "notes": "Identifies the coded slipcover, conceptual routes and additional credit roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/films/30619-parasite",
+      "accessed": "2026-12-10",
+      "medium": "official product and credits page",
+      "notes": "Cover attribution and original poster credit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Circles and horizontal rectangles expose fragments of dark architectural and green lawn imagery in the closed cover. In the photo’s right state most shapes appear pale while the dark word remains legible.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker’s account identifies the cutout sequence as Morse code spelling the title; it also lists window and class-hierarchy concepts.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Stable title type can carry the essential reading while the image window carries a secondary discovery.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-SCENE-TRIANGLE-IDENTITY",
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the relationship, not the layout: test an original solid label against an independent image cutout in filled, unfilled and extended states.",
+  "limitations": [
+    "Two states in one product photograph; no sleeve operation or animation viewed. Morse mapping was attributed, not independently decoded."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

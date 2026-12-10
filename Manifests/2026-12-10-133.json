@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-133",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-PARASITE-CRITERION-CODED-APERTURES",
+      "type": "reference",
+      "path": "References/REF-PARASITE-CRITERION-CODED-APERTURES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-SCENE-TRIANGLE-IDENTITY",
+      "type": "reference",
+      "path": "References/REF-THE-SCENE-TRIANGLE-IDENTITY.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-133.json",
+  "schema": "Schemas/record.schema.json"
+}
