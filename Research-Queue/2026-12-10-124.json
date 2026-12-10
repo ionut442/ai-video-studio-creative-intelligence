@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-124",
+  "queue": [
+    {
+      "id": "Q-20261210-124-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-RETIME-CHECK-OCCLUSION-AND-CONTACT"
+      ],
+      "reason": "No retime shown or measured.",
+      "completionEvidence": "Original controlled gesture and three paired output methods with exact boundary and contact notes."
+    }
+  ]
+}

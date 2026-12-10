@@ -755,3 +755,9 @@
 - Added 2 candidates and improved 1. Library total: 323 unique records.
 - Inspected the title thumbnail, used the maker credits and W3C script material, and improved the general text-stagger record. No motion timing inferred.
 - [Batch manifest](Manifests/2026-12-10-123.json) · [Local validation queue](Research-Queue/2026-12-10-123.json)
+
+## CI-20261210-124 · 2026-12-10 · Retime QA: check occlusion, shape and contact before accepting smooth motion
+
+- Added 1 candidate and improved 0. Library total: 324 unique records.
+- Compared documented frame treatments and original research on visibility; queued a controlled movement test without new software.
+- [Batch manifest](Manifests/2026-12-10-124.json) · [Local validation queue](Research-Queue/2026-12-10-124.json)

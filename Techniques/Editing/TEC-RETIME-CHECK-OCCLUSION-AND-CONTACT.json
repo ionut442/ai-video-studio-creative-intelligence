@@ -1,0 +1,76 @@
+{
+  "id": "TEC-RETIME-CHECK-OCCLUSION-AND-CONTACT",
+  "recordType": "technique",
+  "title": "Check occlusion and contact before choosing frame interpolation",
+  "summary": "Smooth remapping can bend outlines or fabricate intermediate contact details. Compare repeated frames, blending and motion-based interpolation only where retiming serves the edit, and inspect moving boundaries at the finished size.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "postproduction QA"
+  ],
+  "dimensions": [
+    "frame interpolation",
+    "occlusion",
+    "movement",
+    "evidence integrity"
+  ],
+  "knowledge": {
+    "compare": [
+      "Repeat/sample: visible step or shorter cadence may be acceptable if each shown image stays intact.",
+      "Blend: compare for duplicate outlines and multi-position smearing at fast gestures.",
+      "Motion estimation: check for deformation around contact, overlapping figures, reflections, thin lines, repeated textures and occluders where unseen areas need estimating."
+    ],
+    "review": [
+      "Keep the source asset and master audio, and mark the frames that describe arrival, grip, impact or expression before retiming.",
+      "Compare the output by frame stepping at the event and at real playback speed; watch for changed choreography, shifted lips, and broken graphics.",
+      "Protect edits and interval boundaries. Avoid generating bridges across unrelated cuts. For documentary/evidentiary work don't treat a synthesized intermediate state as recorded evidence."
+    ],
+    "fallback": "When motion generation fails, choose the original speed, shorter retime, sampled cadence or a different approved shot instead of forcing an estimate to look smoother."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/change-clip-speed-using-the-speedduration-option.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Defines frame sampling, blending and optical flow as distinct time-interpolation choices.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Jiang_Super_SloMo_High_CVPR_2018_paper.pdf#page=1",
+      "medium": "first page of original CVPR paper",
+      "notes": "Identifies occlusion and relative pixel visibility as part of motion interpolation; not evidence of Adobe's internal algorithm.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes repeat, blend and estimated motion; the authors of an interpolation method explicitly account for occluded pixels.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Contact, layered silhouettes and graphics are useful stress regions when comparing the actual output rather than seeking smoothness alone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT",
+    "TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT",
+    "RES-AE-NESTED-CADENCE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original slowable gesture passing behind a safe stationary prop, plus a clean comparison with no occluder. Render three aligned methods and compare correct shape, timing and contact at intended crops.",
+  "limitations": [
+    "No retiming algorithm, settings or local output tested. This is not a request to add a model, install software, or claim synthetic frames were captured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
