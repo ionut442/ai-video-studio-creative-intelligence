@@ -1,0 +1,82 @@
+{
+  "id": "RES-FALSE-COLOUR-MONITOR-SIGNAL-PROOF",
+  "recordType": "resource",
+  "title": "Confirm which signal the false-colour overlay actually measures",
+  "summary": "Exposure zones are meaningful only with the intended input signal, range, analysis method and scale. Compare the measured feed with the viewed look instead of transferring swatch colors between systems.",
+  "categories": [
+    "camera monitoring",
+    "cinematography",
+    "colour pipeline"
+  ],
+  "dimensions": [
+    "log encoding",
+    "display look",
+    "exposure zones",
+    "signal range"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Record probable route from sensor/camera output to exposure tool and creative display, including transform and signal range. The overlay palette marks categories; it is not the scene’s colour and there is no universal clipping swatch.",
+      "A monitoring LUT may be bypassable by a tool on a monitor but a look that arrived baked into the input is a different case. Verify which feed reaches the device rather than assuming bypass reverses all camera processing.",
+      "A stop-based tool expects its specified signal type. A display/IRE map and a log sensor-oriented map answer different questions; consult the applicable camera documentation in lieu of copied threshold examples."
+    ],
+    "fixture": [
+      "With owned neutral and bright/dark textured targets, change one setting at a time: camera feed, monitor look, exposure assist mode and test exposure. Capture separate clean documentation of source and display settings without publishing client setups.",
+      "Record where diagnostic warnings change, then view untouched media in the stated input and output transforms to see whether actual detail survives. Do not equate any fixed skin tone or a stylized dark area with faulty exposure."
+    ],
+    "acceptance": "The operator can identify measurement domain and where highlight or shadow detail actually disappears; monitoring overlays are not accidentally part of the production output."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/en/learn/image-science/log-c",
+      "accessed": "2026-12-10",
+      "medium": "ARRI image-science documentation",
+      "notes": "Log processing/output transforms and links to false-colour specification."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/resource/blob/390448/871b733469a2f2c2099ca51b1516bcd1/arri-logc-false-color-specification-data.pdf#page=5",
+      "accessed": "2026-12-10",
+      "medium": "ARRI LogC false-colour specification",
+      "notes": "Categorical colour index, exposure index dependency and revision/signal details."
+    },
+    {
+      "id": "S3",
+      "url": "https://guide.smallhd.com/a/808517-exposure-assist-false-color",
+      "accessed": "2026-12-10",
+      "medium": "SmallHD exposure-assist reference",
+      "notes": "Different maps, monitoring look interaction and required feed choices."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ARRI treats the displayed palette as category labels and documents dependencies on the correct log signal and exposure index. SmallHD documents selectable maps and processing before or after a monitor look.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean chart comparison can identify whether the exposure assist is reading the intended source or a transformed output.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use any available existing camera/monitor chain with a controlled test, not a purchase. Log chart, circuit, mode and destination and check a clean output separately.",
+  "limitations": [
+    "No device or model tested. No universal thresholds, camera exposure, brightness targets or valid transformed-feed behavior claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

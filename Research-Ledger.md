@@ -929,3 +929,9 @@
 - Added 2 candidates and improved 0. Library total: 366 unique records.
 - Used McLaren’s primary account and NFB key art rather than attributing playback; added a frame-aware, original compositor comparison.
 - [Batch manifest](Manifests/2026-12-10-152.json) · [Local validation queue](Research-Queue/2026-12-10-152.json)
+
+## CI-20261210-153 · 2026-12-10 · Exposure assist QA: identify the measured feed before trusting the overlay
+
+- Added 1 candidates and improved 0. Library total: 367 unique records.
+- Compared manufacturer guidance on categorical maps, log input and look ordering; queued a neutral-target proof with owned equipment.
+- [Batch manifest](Manifests/2026-12-10-153.json) · [Local validation queue](Research-Queue/2026-12-10-153.json)

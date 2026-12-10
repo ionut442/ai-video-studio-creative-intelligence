@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-153",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-FALSE-COLOUR-MONITOR-SIGNAL-PROOF",
+      "type": "resource",
+      "path": "Resources/RES-FALSE-COLOUR-MONITOR-SIGNAL-PROOF.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-153.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-153",
+  "queue": [
+    {
+      "id": "Q-20261210-153-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FALSE-COLOUR-MONITOR-SIGNAL-PROOF"
+      ],
+      "reason": "No exposure pipeline or capture monitored.",
+      "completionEvidence": "Neutral target across two different look settings, known signal route, and confirmation of detail and clean recording."
+    }
+  ]
+}
