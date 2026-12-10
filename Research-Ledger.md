@@ -1271,3 +1271,9 @@
 - Added 1 candidate and improved 1. Library total: 452 unique records.
 - Added a Mexican sports reference from three public studio boards, improved archive-role provenance checks, and catalogued Long Summer Days. Premium episodes not accessed.
 - [Batch manifest](Manifests/2026-12-10-209.json) · [Local validation queue](Research-Queue/2026-12-10-209.json)
+
+## CI-20261210-210 · 2026-12-10 · Latina 2024: make portrait and landscape native to the same identity
+
+- Added 1 candidate and improved 1. Library total: 453 unique records.
+- Confirmed the broadcaster’s two-screen requirement, inspected one official launch still, and added an identity gate to the existing reframe comparison.
+- [Batch manifest](Manifests/2026-12-10-210.json) · [Local validation queue](Research-Queue/2026-12-10-210.json)

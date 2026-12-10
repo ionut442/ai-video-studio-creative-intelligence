@@ -1,0 +1,80 @@
+{
+  "id": "REF-LATINA-2024-TWO-SCREEN-BRAND",
+  "recordType": "reference",
+  "title": "Latina Television 2024: make two screen shapes part of the identity brief",
+  "summary": "Latina’s launch account treats 16:9 and 9:16 as two connected screens; the relationship can become a design requirement before crop or export choices.",
+  "categories": [
+    "Motion-Design",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "broadcast identity",
+    "portrait adaptation",
+    "shape system"
+  ],
+  "knowledge": {
+    "brief": "The broadcaster says the 2024 identity connects 16:9 and 9:16 content, returns to familiar brand colour and was developed with Farenheit DDB and After. Do not conflate this with older Latina identities or credit an individual for elements the announcement attributes jointly.",
+    "evidenceRange": "One official announcement image is a launch graphic, not a proof of every aspect-specific layout, its exact safe margins or an export template.",
+    "transfer": "Design a native landscape and portrait first stable state, keep content hierarchy and a shared identifying relationship, and let relative placements change. Don’t distort the mark or crop away the feature the ident is built around."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://latinanoticias.pe/tendencias/latina-suma-a-tu-vida-presenta-nueva-identidad-corporativa_20241118/",
+      "accessed": "2026-12-10",
+      "medium": "first-party broadcaster launch announcement",
+      "notes": "Documents both screen shapes and collaborator scope."
+    },
+    {
+      "id": "S2",
+      "url": "https://media.latinanoticias.pe/2024/11/BUENAS-NUEVAS-GRAFICAS-1-10.jpg",
+      "accessed": "2026-12-10",
+      "medium": "first-party illustrated launch image",
+      "notes": "One static launch image inspected; no moving frames or separate exports."
+    },
+    {
+      "id": "S3",
+      "url": "https://latinanoticias.pe/tendencias/latina-presenta-nuevo-spot-reafirmando-su-nueva-propuesta-de-valor_20241124/",
+      "accessed": "2026-12-10",
+      "medium": "first-party follow-up",
+      "notes": "Confirms agency collaboration and the public launch context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Latina describes an identity tying its 16:9 and 9:16 screens together.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One static launch graphic was available on the first-party announcement.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A shared layout relationship can survive a native rearrangement even if edge coordinates or other secondary attributes change.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-VERTICAL-CROP-REFRAME-RECUT",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use an original emblem and footage for a channel card. Compare a center crop, native portrait and paired-native landscape variant on the intended overlay preview. Verify first-message order and recognition with sound off and a still held.",
+  "limitations": [
+    "No motion, audio, alpha/render setup, colour code or client metric checked; proposal is not an inference about how Latina implemented its package."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

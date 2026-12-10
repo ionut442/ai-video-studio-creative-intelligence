@@ -18,7 +18,8 @@
       "B": "manual or tracked shot reframing with the same edit",
       "C": "vertical-native arrangement with alternate inserts and independently timed type"
     },
-    "decision": "Reject any version that hides the proof or relies on text beneath a placement overlay; use the quickest remaining version that reads cleanly."
+    "decision": "Reject any version that hides the proof or relies on text beneath a placement overlay; use the quickest remaining version that reads cleanly.",
+    "identityGate": "Before testing picture crops, define one identity invariant (symbol relationship, anchoring order or type/picture handoff). Implement in both aspect ratios at native proportions. Compare a static or low-motion fallback for each. Reject a version where changing aspect ratio forces distortion or changes which message is read first."
   },
   "sources": [
     {
@@ -41,6 +42,13 @@
       "medium": "first-party design guidance",
       "notes": "Contrasts automated reframing with template and vertical-native creative approaches.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://latinanoticias.pe/tendencias/latina-suma-a-tu-vida-presenta-nueva-identidad-corporativa_20241118/",
+      "medium": "first-party broadcaster launch announcement",
+      "notes": "Latina explicitly describes the brand as bridging horizontal and vertical screens.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -57,12 +65,20 @@
       "classification": "proposed_interpretation",
       "claim": "A controlled vertical comparison should keep the brief constant while allowing the picture edit to change in the native variant.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Latina’s November 2024 launch account makes the horizontal/vertical relationship an explicit brand requirement, not merely an export operation.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-CROP-BUDGET-BY-STORY-BEAT",
     "RES-PREMIERE-REFRAME-HANDLE-QA",
-    "PLB-CAPTION-TWO-DELIVERABLES"
+    "PLB-CAPTION-TWO-DELIVERABLES",
+    "REF-LATINA-2024-TWO-SCREEN-BRAND"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Export all routes and compare muted on the target player through a placement preview. Ask a reviewer to explain the proof before seeing the other crops.",
@@ -73,5 +89,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

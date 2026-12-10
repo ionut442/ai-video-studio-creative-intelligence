@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-210",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-LATINA-2024-TWO-SCREEN-BRAND",
+      "type": "reference",
+      "path": "References/REF-LATINA-2024-TWO-SCREEN-BRAND.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-VERTICAL-CROP-REFRAME-RECUT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-VERTICAL-CROP-REFRAME-RECUT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-VERTICAL-CROP-REFRAME-RECUT"
+  ],
+  "queue": "Research-Queue/2026-12-10-210.json",
+  "schema": "Schemas/record.schema.json"
+}
