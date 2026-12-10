@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-357",
+  "queue": [
+    {
+      "id": "Q-20261210-357-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+        "PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK"
+      ],
+      "reason": "Test glyph retention, real camera/lighting, presenter blocking and cue recovery in a rights-cleared rehearsal.",
+      "completionEvidence": "Supply recording of each feed, operator script, occlusion findings and evidence of readable holds."
+    }
+  ]
+}

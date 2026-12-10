@@ -1,0 +1,73 @@
+{
+  "id": "PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK",
+  "recordType": "playbook",
+  "title": "Rehearse the event canvas and camera canvas as separate products",
+  "summary": "Authorize graphic states, tracking frame and fallback separately before publishing a versioned toolkit to event cue owners.",
+  "categories": [
+    "motion design",
+    "live events",
+    "production methods"
+  ],
+  "dimensions": [
+    "output routing",
+    "held graphic",
+    "fallback",
+    "operator handoff"
+  ],
+  "knowledge": {
+    "handoff": "Give each cue a stable ID, destination views, content owner, entry, hold, exit, pause state, version and approved fallback. Supply an editability list for names and amounts separate from transform/style restrictions. Current speaker and recognition state should remain recoverable after a skipped entry.",
+    "states": [
+      "Venue/exhibition canvas: verify stage/format content and story purpose independent of recapture.",
+      "Camera/stream frame: verify output crop and subject occlusion across rehearsal stand marks.",
+      "Social recap: design its own still or reformatted hold if caption width or cultural naming requirements do not survive a cut-down.",
+      "Emergency: a static short-name or abstract card approved in advance; do not make a new typographic decision during a recovery."
+    ],
+    "test": "Trigger a late speaker entry and unexpected advance on approved original templates. Evaluate whether the name stays readable independently of the transitional mark and whether the operator can recover without breaking downstream cue names."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.riso.tv/work/unite-22",
+      "accessed": "2026-12-10",
+      "medium": "credited lead case study",
+      "notes": "Evidence for reusable motion toolkits on multi-speaker keynote, not an operational cue sheet."
+    },
+    {
+      "id": "S2",
+      "url": "https://unity.com/blog/news/unite-2022-keynote",
+      "accessed": "2026-12-10",
+      "medium": "organizer recap with stage context",
+      "notes": "Reports segment variety; backstage still is not the final camera stream."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "RISO reports shared motion components for parallel authorship in a live keynote environment.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check camera and stage graphics independently and rehearse recovery with an already approved fallback.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+    "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with 2 cues, three cropping expectations, one long title and a simulated speaker position. Run normal, early advance, no-entry and static fallback checks. Grant only safe template knobs for handoff; specify which component version a producer approved and who can change operational constraints.",
+  "limitations": [
+    "Original proposed playbook. Synthetic registration test available in linked technique, but playout, live people and layouts not tested.",
+    "Cue timing and stage behavior are not claims about the Unite event."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

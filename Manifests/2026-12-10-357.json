@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-357",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK",
+      "type": "playbook",
+      "path": "Playbooks/PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE"
+  ],
+  "queue": "Research-Queue/2026-12-10-357.json",
+  "schema": "Schemas/record.schema.json"
+}

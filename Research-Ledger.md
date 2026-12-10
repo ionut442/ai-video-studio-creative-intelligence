@@ -2153,3 +2153,9 @@
 - Added 1 candidate and improved 2. Library total: 637 unique records.
 - Directly inspected three public images: Don Porfirio's cover, RISO's square stage photo and Unity's backstage still. Revised both references and added a testable pose technique without inferring sequence, broadcast framing or audio.
 - [Batch manifest](Manifests/2026-12-10-356.json) · [Local validation queue](Research-Queue/2026-12-10-356.json)
+
+## CI-20261210-357 · 2026-12-10 · Test name ink against camera crop and presenter overlap
+
+- Added 1 candidate and improved 1. Library total: 638 unique records.
+- An original alpha-mask fixture isolates two independent failure modes, crop versus subject occlusion. Recomposition at same type size retains all ink in three simulated views; live timing and legibility remain queued.
+- [Batch manifest](Manifests/2026-12-10-357.json) · [Local validation queue](Research-Queue/2026-12-10-357.json)

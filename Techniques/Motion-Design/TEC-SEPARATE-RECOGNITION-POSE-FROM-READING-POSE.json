@@ -16,7 +16,13 @@
   ],
   "knowledge": {
     "roles": "Use a mark-led transformation for recognition and a separate composed pose where required names are complete, readable and stable. A frame need not deliver both. Do not equate recognizable logo, visible tiny type and readable performer name.",
-    "review": "Review original graphic crop, confirmed venue view and planned stream/broadcast frame independently. Include a volunteer presenter marker and longest-name card to catch subject occlusion. A backstage photo indicates a view exists, not what the audience saw."
+    "review": "Review original graphic crop, confirmed venue view and planned stream/broadcast frame independently. Include a volunteer presenter marker and longest-name card to catch subject occlusion. A backstage photo indicates a view exists, not what the audience saw.",
+    "fixture": {
+      "canvas": "1280×720. Full width, centered square columns [280,1000), right-weighted 4:5 crop [600,1176), full height. Presenter stand-in covers x=[740,940), y=[220,720).",
+      "variants": "Same invented text in DejaVu Sans Bold 46 px, tested as one line centered at x640,y240 and two lines centered at x800,y116; no type size reduction. Separate diamond mark. Count nonzero original text alpha pixels outside crop and retained foreground intersection separately.",
+      "results": "Both name poses 8765 ink pixels; mark 2295. Single-line bbox y=221–265, x=385–895; full and center crop lose 0 pixels but each overlaps 2851 with the stand-in. Right crop loses 3664 and still overlaps 2851. Wrapped bbox y=72–166, x=672–927; zero crop or overlap across all views. Diamond also has zero loss and overlap.",
+      "limits": "Uncompressed simulated raster geometry only. No human legibility, staging variation, actual camera, output device or frame timing verified."
+    }
   },
   "sources": [
     {
@@ -39,6 +45,13 @@
       "accessed": "2026-12-10",
       "medium": "organizer recap with backstage still",
       "notes": "Direct observation of separate stage art with foreground monitoring equipment."
+    },
+    {
+      "id": "S4",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-10",
+      "medium": "official raster text documentation",
+      "notes": "Independent DejaVu Sans Bold test uses rendered nonzero ink rather than an advance-width approximation."
     }
   ],
   "observations": [
@@ -54,22 +67,31 @@
       "classification": "proposed_interpretation",
       "claim": "Explicitly testing one recognition pose and one full reading pose catches a failure that verifying a single share crop will miss.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Both original text layouts used 8765 nonzero mask pixels. At the same type size, the single-line pose lost 3664 pixels to the simulated right-weighted crop and 2851 visible pixels to presenter overlap. The wrapped pose and separate geometric mark lost zero pixels to crop or overlap in all three views.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
     "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
-    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT"
+    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
+    "PLB-EVENT-GRAPHICS-DISPLAY-AND-CAMERA-READBACK"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Block two seven-second originals with different name widths. Render a mark-heavy state and a later static read state. Test phone crop and a reference camera mock with the same speaker silhouette; log exact approved title, reads and occlusion per destination. Separate display/record treatment if a shared layout would always crop reading content.",
   "limitations": [
     "Observed reference stills only; no reconstruction, professional name reuse, familiarity test or timeline scrutiny.",
-    "Design test not yet performed; seven seconds is a proposed fixture, not an actual or recommended universal duration."
+    "Design test not yet performed; seven seconds is a proposed fixture, not an actual or recommended universal duration.",
+    "Version 2 adds an original static mask fixture with known geometry; successful pixel retention does not certify legibility at venue distance or through a real broadcast camera."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
