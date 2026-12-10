@@ -1,0 +1,85 @@
+{
+  "id": "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+  "recordType": "reference",
+  "title": "Saint Omer: protect the counter-colour while building a warm portrait world",
+  "summary": "Claire Mathon describes testing costume, backdrop and complexion together, while guarding other colours from being lost in pursuit of the warmer palette.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "production design"
+  ],
+  "dimensions": [
+    "protected counter-colour",
+    "portrait texture",
+    "collaborative palette"
+  ],
+  "knowledge": {
+    "distinction": "A controlled colour family is not a global tint. Preproduction should establish the dominant palette, the counter-colour to protect, and the textures that cannot be traded away.",
+    "evidence": "Mathon recalls that pushing brown and wood values sometimes hurt the greens; she also describes maintaining highlight detail while retaining overall brightness. The inspected carriage still keeps orange-brown costume and green exterior in different areas of the composition.",
+    "test": "Compare a global warm grade with a localized backing/material approach. Use a portrait with approved participation or a neutral test object, a warm textile and a green exterior or object; include a backlit scene and a softer late-light comparison."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinematography.world/claire-mathon-afc-saint-omer/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Mathon reports joint visual development with costume and practical LUT/look tests including brown/green and highlight tradeoffs."
+    },
+    {
+      "id": "S2",
+      "url": "https://moveablefest.com/alice-diop-saint-omer-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Diop talks about taking framing, color and light cues from a painting reference into a scene."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.cinematography.world/wp-content/uploads/2024/03/SAINT-OMER-Still-3-1024x576.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published still",
+      "notes": "Carriage side portrait with separate exterior green window and warm jacket."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mathon collaborated with costume designer Annie Melza Tiburce on a family of woods and earth hues; she describes greens weakening in some attempts to strengthen the warm wood palette.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One side portrait by a carriage window places a rust-toned jacket and shaded face beside a luminous green exterior and reflected profile.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try carrying the warmth in surfaces first so palette refinement can preserve healthy colour differences rather than suppressing all cooler or green notes.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a controlled before-and-after board with key, wardrobe and backdrop version notes. Compare same-exposure exports and control highlights before adding palette bias. Ask whether the counter-colour is still recognizably itself; do not map performers' skin to a single preset target.",
+  "limitations": [
+    "One carriage still is not proof of courtroom lighting, whole-film grade, or calibrated colour values.",
+    "Written camera-test account does not establish exact transforms, exposures, or equipment performance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

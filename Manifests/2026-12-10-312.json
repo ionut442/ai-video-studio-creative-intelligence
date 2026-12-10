@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-312",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+      "type": "reference",
+      "path": "References/REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS",
+      "type": "reference",
+      "path": "References/REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-312.json",
+  "schema": "Schemas/record.schema.json"
+}

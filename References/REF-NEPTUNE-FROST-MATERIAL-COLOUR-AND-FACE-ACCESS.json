@@ -1,0 +1,91 @@
+{
+  "id": "REF-NEPTUNE-FROST-MATERIAL-COLOUR-AND-FACE-ACCESS",
+  "recordType": "reference",
+  "title": "Neptune Frost: make designed materials readable without erasing the face",
+  "summary": "The director and costume designer describe a colour/material world rooted in local materials and specific creative questions. One exceptional close view shows an obstruction that still leaves a legible gaze.",
+  "categories": [
+    "cinematography",
+    "production design",
+    "colour"
+  ],
+  "dimensions": [
+    "foreground obstruction",
+    "material-based palette",
+    "facial access"
+  ],
+  "knowledge": {
+    "distinction": "An object can be visible enough to define a world while partially occluding a face; the portrait remains expressive only if the intended feature can be read through the available gaps.",
+    "evidence": "The observed face has pale bands crossing the frame at short distances; fine brighter ornament and yellow-green eye details are visible through uneven gaps. This is a material and framing relationship, not an inferred grade or light rig.",
+    "proof": "Use a non-contact tabletop silhouette or safe material held off-model at two offsets. Compare no overlay, partial overlay and over-obstruction at the same lens framing; test whether the viewer retains the intended face/eye cue as well as recognizes the material."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.okayafrica.com/how-neptune-frost-costume-designer-cedric-mizero-sees-the-future/199836",
+      "accessed": "2026-12-10",
+      "medium": "firsthand costume designer interview",
+      "notes": "Mizero describes developing the design from his environment, available materials and colour themes shared in the composition brief."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/article/print-preview-neptune-frost-september-2022/",
+      "accessed": "2026-12-10",
+      "medium": "indexed firsthand cinematographer interview",
+      "notes": "Uzeyman ties colour thinking to the story's material and political setting."
+    },
+    {
+      "id": "S3",
+      "url": "https://kinolorber.com/film/neptune-frost",
+      "accessed": "2026-12-10",
+      "medium": "distributor title page",
+      "notes": "Territory-specific viewing/press context and film maker credits."
+    },
+    {
+      "id": "S4",
+      "url": "https://kinolorberbucket.s3.amazonaws.com/production/trailers/posters/NeptuneFrost_still_1.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected distributor trailer still",
+      "notes": "Close frontal portrait with foreground elements and visible eyes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mizero describes working from available materials in his environment and interpreting an initial colour and composition direction; Uzeyman relates colour to the story's material concerns.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A close still shows pale foreground bands across a face, with colourful attachments toward the sides. The eyes and yellow-green accents are intermittently visible through gaps in the bands.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Set one non-negotiable performance feature and test the material around it at the intended delivery crop instead of assuming every costume detail must remain equally clear.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Photograph an original, non-wearable prop pattern between a camera and a dummy card face; adjust the pattern independently of palette and camera position. Render wide and tall. Reject the design if the eye cue disappears or the prop detail overpowers the expression.",
+  "limitations": [
+    "One still and maker testimony, no colour sampling, moving-camera observation, lighting recipe or audio evidence.",
+    "Do not borrow the culturally specific headpiece, or use live electronics, sharp materials or wearable replicas in the original exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

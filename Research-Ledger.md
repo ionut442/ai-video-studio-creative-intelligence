@@ -1883,3 +1883,9 @@
 - Added 0 candidates and improved 1. Library total: 580 unique records.
 - Encoded and decoded an original three-treatment fixture and retained measured transitions and explicit color assumptions in the technique.
 - [Batch manifest](Manifests/2026-12-10-311.json) · [Local validation queue](Research-Queue/2026-12-10-311.json)
+
+## CI-20261210-312 · 2026-12-10 · Compare how materials support, rather than flatten, a portrait
+
+- Added 2 candidates and improved 0. Library total: 582 unique records.
+- One directly inspected still per film plus firsthand testimony separates counter-colour protection from intentional physical occlusion.
+- [Batch manifest](Manifests/2026-12-10-312.json) · [Local validation queue](Research-Queue/2026-12-10-312.json)
