@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-263",
+  "queue": [
+    {
+      "id": "Q-20261210-263-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SILHOUETTE-POSE-NEGATIVE-SPACE-FIRST"
+      ],
+      "reason": "Verify gesture and object contact in original two-tone and finished variants.",
+      "completionEvidence": "Pose sheet, silent thumbnail comprehension notes and documented remaining tangencies."
+    }
+  ]
+}

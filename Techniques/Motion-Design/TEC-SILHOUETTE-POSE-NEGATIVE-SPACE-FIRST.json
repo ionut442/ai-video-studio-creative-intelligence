@@ -1,0 +1,77 @@
+{
+  "id": "TEC-SILHOUETTE-POSE-NEGATIVE-SPACE-FIRST",
+  "recordType": "technique",
+  "title": "Silhouette staging: prove the poses before adding interior detail",
+  "summary": "Compare projected stage figures and articulated screen cut-outs as distinct sources of a transferable outline-first staging check, without borrowing their designs.",
+  "categories": [
+    "Motion Design",
+    "Cinematography"
+  ],
+  "dimensions": [
+    "negative space",
+    "pose readability",
+    "figure separation"
+  ],
+  "knowledge": {
+    "distinction": "Karagöz is a Turkish living performance tradition with figures projected on a lit curtain. Deutsche Kinemathek and MoMA document Lotte Reiniger’s silhouette animation as prepared, articulated paper forms recorded cinematically. They are distinct examples of outline-forward staging, not evidence that one developed from the other.",
+    "rule": "Test which parts of each pose can be understood from the outline when interior contrast is removed. Mark purposeful contact separately from accidental disappearance of a prop or stray tangency between limbs.",
+    "transfer": "Use a separate foreground silhouette and background plane. Compare a broad-body gesture against a small one, preserving key clear gaps at emphasis poses before adding color and internal texture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://yakegm.ktb.gov.tr/TR-345106/karagoz-eng.html",
+      "accessed": "2026-12-10",
+      "medium": "official heritage description",
+      "notes": "Describes the screen, figures and live stage practice."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.deutsche-kinemathek.de/en/collections-archives/digital-collection/personal-papers-and-company-archives/lotte-reiniger",
+      "accessed": "2026-12-10",
+      "medium": "film archive",
+      "notes": "Documents silhouette and contour craft in the estate."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.moma.org/momaorg/shared/pdfs/docs/press_archives/2292/releases/MOMA_1957_0150_129.pdf",
+      "accessed": "2026-12-10",
+      "medium": "museum programme archive",
+      "notes": "Describes The Adventures of Prince Achmed’s articulated paper silhouettes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The heritage ministry describes a live projected shadow performance, while the film archives separately describe animated silhouette cuts and jointed limbs.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A two-tone pass reveals whether the viewer's attention depends on unstable costume or lighting detail rather than gesture.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Animate a brand-neutral hinged desk lamp and a small paper square, digitally, with no brand or historical design. Duplicate the same motion in two tones; use visibly separate reached, contact and returned poses. Compare dense overlap against an adjusted pose where the silhouette reveals the action. Validate the first unaided read silently and at thumbnail size. Only then add texture and ensure it does not change attention.",
+  "limitations": [
+    "Written archive evidence only. No playback of the cited stage or film examples; no claim about exact movement, material optics, cultural lineage, or proof rendering."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

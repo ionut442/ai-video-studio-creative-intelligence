@@ -1589,3 +1589,9 @@
 - Added 1 candidate and improved 1. Library total: 535 unique records.
 - Firsthand directors and UNESCO documentation, with a cross-linked original caption test. No imitation or playback claims.
 - [Batch manifest](Manifests/2026-12-10-262.json) · [Local validation queue](Research-Queue/2026-12-10-262.json)
+
+## CI-20261210-263 · 2026-12-10 · Silhouette rehearsal: prove negative space and readable contact before texture
+
+- Added 1 candidate and improved 0. Library total: 536 unique records.
+- Uses independent public heritage and film-archive sources, with a wholly original study queued and no copied assets.
+- [Batch manifest](Manifests/2026-12-10-263.json) · [Local validation queue](Research-Queue/2026-12-10-263.json)
