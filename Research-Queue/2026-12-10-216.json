@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-216",
+  "queue": [
+    {
+      "id": "Q-20261210-216-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+        "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE"
+      ],
+      "reason": "Check the receiving conform’s treatment of deliberate cadence and actual missing files.",
+      "completionEvidence": "Expected source-frame ledger, exact duration comparison and explicit missing-file test result."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-216",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+      "type": "resource",
+      "path": "Resources/RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE"
+  ],
+  "queue": "Research-Queue/2026-12-10-216.json",
+  "schema": "Schemas/record.schema.json"
+}

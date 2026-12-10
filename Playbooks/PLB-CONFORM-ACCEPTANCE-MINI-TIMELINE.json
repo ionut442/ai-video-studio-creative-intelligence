@@ -16,7 +16,8 @@
       "Two same-name clips from different camera folders",
       "One retime or speed transition",
       "One dissolve with handles",
-      "One audio channel map that can be checked"
+      "One audio channel map that can be checked",
+      "A numbered frame sequence with only odd-numbered files by design, plus a separate test copy deliberately missing an expected odd frame. Use a labeled reference export and compare the received sequence’s edit duration, hold pattern and final image."
     ],
     "pass": "Confirm source identities and used frame boundaries; compare retime endpoints and audio activity per selected channel; verify full-resolution source for final export.",
     "bugHandling": "Keep the editorial cut locked, record the mismatch and distinguish unsupported interchange features from actual resync errors."
@@ -42,6 +43,13 @@
       "medium": "official ffprobe documentation",
       "notes": "Describes selected stream and format reporting and how timecode location varies by container.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/otio-serialized-schema.md",
+      "medium": "official OpenTimelineIO serialized schema documentation",
+      "notes": "Distinguishes filename step, frame rate, available time range and a missing-frame directive.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -58,11 +66,19 @@
       "claim": "A short fixture can expose common failures before reviewing the complete timeline.",
       "classification": "proposed_interpretation",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A deliberately sparse source and a deliberately defective copy together prove that the receiving conform does not confuse planned cadence with absent media.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
-    "RES-FFPROBE-CONFORM-REPORT"
+    "RES-FFPROBE-CONFORM-REPORT",
+    "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Construct the fixture with re-created test media and no external footage. Save expected IDs, reference frames and pass/fail details for each tool version.",
@@ -73,5 +89,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

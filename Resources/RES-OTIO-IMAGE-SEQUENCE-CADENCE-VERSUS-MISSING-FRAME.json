@@ -1,0 +1,76 @@
+{
+  "id": "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+  "recordType": "resource",
+  "title": "OpenTimelineIO image sequences: validate designed frame stepping separately from missing media",
+  "summary": "A numbered animation render can have an intended file stride, a timeline duration and an actual gap; those are three different facts. Check them before interchanging or converting to a movie.",
+  "categories": [
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "image sequence",
+    "conform",
+    "cadence"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Filename numbering starts at the source’s first filename and advances by its declared step. The schema documents a frame_step of 2 for intentionally alternating filenames while retaining the time range.",
+      "The media’s available range and the clip’s requested source range are separately documented. Neither proves all expected files exist on disk.",
+      "A planned held exposure belongs to the intended cadence/reference. A missing file at an expected position needs a deliberate error/report, preview substitution or redelivery decision, not a silent hold in the master."
+    ],
+    "comparison": "Use two otherwise matching owned sequences: one has files numbered 1001, 1003, 1005 and 1007; the faulty copy lacks 1005. Compare the target application and independent review file for the expected source IDs and duration, without assuming both tools honor the same policy."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/otio-serialized-schema.md",
+      "accessed": "2026-12-10",
+      "medium": "official OpenTimelineIO schema documentation",
+      "notes": "Defines filename stride, rate, available range and missing-frame handling field."
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/time-ranges.md",
+      "accessed": "2026-12-10",
+      "medium": "official OpenTimelineIO time range documentation",
+      "notes": "Distinguishes availability, source cut and visible range."
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/write-an-adapter.md",
+      "accessed": "2026-12-10",
+      "medium": "official adapter writing guide",
+      "notes": "Describes planned source range and relinking to another media representation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "OpenTimelineIO documents frame numbering and file step independently from available time range and requested trim.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two contrasting fixtures separate animation cadence translation from a missing expected render.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "RES-OPENEXR-ALPHA-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Assign visible original frame IDs. Keep a plain reference movie marking the intended held positions, then compare the imported edit, transition handles and final export. If the receiver cannot preserve sequence references, deliver a verified flattened review plus clearly documented source and timing as agreed.",
+  "limitations": [
+    "Current docs inspected; no adapter, compositor, OS or image format tested. Missing-frame policy handling may vary by consumer."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1307,3 +1307,9 @@
 - Added 2 candidates and improved 0. Library total: 463 unique records.
 - Added a scoped animator case and an original occlusion/pose fixture. Text evidence only; no external artwork or playback used.
 - [Batch manifest](Manifests/2026-12-10-215.json) · [Local validation queue](Research-Queue/2026-12-10-215.json)
+
+## CI-20261210-216 · 2026-12-10 · OpenTimelineIO: distinguish deliberately stepped renders from missing frames
+
+- Added 1 candidate and improved 1. Library total: 464 unique records.
+- Added a standards-based implementation resource and improved the conform mini-timeline with planned-versus-defective media fixtures. No tools installed or executed.
+- [Batch manifest](Manifests/2026-12-10-216.json) · [Local validation queue](Research-Queue/2026-12-10-216.json)
