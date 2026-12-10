@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-218",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-LUKERS-MOTION-SIGNATURE-WITH-NONFLASH-FALLBACK",
+      "type": "reference",
+      "path": "References/REF-LUKERS-MOTION-SIGNATURE-WITH-NONFLASH-FALLBACK.json",
+      "version": 1
+    },
+    {
+      "id": "RES-W3C-FLASH-REVIEW",
+      "type": "resource",
+      "path": "Resources/RES-W3C-FLASH-REVIEW.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "queue": "Research-Queue/2026-12-10-218.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "REF-LUKERS-MOTION-SIGNATURE-WITH-NONFLASH-FALLBACK",
+  "recordType": "reference",
+  "title": "Lukers: preserve a signature reveal while offering a non-flashing motion route",
+  "summary": "Peru’s Secuencia links a sweeping glow to a modular retail asset system. Extract the job of the sweep, then test gentler alternatives before tying recognition to bright pulses.",
+  "categories": [
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "retail motion identity",
+    "reveal grammar",
+    "delivery accessibility"
+  ],
+  "knowledge": {
+    "documented": "The maker case describes a sweeping signature treatment, modular logos, lower thirds and messaging, and a launch video combining photography, typography and video.",
+    "transfer": "Keep the motion direction, reveal order or stable destination as the identity token. Test a steady matte reveal, continuous single-direction field or static directional marker instead of relying on repeated light/dark reversals.",
+    "safetyScope": "W3C web guidance is a relevant reference for a final web variant, not evidence that the source campaign passes or fails. Use applicable venue/broadcast guidance separately where the final work goes beyond web."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.secuencia.tv/lukers-motion-system",
+      "accessed": "2026-12-10",
+      "medium": "firsthand studio motion case",
+      "notes": "Describes the original design premise and reusable deliverables."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+      "accessed": "2026-12-10",
+      "medium": "official W3C web accessibility guidance",
+      "notes": "Documents flashing criteria and explains why final flashing content needs review."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Secuencia identifies the sweep as a unifying element and describes a family of editable communication assets.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C treats flashing in animation and video as content that should meet the applicable web criterion.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserving direction and reading order rather than luminance reversals can maintain a recognizable motion signature.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-W3C-FLASH-REVIEW",
+    "TEC-REDUCED-MOTION-EXPORT",
+    "TEC-MOTION-PASS-THROUGH-OR-LAND"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use safe original design assets. Build a static version and a localized gentle mask reveal using one brand token. Avoid deliberately generating rapid flashes in the proof. Review the composed layouts at target scales and use appropriate screening for whatever real delivery requires it.",
+  "limitations": [
+    "The studio project was assessed by written case only; selected public image requests did not resolve. No campaign motion, timing, brightness or compliance inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

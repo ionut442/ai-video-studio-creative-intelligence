@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-218",
+  "queue": [
+    {
+      "id": "Q-20261210-218-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LUKERS-MOTION-SIGNATURE-WITH-NONFLASH-FALLBACK",
+        "RES-W3C-FLASH-REVIEW"
+      ],
+      "reason": "Prove recognizable, legible non-flashing variants across composed outputs.",
+      "completionEvidence": "Owned static and smooth variants, target previews and scoped accessibility review."
+    }
+  ]
+}

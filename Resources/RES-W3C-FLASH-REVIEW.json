@@ -18,7 +18,8 @@
       "Prefer slower transformations, localized non-flashing emphasis, or static markers before export.",
       "Review full-resolution final variants, including resized delivery versions, using the destination's applicable tool and standard. Do not infer a broadcast pass from web guidance."
     ],
-    "limits": "No screening, threshold measurements or compliance determination was performed."
+    "limits": "No screening, threshold measurements or compliance determination was performed.",
+    "templateGate": "Do not test a transition's isolated export as a substitute for the composed card. Define an original non-flashing fallback and check every rendered version with its background, text and destination crop in place. If screening is unavailable, choose the non-flashing design rather than declaring the more complex version safe from stills."
   },
   "sources": [
     {
@@ -41,11 +42,19 @@
       "classification": "proposed_interpretation",
       "claim": "Avoid repeated high-contrast flashes in the first place, and evaluate the real export using destination-appropriate methods.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A composited check should include rapid changes introduced by overlays, cuts, crops and stacking, not just the original effect layer.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-REDUCED-MOTION-EXPORT",
-    "TEC-SELECTIVE-POSE-CADENCE"
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "REF-LUKERS-MOTION-SIGNATURE-WITH-NONFLASH-FALLBACK"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Avoid repeated high-contrast flashes in the first place, and evaluate the real export using destination-appropriate methods.",
@@ -56,5 +65,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1319,3 +1319,9 @@
 - Added 2 candidates and improved 0. Library total: 466 unique records.
 - Read the studio and museum primary sources; separated physical exhibition and project motion credits, and queued an original accessibility and hierarchy comparison.
 - [Batch manifest](Manifests/2026-12-10-217.json) · [Local validation queue](Research-Queue/2026-12-10-217.json)
+
+## CI-20261210-218 · 2026-12-10 · Lukers: retain a reveal signature without needing a flash
+
+- Added 1 candidate and improved 1. Library total: 467 unique records.
+- Added a Peruvian motion-reference record and improved final-output workflow guidance from W3C; did not assess the campaign’s motion or compliance.
+- [Batch manifest](Manifests/2026-12-10-218.json) · [Local validation queue](Research-Queue/2026-12-10-218.json)
