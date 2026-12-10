@@ -21,7 +21,8 @@
       "Festival2: a blue-magenta creature with one conspicuous eye is positioned between pink foreground forms, visually distinct from the flatter sky."
     ],
     "producerAccount": "LOBO describes a 3D build and guided machine-learning treatment using artwork made by studio artists. The written account does not independently verify rights terms, exact settings, or which component made each visible feature.",
-    "takeaway": "Treat simple silhouette and spacious compositional layout as design assets worth protecting when experimenting with a complex treatment."
+    "takeaway": "Treat simple silhouette and spacious compositional layout as design assets worth protecting when experimenting with a complex treatment.",
+    "sourceRoute": "Find the project by title in the studio Animation or AI + Tech portfolio; the two listings point to the same commission, not separate cases. Use the credited Stash image URLs for the visual statements."
   },
   "sources": [
     {
@@ -58,6 +59,13 @@
       "medium": "first-party project index",
       "notes": "Corroborates project listed in studio’s own lineup.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S6",
+      "url": "https://www.lobo.cx/work/animation",
+      "accessed": "2026-12-10",
+      "medium": "first-party studio animation index",
+      "notes": "Lists the same CICLOPE 2023 opener alongside animation commissions."
     }
   ],
   "observations": [
@@ -97,5 +105,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

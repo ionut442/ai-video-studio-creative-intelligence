@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 27,
+  "total": 29,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -921,6 +921,79 @@
         "https://www.loc.gov/collections/national-screening-room/about-this-collection/",
         "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/",
         "https://www.loc.gov/apis/json-and-yaml"
+      ]
+    },
+    {
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented catalogue API located in targeted public search. Does not establish absence or permission."
+      },
+      "id": "lobo-animation-portfolio",
+      "name": "LOBO animation portfolio",
+      "url": "https://www.lobo.cx/work/animation",
+      "groups": [
+        "craft",
+        "curated"
+      ],
+      "disciplines": [
+        "animation",
+        "art direction",
+        "motion design",
+        "festival openers"
+      ],
+      "contentCategories": "Studio credits and work indexes across animation, live action and integrated experiments.",
+      "searchAndFilters": "Browse Animation and AI + Tech work sections; the same project may be listed under both without constituting another case.",
+      "productionCredits": "Use project credits if present and any clearly attributed crew account. Index listing alone does not establish who designed a given frame.",
+      "writtenEvidence": "Public Animation and AI + Tech portfolio sections and studio privacy note checked.",
+      "visualEvidence": "Three CICLOPE images were inspected on the credited Stash case; they are not treated as separately observed on LOBO's website.",
+      "audiovisualEvidence": "No LOBO portfolio video played in this pass.",
+      "access": "Public project index checked. Embedded media and downloadable rights not assumed.",
+      "licensing": "Viewing and original research only. No rights verified for redistributing portfolio, stills, art assets or music.",
+      "researchValue": "Find Brazil-origin animation and follow openers into studio and creator process accounts.",
+      "limitations": "A gallery listing supplies candidate names, not model details, visual continuity or licensing.",
+      "evidenceUrls": [
+        "https://www.lobo.cx/work/animation",
+        "https://lobo.cx/work/ai-tech",
+        "https://lobo.cx/privacy"
+      ]
+    },
+    {
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No officially documented catalogue API located in targeted public search. Does not establish absence or permission."
+      },
+      "id": "animation-world-network",
+      "name": "Animation World Network: Interviews",
+      "url": "https://www.awn.com/interview",
+      "groups": [
+        "craft",
+        "curated"
+      ],
+      "disciplines": [
+        "animation",
+        "storyboarding",
+        "postproduction",
+        "visual development",
+        "sound"
+      ],
+      "contentCategories": "Specialist editorials and first-person interviews about animation, design, sound and visual effects.",
+      "searchAndFilters": "Use interview index, topics, series labels such as AnimationWorld/VFXWorld, and article tags. Follow named crew to primary production sources.",
+      "productionCredits": "Interviewee roles and contributor credits often named. Distinguish interviewee’s production statements from the journalist’s scene interpretation.",
+      "writtenEvidence": "Interview index and firsthand Flee and Scavengers Reign interviews inspected.",
+      "visualEvidence": "Flee producer still inspected via Final Cut for Real, not treated as an AWN gallery observation.",
+      "audiovisualEvidence": "Some case interviews embed external trailers; no AWN clip played in this inventory pass.",
+      "access": "Public interview text checked. Embedded media ownership, account features and playback conditions are separate.",
+      "licensing": "Link and original research only; publisher article images and third-party media rights must be evaluated separately.",
+      "researchValue": "Trace art direction, character animation, sound and editor credits beyond event-title portfolios.",
+      "limitations": "An interview claim can support what the practitioner described, not independent technical measurement or copyright clearance.",
+      "evidenceUrls": [
+        "https://www.awn.com/interview",
+        "https://www.awn.com/animationworld/jonas-poher-rasmussen-talks-flee",
+        "https://www.awn.com/animationworld/scavengers-reign-unpacking-free-spirited-asmr-mind-trip"
       ]
     }
   ]

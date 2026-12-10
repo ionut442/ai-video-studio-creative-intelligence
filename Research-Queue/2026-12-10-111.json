@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-111",
+  "queue": [
+    {
+      "id": "Q-20261210-111-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
+        "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+      ],
+      "reason": "Case leads identify assets without direct sequence playback.",
+      "completionEvidence": "Exact authorized versions and independent visual and audio locators."
+    }
+  ]
+}

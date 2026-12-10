@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-111",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
+      "type": "reference",
+      "path": "References/REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE",
+      "type": "reference",
+      "path": "References/REF-FLEE-MEMORY-VOICE-AND-ARCHIVE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
+    "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+  ],
+  "queue": "Research-Queue/2026-12-10-111.json",
+  "schema": "Schemas/record.schema.json"
+}

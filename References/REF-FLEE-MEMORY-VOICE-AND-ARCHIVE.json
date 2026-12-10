@@ -21,7 +21,8 @@
       "memory": "He describes simplifying the graphical style during some difficult or hard-to-recall passages.",
       "archive": "He says archival inserts situate the work historically and archival imagery was also used as research for animation."
     },
-    "limit": "A specific texture is not a credibility score. The still is not attributed to a particular narrative time, location or source beyond the producer's publication."
+    "limit": "A specific texture is not a credibility score. The still is not attributed to a particular narrative time, location or source beyond the producer's publication.",
+    "sourceRoute": "The AWN interview is firsthand maker testimony. Treat the visual and technique claims separately from the journalist’s descriptions and use the exact producer asset for directly inspected detail."
   },
   "sources": [
     {
@@ -82,5 +83,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

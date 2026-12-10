@@ -677,3 +677,9 @@
 - Added 2 candidates and improved 0. Library total: 307 unique records.
 - Used animation-team and composer testimony. Queued local material expectation and sound-versus-score comparisons without claiming playback.
 - [Batch manifest](Manifests/2026-12-10-110.json) · [Local validation queue](Research-Queue/2026-12-10-110.json)
+
+## CI-20261210-111 · 2026-12-10 · Animation source expansion: LOBO and Animation World Network
+
+- Added 0 candidates and improved 2. Library total: 307 unique records.
+- Added two distinct, searchable discovery routes and improved two case links without counting sources as knowledge records. No media copied.
+- [Batch manifest](Manifests/2026-12-10-111.json) · [Local validation queue](Research-Queue/2026-12-10-111.json)
