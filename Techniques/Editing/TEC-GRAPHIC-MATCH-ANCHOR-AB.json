@@ -23,7 +23,8 @@
       "Using same-action continuity as proof of an inter-scene visual rhyme",
       "Fixing unclear destination meaning by making the transition longer"
     ],
-    "testPreEffect": "Before applying the directed transition in a draft, preview an unprocessed join as a reversible comparison. After choosing, tune the outgoing and incoming shot separately at normal playback speed. Do not infer optimum duration from the compositional stills."
+    "testPreEffect": "Before applying the directed transition in a draft, preview an unprocessed join as a reversible comparison. After choosing, tune the outgoing and incoming shot separately at normal playback speed. Do not infer optimum duration from the compositional stills.",
+    "qualifyRhyme": "Use a triad before settling on a graphic transition: exact shape/unrelated role, inexact shape/related role, shape-plus-role. Ask the viewer separately what visually linked the shots and why they belong together."
   },
   "sources": [
     {
@@ -60,6 +61,13 @@
       "accessed": "2026-12-10",
       "medium": "first-person Anne V. Coates account published by the editors guild",
       "notes": "Temporarily seeing a direct splice showed an alternative to the planned dissolve."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.straymotion.com/work/the-railway-men",
+      "accessed": "2026-12-10",
+      "medium": "maker account and three independent stills in public case",
+      "notes": "Visual and semantic parallels treated separately; not verified adjacency."
     }
   ],
   "observations": [
@@ -83,13 +91,21 @@
       "classification": "proposed_interpretation",
       "claim": "Compare a primary cue and an intended discontinuity as separate edit variables.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare a shared shape with and without a story connection, then compare a different shape with a real story connection.",
+      "sourceIds": [
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
     "REF-LAWRENCE-COATES-LIGHT-RHYME",
     "REF-2001-TRAJECTORY-RHYME",
     "TEC-MOVEMENT-MATCH",
-    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "REF-RAILWAY-MEN-TITLE-INDUSTRIAL-AND-RAIL-RHYMES"
   ],
   "licensing": "Original analysis and research links only. No source materials licensed or included.",
   "implementation": "Make three original outgoing/incoming pairs with a shape, brightness, or motion anchor, plus an unrelated cut control. Ask what feels linked and what changed.",
@@ -100,5 +116,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

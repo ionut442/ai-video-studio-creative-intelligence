@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-187",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-RAILWAY-MEN-TITLE-INDUSTRIAL-AND-RAIL-RHYMES",
+      "type": "reference",
+      "path": "References/REF-RAILWAY-MEN-TITLE-INDUSTRIAL-AND-RAIL-RHYMES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-GRAPHIC-MATCH-ANCHOR-AB.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+  ],
+  "queue": "Research-Queue/2026-12-10-187.json",
+  "schema": "Schemas/record.schema.json"
+}

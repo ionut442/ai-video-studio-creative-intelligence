@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 36,
+  "total": 37,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1253,6 +1253,44 @@
         "https://trigon-film.org/en/about/",
         "https://trigon-film.org/en/films/before-now-then/",
         "https://trigon-film.org/en/films/1976/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "stray-motion-mumbai",
+      "name": "Stray Motion title design catalogue",
+      "url": "https://www.straymotion.com/",
+      "groups": [
+        "curated",
+        "techniques",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "main titles",
+        "sports opens",
+        "motion design",
+        "Indian visual storytelling"
+      ],
+      "contentCategories": "Public opening sequence, animated broadcast and event case studies with project still galleries, selected videos and contributor credits.",
+      "searchAndFilters": "Named projects via Work and individual case pages. No catalogue filtering or visual query verified.",
+      "productionCredits": "The Railway Men names the director, composition/editorial roles, CG, storyboards and music; check each title independently.",
+      "writtenEvidence": "Studio overview and maker case narrative inspected.",
+      "visualEvidence": "Three title-carousel stills directly inspected on The Railway Men.",
+      "audiovisualEvidence": "No playback sampled.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio catalogue API substantiated through targeted public search."
+      },
+      "access": "Public case copy and stills were accessible; player conditions may vary. No account or spending used.",
+      "licensing": "Case footer asserts studio copyright. No rights to reuse the art, footage or studio music independently verified.",
+      "researchValue": "Find India-based title and broadcast design firsthand, with visual comparison and team context.",
+      "limitations": "Stills are not an animation sequence; quote or route exact titles and preserve role differences.",
+      "evidenceUrls": [
+        "https://www.straymotion.com/",
+        "https://www.straymotion.com/about",
+        "https://www.straymotion.com/work/the-railway-men"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

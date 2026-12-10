@@ -1,0 +1,76 @@
+{
+  "id": "REF-RAILWAY-MEN-TITLE-INDUSTRIAL-AND-RAIL-RHYMES",
+  "recordType": "reference",
+  "title": "The Railway Men: use visual rhymes to relate two systems before explaining them",
+  "summary": "Stray Motion describes a title sequence linking industrial and railway worlds with high contrast and match cuts. The gallery can verify repeated centered shapes and pathways, not where one released cut falls.",
+  "categories": [
+    "main titles",
+    "editorial motion",
+    "India"
+  ],
+  "dimensions": [
+    "graphic rhyme",
+    "parallel systems",
+    "low-key composition",
+    "title graphic evidence"
+  ],
+  "knowledge": {
+    "contributors": "Stray Motion credits Jishnu Chatterjee as creative director, compositor and editor, Arkaprabha Dey on storyboards and Sam Slater on music.",
+    "locators": "Maker site → Stills carousel: third dot (large centered ring), fourth (numbered circular speedometer), and eighth (near-ground view between tracks); distinguish centered samples from carousel transitions.",
+    "comparison": "The two rounded objects make a possible formal relationship, while a shared palette with a separate converging rail composition shows that coherence is not always a one-to-one shape match. Neither relationship proves release order."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.straymotion.com/work/the-railway-men",
+      "accessed": "2026-12-10",
+      "medium": "maker project narrative, release credits and three directly inspected stills",
+      "notes": "Stills carousel third, fourth and eighth indicators. No sequence playback sampled."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The third gallery state shows a large dark circle with partly warm rim lighting in a cool industrial environment. The fourth shows a centered numbered dial in a similar warm/cool treatment.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The eighth state has rails and sleepers converging in the dark with warm foreground texture and cool distance.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Stray Motion describes graphic matches and parallel industrial versus railway imagery as part of the title approach.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A conceptual pairing can be legible even when only some of its joins share a tightly matched geometry.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use safe original examples unrelated to the depicted disaster, such as a potter’s wheel and a bicycle reflector. Compare geometry-first, concept-first and unrelated control pairs.",
+  "limitations": [
+    "Three independent stills, no film/reel playback, exact temporal adjacency, mechanical process or audio claim. No source artwork copied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1133,3 +1133,9 @@
 - Added 2 candidates and improved 0. Library total: 415 unique records.
 - Used credited production images and firsthand interviews; authored a cross-scale recognition exercise without inferring the finished frame or soundtrack.
 - [Batch manifest](Manifests/2026-12-10-186.json) · [Local validation queue](Research-Queue/2026-12-10-186.json)
+
+## CI-20261210-187 · 2026-12-10 · The Railway Men: test a graphic rhyme and a story relationship separately
+
+- Added 1 candidate and improved 1. Library total: 416 unique records.
+- Compared three public studio stills, improved the match-cut comparison, and verified a Mumbai title-design catalogue.
+- [Batch manifest](Manifests/2026-12-10-187.json) · [Local validation queue](Research-Queue/2026-12-10-187.json)

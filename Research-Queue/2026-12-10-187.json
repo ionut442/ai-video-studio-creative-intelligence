@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-187",
+  "queue": [
+    {
+      "id": "Q-20261210-187-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-RAILWAY-MEN-TITLE-INDUSTRIAL-AND-RAIL-RHYMES"
+      ],
+      "reason": "Stills are separate and do not demonstrate transitions.",
+      "completionEvidence": "Authorized opening with located frames around the maker-described cut."
+    },
+    {
+      "id": "Q-20261210-187-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+      ],
+      "reason": "Three comparison edits not assembled.",
+      "completionEvidence": "Matched length, independent read of shape and story relationship."
+    }
+  ]
+}
