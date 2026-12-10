@@ -509,3 +509,9 @@
 - Added 1 candidate and improved 0. Library total: 267 unique records.
 - Used first-party audio stretch documentation and proposed a comparison against original cadence, valid gap edits and shorter takes. No audio auditioned. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-82.json) · [Local validation queue](Research-Queue/2026-12-10-82.json)
+
+## CI-20261210-83 · 2026-12-10 · EDP catalogue and version-specific broadcast title credits
+
+- Added 1 candidate and improved 1. Library total: 268 unique records.
+- Added the EDP portfolio to the permanent inventory (26 sources), a version-control reference, and a backlink from the existing EDP case comparison. No playback. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-83.json) · [Local validation queue](Research-Queue/2026-12-10-83.json)

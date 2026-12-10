@@ -29,7 +29,8 @@
         "Gallery 3/3: tightly arranged rows of black object silhouettes in multiple size classes."
       ]
     },
-    "comparison": "The two commissions use different expressive carriers: colour and mark-making at large scale versus a limited pictogram vocabulary and changes in object density."
+    "comparison": "The two commissions use different expressive carriers: colour and mark-making at large scale versus a limited pictogram vocabulary and changes in object density.",
+    "versionComparison": "For a separate identity-renewal example within the studio’s output, use REF-DESIGN-TALKS-PLUS-TITLE-VERSION. Do not compare images without binding each to its case or clip version."
   },
   "sources": [
     {
@@ -72,7 +73,8 @@
   ],
   "relatedIds": [
     "STY-ANONYMOUS-OBJECT-INVENTORY",
-    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+    "REF-DESIGN-TALKS-PLUS-TITLE-VERSION"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Make an original design-opener board with three separate purposes: recognize one object, show a connecting system, and show a categorized collection. Compare with a single-color brush-gesture version for a people-led documentary.",
@@ -83,5 +85,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 25,
+  "total": 26,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -847,6 +847,43 @@
         "https://www.motifstudios.tv/motion-design",
         "https://www.motifstudios.tv/kizazimoto",
         "https://www.motifstudios.tv/about-us"
+      ]
+    },
+    {
+      "id": "edp-graphic-works",
+      "name": "EDP graphic works",
+      "url": "https://www.edp.jp/works/",
+      "groups": [
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "broadcast title design",
+        "motion design",
+        "typography",
+        "signage"
+      ],
+      "contentCategories": "Japanese studio case catalogue across broadcast, brands, display, music and explanatory motion.",
+      "searchAndFilters": "Index exposes category, media, role, length and client-industry filters. Duration is a search bucket, not a measured runtime.",
+      "productionCredits": "Cases distinguish director, producer, art direction and motion roles, often naming external collaborators.",
+      "writtenEvidence": "Works filters and maker pages for Design Talks Plus, Jounetsu Tairiku and Design Museum wo Design Suru checked.",
+      "visualEvidence": "One Jounetsu Tairiku hero image and three Design Museum wo Design Suru gallery images directly inspected.",
+      "audiovisualEvidence": "Studio Vimeo listings provide version-specific leads. No player credited as watched.",
+      "access": "Public case text, catalogue and selected stills accessible without an account; external players have separate access considerations.",
+      "licensing": "Viewing and linking only. No reuse grant verified for title art, stills, footage or music.",
+      "researchValue": "Find comparable motion projects by brief, duration bucket and role and follow individual designer/producer credits.",
+      "limitations": "Case gallery order is not playback order. Keep the credits from renewals distinct until the represented versions are known.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API located in targeted public search; the client API project is not a studio catalogue API."
+      },
+      "verification": "public_page_inspected",
+      "verifiedOn": "2026-12-10",
+      "evidenceUrls": [
+        "https://www.edp.jp/works/",
+        "https://www.edp.jp/works/design-talks-plus-opening-movie/",
+        "https://www.edp.jp/works/jounetsu-tairiku-title-sequence-mainichi-broadcasting-system-inc/",
+        "https://www.edp.jp/works/design-museum-wo-dsign-suru-title-sequence/"
       ]
     }
   ]

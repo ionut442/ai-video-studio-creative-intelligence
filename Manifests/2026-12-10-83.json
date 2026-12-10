@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-83",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-DESIGN-TALKS-PLUS-TITLE-VERSION",
+      "type": "reference",
+      "path": "References/REF-DESIGN-TALKS-PLUS-TITLE-VERSION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE",
+      "type": "reference",
+      "path": "References/REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE"
+  ],
+  "queue": "Research-Queue/2026-12-10-83.json",
+  "schema": "Schemas/record.schema.json"
+}

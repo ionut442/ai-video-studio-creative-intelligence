@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-83",
+  "queue": [
+    {
+      "id": "Q-20261210-83-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DESIGN-TALKS-PLUS-TITLE-VERSION"
+      ],
+      "reason": "Need to associate each publicly available opener and case with an exact verified version.",
+      "completionEvidence": "Confirmed titles/credits and time locators for publicly viewable versions without conflating different renewals."
+    }
+  ]
+}
