@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-24",
+  "queue": [
+    {
+      "id": "Q-20261210-24-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ROPE-LENS-OCCLUSION",
+        "REF-BIRDMAN-EDITORIAL-HANDOFF"
+      ],
+      "reason": "Compare authorized moving excerpts without guessing hidden cuts.",
+      "completionEvidence": "Annotated observed sections with exact versions, offsets and unknowns."
+    },
+    {
+      "id": "Q-20261210-24-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+      ],
+      "reason": "Compare a full cover with a deliberately partial wipe.",
+      "completionEvidence": "Original shots and two joins with edge/motion and first-view QA."
+    }
+  ]
+}

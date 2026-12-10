@@ -1,0 +1,53 @@
+{
+  "id": "REF-BIRDMAN-EDITORIAL-HANDOFF",
+  "recordType": "reference",
+  "title": "Birdman: plan the breathing room before hiding the seam",
+  "summary": "A specialist-led perspective on design of hidden joins, distinguishing editorial planning from the finishing that makes it convincing.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "editing",
+    "VFX handoff",
+    "rhythm"
+  ],
+  "knowledge": {
+    "roles": [
+      "Stephen Mirrione and Douglas Crise, editors",
+      "Steve Scott, colorist, as credited in the interview"
+    ],
+    "transfer": "Tag each proposed join with the intended beat length and tolerated adjustment window. Preserve the reason for the camera move when discussing compositing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.moviemaker.com/birdman-editors-stephen-mirrione-douglas-crise/",
+      "medium": "first-person editors’ interview",
+      "notes": "The editors discuss planned transition breathing room, lens changes and an editorial-to-compositing handoff.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mirrione describes planned moments of transition and narrow adjustments in post; the editors also describe a move into effects work with a visual-effects editor and compositor.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROPE-LENS-OCCLUSION",
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Design a rehearsal with two joined shots and a separate review pass for timing, not just concealment.",
+  "limitations": [
+    "No individual shot boundaries, playback, color pipeline or matte used on a specific seam verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

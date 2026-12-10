@@ -155,3 +155,9 @@
 - Added 3 candidates and improved 1. Library total: 118 unique records.
 - Uses a public technique index to find a gap, then compares editor-attributed and original shot-analysis evidence. Visual inspection of referenced film frames remains queued; no frame, audio or timing claims.
 - [Batch manifest](Manifests/2026-12-10-23.json) · [Local validation queue](Research-Queue/2026-12-10-23.json)
+
+## CI-20261210-24 · 2026-12-10 · Hidden joins: full cover versus a traveling edge
+
+- Added 3 candidates and improved 0. Library total: 121 unique records.
+- Compares a documented optical cover and a planning/finishing workflow. Adds a practical static/partial matte test. Written evidence only.
+- [Batch manifest](Manifests/2026-12-10-24.json) · [Local validation queue](Research-Queue/2026-12-10-24.json)

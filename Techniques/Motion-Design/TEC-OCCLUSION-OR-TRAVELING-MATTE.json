@@ -1,0 +1,80 @@
+{
+  "id": "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+  "recordType": "technique",
+  "title": "Choose whole-frame occlusion or a tracked moving edge",
+  "summary": "A full-frame cover hides a hard cut; partial cover shares both plates and needs a deliberate edge treatment.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "transitions",
+    "compositing",
+    "shooting for post"
+  ],
+  "knowledge": {
+    "variants": {
+      "fullCover": "Cut while a single readable foreground event covers the entire frame. Match pressure of movement and exposure into and out of cover.",
+      "partialCover": "Track the occluder boundary and reveal the incoming plate behind it, preserving blur and allowing a feather only where the visible edge warrants it.",
+      "plainCut": "Use a clean hard cut when the obstruction would add time without serving the story."
+    },
+    "qa": [
+      "Inspect full-cover proof before trying to hide a partial overlap.",
+      "Check first reveal for plate drift and direction change.",
+      "Check edge over contrasting plates and review loudness and room tone around the handoff."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/lists/single-take-films",
+      "medium": "director interview excerpt reproduced by the BFI",
+      "notes": "Hitchcock recounts masking some reel swaps behind a figure close to the camera.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.moviemaker.com/birdman-editors-stephen-mirrione-douglas-crise/",
+      "medium": "first-person editors’ interview",
+      "notes": "The editors discuss planned transition breathing room, lens changes and an editorial-to-compositing handoff.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+      "medium": "official After Effects documentation",
+      "notes": "Describes alpha or luma, polarity, and traveling mattes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker and editor accounts document cover and planning approaches; Adobe documents a moving matte’s adjustable source and polarity.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose the join method from whether it must conceal all frame content or deliberately leave a split image.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ROPE-LENS-OCCLUSION",
+    "REF-BIRDMAN-EDITORIAL-HANDOFF",
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Shoot two short tabletop passes with a benign moving card. Keep original handles, then compare a covered hard cut and a partial-tracked version at intended size.",
+  "limitations": [
+    "No compositing project or finished takes tested. Advice does not imply either film used this exact software workflow."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

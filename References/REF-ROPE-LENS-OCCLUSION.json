@@ -1,0 +1,50 @@
+{
+  "id": "REF-ROPE-LENS-OCCLUSION",
+  "recordType": "reference",
+  "title": "Rope: put the seam behind a foreground obstruction",
+  "summary": "A documented in-camera seam cover, useful as the inexpensive extreme of an invisible-join spectrum.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "editing",
+    "foreground occlusion",
+    "staging"
+  ],
+  "knowledge": {
+    "transfer": "Plan an obstruction with full coverage and a readable entry/exit, then align motion and texture on either side of its blackout.",
+    "constraint": "Before inventing an obstruction, consider whether the showiness of the covered cut fits the pacing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/lists/single-take-films",
+      "medium": "director interview excerpt reproduced by the BFI",
+      "notes": "Hitchcock recounts masking some reel swaps behind a figure close to the camera.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hitchcock describes ending one reel and beginning the next on matching close views of a passing figure’s jacket.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BIRDMAN-EDITORIAL-HANDOFF",
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Use a plain foreground panel rather than a performer close to the lens for a quick original test.",
+  "limitations": [
+    "Interview excerpt only; not a claim about all cuts or the length, lighting or exact staging of any one join."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
