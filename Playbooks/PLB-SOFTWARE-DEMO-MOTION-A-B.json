@@ -1,0 +1,77 @@
+{
+  "id": "PLB-SOFTWARE-DEMO-MOTION-A-B",
+  "recordType": "playbook",
+  "title": "Software demo: expressive launch cut vs. quiet tutorial cut",
+  "summary": "Reuse the core product action but tailor motion to the viewer’s reason for watching.",
+  "categories": [
+    "software launch",
+    "tutorial",
+    "production methodology"
+  ],
+  "dimensions": [
+    "staging",
+    "information hierarchy",
+    "editing"
+  ],
+  "knowledge": {
+    "fixture": "One genuine before/after interface interaction and identical copy for both variants.",
+    "launch": "Use a stylized entry and one controlled spatial move, then a stable proof state.",
+    "tutorial": "Lead with real UI, use direct framing and a static highlight, and preserve the entire timing of the meaningful cue.",
+    "review": "At phone size check if unbriefed viewers can accurately state the action. Test without sound, inspect flash risk and compare still frame legibility."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://v10.carbondesignsystem.com/guidelines/motion/overview/",
+      "medium": "first-party design system",
+      "notes": "Productive and expressive motion distinction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions",
+      "medium": "official web accessibility guidance",
+      "notes": "Scope and alternatives for non-essential motion caused by interaction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/css/C39.html",
+      "medium": "official implementation guidance",
+      "notes": "CSS prefers-reduced-motion web technique",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "IBM Carbon distinguishes productive and expressive motion. W3C documents ways for viewers to avoid non-essential motion on interactive web pages.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Reuse the core product action but tailor motion to the viewer’s reason for watching.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WEBFLOW-ECOMMERCE",
+    "TEC-ESSENTIAL-MOTION-MAP",
+    "TEC-REDUCED-MOTION-EXPORT",
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Reuse the core product action but tailor motion to the viewer’s reason for watching.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

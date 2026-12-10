@@ -1,0 +1,60 @@
+{
+  "id": "RES-W3C-FLASH-REVIEW",
+  "recordType": "resource",
+  "title": "W3C flash guidance as a final-export QA reference",
+  "summary": "Avoid repeated high-contrast flashes in the first place, and evaluate the real export using destination-appropriate methods.",
+  "categories": [
+    "video quality control",
+    "accessibility workflow"
+  ],
+  "dimensions": [
+    "flash risk",
+    "luminance contrast",
+    "delivery"
+  ],
+  "knowledge": {
+    "steps": [
+      "Flag effects with rapid full-frame contrast or strong red alternation, plus sequences where multiple layers flash independently.",
+      "Prefer slower transformations, localized non-flashing emphasis, or static markers before export.",
+      "Review full-resolution final variants, including resized delivery versions, using the destination's applicable tool and standard. Do not infer a broadcast pass from web guidance."
+    ],
+    "limits": "No screening, threshold measurements or compliance determination was performed."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+      "medium": "official web accessibility guidance",
+      "notes": "General and saturated red flash thresholds",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "WCAG 2.3.1 considers flashes in any one-second period and defines general and red-flash thresholds; W3C notes video and animation can introduce flashing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Avoid repeated high-contrast flashes in the first place, and evaluate the real export using destination-appropriate methods.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-REDUCED-MOTION-EXPORT",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Avoid repeated high-contrast flashes in the first place, and evaluate the real export using destination-appropriate methods.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

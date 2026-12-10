@@ -1,0 +1,30 @@
+{
+  "batchId": "CI-20261210-06",
+  "schemaVersion": "0.1.0",
+  "queue": [
+    {
+      "id": "Q-20261210-06-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-SOFTWARE-DEMO-MOTION-A-B",
+        "TEC-ESSENTIAL-MOTION-MAP",
+        "TEC-REDUCED-MOTION-EXPORT"
+      ],
+      "reason": "Test if the expressive cut preserves the same product information.",
+      "completionEvidence": "Two original cuts and small-screen comprehension comparison; test preference handling separately."
+    },
+    {
+      "id": "Q-20261210-06-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-W3C-FLASH-REVIEW"
+      ],
+      "reason": "Document actual flash QA on exports instead of implying compliance.",
+      "completionEvidence": "Destination-appropriate test with notes for affected frames and revisions."
+    }
+  ]
+}
