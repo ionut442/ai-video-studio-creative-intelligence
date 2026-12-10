@@ -1,0 +1,184 @@
+{
+  "id": "TEC-ADAPTIVE-LINE-PATH-TEXT-CLEARANCE-AND-PACE",
+  "recordType": "technique",
+  "title": "Adaptive letter routes: protect the copy box and choose pace independently",
+  "summary": "Test a connecting line against stroke clearance, sample route lengths and choose whether all cuts share duration or apparent travel pace.",
+  "categories": [
+    "Motion Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "protected type region",
+    "polyline length",
+    "responsive path timing"
+  ],
+  "knowledge": {
+    "contract": "Configure endpoints and one clear-label area before choosing an intermediate route. Expand the protected content rectangle by half the stroke width plus a readability margin. For horizontal/vertical segments, compare inclusive x and y extents against the expanded rectangle; test every segment, not just endpoints.",
+    "measuredFixture": {
+      "scope": "Original geometry in an arbitrary 160 px wide space. Expanded reserved rectangle x=56..104, y=6..46. Endpoint coordinates (12,24) and (148,24). 160 px/s chosen only to illustrate different durations.",
+      "results": [
+        {
+          "name": "straight",
+          "pts": [
+            [
+              12,
+              24
+            ],
+            [
+              148,
+              24
+            ]
+          ],
+          "distance": 136,
+          "hits": 1,
+          "secondsAt160pxPerSecond": 0.85
+        },
+        {
+          "name": "over",
+          "pts": [
+            [
+              12,
+              24
+            ],
+            [
+              36,
+              24
+            ],
+            [
+              36,
+              4
+            ],
+            [
+              124,
+              4
+            ],
+            [
+              124,
+              24
+            ],
+            [
+              148,
+              24
+            ]
+          ],
+          "distance": 176,
+          "hits": 0,
+          "secondsAt160pxPerSecond": 1.1
+        },
+        {
+          "name": "under",
+          "pts": [
+            [
+              12,
+              24
+            ],
+            [
+              36,
+              24
+            ],
+            [
+              36,
+              50
+            ],
+            [
+              124,
+              50
+            ],
+            [
+              124,
+              24
+            ],
+            [
+              148,
+              24
+            ]
+          ],
+          "distance": 188,
+          "hits": 0,
+          "secondsAt160pxPerSecond": 1.175
+        },
+        {
+          "name": "grazing",
+          "pts": [
+            [
+              12,
+              24
+            ],
+            [
+              36,
+              24
+            ],
+            [
+              36,
+              45
+            ],
+            [
+              124,
+              45
+            ],
+            [
+              124,
+              24
+            ],
+            [
+              148,
+              24
+            ]
+          ],
+          "distance": 178,
+          "hits": 1,
+          "secondsAt160pxPerSecond": 1.1125
+        }
+      ]
+    },
+    "pace": "A route that skirts a quiet label can be longer than a straight path. If it must share a musical cue, allow speed to change and review the fastest budget; if consistent speed matters most, change its event timing or use a shorter fallback.",
+    "geometryLimits": "For curves, diagonals, bands or corner/arrow styles use stroke-aware intersection or rendered bounded checks, not the axis-only fixture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/SVG2/paths.html",
+      "accessed": "2026-12-10",
+      "medium": "official SVG path specification",
+      "notes": "Defines path data, distance and interfaces; fixture independently computed."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2026/entry/1323/?list_type=longlist",
+      "accessed": "2026-12-10",
+      "medium": "firsthand motion identity case inspiration",
+      "notes": "Documents a path stretching between fixed forms; no official technique prescriptions inferred."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "In the original fixture, a 136 px straight route and a 178 px grazing variant intersected the reserved zone, while a 176 px route above it and 188 px route below did not. Constant speed yields different travel times for those clear paths.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating route collision from pace gives the editor dialogue about what can move, when it must arrive, and which fallback reads.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-KYRGYZ-CIP-FIXED-ENDS-FLEXIBLE-PATH",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up an original connector and label at full width and thumbnail. Verify visual clear space at thick corners and all transition samples, then compare fixed duration and distance-based duration. Keep the approved shortest still as a fallback if the asset cannot preserve both reading and movement.",
+  "limitations": [
+    "Discrete original geometry executed; no production SVG, compositing interpolation, eased perceived speed or real typography rendered."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

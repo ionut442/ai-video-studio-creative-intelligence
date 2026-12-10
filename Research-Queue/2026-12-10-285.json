@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-285",
+  "queue": [
+    {
+      "id": "Q-20261210-285-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ADAPTIVE-LINE-PATH-TEXT-CLEARANCE-AND-PACE"
+      ],
+      "reason": "Check actual outline and easing in two sizes after geometry screening.",
+      "completionEvidence": "Rendered clearances, scope of crop variants and consistent readability/arrival test."
+    }
+  ]
+}

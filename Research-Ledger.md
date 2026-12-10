@@ -1721,3 +1721,9 @@
 - Added 1 candidate and improved 0. Library total: 553 unique records.
 - Directly compared three credit-linked identity visuals, including a narrow fallback sheet and curved mock-up.
 - [Batch manifest](Manifests/2026-12-10-284.json) · [Local validation queue](Research-Queue/2026-12-10-284.json)
+
+## CI-20261210-285 · 2026-12-10 · Measure flexible route collisions and timing before animating an original mark
+
+- Added 1 candidate and improved 0. Library total: 554 unique records.
+- Four synthetic paths tested against a protected rectangular region; direct visual playbacks of production paths not claimed.
+- [Batch manifest](Manifests/2026-12-10-285.json) · [Local validation queue](Research-Queue/2026-12-10-285.json)
