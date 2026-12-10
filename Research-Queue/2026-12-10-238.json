@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-238",
+  "queue": [
+    {
+      "id": "Q-20261210-238-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-RADU-JUDE-ARCHIVE-DETAIL-THROUGH-ROUGH-SLOWDOWN",
+        "TEC-ARCHIVE-SLOWDOWN-AS-READING-NOT-RECONSTRUCTION"
+      ],
+      "reason": "Check whether a deliberately stepped presentation reveals details without implying original event duration.",
+      "completionEvidence": "Owned original, two retimed versions and independent review of source-frame and timing distinctions."
+    }
+  ]
+}

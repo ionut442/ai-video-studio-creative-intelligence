@@ -1,0 +1,72 @@
+{
+  "id": "REF-RADU-JUDE-ARCHIVE-DETAIL-THROUGH-ROUGH-SLOWDOWN",
+  "recordType": "reference",
+  "title": "Radu Jude: slow an archive excerpt to let a detail be seen",
+  "summary": "In Do Not Expect Too Much from the End of the World, Jude describes retaining a deliberately rough slowdown of excerpts from a previous Romanian film so viewers had time to notice otherwise fleeting details.",
+  "categories": [
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "archive",
+    "retimed attention",
+    "source identity"
+  ],
+  "knowledge": {
+    "source": "Jude distinguishes his own images from excerpts of Lucian Bratu’s Angela Moves On. He reports trying a manual temporary slowdown with Cătălin Cristuțiu and choosing to retain its rough character.",
+    "transfer": "Decide what existing visual detail a retime should make easier to read. A rough temporal treatment can signal scrutiny, but that is a new presentation, not additional information from the source camera.",
+    "constraint": "Keep original frame IDs and timing available. Do not equate smooth interpolated images with newly recovered archival evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/tr/notebook/posts/an-enfant-terrible-in-terrible-times-radu-jude-discusses-do-not-expect-too-much-from-the-end-of-the-world",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Radu Jude discusses preserving different source identities and retaining a rough temporary slowdown because the effect served the edit."
+    },
+    {
+      "id": "S2",
+      "url": "https://scienceandfilm.org/articles/director-interview-radu-jude-on-do-not-expect-too-much-from-the-end-of-the-world",
+      "accessed": "2026-12-10",
+      "medium": "Museum of the Moving Image director interview",
+      "notes": "Establishes the separate film, phone and other presentation choices in the new production."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jude reports that the team slowed the older footage after noticing details that otherwise went by too quickly.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Jude says the rough approach became a creative choice rather than a temporary stand-in for smoother slow motion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A different cadence can keep the audience aware that footage is being examined rather than unfolding in its original time.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ARCHIVE-SLOWDOWN-AS-READING-NOT-RECONSTRUCTION",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Shoot or use owned approved footage with brief ordinary background activity. Mark the existing detail, retain the native excerpt and compare against a visibly labeled held-frame or stepped version. Check whether viewers can identify the detail without assuming it lasted as long as the new excerpt.",
+  "limitations": [
+    "Written sources only. No source footage, scene, audio or exact manipulation measured; no underlying media reused."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

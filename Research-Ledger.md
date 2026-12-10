@@ -1439,3 +1439,9 @@
 - Added 1 candidate and improved 0. Library total: 501 unique records.
 - Added primary ISDCF delivery research on Original Version and Version File dependencies. No external files or actual packages tested.
 - [Batch manifest](Manifests/2026-12-10-237.json) · [Local validation queue](Research-Queue/2026-12-10-237.json)
+
+## CI-20261210-238 · 2026-12-10 · Radu Jude: use slowdown to reveal a detail, not invent evidence
+
+- Added 2 candidates and improved 0. Library total: 503 unique records.
+- Read two credited filmmaker interviews and added an original archival-reading cadence test. No footage or sound inspected.
+- [Batch manifest](Manifests/2026-12-10-238.json) · [Local validation queue](Research-Queue/2026-12-10-238.json)

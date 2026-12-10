@@ -1,0 +1,67 @@
+{
+  "id": "TEC-ARCHIVE-SLOWDOWN-AS-READING-NOT-RECONSTRUCTION",
+  "recordType": "technique",
+  "title": "Slow an existing archival detail without inventing motion evidence",
+  "summary": "Use a clearly disclosed hold or cadence adjustment to improve visual reading. Keep source time and presentation time separate, and check what the new temporal emphasis makes viewers infer.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "retime",
+    "archival integrity",
+    "attention"
+  ],
+  "knowledge": {
+    "steps": [
+      "Write down one detail genuinely present and the exact source interval containing it. Save an unaltered review version.",
+      "Compare native duration, a brief hold and a stepped slowdown without generated in-between imagery. Preserve source evidence and label material time changes when they could mislead.",
+      "Separate picture and audio decisions. Prefer a neutral or original sound bed for the learning fixture rather than treating stretched sound as an untouched synchronized source."
+    ],
+    "pass": "A viewer can point out the detail without treating its new duration or prominence as an original event measurement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/tr/notebook/posts/an-enfant-terrible-in-terrible-times-radu-jude-discusses-do-not-expect-too-much-from-the-end-of-the-world",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Radu Jude discusses preserving different source identities and retaining a rough temporary slowdown because the effect served the edit."
+    },
+    {
+      "id": "S2",
+      "url": "https://scienceandfilm.org/articles/director-interview-radu-jude-on-do-not-expect-too-much-from-the-end-of-the-world",
+      "accessed": "2026-12-10",
+      "medium": "Museum of the Moving Image director interview",
+      "notes": "Establishes the separate film, phone and other presentation choices in the new production."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jude describes making otherwise hard-to-notice details more available by slowing an existing image.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Operationally separating proof frames from presentation frames can prevent a creative look from being mistaken for evidentiary timing.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RADU-JUDE-ARCHIVE-DETAIL-THROUGH-ROUGH-SLOWDOWN",
+    "TEC-RETIME-CHECK-OCCLUSION-AND-CONTACT",
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a short owned three-way comparison with fixed crop and ending, identify source and output intervals independently, then ask a cold reviewer both what they saw and what they think the timing means.",
+  "limitations": [
+    "Original fixture has not been run. No claim that all archive footage benefits from a slower delivery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
