@@ -18,7 +18,7 @@
     "requiredInputs": "Separate tracks, real audio handles and isolated room tone where possible.",
     "steps": [
       "Fix the picture cut and place incoming or trailing audio on a separate lane.",
-      "Bring earlier audio up or extend the outgoing sound and smooth clicks without moving sync speech.",
+      "For an incoming lead, start the incoming clip’s audio before its picture. For an outgoing carry, keep the outgoing clip’s audible portion after its image is gone. Preserve correct synchronization whenever that speaker is visible.",
       "In FFmpeg, explicitly position trimmed lanes using asetpts and adelay, then fade and mix. Reconcile length if using overlap."
     ],
     "parameters": [
@@ -31,8 +31,10 @@
     "commonMistakes": "Shifted mouth sync, swallowed consonants, audible click, compounded room-tone bumps.",
     "qualityChecks": [
       "Compare simultaneous, J and L cuts at the same picture timing and comparable levels.",
-      "Check small speakers, speech clarity and sync."
-    ]
+      "Check small speakers, speech clarity and sync.",
+      "Listen to the join with only dialogue and with the full mix. Check whether a sound strengthened the intended cut or merely masked an incorrect edit."
+    ],
+    "sourceCheck": "Before judging smoothness, ask a fresh viewer where the sound comes from before and after the edit. Carry an in-world source only while its identity and location stay understandable. In nonfiction label off-screen origin if a lead would otherwise imply a different person, place or time."
   },
   "sources": [
     {
@@ -47,6 +49,13 @@
       "url": "https://ffmpeg.org/ffmpeg-filters.html",
       "medium": "technical documentation",
       "notes": "atrim, asetpts, adelay, afade and amix",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.lucasfilm.com/news/walter-murch-american-graffiti/",
+      "medium": "firsthand sound designer interview",
+      "notes": "Murch describes keeping a radio program identifiable while changing source perspective; not evidence of a specific J/L edit or time offset.",
       "accessed": "2026-12-10"
     }
   ],
@@ -63,14 +72,21 @@
       "classification": "proposed_interpretation",
       "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A useful sounding bridge should also preserve a credible source attribution, even if it is heard before the source becomes visible.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
     "REF-JAPAN-NEONS-SAKURAS",
-    "TEC-RHYTHMIC-CONTRAST"
+    "TEC-RHYTHMIC-CONTRAST",
+    "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING",
+    "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE"
   ],
   "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
-  "implementation": "Fix the picture cut and place incoming or trailing audio on a separate lane. Bring earlier audio up or extend the outgoing sound and smooth clicks without moving sync speech. In FFmpeg, explicitly position trimmed lanes using asetpts and adelay, then fade and mix. Reconcile length if using overlap.",
+  "implementation": "Fix picture first. Compare simultaneous, audible lead and audible carry on independent edit points with intact handles. Preserve the visible speech-sync reference and verify actual delivered duration when software overlaps clips.",
   "limitations": [
     "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
   ],
@@ -78,5 +94,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

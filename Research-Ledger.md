@@ -779,3 +779,9 @@
 - Added 1 candidate and improved 0. Library total: 329 unique records.
 - Used official planar and camera-solve docs. Queued a practical visual drift and occlusion check without applying tools to user files.
 - [Batch manifest](Manifests/2026-12-10-127.json) · [Local validation queue](Research-Queue/2026-12-10-127.json)
+
+## CI-20261210-128 · 2026-12-10 · Sound bridge cleanup: explicit cue direction and listener attribution
+
+- Added 0 candidates and improved 2. Library total: 329 unique records.
+- Improved two linked records: documented the direction of leads and carries, and clarified how sound-perspective examples can inform without implying an unobserved timing.
+- [Batch manifest](Manifests/2026-12-10-128.json) · [Local validation queue](Research-Queue/2026-12-10-128.json)

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-128",
+  "queue": [
+    {
+      "id": "Q-20261210-128-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SOUND-BRIDGE"
+      ],
+      "reason": "Existing split-edit recipe not locally executed.",
+      "completionEvidence": "Same original picture with simultaneous, incoming lead and outgoing carry; sync plus attribution notes."
+    }
+  ]
+}

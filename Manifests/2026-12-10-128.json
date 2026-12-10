@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-128",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-SOUND-BRIDGE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SOUND-BRIDGE.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING",
+      "type": "reference",
+      "path": "References/REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-SOUND-BRIDGE",
+    "REF-AMERICAN-GRAFFITI-MUSIC-WORLDIZING"
+  ],
+  "queue": "Research-Queue/2026-12-10-128.json",
+  "schema": "Schemas/record.schema.json"
+}

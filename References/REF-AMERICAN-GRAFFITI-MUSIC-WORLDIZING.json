@@ -17,7 +17,8 @@
   "knowledge": {
     "documented": "Murch credits Marcia Lucas with assembling the radio program, and explains retaining the clear program plus atmospheric recordings made by playing it into a real space and re-recording it. He describes changing their balance by scene.",
     "creativePoint": "As the mix privileges dialogue, make the source remain recognizable without requiring all its detail. The same sound can become close without becoming a different song or scene.",
-    "versionBoundary": "His account distinguishes the original mono mix and later revisions. No size, presence or specific timing should be assumed for another mix."
+    "versionBoundary": "His account distinguishes the original mono mix and later revisions. No size, presence or specific timing should be assumed for another mix.",
+    "bridgeConnection": "Use the sound-bridge technique as a related option to test source readability; this does not assert a verified J/L cut or a lead/trail interval in this film."
   },
   "sources": [
     {
@@ -52,7 +53,8 @@
   ],
   "relatedIds": [
     "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
-    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK",
+    "TEC-SOUND-BRIDGE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use an original cleared cue or radio-style recording in a small sound exercise; plan near, far and across-threshold listening states without copying the soundtrack.",
@@ -63,5 +65,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
