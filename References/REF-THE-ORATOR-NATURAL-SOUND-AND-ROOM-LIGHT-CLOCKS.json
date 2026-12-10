@@ -78,7 +78,8 @@
     "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
     "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
     "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
-    "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY"
+    "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY",
+    "CRE-TIM-PREBBLE-PROJECT-SPECIFIC-SOUND-AND-TEMP-MIX"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "In an owned room set up two benign original activities and capture the familiar room during distinct ordinary light states. Cut first with audio held stable, then with only a local layer changing, then with both. Ask viewers what changed in time and what feeling came from foreground performance. Do not copy chants, instruments or weather from the source reference.",
@@ -89,5 +90,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

@@ -1,0 +1,101 @@
+{
+  "id": "CRE-TIM-PREBBLE-PROJECT-SPECIFIC-SOUND-AND-TEMP-MIX",
+  "recordType": "creator",
+  "title": "Tim Prebble: use project-specific recording to make the temp mix informative",
+  "summary": "A role-specific profile grounding a workflow in authored field material, temporary scene mixes and collaboration across edit, Foley, music and sound post.",
+  "categories": [
+    "creator profile",
+    "sound design",
+    "field recording"
+  ],
+  "dimensions": [
+    "project-specific source palette",
+    "early mix iteration",
+    "returnable cue components"
+  ],
+  "knowledge": {
+    "selectedWork": [
+      {
+        "id": "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+        "focus": "Composer and sound design attribution; source descriptions discuss changing environmental context."
+      },
+      {
+        "id": "REF-VOICES-OF-THE-LAND-PERFORMANCE-AS-PLACE-RESPONSE",
+        "focus": "Sound design around place-bound performances; separate performance provenance from post treatment."
+      }
+    ],
+    "process": "Read for the intended voice of the project, record specific ambience and effects, bring representative mixes early, leave room for cues to be recombined in final post.",
+    "practicalTransfer": "Turn over a close action, location bed, separate designed tone and music comparison instead of flattening them into an irreversible temp. Document every introduced element."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://timprebble.com/film-sound-design",
+      "accessed": "2026-12-10",
+      "medium": "creator process and credit page",
+      "notes": "Describes recording project-specific sounds, early temp mixes, music/effects collaboration and separable elements."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nzfilm.co.nz/films/orator-o-le-tulafale",
+      "accessed": "2026-12-10",
+      "medium": "commission film catalogue",
+      "notes": "Corroborates The Orator participation."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.nziff.co.nz/2014/archive/voices-of-the-land-nga-reo-o-te-whenua/",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Corroborates sound design credit on Voices of the Land."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.nzonscreen.com/profile/tim-prebble/",
+      "accessed": "2026-12-10",
+      "medium": "screen archive profile with firsthand quotations",
+      "notes": "Further context for role and approach."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Prebble prefers to record distinctive project-specific material, provide temporary scene mixes to advance collaboration, and preserve the ability to reconstitute elements as the soundtrack evolves.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Commission and festival records independently support credits on the selected projects.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve both the mix's intention and reversible component choices for early review, avoiding temp material that the later team cannot unpick.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+    "REF-VOICES-OF-THE-LAND-PERFORMANCE-AS-PLACE-RESPONSE",
+    "TEC-LOCATION-TIMBRE-TO-SCORE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an authorized original project, record pleasant ambience in a permitted empty room or generate original sources; identify the role and provenance of each track. Turn over A/B early mixes plus separate stable stems and a 1-line reason for each cue.",
+  "limitations": [
+    "Selected public role profile only; no direct collaboration, audition, awards verification or redistributable material acquisition.",
+    "Do not extract any community voices or imitate culturally specific instruments or acoustic locations."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-318",
+  "updated": "2026-12-10",
+  "counts": {
+    "creator": 1,
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "CRE-TIM-PREBBLE-PROJECT-SPECIFIC-SOUND-AND-TEMP-MIX",
+      "type": "creator",
+      "path": "Creators/CRE-TIM-PREBBLE-PROJECT-SPECIFIC-SOUND-AND-TEMP-MIX.json",
+      "version": 1
+    },
+    {
+      "id": "STY-SUBJECTIVE-SPACE-CONTRACTION",
+      "type": "style",
+      "path": "Styles/STY-SUBJECTIVE-SPACE-CONTRACTION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS",
+      "type": "reference",
+      "path": "References/REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS"
+  ],
+  "queue": "Research-Queue/2026-12-10-318.json",
+  "schema": "Schemas/record.schema.json"
+}

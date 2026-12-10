@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-318",
+  "queue": [
+    {
+      "id": "Q-20261210-318-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "CRE-TIM-PREBBLE-PROJECT-SPECIFIC-SOUND-AND-TEMP-MIX",
+        "STY-SUBJECTIVE-SPACE-CONTRACTION",
+        "REF-THE-ORATOR-NATURAL-SOUND-AND-ROOM-LIGHT-CLOCKS"
+      ],
+      "reason": "Written source evidence and original test proposal only.",
+      "completionEvidence": "Compare fixed and narrowed space before final mix, with original stems, stereo/mono cue review and viewer response about geography."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "STY-SUBJECTIVE-SPACE-CONTRACTION",
+  "recordType": "style",
+  "title": "Subjective space contracts around a human-scale beat",
+  "summary": "Teach the audience a place's sound first, then make the world smaller without implying the room physically changed.",
+  "categories": [
+    "creative style",
+    "sound design",
+    "editing"
+  ],
+  "dimensions": [
+    "acoustic scale",
+    "attention transition",
+    "identity versus foreground retention"
+  ],
+  "knowledge": {
+    "invariants": [
+      "An earlier baseline establishes the outer world.",
+      "One concrete retained detail has meaning even as broad ambience withdraws.",
+      "Speech meaning and time/place continuity must survive a stereo and mono comparison."
+    ],
+    "parameters": {
+      "trigger": "performance shift rather than arbitrary picture cut",
+      "outerSpace": "broader texture, more obvious reflections or a location signature",
+      "nearSpace": "thin environmental floor, stable dry detail, narrower reflections",
+      "contrastingVariant": "Keep fixed physical ambience across the same shot and use no score, so the reviewer can judge whether contraction clarifies the beat."
+    },
+    "diagnosis": "If the listener reports that a door shut or the scene moved, revise the transition or retain a steady location signature. If the scene merely got quieter, preserve a meaningful foreground detail instead of cutting all tracks at once."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.martincarr.co.uk/?p=722",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Fanagan describes first establishing an environment, then withdrawing it while reducing perceived reflection."
+    },
+    {
+      "id": "S2",
+      "url": "https://moveablefest.com/colm-bairead-quiet-girl/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Bairéad describes choices that change how much air or exterior world is perceived, rather than documenting specific plug-ins."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.provideocoalition.com/aotc-the-rider/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand editor interview",
+      "notes": "Use as comparison: not every layer must withdraw, and distant location identity can persist."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fanagan describes using subtraction against an established baseline and Bairéad discusses smaller shifts in apparent space serving a character perspective.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Coordinate width and presence with the performance beat; keep a recognizable anchor through the contraction so the geography stays understandable.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short original locked scene. Mix fixed space, modest contraction and extreme contraction at the same dialogue gain. Ask first-pass listeners if the geography, relationship, or neither changed, and whether the same center cue survived a mono fold.",
+  "limitations": [
+    "Original style synthesis, not a creator's stated movement label. No reference audition or listener trial performed.",
+    "Do not present a constructed acoustic perspective as documentary evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
