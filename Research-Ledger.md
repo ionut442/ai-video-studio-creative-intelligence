@@ -84,3 +84,9 @@
 - Added 3 candidates; improved 0 existing records. Library total: 83 unique records.
 - Adds a beat-by-beat crop budget, a nesting/transition verification workflow and a three-way format test. Placement and tool behavior documented, not locally executed.
 - [Batch manifest](Manifests/2026-12-10-12.json) · [Local validation queue](Research-Queue/2026-12-10-12.json)
+
+## CI-20261210-13 · 2026-12-10 · Sound motifs: return with a changed meaning
+
+- Added 4 candidates; improved 1 existing records. Library total: 87 unique records.
+- Distinguishes melodic reprise from location timbre as a musical organizing principle. Adds two controlled production recipes based on written creator accounts; no audio listening or local mix checks.
+- [Batch manifest](Manifests/2026-12-10-13.json) · [Local validation queue](Research-Queue/2026-12-10-13.json)

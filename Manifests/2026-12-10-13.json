@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-13",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 2
+  },
+  "records": [
+    {
+      "id": "REF-SUCCESSION-RELATIONAL-REPRISE",
+      "type": "reference",
+      "path": "References/REF-SUCCESSION-RELATIONAL-REPRISE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CHERNOBYL-LOCATION-SCORE",
+      "type": "reference",
+      "path": "References/REF-CHERNOBYL-LOCATION-SCORE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOTIF-REPRISE-INVARIANT",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-MOTIF-REPRISE-INVARIANT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOCATION-TIMBRE-TO-SCORE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-LOCATION-TIMBRE-TO-SCORE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ARCHIVE-SOUND-PROVENANCE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-ARCHIVE-SOUND-PROVENANCE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-13.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "TEC-LOCATION-TIMBRE-TO-SCORE",
+  "recordType": "technique",
+  "title": "Turn one original room sound into an auditable score stem",
+  "summary": "Make a location feel present in the music without misrepresenting a designed layer as a documentary recording.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "location sound",
+    "stem design",
+    "mix QA"
+  ],
+  "knowledge": {
+    "steps": [
+      "Record authorized clean source and room bed separately.",
+      "Use one identifiable transient or texture as the invariant.",
+      "Create one processed version with a longer tail or altered spacing; avoid stacking unnecessary treatments.",
+      "Keep original ambience, derived score and dialogue in separate stems."
+    ],
+    "review": [
+      "Compare dry and derived cue against dialogue with levels matched by ear and a meter.",
+      "Listen in mono and on a small speaker; if the source disappears or the words blur, reduce density or omit the treatment."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bmi.com/news/meet-joker-and-chernobyl-composer-hildur-gunadottir",
+      "medium": "first-person composer interview",
+      "notes": "Guðnadóttir distinguishes field-recorded instruments and voice, and describes reverb from the recording site applied to voice.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Guðnadóttir documents moving field material from recording into score instrumentation, while still using voice separately.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A dry/derived/music-separated fixture is a practical way to test whether a designed score borrows a sense of place without making a literal evidence claim.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CHERNOBYL-LOCATION-SCORE",
+    "TEC-ARCHIVE-SOUND-PROVENANCE",
+    "RES-FFMPEG-SOUND-QA",
+    "TEC-MOTIF-REPRISE-INVARIANT"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Record in a normal authorized workspace. Log source ID, processing and timing role; never reuse the film’s recordings or score.",
+  "limitations": [
+    "No DAW, site access or recording gear assumed. Playback validation pending."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-13",
+  "queue": [
+    {
+      "id": "Q-20261210-13-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SUCCESSION-RELATIONAL-REPRISE",
+        "REF-CHERNOBYL-LOCATION-SCORE"
+      ],
+      "reason": "Separate interview accounts from listening observations.",
+      "completionEvidence": "Use lawful sources and note the exact cue/episode or score release and only audible findings."
+    },
+    {
+      "id": "Q-20261210-13-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOTIF-REPRISE-INVARIANT",
+        "TEC-LOCATION-TIMBRE-TO-SCORE"
+      ],
+      "reason": "Compare recognition and intelligibility in a short original film.",
+      "completionEvidence": "A/B/C sound variants, provenance log and blind listen notes with words kept intelligible."
+    }
+  ]
+}

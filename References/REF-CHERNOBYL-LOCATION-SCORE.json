@@ -1,0 +1,50 @@
+{
+  "id": "REF-CHERNOBYL-LOCATION-SCORE",
+  "recordType": "reference",
+  "title": "Chernobyl: the location as a source of score material",
+  "summary": "Study the distinction between representing an environment and using its sound as musical material.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "sound design",
+    "score provenance",
+    "production sound"
+  ],
+  "knowledge": {
+    "transfer": "Use recordings from a safe, authorized location to build a score palette rather than importing a stock version of the place.",
+    "distinction": "Document production sound, processed score and vocal performance separately to avoid implying everything heard is literal sync sound."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bmi.com/news/meet-joker-and-chernobyl-composer-hildur-gunadottir",
+      "medium": "first-person composer interview",
+      "notes": "Guðnadóttir distinguishes field-recorded instruments and voice, and describes reverb from the recording site applied to voice.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Guðnadóttir describes turning location recordings into score instruments and using reverberation responses collected there on her voice.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOCATION-TIMBRE-TO-SCORE",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Use an original recording from an ordinary workspace, then label the untouched source and transformed stem.",
+  "limitations": [
+    "No audio playback, cue timings or exact processing chain inspected. This is not a location-access recommendation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
