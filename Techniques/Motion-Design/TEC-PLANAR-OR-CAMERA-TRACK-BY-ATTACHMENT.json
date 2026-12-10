@@ -1,0 +1,85 @@
+{
+  "id": "TEC-PLANAR-OR-CAMERA-TRACK-BY-ATTACHMENT",
+  "recordType": "technique",
+  "title": "Choose a plane track or camera solve based on what the graphic is attached to",
+  "summary": "An insert that belongs to a physical flat surface has different tracking needs from a graphic that occupies several scene depths. Verify the attachment itself before judging a solved track by its average error.",
+  "categories": [
+    "compositing",
+    "motion design",
+    "cinematography"
+  ],
+  "dimensions": [
+    "planar track",
+    "3D camera solve",
+    "occlusion",
+    "tracking validation"
+  ],
+  "knowledge": {
+    "choice": [
+      "One flat display or paper card: a surface track/appropriate corner-pin relationship may be sufficient.",
+      "A spatial graphic connecting different depth planes: establish whether the recorded motion supplies enough evidence for the desired camera solve; preserve the relative depth cue separately.",
+      "A moving or deforming object: do not treat unrelated background points as the object’s attachment, or suppose a planar patch covers all deformation."
+    ],
+    "workflow": [
+      "Inspect grid drift against the claimed plane before laying in an image, especially at re-entry after partial obstruction.",
+      "Render a simple grid or contact proof with no design styling. Pick held-out corners/nearby geometry rather than trusting a global score from the same fitted points.",
+      "Add a separately verified foreground blocker if a real object must cover the insert. Then match softness, grain, exposure and borders.",
+      "If footage isn't sufficient, use a simpler static cutaway or transparent labeled graphic rather than inventing the surface content as though captured."
+    ],
+    "acceptance": "The element sticks where the viewer expects across the actual cut, including occluded portions and edge views. There is no noticeable sliding or ambiguous replacement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://borisfx.com/documentation/mocha/2026.5.0/",
+      "medium": "Boris FX planar tracking guide",
+      "notes": "Describes user-defined surface tracking and using surface/grid feedback to watch for drift.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/3d-camera-tracker-effect/tracking-3d-camera-movement.html",
+      "medium": "Adobe 3D Camera Tracker documentation",
+      "notes": "Distinguishes camera-solve methods, tracking points and error.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/lv/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html",
+      "medium": "Adobe tracking guide",
+      "notes": "Documents a perspective corner-pin track option.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Boris documents tracking a scene plane and using visible grid checks; Adobe documents extracting motion for 3D integration and separate corner-pin workflows.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean diagnostic grid and held-out geometry check tell more about the intended attachment than a global fit number alone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+    "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original footage of a blank fixed card and an independent near object. Compare a planar grid insert with a deliberately displaced attachment and inspect varied crop positions. No third-party footage or purchased utilities needed.",
+  "limitations": [
+    "No tool or solve run locally. The correct implementation depends on footage, app version and observable geometry."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

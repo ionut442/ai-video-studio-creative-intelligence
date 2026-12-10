@@ -773,3 +773,9 @@
 - Added 2 candidates and improved 0. Library total: 328 unique records.
 - Inspected two Toy Story 2 colorscript strips, distinguished artwork from release frames, and queued original thumbnail story tests.
 - [Batch manifest](Manifests/2026-12-10-126.json) · [Local validation queue](Research-Queue/2026-12-10-126.json)
+
+## CI-20261210-127 · 2026-12-10 · Tracking for screen and graphic inserts: verify the actual attachment
+
+- Added 1 candidate and improved 0. Library total: 329 unique records.
+- Used official planar and camera-solve docs. Queued a practical visual drift and occlusion check without applying tools to user files.
+- [Batch manifest](Manifests/2026-12-10-127.json) · [Local validation queue](Research-Queue/2026-12-10-127.json)

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-127",
+  "queue": [
+    {
+      "id": "Q-20261210-127-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PLANAR-OR-CAMERA-TRACK-BY-ATTACHMENT"
+      ],
+      "reason": "No local track or solved example verified.",
+      "completionEvidence": "Original plane/composition fixtures, held-out alignment checks and observed occlusion behavior."
+    }
+  ]
+}
