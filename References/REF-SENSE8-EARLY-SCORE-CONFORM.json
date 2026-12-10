@@ -1,0 +1,54 @@
+{
+  "id": "REF-SENSE8-EARLY-SCORE-CONFORM",
+  "recordType": "reference",
+  "title": "Sense8: early original music as editorial material",
+  "summary": "Some music can be ready early enough to become working editorial material instead of a placeholder to discard.",
+  "categories": [
+    "sound",
+    "editing"
+  ],
+  "dimensions": [
+    "score conform",
+    "source cues"
+  ],
+  "knowledge": {
+    "musicEditorAndAdditionalComposer": "Ethan Stoller",
+    "workflow": [
+      "Composers prepared substantial music before shooting.",
+      "Picture editors and music editor used some original music in the temporary track.",
+      "Later conform revisited transitions between source music and score."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/members-ethan-stoller/",
+      "medium": "guild publication, practitioner interview text",
+      "notes": "Stoller on early original music, cue transitions and reconform.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Stoller says the temp incorporated some of the original music heard in the show, and describes conforming cues to picture changes and crafting source-to-score transitions.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use separately labeled working and approved tracks even when they are iterations of the same commissioned cue; test revisions against exact picture versions.",
+  "limitations": [
+    "Written account; no specific stems, track durations or episode sync verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

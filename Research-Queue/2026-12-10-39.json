@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-39",
+  "queue": [
+    {
+      "id": "Q-20261210-39-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+        "REF-SENSE8-EARLY-SCORE-CONFORM"
+      ],
+      "reason": "Check only eligible audio; don't infer which cue derives from the temp without evidence.",
+      "completionEvidence": "Authorized version and exact locators with documented provenance."
+    },
+    {
+      "id": "Q-20261210-39-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+      ],
+      "reason": "Test cue substitution and picture revisions.",
+      "completionEvidence": "Two picture versions, spotting notes, clearance states and audible A/B results."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+  "recordType": "reference",
+  "title": "The Way, Way Back: keep cue boundaries without copying the temp",
+  "summary": "Temporary music helped define what some cues do and when they occur without dictating the finished composition.",
+  "categories": [
+    "sound",
+    "editing"
+  ],
+  "dimensions": [
+    "music editorial",
+    "spotting"
+  ],
+  "knowledge": {
+    "composer": "Rob Simonsen",
+    "pictureEditor": "Tatiana S. Reigel",
+    "handoff": [
+      "Temp music editorial: Mooney.",
+      "Final score music editorial: Erich Stratmann.",
+      "Spotting, orchestration and picture-version information organized together."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/harmonic-convergence/",
+      "medium": "guild publication, practitioner interview text",
+      "notes": "The Way, Way Back section; composer and music editors on cue timing, alternatives and versions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Simonsen describes preserving many cue boundaries while composing distinct music; the team describes carrying spotting and picture-version notes through to the final mix.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SENSE8-EARLY-SCORE-CONFORM",
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Describe why a cue enters or leaves and keep that separate from the temporary track identification. Test a new cue with a different melody against the same picture.",
+  "limitations": [
+    "Written practitioner account; no before/after cues auditioned."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

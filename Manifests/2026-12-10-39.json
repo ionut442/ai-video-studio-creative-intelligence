@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-39",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+      "type": "reference",
+      "path": "References/REF-WAY-WAY-BACK-TEMP-TO-SCORE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SENSE8-EARLY-SCORE-CONFORM",
+      "type": "reference",
+      "path": "References/REF-SENSE8-EARLY-SCORE-CONFORM.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MUSIC-CUE-ROLE-AND-ANCHORS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-MUSIC-CUE-ROLE-AND-ANCHORS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-39.json",
+  "schema": "Schemas/record.schema.json"
+}

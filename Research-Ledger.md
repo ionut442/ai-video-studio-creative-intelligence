@@ -245,3 +245,9 @@
 - Added 3 candidates and improved 0. Library total: 157 unique records.
 - Compares two first-person cinematography accounts and proposes a test separating attention shifts from image breathing and boundary artifacts. No direct viewing asserted.
 - [Batch manifest](Manifests/2026-12-10-38.json) · [Local validation queue](Research-Queue/2026-12-10-38.json)
+
+## CI-20261210-39 · 2026-12-10 · Music editorial: preserve the job of the cue
+
+- Added 3 candidates and improved 0. Library total: 160 unique records.
+- Compares temp-to-final handoff with early original scoring and adds a small cue-anchoring workflow. No audition or conform reported.
+- [Batch manifest](Manifests/2026-12-10-39.json) · [Local validation queue](Research-Queue/2026-12-10-39.json)

@@ -1,0 +1,90 @@
+{
+  "id": "TEC-MUSIC-CUE-ROLE-AND-ANCHORS",
+  "recordType": "technique",
+  "title": "Specify a music cue by role and story anchors",
+  "summary": "Make temporary or original music replaceable by logging what must stay synchronized and what may change.",
+  "categories": [
+    "sound",
+    "editing"
+  ],
+  "dimensions": [
+    "cue design",
+    "versioning",
+    "handoff"
+  ],
+  "knowledge": {
+    "fields": [
+      "cue ID",
+      "picture version and timebase",
+      "entry and exit time",
+      "story event anchors",
+      "hard sync versus flexible zone",
+      "dialogue protection",
+      "music role",
+      "source and clearance status",
+      "replace/retain decision"
+    ],
+    "variants": [
+      "New music against same cue boundaries",
+      "Original sketch through revised cuts",
+      "No-music control where ambience already carries the beat"
+    ],
+    "acceptance": [
+      "A collaborator can find the hard sync events from the cue brief without hearing the temp.",
+      "A revised cut has a newly checked cue against a named picture version.",
+      "Neither unclear rights nor temp-only material reaches delivery."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/harmonic-convergence/",
+      "medium": "guild publication, practitioner interview text",
+      "notes": "The Way, Way Back section; composer and music editors on cue timing, alternatives and versions.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/members-ethan-stoller/",
+      "medium": "guild publication, practitioner interview text",
+      "notes": "Stoller on early original music, cue transitions and reconform.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://designingsound.org/2018/08/30/creating-fluidity-with-music-editing-an-interview-with-jim-harrison/",
+      "medium": "practitioner interview text",
+      "notes": "Jim Harrison on spotting fields, stems and picture revision tracking.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Harrison describes recording cue identifiers, in/out points and tone, then maintaining those notes as the picture changes.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use story event anchors in addition to absolute timecode so a cue can be interpreted when a shot is retimed or replaced.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+    "REF-SENSE8-EARLY-SCORE-CONFORM",
+    "TEC-CHOREOGRAPHY-FIRST-PASS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Cut a short original scene in two picture versions. Compare two rights-cleared cues and a no-music control, keeping dialogue fixed; annotate a hard event, a flexible section and the point music must clear.",
+  "limitations": [
+    "No listening or conform test run; clearance status is a production check, not legal clearance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
