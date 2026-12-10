@@ -1,0 +1,91 @@
+{
+  "id": "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+  "recordType": "technique",
+  "title": "Keep the story frame separate from the delivery canvas",
+  "summary": "Design the active picture for narrative meaning, while treating the rendered frame size as an independent delivery specification.",
+  "categories": [
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "aspect ratio",
+    "editorial structure",
+    "multi-format"
+  ],
+  "knowledge": {
+    "design": [
+      "State whether the frame distinguishes layers, directs attention, or changes the viewer’s available context.",
+      "Frame or block the original subject for each intentional state.",
+      "Record active picture boundaries separately from output canvas and caption safety.",
+      "Test a fixed-shape control against the changed-frame treatment."
+    ],
+    "checks": [
+      "Do not crop out either the evidence or the frame cue when adapting to vertical.",
+      "Check if actual player auto-crop, fill, or added borders changes the intended effect.",
+      "Preserve text placement inside a suitable readability zone independently of the changing image mask."
+    ],
+    "acceptance": [
+      "A viewer understands the framing change without mistaking it for delivery damage.",
+      "Important picture detail, titles and captions survive both approved outputs.",
+      "Production notes distinguish protected excess from the intended displayed region."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2014/press-conference-xavier-dolan-when-i-write-a-film-i-have-already-made-the-trailer/",
+      "medium": "director press conference text",
+      "notes": "Dolan discusses focusing attention using 1:1.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/post/the-film-book/mommy-interview-with-andre-turpin/",
+      "medium": "cinematographer interview text",
+      "notes": "Turpin on square compositions, portrait framing and shot/reverse placement.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.denofgeek.com/movies/wes-anderson-interview-looks-inside-the-grand-budapest-hotel/",
+      "medium": "director interview text",
+      "notes": "Anderson explains frame presentation and use of vertical height.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://theasc.com/mitc/asc-media-hash-list-copy/",
+      "medium": "standards group project page text",
+      "notes": "ASC FDL project summary and current documentation link.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A change in image shape is a narrative cue only if it survives delivery and supports a readable difference in what the viewer understands.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOMMY-SQUARE-ATTENTION",
+    "REF-GRAND-BUDAPEST-STORY-FRAMES",
+    "RES-ASC-FDL-FRAME-INTENT",
+    "PLB-VERTICAL-CROP-REFRAME-RECUT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original footage to compare a square portrait, an expanded scene context and a constant frame control. Review both 16:9 and 9:16 renders at unchanged timing, recording what was lost or gained.",
+  "limitations": [
+    "No player or render tested, and no title delivery settings inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

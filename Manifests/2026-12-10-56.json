@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-56",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-MOMMY-SQUARE-ATTENTION",
+      "type": "reference",
+      "path": "References/REF-MOMMY-SQUARE-ATTENTION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GRAND-BUDAPEST-STORY-FRAMES",
+      "type": "reference",
+      "path": "References/REF-GRAND-BUDAPEST-STORY-FRAMES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-STORY-FRAME-AND-DELIVERY-CANVAS.json",
+      "version": 1
+    },
+    {
+      "id": "RES-ASC-FDL-FRAME-INTENT",
+      "type": "resource",
+      "path": "Resources/RES-ASC-FDL-FRAME-INTENT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-56.json",
+  "schema": "Schemas/record.schema.json"
+}

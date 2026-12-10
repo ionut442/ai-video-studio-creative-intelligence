@@ -1,0 +1,66 @@
+{
+  "id": "RES-ASC-FDL-FRAME-INTENT",
+  "recordType": "resource",
+  "title": "ASC Framing Decision List: keep intent, protection and canvas distinct",
+  "summary": "This specification records how framing should be interpreted across production stages rather than relying on visually similar proxy exports.",
+  "categories": [
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "framing metadata",
+    "handoff",
+    "conform"
+  ],
+  "knowledge": {
+    "concepts": [
+      "Intent: region composed for the audience.",
+      "Protection: surrounding image kept for permitted adjustments.",
+      "Canvas: active coordinate space of a given file or application."
+    ],
+    "handoff": [
+      "Keep a human-readable frame receipt if implementation support varies.",
+      "Compare source, editorial proxy, VFX pull and final framing on named versions."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/mitc/asc-media-hash-list-copy/",
+      "medium": "standards group project page text",
+      "notes": "ASC FDL project summary and current documentation link.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn.theasc.com/ASC-MITC-Report-22.pdf#page=5",
+      "medium": "standards group report text",
+      "notes": "Distinguishes framing intent/protection and canvas.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ASC describes FDL as a mechanism for preserving framing decisions through production. Its report distinguishes intent, the protection region and each active canvas.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Compare a reference framing with one short round trip through the existing pipeline. Do not promise native FDL support unless each tool preserves or applies the relevant data.",
+  "limitations": [
+    "Project and report read; no sidecar or tool interoperability run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

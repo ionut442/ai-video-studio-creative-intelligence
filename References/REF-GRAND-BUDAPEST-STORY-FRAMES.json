@@ -1,0 +1,52 @@
+{
+  "id": "REF-GRAND-BUDAPEST-STORY-FRAMES",
+  "recordType": "reference",
+  "title": "The Grand Budapest Hotel: frame shape distinguishes story strata",
+  "summary": "Changing the active image can distinguish story layers without changing the container aspect ratio.",
+  "categories": [
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "aspect ratio",
+    "narrative level",
+    "presentation"
+  ],
+  "knowledge": {
+    "director": "Wes Anderson",
+    "cinematographer": "Robert Yeoman",
+    "design": "Different framed formats were composed as independent image shapes; presentation used scaling and black surround within a common frame."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.denofgeek.com/movies/wes-anderson-interview-looks-inside-the-grand-budapest-hotel/",
+      "medium": "director interview text",
+      "notes": "Anderson explains frame presentation and use of vertical height.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Anderson describes shooting each image shape as its own format and using surrounds and differing vertical extent within a common frame, so the change can feel like height gain rather than lateral loss alone.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOMMY-SQUARE-ATTENTION",
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Set a persistent framing grammar for each original story layer and preserve it in the edit even where a delivery platform has a single fixed-size canvas.",
+  "limitations": [
+    "Director interview only; no frame-by-frame or exact ratio measurements asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

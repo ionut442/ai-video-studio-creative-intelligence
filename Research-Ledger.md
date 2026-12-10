@@ -347,3 +347,9 @@
 - Added 3 candidates and improved 0. Library total: 204 unique records.
 - Credits live-action and animation specialists, and proposes a test separating gait, accessory signature and listening perspective. No audio auditioned.
 - [Batch manifest](Manifests/2026-12-10-55.json) · [Local validation queue](Research-Queue/2026-12-10-55.json)
+
+## CI-20261210-56 · 2026-12-10 · Aspect ratio: story frame is not delivery canvas
+
+- Added 4 candidates and improved 0. Library total: 208 unique records.
+- Contrasts two director-led framing choices and adds a small adaptation exercise and ASC handoff resource. Written evidence only for this batch.
+- [Batch manifest](Manifests/2026-12-10-56.json) · [Local validation queue](Research-Queue/2026-12-10-56.json)

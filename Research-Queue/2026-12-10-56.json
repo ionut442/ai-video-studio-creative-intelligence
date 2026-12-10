@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-56",
+  "queue": [
+    {
+      "id": "Q-20261210-56-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MOMMY-SQUARE-ATTENTION",
+        "REF-GRAND-BUDAPEST-STORY-FRAMES"
+      ],
+      "reason": "Check eligible picture framing before and after editorial state changes.",
+      "completionEvidence": "Exact edition, player display mode and directly observed shot locators."
+    },
+    {
+      "id": "Q-20261210-56-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+        "RES-ASC-FDL-FRAME-INTENT"
+      ],
+      "reason": "Validate original intent versus output framing across a conform and two shapes.",
+      "completionEvidence": "Side-by-side delivered frames and documented crop/restoration behavior."
+    }
+  ]
+}

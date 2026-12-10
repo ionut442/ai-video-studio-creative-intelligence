@@ -1,0 +1,60 @@
+{
+  "id": "REF-MOMMY-SQUARE-ATTENTION",
+  "recordType": "reference",
+  "title": "Mommy: square framing as attention and proximity",
+  "summary": "A fixed, relatively narrow picture can pull attention onto character gaze and change how two-person coverage feels.",
+  "categories": [
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "aspect ratio",
+    "attention",
+    "portrait staging"
+  ],
+  "knowledge": {
+    "director": "Xavier Dolan",
+    "cinematographer": "André Turpin",
+    "creativeRole": "Subject intimacy and restriction rather than changing final device orientation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2014/press-conference-xavier-dolan-when-i-write-a-film-i-have-already-made-the-trailer/",
+      "medium": "director press conference text",
+      "notes": "Dolan discusses focusing attention using 1:1.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/post/the-film-book/mommy-interview-with-andre-turpin/",
+      "medium": "cinematographer interview text",
+      "notes": "Turpin on square compositions, portrait framing and shot/reverse placement.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Dolan links the square frame to removing distractions and directing attention to a gaze. Turpin discusses square single-portrait coverage and the feeling created by placing the camera between actors.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-GRAND-BUDAPEST-STORY-FRAMES",
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Test how the same exchange feels in a square portrait versus a wider composition; preserve the important eyeline and measure contextual information lost.",
+  "limitations": [
+    "Written evidence only; no full film ratio transitions inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
