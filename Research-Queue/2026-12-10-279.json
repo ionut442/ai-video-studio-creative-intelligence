@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-279",
+  "queue": [
+    {
+      "id": "Q-20261210-279-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE"
+      ],
+      "reason": "Check subjective cue versus factual source attribution with a benign own-source comparison.",
+      "completionEvidence": "Anonymous playback notes, curation provenance and one unobtrusive designed cue alternative."
+    }
+  ]
+}

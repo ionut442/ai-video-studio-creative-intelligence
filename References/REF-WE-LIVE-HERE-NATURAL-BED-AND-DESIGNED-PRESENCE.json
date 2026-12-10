@@ -1,0 +1,70 @@
+{
+  "id": "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
+  "recordType": "reference",
+  "title": "We Live Here: let natural sound, absence and score have different evidence roles",
+  "summary": "Zhanana Kurmasheva describes treating environmental sound, moments of quiet and composed or designed sounds as separate contributors to mood.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "environment texture",
+    "nonliteral presence",
+    "score versus ambience"
+  ],
+  "knowledge": {
+    "documented": "Kurmasheva's press interview describes the natural sound of the steppe, quiet moments, original sounds by Ilya Gariyev and discussion with composer Akmaral Mergen about what an instrument or sound should convey in individual scenes. The producer lists music and sound separately.",
+    "editorialBoundary": "An invented sonic motif only establishes the film's subjective construction, not evidence that an unseen cause makes the sound. Preserve actual field provenance and use words or captions for necessary factual context.",
+    "transfer": "Define the ambience's orientation job, the composed layer's emotional job and what the absence of either should let the listener notice; try subtraction before adding a stronger sound."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://noisefilmpr.com/sites/default/files/2025-03/CPHDOX%20Press%20kit%20We%20Live%20Here.pdf#page=17",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director press-kit interview",
+      "notes": "Discusses natural sounds, silence, sound design and score collaboration."
+    },
+    {
+      "id": "S2",
+      "url": "https://verita-films.com/we-live-here/",
+      "accessed": "2026-12-10",
+      "medium": "production company credits",
+      "notes": "Confirms Mergen for music and Gariyev for sound."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production description differentiates environmental sounds, silence, original sound design and music choices by scene.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Provenance and intended subjective effect should be distinct properties of a cue.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "TEC-ARCHIVE-SOUND-PROVENANCE",
+    "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On original footage of a person returning to a quiet unoccupied studio, log an owned natural room bed and add a neutral invented comfort or uncertainty tone that is labeled as design. Try bed-only, quiet pause and bed-plus-tone at matched playback levels. Ask viewers which sounds they believed were recorded on location and which fit the character's feeling. Change the construction if it misleads on an essential story fact.",
+  "limitations": [
+    "Written production testimony and credits only. No sound played; no exact cue, claimed audibility of an invisible cause, or automatic inferences about the final mix."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

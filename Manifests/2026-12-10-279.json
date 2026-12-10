@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-279",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
+      "type": "reference",
+      "path": "References/REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-279.json",
+  "schema": "Schemas/record.schema.json"
+}

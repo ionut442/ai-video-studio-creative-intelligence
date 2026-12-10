@@ -1685,3 +1685,9 @@
 - Added 1 candidate and improved 1. Library total: 548 unique records.
 - Executed ten original segmentation/normalization cases and improved the existing grapheme motion technique.
 - [Batch manifest](Manifests/2026-12-10-278.json) · [Local validation queue](Research-Queue/2026-12-10-278.json)
+
+## CI-20261210-279 · 2026-12-10 · We Live Here: assign separate jobs to natural sound, quiet and composition
+
+- Added 1 candidate and improved 0. Library total: 549 unique records.
+- Firsthand director text and production credits, with a benign diagnostic proof and no claim of film listening.
+- [Batch manifest](Manifests/2026-12-10-279.json) · [Local validation queue](Research-Queue/2026-12-10-279.json)
