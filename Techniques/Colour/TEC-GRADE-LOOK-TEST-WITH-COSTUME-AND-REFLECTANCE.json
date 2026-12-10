@@ -27,7 +27,8 @@
       "Compare baseline and candidate looks across alternate setups; include transition shots if different chapters or environments have different treatments.",
       "Use scopes to evaluate channel/exposure issues, not to mandate one universal skin hue. Check small and intended-grade displays separately.",
       "For a state motif, compare motivated wardrobe-only, light-only and combined alternatives; preserve a second narrative cue for viewers who cannot distinguish the hues.",
-      "When nearby practical warmth and cool daylight establish contrasting places, test the scene pair and its connecting transition in each required display format. Compare preserved emotional separation and scene detail, not whether one display produces numerically identical values."
+      "When nearby practical warmth and cool daylight establish contrasting places, test the scene pair and its connecting transition in each required display format. Compare preserved emotional separation and scene detail, not whether one display produces numerically identical values.",
+      "Before driving the subject to a desired exposure code value, compare one change to the competing background/hair or wardrobe highlight under the approved viewing transform. If a location needs bright contextual detail, keep it and judge facial cue readability separately. Compare against a reflected-key or shape change on subject, not a blanket gain lift."
     ],
     "acceptance": "The intended emotional role survives and subject readability remains consistent enough without making naturally different complexions or materials look identical."
   },
@@ -95,7 +96,8 @@
     "TEC-HDR-SDR-FOCAL-HIERARCHY",
     "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
     "REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE",
-    "REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS"
+    "REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS",
+    "REF-INSECURE-SHAPE-SUBJECT-REFLECTION-AND-SETTING"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use existing lighting and consenting participants in an original preproduction exercise. Record two motivated situations and compare ungraded, balanced and candidate looks through one monitored output path.",
@@ -106,5 +108,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 3
+  "version": 4
 }

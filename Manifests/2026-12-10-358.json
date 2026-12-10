@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-358",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-INSECURE-SHAPE-SUBJECT-REFLECTION-AND-SETTING",
+      "type": "reference",
+      "path": "References/REF-INSECURE-SHAPE-SUBJECT-REFLECTION-AND-SETTING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE.json",
+      "version": 4,
+      "previousVersion": 3
+    }
+  ],
+  "improved": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-358.json",
+  "schema": "Schemas/record.schema.json"
+}

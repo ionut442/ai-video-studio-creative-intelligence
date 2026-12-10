@@ -2159,3 +2159,9 @@
 - Added 1 candidate and improved 1. Library total: 638 unique records.
 - An original alpha-mask fixture isolates two independent failure modes, crop versus subject occlusion. Recomposition at same type size retains all ink in three simulated views; live timing and legibility remain queued.
 - [Batch manifest](Manifests/2026-12-10-357.json) · [Local validation queue](Research-Queue/2026-12-10-357.json)
+
+## CI-20261210-358 · 2026-12-10 · Separate reflected subject shape from environmental brightness
+
+- Added 1 candidate and improved 1. Library total: 639 unique records.
+- Ava Berkofsky's portfolio and firsthand coverage, including two directly inspected stills, underpin a comparative color reference and an improved reflectance technique. No exact exposure or setup attributed to the stills.
+- [Batch manifest](Manifests/2026-12-10-358.json) · [Local validation queue](Research-Queue/2026-12-10-358.json)

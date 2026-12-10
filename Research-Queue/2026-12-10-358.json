@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-358",
+  "queue": [
+    {
+      "id": "Q-20261210-358-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-INSECURE-SHAPE-SUBJECT-REFLECTION-AND-SETTING",
+        "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+      ],
+      "reason": "Run a planned preproduction look test with actual wardrobe and consenting participants, separating background and reflection adjustments.",
+      "completionEvidence": "Provide original stills, delivery transform notes and a readability/intent witness in each needed output."
+    }
+  ]
+}

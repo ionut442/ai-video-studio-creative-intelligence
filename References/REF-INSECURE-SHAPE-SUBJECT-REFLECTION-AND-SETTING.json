@@ -1,0 +1,106 @@
+{
+  "id": "REF-INSECURE-SHAPE-SUBJECT-REFLECTION-AND-SETTING",
+  "recordType": "reference",
+  "title": "Insecure: shape a readable person without making the whole room equally bright",
+  "summary": "Ava Berkofsky describes shaping individual reflected light and the room independently. Two cinematographer-published color stills show different usable arrangements rather than a single facial luminance target.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "costume and lighting"
+  ],
+  "dimensions": [
+    "reflected light",
+    "background competition",
+    "negative space",
+    "subject modelling"
+  ],
+  "knowledge": {
+    "documented": "Berkofsky describes controlling light on walls, exploring reflected light and avoiding an automatic code-value prescription. Michelle Lawler describes color separation at night in a separate firsthand interview. A still cannot identify which of those approaches was used on a particular shot.",
+    "directComparison": "In the diner gallery still, two darker wardrobe silhouettes and face profiles sit against much brighter green foliage and a window divider; warm red benches give the subjects a second separation cue. In the short-side profile still, the face sits on a low-detail soft grey/green field while hair and a light shoulder carry separate brighter edges. One keeps contextual brightness, the other uses blur and local shape.",
+    "transfer": "Decide what the scene requires (place, expression, or both). Try changing the competing plane or reflection before lifting overall exposure, and review the people in the real scene as individuals, not a target complexion value.",
+    "contrast": "Compare the linked Mami Wata reference where monochrome removes hue as a differentiator, and Moonlight where reflectance is a documented preproduction goal. Similar concern, different lighting and color commitments."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.mic.com/articles/184244/keeping-insecure-lit-hbo-cinematographer-ava-berkofsky-on-properly-lighting-black-faces",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer interview",
+      "notes": "Berkofsky on reflected light, walls and rejecting a one-code-value prescription."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.latimes.com/lifestyle/story/2020-06-12/hbo-insecure-los-angeles-culture-season-four",
+      "accessed": "2026-12-10",
+      "medium": "firsthand craft interview",
+      "notes": "Comments from Berkofsky and Lawler on color separated across scene planes; scoped to the contexts discussed."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.avaberkofsky.com/insecure-seasons-2-and-3",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer's portfolio gallery",
+      "notes": "Credit and visible links to exact stills."
+    },
+    {
+      "id": "S4",
+      "url": "https://images.squarespace-cdn.com/content/v1/671a795ae920df6995fbc733/70334e28-2a86-4e43-9b83-a40abb7dc929/S3__IssaMolly_at_PANS.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected gallery still",
+      "notes": "Published diner two-shot visible; no rights beyond lawful viewing."
+    },
+    {
+      "id": "S5",
+      "url": "https://images.squarespace-cdn.com/content/v1/671a795ae920df6995fbc733/11f546a5-2bef-496e-9b48-e5b4da32c3e7/S3E6_Issa_shortside.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected gallery still",
+      "notes": "Published right-facing profile visible; do not treat as calibrated/master footage."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Berkofsky describes reflected light and selective lighting of the setting rather than prescribing a fixed face reading.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Berkofsky and Lawler discuss using colored sources/production design and separating warm and cool planes in particular coverage.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still places dark clothing and faces in a bright leafy diner composition; the other uses a profile against a soft field with a warm bright hair edge and separate light shoulder.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve an environmental brightness cue when it tells the story; do not confuse bright surroundings with lack of any local face shape.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME",
+    "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With consenting performers in their actual wardrobe, compare bright-context versus controlled-background versions at the same approved monitoring transform. Adjust background first, then an intentional reflection angle/size; only then try an exposure change. Confirm that chosen expressions and continuity can be read in real intended framing before committing to a grade.",
+  "limitations": [
+    "Two nonconsecutive published stills and firsthand text only; no light placement in these particular frames, numerical exposure, effect attribution to a lens/filter, timing, audio or certified color pipeline.",
+    "Do not publish reference pixels or infer a universal lighting choice from who is photographed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
