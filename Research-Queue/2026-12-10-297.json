@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-297",
+  "queue": [
+    {
+      "id": "Q-20261210-297-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ALL-WE-IMAGINE-AS-LIGHT-TRANSIT-SOUND-AND-TEXTURE"
+      ],
+      "reason": "Check whether location orientation and emotional tone can vary independently in an original edit.",
+      "completionEvidence": "Owned source log, two mix versions, and uninstructed place/mood responses."
+    }
+  ]
+}

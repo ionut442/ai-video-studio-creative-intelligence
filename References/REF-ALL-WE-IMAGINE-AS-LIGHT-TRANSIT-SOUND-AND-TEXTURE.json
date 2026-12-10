@@ -1,0 +1,83 @@
+{
+  "id": "REF-ALL-WE-IMAGINE-AS-LIGHT-TRANSIT-SOUND-AND-TEXTURE",
+  "recordType": "reference",
+  "title": "All We Imagine as Light: let transit sound orient while texture changes feeling",
+  "summary": "Payal Kapadia discusses the city's local trains as a lived landmark and describes layering a street-like feel into music rather than relying on a conventional skyline or one literal cue.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "offscreen place",
+    "image-sound counterpoint",
+    "composition timing"
+  ],
+  "knowledge": {
+    "documented": "Kapadia describes choosing the visible and audible city from familiar commutes and seeking expressive friction between picture and sound. Composer Topshe separately says some ideas predated filming, while the whistle piece arrived in the edit. The same account describes layering street-like elements into the opening sound world.",
+    "transfer": "Distinguish a place cue that could plausibly continue off camera from a score or composite that changes feeling. Decide the provenance of each, especially in documentary-adjacent material. Protect dialogue and do not manufacture a site recording to support an evidentiary claim.",
+    "method": "Let one unobtrusive recurring acoustic object orient the different locations before introducing abstract timbre. The cue can remain when the scene moves off camera, but only where geography and chronology still read."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/hope-doesn-t-exist-if-you-ve-never-seen-it-payal-kapadia-on-all-we-imagine-as-light",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Kapadia discusses trains, city experience and dissonant sound/picture."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.livemint.com/mint-lounge/art-and-culture/all-we-imagine-as-light-payal-kapadia-film-music-cannes-topshe-11732707724667.html",
+      "accessed": "2026-12-10",
+      "medium": "article with firsthand director and composer comments",
+      "notes": "Discusses layering and pieces written at different points."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/f/all-we-imagine-as-light/",
+      "accessed": "2026-12-10",
+      "medium": "official film listing",
+      "notes": "Film and role context; not proof of cue details."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kapadia identifies the train as a lived city landmark that can matter sonically even offscreen, and separates expressive juxtaposition from literal illustration.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Topshe describes creating some music before shooting, but other material during the edit.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable environmental token and a changing emotional layer can be designed and tuned independently.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-IMAGE-SOUND-AFFECT-COUNTERPOINT",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+    "REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With original consented footage of an indoor workshop and its nearby corridor, create a neutral location recurrence from a quiet trolley or door sound recorded safely. Compare bed continuity to a version with an original nonliteral texture while location evidence stays labeled. Check place and feeling separately with muted vs audio review.",
+  "limitations": [
+    "Written firsthand interviews only; no source film, soundtrack playback, exact cue lengths, or remapped commercial music."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

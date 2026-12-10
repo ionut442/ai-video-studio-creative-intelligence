@@ -1793,3 +1793,9 @@
 - Added 1 candidate and improved 0. Library total: 563 unique records.
 - Firsthand filmmaker interview in a sponsor archive; added the archive as a credited discovery source.
 - [Batch manifest](Manifests/2026-12-10-296.json) · [Local validation queue](Research-Queue/2026-12-10-296.json)
+
+## CI-20261210-297 · 2026-12-10 · All We Imagine as Light: design lived place separately from emotional texture
+
+- Added 1 candidate and improved 0. Library total: 564 unique records.
+- Firsthand director and composer comments; original proof queued and no playback or reuse claimed.
+- [Batch manifest](Manifests/2026-12-10-297.json) · [Local validation queue](Research-Queue/2026-12-10-297.json)
