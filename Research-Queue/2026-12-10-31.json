@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-31",
+  "queue": [
+    {
+      "id": "Q-20261210-31-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MONSTERS-INC-DOOR-LETTERING",
+        "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC"
+      ],
+      "reason": "Check how action, text and finish relate in authorized sources.",
+      "completionEvidence": "Version, exact locators and separate still/playback evidence."
+    },
+    {
+      "id": "Q-20261210-31-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TITLE-MATERIAL-FROM-STORY"
+      ],
+      "reason": "Check tonal fit and credit readability at the smallest output.",
+      "completionEvidence": "Matched renders and first-view responses."
+    }
+  ]
+}

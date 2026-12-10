@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-31",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MONSTERS-INC-DOOR-LETTERING",
+      "type": "reference",
+      "path": "References/REF-MONSTERS-INC-DOOR-LETTERING.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC",
+      "type": "reference",
+      "path": "References/REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TITLE-MATERIAL-FROM-STORY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TITLE-MATERIAL-FROM-STORY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-31.json",
+  "schema": "Schemas/record.schema.json"
+}

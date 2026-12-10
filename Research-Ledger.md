@@ -197,3 +197,9 @@
 - Added 3 candidates and improved 0. Library total: 139 unique records.
 - Contrasts documentary ambience changes with a persistent animated location cue. Adds a provenance-aware listening test; direct audio remains queued.
 - [Batch manifest](Manifests/2026-12-10-30.json) · [Local validation queue](Research-Queue/2026-12-10-30.json)
+
+## CI-20261210-31 · 2026-12-10 · Title material chosen for story action
+
+- Added 3 candidates and improved 0. Library total: 142 unique records.
+- Compares tonal relief with character-motivated silhouette fabrication. Adds an original A/B brief; maker text only.
+- [Batch manifest](Manifests/2026-12-10-31.json) · [Local validation queue](Research-Queue/2026-12-10-31.json)

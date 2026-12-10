@@ -1,0 +1,55 @@
+{
+  "id": "REF-MONSTERS-INC-DOOR-LETTERING",
+  "recordType": "reference",
+  "title": "Monsters, Inc.: titles as a tonal reset",
+  "summary": "Scanned paper components and custom lettering set a playful tone before the opening scene.",
+  "categories": [
+    "motion design",
+    "film titles"
+  ],
+  "dimensions": [
+    "lettering",
+    "tone"
+  ],
+  "knowledge": {
+    "designDirection": "Geefwee Boedoe",
+    "animation": "Patrick Siemer",
+    "process": [
+      "paper cutout and pencil line",
+      "scan and animate digitally",
+      "hand-rendered approximation of poster wordmark"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.artofthetitle.com/title/monsters-inc/",
+      "medium": "title designer interview text",
+      "notes": "Boedoe on tone, cutouts, digital handoff and the handmade wordmark.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Boedoe describes using the opening to lighten the tone before a scary chamber scene. He describes scanning pencilled paper cutouts and keeping the final title state handmade despite its resemblance to the poster logo.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC",
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Try a playful graphic rule derived from an original prop, but design the final wordmark as an independent, readable state.",
+  "limitations": [
+    "Written interview only; no independently inspected still pixels, playback or timing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
