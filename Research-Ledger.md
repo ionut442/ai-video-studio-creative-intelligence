@@ -2027,3 +2027,9 @@
 - Added 1 candidate and improved 0. Library total: 607 unique records.
 - Two font rasters and a grapheme control verify why both mask directions and review of the full shaped word matter.
 - [Batch manifest](Manifests/2026-12-10-335.json) · [Local validation queue](Research-Queue/2026-12-10-335.json)
+
+## CI-20261210-336 · 2026-12-10 · Compare modular marks with image-led festival identity
+
+- Added 2 candidates and improved 0. Library total: 609 unique records.
+- Four directly inspected organizer images and two maker interviews anchor a new Thai discovery route and contrasting selection rules.
+- [Batch manifest](Manifests/2026-12-10-336.json) · [Local validation queue](Research-Queue/2026-12-10-336.json)

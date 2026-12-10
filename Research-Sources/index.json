@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 56,
+  "total": 57,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2006,6 +2006,44 @@
         "https://tashkeel.org/artists",
         "https://tashkeel.org/artists/m%C3%B6bius-design-studio",
         "https://tashkeel.org/volumes/exhibitions/Turning-Point/Catalogue-Turning-Point.pdf#page=50"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "cea-thailand-design-week-archives",
+      "name": "Creative Economy Agency design-week archives",
+      "url": "https://www.cea.or.th/en/single-project/Chiang-Mai-Design-Week-2025",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Thai design",
+        "festival identity",
+        "kinetic visual systems",
+        "typography"
+      ],
+      "contentCategories": "Public festival editions, project pages, creator interviews, guidelines images and selected identity photography.",
+      "searchAndFilters": "Browse by festival edition and program, visitor news or designer name. The provider labels historic editions; verify year when quoting a project.",
+      "productionCredits": "Follow official creator interviews to attributed makers and team roles; contact not required.",
+      "writtenEvidence": "Reviewed CEA festival pages and credited slowmotion and Sarawut interviews.",
+      "visualEvidence": "Directly inspected two Local Plus guidelines and two Design S/O/S editorial visuals.",
+      "audiovisualEvidence": "No playback used in this verification.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official public API substantiated in targeted public search; do not infer availability or permission from CDN assets."
+      },
+      "access": "Referenced pages and images public; no account or fee used.",
+      "licensing": "Page footers reserve rights. Link to first-party case and write independent analysis; public artwork is not a license to reuse identity or designs.",
+      "researchValue": "Find accurate regional credits and compare how a local brief becomes a scalable identity system across festival editions.",
+      "limitations": "Case coverage and media vary across festivals. Still plates are not proof of on-screen motion or accessible delivery.",
+      "evidenceUrls": [
+        "https://www.cea.or.th/en/single-project/Chiang-Mai-Design-Week-2025",
+        "https://www.cea.or.th/en/single-project/BKKDW2026",
+        "https://www.chiangmaidesignweek.com/en/cmdw2025/content/150586",
+        "https://www.bangkokdesignweek.com/en/bkkdw2026/content/150722"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

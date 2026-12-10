@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-336",
+  "queue": [
+    {
+      "id": "Q-20261210-336-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-CHIANG-MAI-LOCAL-PLUS-SYMBOL-AND-CONTENT-LAYERS",
+        "REF-BANGKOK-DESIGN-SOS-CORNER-IDENTITY-AND-ILLUSTRATION"
+      ],
+      "reason": "Observed campaign stills only; original animated variant/crop proofs and native review queued.",
+      "completionEvidence": "Test original bare and decorated states plus photo and illustration sign-off positions at two sizes, with actual readable captions held stable."
+    }
+  ]
+}

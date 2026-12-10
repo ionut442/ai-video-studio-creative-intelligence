@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-336",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-CHIANG-MAI-LOCAL-PLUS-SYMBOL-AND-CONTENT-LAYERS",
+      "type": "reference",
+      "path": "References/REF-CHIANG-MAI-LOCAL-PLUS-SYMBOL-AND-CONTENT-LAYERS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BANGKOK-DESIGN-SOS-CORNER-IDENTITY-AND-ILLUSTRATION",
+      "type": "reference",
+      "path": "References/REF-BANGKOK-DESIGN-SOS-CORNER-IDENTITY-AND-ILLUSTRATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-336.json",
+  "schema": "Schemas/record.schema.json"
+}

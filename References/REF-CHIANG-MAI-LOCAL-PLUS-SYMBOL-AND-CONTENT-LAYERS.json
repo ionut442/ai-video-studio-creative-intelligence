@@ -1,0 +1,86 @@
+{
+  "id": "REF-CHIANG-MAI-LOCAL-PLUS-SYMBOL-AND-CONTENT-LAYERS",
+  "recordType": "reference",
+  "title": "Chiang Mai LOCAL PLUS: separate the simple symbol and the illustrated density",
+  "summary": "Slowmotion's festival identity uses a visibly coherent base form and multiple illustrated inserts. The production distinction is that a mark can function both with and without its rich content.",
+  "categories": [
+    "festival identity",
+    "motion design",
+    "typographic systems"
+  ],
+  "dimensions": [
+    "density by placement",
+    "stable module topology",
+    "information versus visual elaboration"
+  ],
+  "knowledge": {
+    "construction": "The viewed sheet shows a rounded bilateral seed, rotated and paired with circles to build plus/minus/multiply/divide modes. A second depiction decorates the interior while holding similarly proportioned outer pieces.",
+    "scale": "The inspected key visual page separates bold title, illustration and functional event information below it; use this relationship as a density budget rather than borrowing palette numbers or motifs.",
+    "motionProposal": "Start with a recognizable solid and move only whole solid modules, then reveal detail in nested layers. At busy frames or tiny sizes, use the bare silhouette and persistent native text instead."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.chiangmaidesignweek.com/en/cmdw2025/content/150586",
+      "accessed": "2026-12-10",
+      "medium": "organizer's firsthand design interview",
+      "notes": "Nu Nimsomboon and slowmotion discuss symbols and balancing multiple Northern Thai references."
+    },
+    {
+      "id": "S2",
+      "url": "https://cea-design-week-cdn.5lab.co/wp-content/uploads/2025/11/CMDW-Web-Cover-2-1.png",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected organizer guidelines still",
+      "notes": "Key visual, information separation and color palette shown."
+    },
+    {
+      "id": "S3",
+      "url": "https://cea-design-week-cdn.5lab.co/wp-content/uploads/2025/11/CMDW-Web-Cover-3-1.png",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected organizer construction guide still",
+      "notes": "Isolated mathematical seed variants and decorated components."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Slowmotion describes using mathematical symbols as a framework for the identity and placing additional graphic elements within them.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One guide displays a bilateral rounded base, then the familiar operator variants; smaller decorative illustrations sit inside related containers. A separate guide shows functional date/info below the hero artwork rather than inside the busiest area.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve an undecorated read state; choose decoration limits separately for an event headline and for support copy.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BANGKOK-DESIGN-SOS-CORNER-IDENTITY-AND-ILLUSTRATION",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Develop an original safe generic geometry set, not actual festival artwork. Render bare, densely illustrated and reduced variants at narrow and broad placements. Do not lose the event name or silhouette when the ornament layer changes or is disabled.",
+  "limitations": [
+    "Two guide images, no animated examples or actual static small-scale reading assessment.",
+    "Do not extract source templates, colors as a packaged palette, or culturally specific illustrations."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

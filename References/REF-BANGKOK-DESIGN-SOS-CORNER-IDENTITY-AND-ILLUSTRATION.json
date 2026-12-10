@@ -1,0 +1,86 @@
+{
+  "id": "REF-BANGKOK-DESIGN-SOS-CORNER-IDENTITY-AND-ILLUSTRATION",
+  "recordType": "reference",
+  "title": "Bangkok DESIGN S/O/S: use a consistent small sign-off alongside image-led storytelling",
+  "summary": "The art director describes foregrounding Thai popular visual language and illustrative composition. A pair of official editorial examples places a consistent small mark above different kinds of imagery.",
+  "categories": [
+    "festival identity",
+    "art direction",
+    "motion design"
+  ],
+  "dimensions": [
+    "mark-to-image relationship",
+    "illustration priority",
+    "cross-media sign-off"
+  ],
+  "knowledge": {
+    "distinction": "One system can give large images nearly all of the visual field without making the identity itself depend on one particular artwork. Compare the mark above illustration and a photograph at a consistent viewing size.",
+    "observed": "The illustrated board uses an orange-red ground and several distinct characters with shared outlines; the photo board is subdued and mostly neutral, while the top-right white event mark remains in a comparable footprint.",
+    "motionProposal": "Let illustration or photograph own the emotional beat, and independently verify the identifier and essential text layers at final exposure. When the mark is very small, add a separate readable event name instead of relying on its compact experimental letter arrangement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bangkokdesignweek.com/en/bkkdw2026/content/150722",
+      "accessed": "2026-12-10",
+      "medium": "organizer-hosted firsthand designer interview",
+      "notes": "Sarawut Panhnu describes the design concept, collaboration with Dashflash Worldwide and Blue Wave, and transformation from paint to digital illustration."
+    },
+    {
+      "id": "S2",
+      "url": "https://cea-design-week-cdn.5lab.co/wp-content/uploads/2025/11/BKKDW2026_Content-4-20-1.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected organizer illustration",
+      "notes": "Wide orange-red illustration, white upper-right event mark."
+    },
+    {
+      "id": "S3",
+      "url": "https://cea-design-week-cdn.5lab.co/wp-content/uploads/2025/11/BKKDW2026_Content-4-21-1.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected organizer photograph",
+      "notes": "Different image type with a comparable upper-right lockup."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Sarawut describes embedding source pattern ideas in composition and collaborating with two design teams on the finished visuals.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The compared campaign editorial images use very different subject matter and colour relationships but keep a similar small upper-right event mark.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test a visual-motion cut with a stable sign-off before deciding whether the identity itself needs to move with each different image.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHIANG-MAI-LOCAL-PLUS-SYMBOL-AND-CONTENT-LAYERS",
+    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+    "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original two-tone illustrations and a rights-cleared original photo. Set event-title, mark and background as independent layers and test large and small framing. Undertake native copy review for any localized event text.",
+  "limitations": [
+    "Two gallery stills represent only the inspected editorial items; no claims about the full campaign's position rules, dates, animation or typography performance.",
+    "Use original images and brand-neutral fictional graphics."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
