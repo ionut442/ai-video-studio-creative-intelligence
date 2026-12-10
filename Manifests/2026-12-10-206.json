@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-206",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE",
+      "type": "reference",
+      "path": "References/REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-206.json",
+  "schema": "Schemas/record.schema.json"
+}

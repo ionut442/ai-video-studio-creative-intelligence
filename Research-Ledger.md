@@ -1247,3 +1247,9 @@
 - Added 2 candidates and improved 0. Library total: 446 unique records.
 - Added a documented Ghanaian oral-history case and a two-lens draft review fixture. Written sources only; no film or sound played.
 - [Batch manifest](Manifests/2026-12-10-205.json) · [Local validation queue](Research-Queue/2026-12-10-205.json)
+
+## CI-20261210-206 · 2026-12-10 · The Burial of Kojo: test colour as a changing character state
+
+- Added 1 candidate and improved 1. Library total: 447 unique records.
+- Added a Ghanaian colour reference with two credited stills and strengthened the wardrobe/grade preflight with a cross-carrier continuity check.
+- [Batch manifest](Manifests/2026-12-10-206.json) · [Local validation queue](Research-Queue/2026-12-10-206.json)

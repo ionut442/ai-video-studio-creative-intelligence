@@ -18,13 +18,15 @@
     "packet": [
       "Representative consenting participants and intended wardrobe/background materials, with at least one dark, textured or reflective item.",
       "Controlled neutral reference plus a motivated highlight and a changing practical zone.",
-      "A reference grade kept separate from the camera originals and written notes about what must stay consistent across the storyline."
+      "A reference grade kept separate from the camera originals and written notes about what must stay consistent across the storyline.",
+      "If colour expresses a changing character relationship, include a shot before the shift, a cue handoff between costume/set/light and a later reference after the shift. Define an exception state by what it means rather than treating an unmatched colour as a grading error."
     ],
     "review": [
       "Discuss which reflections convey heat, dryness, intimacy or place instead of removing shine by default.",
       "Judge a face and adjacent materials in the same display context. Retain material character unless a story choice intentionally changes it.",
       "Compare baseline and candidate looks across alternate setups; include transition shots if different chapters or environments have different treatments.",
-      "Use scopes to evaluate channel/exposure issues, not to mandate one universal skin hue. Check small and intended-grade displays separately."
+      "Use scopes to evaluate channel/exposure issues, not to mandate one universal skin hue. Check small and intended-grade displays separately.",
+      "For a state motif, compare motivated wardrobe-only, light-only and combined alternatives; preserve a second narrative cue for viewers who cannot distinguish the hues."
     ],
     "acceptance": "The intended emotional role survives and subject readability remains consistent enough without making naturally different complexions or materials look identical."
   },
@@ -42,6 +44,13 @@
       "medium": "colorist quoted in institutional profile",
       "notes": "Describes working with lighting, makeup, costume and props to support story point of view.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://moveablefest.com/interview-blitz-bazawule-on-unearthing-a-cultures-untapped-wealth-in-the-burial-of-kojo/",
+      "medium": "firsthand director interview",
+      "notes": "Bazawule describes assigning project-specific roles across lighting and costume, including a third exception state.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -57,12 +66,20 @@
       "classification": "proposed_interpretation",
       "claim": "Evaluate actual photographed materials in representative lighting setups before calling a look portable across scenes.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Bazawule’s account distinguishes a deliberate palette assigned to character power and a separate costume state not defined by the paired colours.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS",
     "TEC-HDR-SDR-FOCAL-HIERARCHY",
-    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+    "REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use existing lighting and consenting participants in an original preproduction exercise. Record two motivated situations and compare ungraded, balanced and candidate looks through one monitored output path.",
@@ -73,5 +90,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

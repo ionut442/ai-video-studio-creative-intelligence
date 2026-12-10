@@ -1,0 +1,72 @@
+{
+  "id": "REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE",
+  "recordType": "reference",
+  "title": "The Burial of Kojo: carry a character-state motif between costume and light",
+  "summary": "Blitz Bazawule describes a two-colour power motif with a deliberately different exception, made actionable through costume and lighting decisions rather than applied as a universal grade.",
+  "categories": [
+    "Colour",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "character arc",
+    "costume continuity",
+    "motivated light"
+  ],
+  "knowledge": {
+    "documented": "Bazawule assigns red and blue different power states in this specific story. He describes light and costume moving the cue between appearances and gives white a separate, innate role rather than using it as a third point on the same axis.",
+    "planning": "Convert the story-state note into a shot-by-shot carrier chart: item, light, background, or no hue cue. Name an exception explicitly so it does not get corrected back into the palette.",
+    "visualScope": "The director’s BlackStar interview provides stills of an isolated figure against a wall and a communal table. They exemplify different scene arrangements; they do not prove the full chronology of red and blue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/interview-blitz-bazawule-on-unearthing-a-cultures-untapped-wealth-in-the-burial-of-kojo/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Explains colour meanings and carryover between lighting and wardrobe."
+    },
+    {
+      "id": "S2",
+      "url": "https://blackstarprojects.org/seen/read/issue-001/blitz-bazawule-interview",
+      "accessed": "2026-12-10",
+      "medium": "director interview and filmmaker-supplied stills",
+      "notes": "Describes planning and framing; sampled two public stills credited to the filmmaker."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bazawule describes red and blue as designed power cues here, with white assigned a separate role.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One sampled still shows an isolated figure at a wall and another shows several people gathered around a low table.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the story state fixed while changing its colour carrier can reveal whether the motif reads independently of a global grade.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+    "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Shoot or storyboard an original low-stakes role reversal, using a clothing cue and then a motivated practical cue with a stable skin treatment. Test without score and in monochrome to check that the story change still reads before using hue to reinforce it.",
+  "limitations": [
+    "Selected stills and written interviews only; no playback, measured palette, equipment recipe or universal meaning for any hue."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

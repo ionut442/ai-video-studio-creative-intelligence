@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-206",
+  "queue": [
+    {
+      "id": "Q-20261210-206-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BURIAL-OF-KOJO-COLOUR-AS-CHARACTER-STATE",
+        "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+      ],
+      "reason": "Check that the story reversal survives both a colour-carrier change and monochrome.",
+      "completionEvidence": "Annotated before/after references, original carrier variants and blind reading."
+    }
+  ]
+}
