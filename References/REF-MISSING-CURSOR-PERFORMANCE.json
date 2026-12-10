@@ -1,0 +1,59 @@
+{
+  "id": "REF-MISSING-CURSOR-PERFORMANCE",
+  "recordType": "reference",
+  "title": "Missing: let the pointer perform without making it the camera",
+  "summary": "The cursor and camera play distinct roles in how the audience reads an interaction.",
+  "categories": [
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "cursor performance",
+    "sound cue",
+    "focal handoff"
+  ],
+  "knowledge": {
+    "editors": [
+      "Arielle Zakowski",
+      "Austin Keeling"
+    ],
+    "soundPractitioner": "P.K. Hooker",
+    "roles": [
+      "Pointer suggests action and character intent.",
+      "Screen camera provides audience coverage, sometimes but not always aligned with the character’s attention.",
+      "Click and trackpad textures can carry their own expressive choices."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/arielle-zakowski-and-austin-keeling-talk-editing-the-very-online-thriller-missing/",
+      "medium": "guild publication interview text",
+      "notes": "Editors and P.K. Hooker on cursor performance, screen camera and intentional sound.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Keeling describes building performance with the mouse and screen coverage, and also using the screen camera as a conventional storytelling tool. Hooker discusses purposeful differences in mouse and trackpad sounds.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+    "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "In an original UI story, separate clicks the viewer must register from filler movement. Let the virtual camera stay still whenever the event is already readable.",
+  "limitations": [
+    "Practitioner interview text only. No finished shot, exact timing, audio or installed software tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

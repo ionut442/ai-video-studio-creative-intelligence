@@ -1,0 +1,76 @@
+{
+  "id": "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT",
+  "recordType": "technique",
+  "title": "Separate screen camera, cursor and information timing",
+  "summary": "Make a screen insert readable by rehearsing the on-screen action, audience framing and dwell independently.",
+  "categories": [
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "virtual camera",
+    "readability",
+    "information timing"
+  ],
+  "knowledge": {
+    "layers": [
+      "Screen world: editable fake UI and action states.",
+      "Performance: pointer, focus and click beats with optional separate Foley.",
+      "Audience view: crop/zoom and exact cue in/out.",
+      "Access: captions and a stable reading interval."
+    ],
+    "test": [
+      "Use synthetic names and sample data, never private or production account captures.",
+      "Give each key fact a settled framing beat; defer unimportant cursor motion until after it can be read.",
+      "Compare fixed crop, motivated punch-in and over-following the cursor at identical audio and total length.",
+      "Check that an edit removes no required action for a genuine how-to."
+    ],
+    "acceptance": [
+      "Reviewer can name the relevant value/action after one watch.",
+      "The story cue and caption survive output cropping and export.",
+      "Playback shows no unintentional jitter, cursor/click mismatch or text rendered too small."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.adobe.com/en/publish/2018/02/06/director-aneesh-chaganty-brings-small-screen-big-screen-search",
+      "medium": "editor and director interview text",
+      "notes": "Wide nested screen, separately keyframed camera and later higher-resolution rebuild.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/arielle-zakowski-and-austin-keeling-talk-editing-the-very-online-thriller-missing/",
+      "medium": "guild publication interview text",
+      "notes": "Editors and P.K. Hooker on cursor performance, screen camera and intentional sound.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Decouple pointer choreography from audience framing. Synchronized timing is necessary for causal actions, but moving both together is not always necessary.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+    "REF-MISSING-CURSOR-PERFORMANCE",
+    "PLB-SOFTWARE-DEMO-MOTION-A-B",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build a 12-second mock app insert where a state change matters. Compare three audience-camera variants with identical screen action, then record first-view recall.",
+  "limitations": [
+    "Original fixture duration is a starting point. No render or player execution claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

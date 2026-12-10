@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-46",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+      "type": "reference",
+      "path": "References/REF-SEARCHING-NESTED-SCREEN-CAMERA.json",
+      "version": 1
+    },
+    {
+      "id": "REF-MISSING-CURSOR-PERFORMANCE",
+      "type": "reference",
+      "path": "References/REF-MISSING-CURSOR-PERFORMANCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-46.json",
+  "schema": "Schemas/record.schema.json"
+}

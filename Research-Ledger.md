@@ -287,3 +287,9 @@
 - Added 2 candidates and improved 1. Library total: 177 unique records.
 - Adds a research resource and first-view fixture, and strengthens movement-match QA without treating viewer reports as eye tracking.
 - [Batch manifest](Manifests/2026-12-10-45.json) · [Local validation queue](Research-Queue/2026-12-10-45.json)
+
+## CI-20261210-46 · 2026-12-10 · Screen storytelling: separate pointer performance from camera
+
+- Added 3 candidates and improved 0. Library total: 180 unique records.
+- Compares two editor-led workflows and adds an original UI insert test. Written practitioner accounts only; no footage or private screen content used.
+- [Batch manifest](Manifests/2026-12-10-46.json) · [Local validation queue](Research-Queue/2026-12-10-46.json)

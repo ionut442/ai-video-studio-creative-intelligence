@@ -1,0 +1,59 @@
+{
+  "id": "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+  "recordType": "reference",
+  "title": "Searching: construct a screen world before framing it",
+  "summary": "The editors describe building a wide screen workspace and treating the audience’s framing as a separate layer.",
+  "categories": [
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "screen storytelling",
+    "nested compositions"
+  ],
+  "knowledge": {
+    "director": "Aneesh Chaganty",
+    "editors": [
+      "Will Merrick",
+      "Nicholas Johnson"
+    ],
+    "workflow": [
+      "Early screen previsualization with placeholder material",
+      "Desktop actions built in a wider nest",
+      "Virtual camera applied above the nest",
+      "Higher-resolution graphics substituted for finishing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.adobe.com/en/publish/2018/02/06/director-aneesh-chaganty-brings-small-screen-big-screen-search",
+      "medium": "editor and director interview text",
+      "notes": "Wide nested screen, separately keyframed camera and later higher-resolution rebuild.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Merrick and Johnson describe building desktop actions in a wide nest, then keyframing framing above it. This left screen action and shot timing as separate but interdependent choices.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MISSING-CURSOR-PERFORMANCE",
+    "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Sketch a wide fictitious UI surface before deciding final framing, so screen actions can be timed without locking every portrait and landscape crop.",
+  "limitations": [
+    "Practitioner interview text only. No finished shot, exact timing, audio or installed software tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

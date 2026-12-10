@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-46",
+  "queue": [
+    {
+      "id": "Q-20261210-46-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+        "REF-MISSING-CURSOR-PERFORMANCE"
+      ],
+      "reason": "Check eligible clips for separate pointer, camera and sound behavior.",
+      "completionEvidence": "Versioned sources and verified shot locators."
+    },
+    {
+      "id": "Q-20261210-46-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT"
+      ],
+      "reason": "Compare three framing approaches on fictitious interface content.",
+      "completionEvidence": "First-view recall results and final output legibility checks."
+    }
+  ]
+}
