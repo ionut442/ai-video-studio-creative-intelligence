@@ -1,0 +1,85 @@
+{
+  "id": "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+  "recordType": "technique",
+  "title": "Resolve caption and graphic collisions shot by shot",
+  "summary": "Track where captions, essential graphics, subjects and player UI can overlap at the same time. Resolve the predictable conflicts in the edit, then verify caption overrides in the destination player.",
+  "categories": [
+    "captioning",
+    "motion design",
+    "accessibility QA"
+  ],
+  "dimensions": [
+    "spatial hierarchy",
+    "viewer access",
+    "safe area",
+    "platform rendering"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "A delivery guide's picture safe area is not a reservation for captions.",
+      "Burned graphics are fixed to the picture; selectable captions and playback controls can change position, size or wrapping.",
+      "Two boxes may both be within a conventional safe area and still collide."
+    ],
+    "workflow": [
+      "Mark the mouth or demonstrated action, necessary identifier/custody label and likely caption band for each affected shot.",
+      "Reserve the normal caption region if possible; move, retime or simplify the supporting graphic first rather than making captions jump unnecessarily.",
+      "If a supported cue position genuinely helps, test it in the actual player across language length, larger text, and controls on/off. Provide a layout fallback when placement is ignored.",
+      "For cutdowns, scan the shortest reference cue through the longest multiline state, including in/out transitions from adjacent graphics."
+    ],
+    "acceptance": "The viewer can read captions, recognize the person or action, and find any essential annotation without competing overlays or losing their place."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/media-accessibility-reqs/",
+      "medium": "W3C media accessibility note",
+      "notes": "Identifies the lower third as a common caption area and discusses viewport and user text preferences.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/publications/r095",
+      "medium": "EBU R 095 publication",
+      "notes": "Explains graphics and action safe areas for specified 16:9 production; not blanket guidance for vertical, apps or arbitrary overlays.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/webvtt/",
+      "medium": "W3C WebVTT specification",
+      "notes": "Defines cue line and position behavior; destination behavior must still be verified.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "EBU defines separate graphics and action safe areas for its 16:9 scope, while W3C calls out the accessibility conflict over actual lower-third space in players.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A separate shot-timed collision map catches picture whose elements are individually within a safe margin but overlap during captions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-CAPTION-TWO-DELIVERABLES",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original interview excerpt with a name key and a demo action. Render both crops, test styled subtitles and a standalone caption track separately, and check a multiline foreign-language cue at larger chosen playback text size.",
+  "limitations": [
+    "No player or aspect-specific safe zone validated. Do not copy a 16:9 percentage to web or tall formats without the outlet’s actual requirements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -545,3 +545,9 @@
 - Added 2 candidates and improved 0. Library total: 274 unique records.
 - Used a colourist’s case and professional Dolby documentation to define first-look and cut-context checks. No grade or audiovisual test performed. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-88.json) · [Local validation queue](Research-Queue/2026-12-10-88.json)
+
+## CI-20261210-89 · 2026-12-10 · Caption QA: resolve real overlay collisions, not just frame margins
+
+- Added 1 candidate and improved 1. Library total: 275 unique records.
+- Combined W3C viewport and EBU framing guidance. Added a collision exercise and extended the caption-delivery playbook. No destination playback verified. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-89.json) · [Local validation queue](Research-Queue/2026-12-10-89.json)

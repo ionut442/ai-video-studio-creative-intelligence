@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-89",
+  "queue": [
+    {
+      "id": "Q-20261210-89-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+        "PLB-CAPTION-TWO-DELIVERABLES"
+      ],
+      "reason": "No native player or device UI was tested.",
+      "completionEvidence": "Original example reviewed at two sizes with normal and enlarged captions, graphics, and playback chrome."
+    }
+  ]
+}

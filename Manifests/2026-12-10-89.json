@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-89",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CAPTION-TWO-DELIVERABLES",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CAPTION-TWO-DELIVERABLES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "queue": "Research-Queue/2026-12-10-89.json",
+  "schema": "Schemas/record.schema.json"
+}
