@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-48",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ESRI-MIGRATION-TRACK-ANNOTATION",
+      "type": "reference",
+      "path": "References/REF-ESRI-MIGRATION-TRACK-ANNOTATION.json",
+      "version": 1
+    },
+    {
+      "id": "RES-EARTH-STUDIO-CAMERA-NOT-ROUTE",
+      "type": "resource",
+      "path": "Resources/RES-EARTH-STUDIO-CAMERA-NOT-ROUTE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MAP-TRACK-CAMERA-AND-DATA-GAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-48.json",
+  "schema": "Schemas/record.schema.json"
+}

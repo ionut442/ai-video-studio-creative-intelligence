@@ -1,0 +1,63 @@
+{
+  "id": "RES-EARTH-STUDIO-CAMERA-NOT-ROUTE",
+  "recordType": "resource",
+  "title": "Google Earth Studio: use camera templates for orientation, not as evidence",
+  "summary": "A camera flyover can locate and reveal, but a camera path is not a recorded subject trajectory.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "virtual camera",
+    "geography",
+    "attribution"
+  ],
+  "knowledge": {
+    "choices": [
+      "Zoom-To for changing spatial scale",
+      "Orbit for a site overview",
+      "Point-to-Point for camera framing transitions"
+    ],
+    "guard": "Keep required visible imagery attribution and verify use terms before choosing a production basemap."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://earth.google.com/studio/docs/the-basics/quick-starts/",
+      "medium": "vendor documentation text",
+      "notes": "Zoom-To, Point-to-Point and Orbit describe camera moves.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://earth.google.com/studio/docs/attribution/",
+      "medium": "vendor attribution guidance",
+      "notes": "Required visible creation and imagery attribution.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Earth Studio documents point-to-point templates as camera animations between views and separately requires visible attribution.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ESRI-MIGRATION-TRACK-ANNOTATION",
+    "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Plan destination and camera position as an editorial cue. Add any subject track from a verified independent source, or use a labeled fictional map.",
+  "limitations": [
+    "Documentation inspected; no renderer, imagery license for a target use, sign-in or export tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

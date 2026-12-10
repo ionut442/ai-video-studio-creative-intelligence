@@ -299,3 +299,9 @@
 - Added 3 candidates and improved 0. Library total: 183 unique records.
 - Combines organizer production guidance with a concert editor’s first-person workflow. Adds a small capture-to-edit exercise; no live test performed.
 - [Batch manifest](Manifests/2026-12-10-47.json) · [Local validation queue](Research-Queue/2026-12-10-47.json)
+
+## CI-20261210-48 · 2026-12-10 · Animated maps: separate recorded tracks from camera movement
+
+- Added 3 candidates and improved 0. Library total: 186 unique records.
+- Inspects an annotated track and map-layer screenshot, and adds a synthetic route test with explicit observation gaps. No animation timing claimed.
+- [Batch manifest](Manifests/2026-12-10-48.json) · [Local validation queue](Research-Queue/2026-12-10-48.json)

@@ -1,0 +1,82 @@
+{
+  "id": "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP",
+  "recordType": "technique",
+  "title": "Animate the route, camera and uncertainty as separate facts",
+  "summary": "Maintain geographic orientation and make gaps in observation visible rather than letting a smooth camera move imply a continuous recorded path.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "animated maps",
+    "layering",
+    "data provenance"
+  ],
+  "knowledge": {
+    "layers": [
+      "Basemap: stable geographic anchors and attribution.",
+      "Camera: framing only, with a north reference or orientation cue if it rotates.",
+      "Event data: timestamped marks separated from line interpolation or a missing segment.",
+      "Text: dates, units and restrained labels positioned where they remain visible."
+    ],
+    "variants": [
+      "Point evidence with labeled gaps.",
+      "Schematic itinerary showing sequence but not measured speed.",
+      "Animated overlay with a restrained scale transition and final static overview."
+    ],
+    "acceptance": [
+      "Viewer can tell which marks are measured, and what was not measured.",
+      "Dates and dots agree with original order.",
+      "The destination and geographic reference survive portrait reframing and caption overlays."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/mapping/animating-migration",
+      "medium": "maker process article text",
+      "notes": "Warren Davison on date annotation, basemap parenting and path reveal.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/mapping/storytelling-with-tracks",
+      "medium": "maker process article text",
+      "notes": "Explains historical observations, latest observations and connecting line as independently configurable marks.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://earth.google.com/studio/docs/the-basics/quick-starts/",
+      "medium": "vendor documentation text",
+      "notes": "Zoom-To, Point-to-Point and Orbit describe camera moves.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A length-based line reveal is often a useful visualization, but if real-world speed or pacing matters, synchronize it to source dates and depict gaps rather than treating equal drawing speed as evidence.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ESRI-MIGRATION-TRACK-ANNOTATION",
+    "RES-EARTH-STUDIO-CAMERA-NOT-ROUTE",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a fictional transit map with uneven observation intervals and one gap. Compare linear path reveal with timestamp-led markers and an explicit dashed interpolation, using identical narration.",
+  "limitations": [
+    "No route, renderer or comprehension test run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,85 @@
+{
+  "id": "REF-ESRI-MIGRATION-TRACK-ANNOTATION",
+  "recordType": "reference",
+  "title": "Esri track graphics: show which positions are observations",
+  "summary": "Map position, route reveal and dated evidence work as separate layers in the documented designs.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "map storytelling",
+    "annotations",
+    "time"
+  ],
+  "knowledge": {
+    "creator": "Warren Davison",
+    "sampleTypes": [
+      "Migration process screenshot of layer hierarchy",
+      "Separate track design diagram of historical storm observations"
+    ],
+    "distinction": "The inspected storm diagram is not a frame of the bird migration animation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/mapping/animating-migration",
+      "medium": "maker process article text",
+      "notes": "Warren Davison on date annotation, basemap parenting and path reveal.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.esri.com/arcgis-blog/products/arcgis-storymaps/mapping/storytelling-with-tracks",
+      "medium": "maker process article text",
+      "notes": "Explains historical observations, latest observations and connecting line as independently configurable marks.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.esri.com/arcgis-blog/app/uploads/2025/06/Blog_AnnotatedTrack.jpg",
+      "medium": "one published annotated design diagram, visually inspected",
+      "notes": "Annotated track reference design; no timing inferred.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.esri.com/arcgis-blog/app/uploads/2022/10/NullObjects.jpg",
+      "medium": "one published process screenshot, visually inspected",
+      "notes": "After Effects map-controller parenting excerpt.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Davison describes annotating a migration path using dates from source data, and separately documents how point observations and the line connecting them can be configured independently.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In the annotated storm diagram, the prominent red current marker, smaller warm-colored dots and thin connecting line are visually distinct on a dark map. The process screenshot separately shows track and label layers parented to a map controller.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP",
+    "RES-EARTH-STUDIO-CAMERA-NOT-ROUTE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Sketch a visible difference between measured points, a trail and the current focus. Make date labels legible without relying on trail intensity alone.",
+  "limitations": [
+    "Two static visuals and written process only; no continuous animation, movement speed or data validation inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

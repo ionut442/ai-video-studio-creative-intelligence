@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-48",
+  "queue": [
+    {
+      "id": "Q-20261210-48-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ESRI-MIGRATION-TRACK-ANNOTATION"
+      ],
+      "reason": "Inspect an authorized animation for timing of labels versus observed points.",
+      "completionEvidence": "Edition and exactly located sample(s), separate from the two stills."
+    },
+    {
+      "id": "Q-20261210-48-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MAP-TRACK-CAMERA-AND-DATA-GAP",
+        "RES-EARTH-STUDIO-CAMERA-NOT-ROUTE"
+      ],
+      "reason": "Compare fictional route encodings and optional camera variant without third-party assets.",
+      "completionEvidence": "Matched outputs and first-view checks of dates, uncertainty and orientation."
+    }
+  ]
+}
