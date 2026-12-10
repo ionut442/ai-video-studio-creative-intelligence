@@ -1085,3 +1085,9 @@
 - Added 1 candidate and improved 1. Library total: 404 unique records.
 - Compared first-party identity applications and maker documentation; extended modular-density QA to a small functional type role.
 - [Batch manifest](Manifests/2026-12-10-178.json) · [Local validation queue](Research-Queue/2026-12-10-178.json)
+
+## CI-20261210-179 · 2026-12-10 · Sound delivery: distinguish cinematic dialogue balance from short-form QC
+
+- Added 1 candidate and improved 1. Library total: 405 unique records.
+- Checked EBU’s two scopes and proposed a programme/dialogue measurement plus listening proof. No delivery standards were assumed for the user’s projects.
+- [Batch manifest](Manifests/2026-12-10-179.json) · [Local validation queue](Research-Queue/2026-12-10-179.json)

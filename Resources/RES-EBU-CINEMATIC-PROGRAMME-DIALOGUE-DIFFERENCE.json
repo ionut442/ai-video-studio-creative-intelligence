@@ -1,0 +1,81 @@
+{
+  "id": "RES-EBU-CINEMATIC-PROGRAMME-DIALOGUE-DIFFERENCE",
+  "recordType": "resource",
+  "title": "EBU cinematic adaptation: compare full-programme and dialogue loudness",
+  "summary": "For compatible long-form broadcast derivatives, overall loudness and speech-reference loudness answer different questions. Do not copy the cinematic scope into a promo or treat the ratio as an intelligibility score.",
+  "categories": [
+    "sound finishing",
+    "delivery QA",
+    "standards reference"
+  ],
+  "dimensions": [
+    "dialogue loudness",
+    "programme loudness",
+    "cinematic scope",
+    "listening validation"
+  ],
+  "knowledge": {
+    "keyTerms": "PL is Programme Loudness. DL is Dialogue Loudness measured according to an agreed method. LDR is the difference PL minus DL in LU, not a percent or a channel gain setting.",
+    "decision": "Check the receiver’s spec first and confirm whether this is an eligible long-form adaptation, a short-form promo or another target. Do not reuse the theatrical master’s receiver assumptions for mobile and broadcast derivatives.",
+    "compare": [
+      "For one original fixture measure full mix and specified dialogue samples or stem according to the agreed method. Log selection and channel layout; different methods need not yield comparable DL.",
+      "Compare applying only a whole-programme gain adjustment with revising an opposing bed in context. A common fixed gain is not a targeted solution to an objectionable foreground/background relationship.",
+      "Re-measure the actual final export and listen at a realistic low level, checking quiet speech, peaks, editorial intent and captions. Do not increase playback to discomfort to make a score look useful."
+    ],
+    "risk": "A passing integrated number cannot diagnose intelligibility, tonal masking, dialect or transmission problems."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/publications/r128s4",
+      "accessed": "2026-12-10",
+      "medium": "standards-body publication and scope",
+      "notes": "Defines long form and LDR."
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/docs/r/r128s4.pdf#page=3",
+      "accessed": "2026-12-10",
+      "medium": "EBU R 128 S4 2023, normative discussion excerpt",
+      "notes": "Discusses separating dialogue and agreeing on method."
+    },
+    {
+      "id": "S3",
+      "url": "https://tech.ebu.ch/docs/tech/tech3343v4_1.pdf#page=34",
+      "accessed": "2026-12-10",
+      "medium": "EBU Tech 3343 4.1 production-guideline excerpt",
+      "notes": "Published adaptation example for PL versus DL, not universal targets."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "EBU differentiates programme loudness from dialogue loudness and discusses normalization of long-form cinematic content with a large difference between them.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pair the metrics with a low-level intelligibility review before reshaping dynamics.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
+    "RES-FFMPEG-SOUND-QA",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Keep the full mix and a version-matched approved dialogue reference. Log delivery profile, meter, method and selected input windows; compare A/B versions and retain the original mix. No general mastering value assumed.",
+  "limitations": [
+    "No actual measurements, listening or specification for a particular broadcaster. Verify current receiver requirements first."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

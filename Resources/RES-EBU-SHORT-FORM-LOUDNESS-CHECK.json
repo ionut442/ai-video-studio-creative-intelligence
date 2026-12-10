@@ -40,6 +40,13 @@
       "medium": "standards-body document text",
       "notes": "R 128 S1 2020 programme, maximum short-term and true peak measures.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://tech.ebu.ch/publications/r128s4",
+      "accessed": "2026-12-10",
+      "medium": "official companion publication",
+      "notes": "S4 applies a separate scope to cinematic long-form content."
     }
   ],
   "observations": [
@@ -50,12 +57,21 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "EBU publishes separate supplements for short-form and long-form cinematic scopes; they should not be conflated.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
     "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
-    "RES-FFMPEG-SOUND-QA"
+    "RES-FFMPEG-SOUND-QA",
+    "RES-EBU-CINEMATIC-PROGRAMME-DIALOGUE-DIFFERENCE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use the official publication to select the applicable check and log actual measured outputs; do not use the test as a proxy for understanding speech.",
@@ -66,5 +82,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
