@@ -2171,3 +2171,9 @@
 - Added 3 candidates and improved 0. Library total: 642 unique records.
 - Contrasted Martel's firsthand fiction and documentary accounts and added a continuity-first listener-cut playbook. No litigation details, reference media or direct playback claimed.
 - [Batch manifest](Manifests/2026-12-10-359.json) · [Local validation queue](Research-Queue/2026-12-10-359.json)
+
+## CI-20261210-360 · 2026-12-10 · Measure pixel stepping and alpha coverage as independent type-motion checks
+
+- Added 1 candidate and improved 0. Library total: 643 unique records.
+- Across 100 original masks, fractional sampling removed repeated positions while changing dense pixel coverage; whole-pixel tracking hid those changes but introduced holds and steps. No human legibility result claimed.
+- [Batch manifest](Manifests/2026-12-10-360.json) · [Local validation queue](Research-Queue/2026-12-10-360.json)

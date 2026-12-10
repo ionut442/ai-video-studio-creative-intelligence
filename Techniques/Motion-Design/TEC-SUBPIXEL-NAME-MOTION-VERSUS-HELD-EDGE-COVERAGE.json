@@ -1,0 +1,76 @@
+{
+  "id": "TEC-SUBPIXEL-NAME-MOTION-VERSUS-HELD-EDGE-COVERAGE",
+  "recordType": "technique",
+  "title": "Audit fine type motion for both position steps and dense ink",
+  "summary": "In an original two-size raster test, integer-rounded motion repeated positions while subpixel sampling tracked the path closely but changed how many pixels held high opacity. A static hold and a travel pass need separate tests.",
+  "categories": [
+    "motion design",
+    "typography",
+    "render validation"
+  ],
+  "dimensions": [
+    "subpixel position",
+    "glyph coverage",
+    "temporal consistency",
+    "hold pose"
+  ],
+  "knowledge": {
+    "experiment": "Original label rendered with the installed DejaVu Sans Bold at nominal 12 and 18 px, 8× grayscale drawing then Pillow BOX reduction to 192×54. Across 25 states per variant move x by 0.25 output px, either rounding positions to nearest integer using ties-to-even or taking exact quarter positions at 8×. Compute alpha-weighted horizontal centroid, total grayscale mass and count of pixels with alpha >192/255 independently. 100 output masks total.",
+    "preciseResults": "At both sizes integer motion had 18 of 24 stationary steps, 1 px jumps and 0.5 px max relative centroid position error; dense counts were constant (321 at 12 and 804 at 18). Subpixel case had no stationary steps and max path error 0.0102 px at 12 and 0.0062 px at 18; dense counts varied 303–321 and 787–804 respectively. Total mass deviations were small (18 or 33 alpha units peak-to-peak against masses about 110540 and 248440).",
+    "review": "Check the entire travel and the final constant hold in intended exports. Review whether thin strokes lose emphasis at fractional phases, verify the final lock-on and choose a deterministic held pose. Increase scale/weight, change the text-motion role or test a subtly different endpoint before forcing every frame to integer coordinates.",
+    "limitsOfTransfer": "Densely covered pixel count is a diagnostic, not legibility or brightness calibration; map it alongside actual type sizes and viewing distance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/manage-layers/layers.html",
+      "accessed": "2026-12-10",
+      "medium": "official compositor documentation",
+      "notes": "Adobe distinguishes rendering quality and subpixel positioning; the measured fixture uses Pillow instead of After Effects."
+    },
+    {
+      "id": "S2",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+      "accessed": "2026-12-10",
+      "medium": "official rasterizer documentation",
+      "notes": "Image.resize supports BOX; numbers come from independent generated grayscale masks."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe's documentation distinguishes preview/render quality modes including spatial precision and anti-aliasing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original 100-mask fixture showed 18 stationary steps in each rounded trajectory and zero in each fractional trajectory, while dense-alpha counts fluctuated only in the fractional tests.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pair a finer movement check with independent testing of fully readable held text.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+    "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Offline first render two original label sizes in target compositor with same motion curve and change only rounding/sampling. Track centroid drift on masks, dense ink through phase and exact stop frame; then inspect static label, motion and destination codec at actual viewer scale. Discuss perceptual smoothness only after viewing real renders.",
+  "limitations": [
+    "Original Pillow masks only: no optical flicker, manual viewing, phone legibility, After Effects/Remotion equivalence, or encoded delivery measured.",
+    "Sampling and hinting are version, size, transform and font dependent. Threshold and counts are fixture-specific."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

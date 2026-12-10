@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-360",
+  "queue": [
+    {
+      "id": "Q-20261210-360-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SUBPIXEL-NAME-MOTION-VERSUS-HELD-EDGE-COVERAGE"
+      ],
+      "reason": "Check the actual composition and delivery at expected sizes through travel and the final hold.",
+      "completionEvidence": "Include target compositor sampling settings, export evidence and human review separate from alpha metrics."
+    }
+  ]
+}

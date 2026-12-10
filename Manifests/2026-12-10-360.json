@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-360",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-SUBPIXEL-NAME-MOTION-VERSUS-HELD-EDGE-COVERAGE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SUBPIXEL-NAME-MOTION-VERSUS-HELD-EDGE-COVERAGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-360.json",
+  "schema": "Schemas/record.schema.json"
+}
