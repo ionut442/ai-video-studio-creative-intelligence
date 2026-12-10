@@ -1,0 +1,70 @@
+{
+  "id": "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE",
+  "recordType": "playbook",
+  "title": "Design a scene around an unseen cue without overexplaining it",
+  "summary": "Start with a sound the character must make sense of, then decide when the audience gets the same context, different context, or none.",
+  "categories": [
+    "preproduction",
+    "picture editing",
+    "sound design"
+  ],
+  "dimensions": [
+    "reaction cue",
+    "source disclosure",
+    "anticipation",
+    "listener perspective"
+  ],
+  "knowledge": {
+    "exercise": [
+      "Describe one impression (a familiar click where it shouldn’t be) without naming its source. Design clean, altered and absent cue versions with comfortable matched levels.",
+      "Storyboard a neutral action, one plausible reaction, and a return to the setting. Screen the same picture with all three sound conditions. Ask each viewer what they noticed, what they think caused it and whether the character heard the same thing.",
+      "Keep at least one understandable environmental anchor. When testing repetition, vary context before varying the cue so you can see which difference actually changes interpretation."
+    ],
+    "handoff": "Log versioned cue identity, editorial intention and monitoring context. Specify if an actual source reveal is ever required. Keep mono and room-listening comparisons separate."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/how-it-sounds-to-remember-the-sonic-work-of-akritchalerm-kalayanamitr",
+      "accessed": "2026-12-10",
+      "medium": "sound designer account",
+      "notes": "Design before picture and cue variation strategy."
+    },
+    {
+      "id": "S2",
+      "url": "https://memoriathefilm.com/apichatpong-weerasethakul/",
+      "accessed": "2026-12-10",
+      "medium": "director account",
+      "notes": "Silence, repeating attention and editorial interdependence."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "In the cited film, a single designed sound helped organize the initial project.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding picture and overall level constant allows an original test of ambiguity, rather than a louder cue masquerading as better narrative focus.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MEMORIA-SOUND-BEFORE-SCRIPT",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use two or three self-recorded benign sounds, one reaction shot, and a held room image. Do not copy the reference cue or loudness.",
+  "limitations": [
+    "No original test or reference audio played. Not a calibrated playback procedure or a loudness specification."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-161",
+  "queue": [
+    {
+      "id": "Q-20261210-161-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MEMORIA-SOUND-BEFORE-SCRIPT"
+      ],
+      "reason": "No title soundtrack played.",
+      "completionEvidence": "Authorized version and locators for cue recurrence versus contextual change."
+    },
+    {
+      "id": "Q-20261210-161-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE"
+      ],
+      "reason": "No original cue fixture listened to.",
+      "completionEvidence": "Three sound conditions and first-viewer source/attention notes."
+    }
+  ]
+}

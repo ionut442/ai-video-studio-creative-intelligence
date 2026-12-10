@@ -1,0 +1,79 @@
+{
+  "id": "REF-MEMORIA-SOUND-BEFORE-SCRIPT",
+  "recordType": "reference",
+  "title": "Memoria: build an offscreen sound before its image exists",
+  "summary": "Sound designer Akritchalerm Kalayanamitr and filmmaker Apichatpong Weerasethakul describe developing a recurring sound before the script as a way to organize attention, not just to punctuate a finished scene.",
+  "categories": [
+    "Thai and Colombian film production",
+    "sound design",
+    "editorial development"
+  ],
+  "dimensions": [
+    "offscreen sound",
+    "listening intent",
+    "memory",
+    "room and playback context"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Kalayanamitr recalls testing multiple versions with the director before the sequence was fixed; recognizable source material could be transformed into something without obvious visible causation.",
+      "The official director Q&A discusses silence as both anticipation and absence. It is not proof of digital zero or the signal’s frequency profile.",
+      "The sound designer describes calibrating how much later atmospheric material to use against the acting and an edit, illustrating that a signature cue and the bed surrounding it have independent narrative jobs."
+    ],
+    "comparison": "Unlike a period atmosphere designed to signal inhabitable place, this repeated cue gives the character and the viewer a reason to listen differently. Surrounding environmental sounds need not fully explain it."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/how-it-sounds-to-remember-the-sonic-work-of-akritchalerm-kalayanamitr",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Early invention of the sound, variation process and case-by-case sound/picture evolution."
+    },
+    {
+      "id": "S2",
+      "url": "https://memoriathefilm.com/apichatpong-weerasethakul/",
+      "accessed": "2026-12-10",
+      "medium": "official filmmaker Q&A",
+      "notes": "Director’s account of the beginning of the project, silence and editorial collaboration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kalayanamitr reports that the cue was developed before the script and varied while discussing the director’s intended perception.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director discusses the roles of silence and the way small editorial changes affected the interlocking sequence.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A meaningful offscreen sound can be a premise for staging and editing instead of late enhancement.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Prototype one quiet, nonstartling cue and test an actor’s first response before designing production images or explanatory graphics. Keep playback at comfortable levels.",
+  "limitations": [
+    "No mix, dynamic range, absolute levels or title audio inspected. Creative production analysis only."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

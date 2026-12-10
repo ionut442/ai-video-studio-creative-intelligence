@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-161",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-MEMORIA-SOUND-BEFORE-SCRIPT",
+      "type": "reference",
+      "path": "References/REF-MEMORIA-SOUND-BEFORE-SCRIPT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DESIGN-A-SCENE-AROUND-AN-UNSEEN-CUE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-161.json",
+  "schema": "Schemas/record.schema.json"
+}

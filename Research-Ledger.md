@@ -977,3 +977,9 @@
 - Added 2 candidates and improved 0. Library total: 377 unique records.
 - Used Martel’s firsthand accounts and a controlled original listening plan, without attributing release timestamps or audible observations.
 - [Batch manifest](Manifests/2026-12-10-160.json) · [Local validation queue](Research-Queue/2026-12-10-160.json)
+
+## CI-20261210-161 · 2026-12-10 · Memoria: design an unseen sound before locking the image
+
+- Added 2 candidates and improved 0. Library total: 379 unique records.
+- Distinguished cue invention, quiet context and performance; queued a low-level matched listening test without audio or release claims.
+- [Batch manifest](Manifests/2026-12-10-161.json) · [Local validation queue](Research-Queue/2026-12-10-161.json)
