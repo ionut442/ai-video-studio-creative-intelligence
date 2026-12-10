@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-339",
+  "queue": [
+    {
+      "id": "Q-20261210-339-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES"
+      ],
+      "reason": "Digital grayscale encode/decode proof complete only.",
+      "completionEvidence": "Compare authorized original layered material on final devices and test whether readers can independently identify both panes at intended crop."
+    }
+  ]
+}

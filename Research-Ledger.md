@@ -2045,3 +2045,9 @@
 - Added 2 candidates and improved 0. Library total: 612 unique records.
 - A credited Taiwanese cinema case and directly inspected transfer pair ground an original two-plane delivery check.
 - [Batch manifest](Manifests/2026-12-10-338.json) · [Local validation queue](Research-Queue/2026-12-10-338.json)
+
+## CI-20261210-339 · 2026-12-10 · Measure lost reflection cues after export despite stronger foreground contrast
+
+- Added 0 candidates and improved 1. Library total: 612 unique records.
+- Compared three original decoded fixtures and logged both planes so foreground enhancement doesn't conceal a secondary-cue failure.
+- [Batch manifest](Manifests/2026-12-10-339.json) · [Local validation queue](Research-Queue/2026-12-10-339.json)

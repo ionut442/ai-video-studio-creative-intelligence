@@ -20,7 +20,52 @@
       "Check one darkest plausible viewer condition and actual distribution file in the correct viewing pipeline. Record if the subject outline is visible but the reflected information has disappeared, or vice versa.",
       "If an anchor must remain visible past the cut, set a specific read interval and verify it after compression rather than relying on source JPEGs."
     ],
-    "failure": "Global contrast or clipping may make one plane feel stronger while removing the low-amplitude texture that distinguishes the other. Screen or Plus can fail in highlight regions where Normal blending or bounded additivity remains readable."
+    "failure": "Global contrast or clipping may make one plane feel stronger while removing the low-amplitude texture that distinguishes the other. Screen or Plus can fail in highlight regions where Normal blending or bounded additivity remains readable.",
+    "originalExportFixture": {
+      "setup": "Three 240×140 24-frame, 24 fps libx264 CRF 25, yuv420p encodes. Synthetic neutral RGB code values, not linear light, actual reflection or tone mapping. Pale pane code 224; dark figure 67; five 3×3 reflection dots have codes 237–239.",
+      "operations": [
+        "Baseline preserves all codes.",
+        "Global gain multiplies all components by 1.18 and clamps to 255.",
+        "Localized subject contrast changes figure from 67 to 58 without touching neutral pane or dot code values."
+      ],
+      "measure": "Take the median difference between the centre pixel of each dot and one adjacent background pixel, then min/max over 24 frames. Also sample the figure to pane difference. These are decoded eight-bit red-channel code units in a grayscale fixture, not perceived contrast.",
+      "decoded": [
+        {
+          "version": "baseline",
+          "dotMedianRange": [
+            13,
+            13
+          ],
+          "figureToPaneRange": [
+            156,
+            156
+          ]
+        },
+        {
+          "version": "global",
+          "dotMedianRange": [
+            0,
+            0
+          ],
+          "figureToPaneRange": [
+            176,
+            176
+          ]
+        },
+        {
+          "version": "localized",
+          "dotMedianRange": [
+            13,
+            13
+          ],
+          "figureToPaneRange": [
+            165,
+            165
+          ]
+        }
+      ],
+      "read": "An apparent improvement in figure/room contrast hid complete loss of the secondary points in the designed control."
+    }
   },
   "sources": [
     {
@@ -43,6 +88,13 @@
       "accessed": "2026-12-10",
       "medium": "directly inspected published image pair",
       "notes": "A single bedroom-window composition reproduced as two transfer samples by UCLA; not direct reference to the different incident described in the Janus notes."
+    },
+    {
+      "id": "S4",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#libx264_002c-libx264rgb",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation and original fixture context",
+      "notes": "Technical background; code-level measurements are from original generated frames decoded locally."
     }
   ],
   "observations": [
@@ -62,6 +114,13 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Relative to baseline, the clipped global treatment increased the decoded figure-to-pane sample difference from 156 to 176 while reducing the median dot-to-pane difference from 13 to zero. A localized treatment retained the dot difference and increased the figure sample difference to 165.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -73,11 +132,11 @@
   "implementation": "Use two original non-identifying art panels or a synthetic screen composite. Place a known large figure around the window and small points in a darker patch. Compare an intermediate reference and intentionally constrained-output exports side by side, and ask which layer each point appears to occupy.",
   "limitations": [
     "Original verification plan, not a reconstruction or a prescription for historical transfer restoration.",
-    "No local visual or audience test performed in this batch."
+    "Synthetic code-value tests before and after one video encoder only; no physical material, calibrated display, compression variance across hardware, playback or recognition verified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
