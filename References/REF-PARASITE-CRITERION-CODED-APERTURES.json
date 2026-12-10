@@ -17,7 +17,7 @@
   "knowledge": {
     "credits": "Criterion lists cover by Nessim Higson, based on the original theatrical poster by Kim Sang-man. Danny Rutledge’s project page additionally lists art direction by Sarah Habibi and Erik Skillman.",
     "locator": "Criterion product photograph: filled slipcover at left and partially pulled sleeve at right. This is printed packaging, not the film’s main titles.",
-    "reading": "The lowercase-size hierarchy isn't dependent on decoding the openings: the main title is still carried by opaque words next to the apertures. The project account attributes the shapes to Morse code."
+    "reading": "The main title is still carried by opaque words next to the apertures, independent of both legibility of the cropped picture and decoding the openings. The project account attributes the shapes to Morse code."
   },
   "sources": [
     {
@@ -79,5 +79,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

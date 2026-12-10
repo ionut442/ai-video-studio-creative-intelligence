@@ -815,3 +815,9 @@
 - Added 3 candidates and improved 0. Library total: 337 unique records.
 - Compared Criterion’s packaging photograph and two Pentagram gallery stills; the proposed motion adaptation is not observed playback.
 - [Batch manifest](Manifests/2026-12-10-133.json) · [Local validation queue](Research-Queue/2026-12-10-133.json)
+
+## CI-20261210-134 · 2026-12-10 · Sound and VFX handoff: time the audience’s discoveries before finishing the plate
+
+- Added 2 candidates and improved 1. Library total: 339 unique records.
+- Used editorial and mixing accounts for two distinct scenes, queued a clean-vs-marked original fixture, and clarified a packaging observation without changing the evidence.
+- [Batch manifest](Manifests/2026-12-10-134.json) · [Local validation queue](Research-Queue/2026-12-10-134.json)

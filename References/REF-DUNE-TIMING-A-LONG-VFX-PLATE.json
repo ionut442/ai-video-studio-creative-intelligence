@@ -1,0 +1,75 @@
+{
+  "id": "REF-DUNE-TIMING-A-LONG-VFX-PLATE",
+  "recordType": "reference",
+  "title": "Dune (2021): populate a long effects plate with story beats before final VFX",
+  "summary": "Editor Joe Walker recalls timing a desert shot while its major visual event was absent, using directional sound, a pause and temporary location markers.",
+  "categories": [
+    "picture editing",
+    "sound design",
+    "previz"
+  ],
+  "dimensions": [
+    "intra-shot pacing",
+    "anticipation",
+    "temporary markers",
+    "handoff"
+  ],
+  "knowledge": {
+    "scene": "In the Frame.io Q&A, Walker describes the later desert shot with Paul and Lady Jessica traversing deep desert, where a distant visual event was to be represented on an initially empty landscape plate.",
+    "attributedSequence": "Walker describes music ending, a low precursor, a wait, a visible emergence and a subsequent collapse before the cut. Red dots conveyed planned locations; temp audio helped the team evaluate the hold.",
+    "contrast": "Hemphill’s account of taking sound away during the harvester evacuation describes a different sequence with a different story job; it should not be used to fill in this shot."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.frame.io/2021/10/27/art-of-the-cut-dune-joe-walker/",
+      "accessed": "2026-12-10",
+      "medium": "first-person written editing interview",
+      "notes": "Discussion of the plate’s early state, temp tracks and placeholders, around the question about leaving room for sound."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.asoundeffect.com/dune-film-sound/",
+      "accessed": "2026-12-10",
+      "medium": "first-person written mixing interview",
+      "notes": "Harvester passage provided solely as a sequence boundary and distinct studio example."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Walker reports planning several distinct story events inside a plate, using temp sound and visual markers before the finished effect existed.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "In a separate harvester sequence, Hemphill describes removing competing sound to change the audience’s point of audition.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Duration for an effects plate can be judged against the changes in attention it must carry, not just against the activity visible in its uncomposited version.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-BEAT-MAP-FOR-A-HOLDING-PLATE",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the example to brief editorial, audio and VFX with the same event map; mark which directions belong to the temp versus the release.",
+  "limitations": [
+    "No scene listened to or played. No release timestamp, measured duration, exact sound or production setting asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

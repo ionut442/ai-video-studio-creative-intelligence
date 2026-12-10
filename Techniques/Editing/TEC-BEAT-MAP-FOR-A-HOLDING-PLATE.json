@@ -1,0 +1,70 @@
+{
+  "id": "TEC-BEAT-MAP-FOR-A-HOLDING-PLATE",
+  "recordType": "technique",
+  "title": "Keep an event map for wide effects shots before approving the hold",
+  "summary": "Review a long unchanged shot as a series of audience updates, not as empty duration while final effects are pending.",
+  "categories": [
+    "picture editing",
+    "sound design",
+    "visual effects handoff"
+  ],
+  "dimensions": [
+    "attention",
+    "timing",
+    "temporary media",
+    "versioning"
+  ],
+  "knowledge": {
+    "fixture": "An owned locked-off corridor or landscape plate with a hidden object and a single nonmusical sound motif.",
+    "procedure": [
+      "Write the question the viewer must ask before the event; place distinct markers for establishment, first signal, anticipated area, visible confirmation and aftermath. Label marker times as sequence frames relative to the exact cut version.",
+      "Export a marked temp with scratch sound and numbered event notes, then an unmarked review copy with the same intent. Try early/late signal and shortened/longer aftermath before asking for finished animation.",
+      "Record whether the audience anticipates the correct area without guessing the entire result. Give sound, motion and finishing the same approved start/end and mark all placeholder media."
+    ],
+    "failure": "Cut sooner if the viewer learned everything at the reveal; stay when aftermath supplies new information. If a temp sound hijacks attention to the wrong side, redesign the cue rather than adding arbitrary duration."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.frame.io/2021/10/27/art-of-the-cut-dune-joe-walker/",
+      "accessed": "2026-12-10",
+      "medium": "editor interview",
+      "notes": "Temp markers and sound-assisted design of an initially empty effect plate."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmsound.org/articles/designing_for_sound.htm",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker craft essay",
+      "notes": "Randy Thom argues for designing room for sound during production decisions, not as late decoration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production description connects temporary effects positioning and sound to the internal pacing of a shot.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Marked and clean previews can separate communication of intent to crew from the viewer’s unbiased reading of the hold.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DUNE-TIMING-A-LONG-VFX-PLATE",
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use ordinary sequence markers, replaceable placeholder media and two exports. No new tool or downloaded temp track is required.",
+  "limitations": [
+    "No fixture tested. Number and placement of events depend on the scene; do not infer a standardized shot length."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-134",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-DUNE-TIMING-A-LONG-VFX-PLATE",
+      "type": "reference",
+      "path": "References/REF-DUNE-TIMING-A-LONG-VFX-PLATE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-BEAT-MAP-FOR-A-HOLDING-PLATE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-BEAT-MAP-FOR-A-HOLDING-PLATE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-PARASITE-CRITERION-CODED-APERTURES",
+      "type": "reference",
+      "path": "References/REF-PARASITE-CRITERION-CODED-APERTURES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-PARASITE-CRITERION-CODED-APERTURES"
+  ],
+  "queue": "Research-Queue/2026-12-10-134.json",
+  "schema": "Schemas/record.schema.json"
+}

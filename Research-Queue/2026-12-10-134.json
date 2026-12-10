@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-134",
+  "queue": [
+    {
+      "id": "Q-20261210-134-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DUNE-TIMING-A-LONG-VFX-PLATE"
+      ],
+      "reason": "No authorized film or commentary auditioned.",
+      "completionEvidence": "Versioned scene locator plus distinct observations for music, precursor, reveal and tail."
+    },
+    {
+      "id": "Q-20261210-134-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-BEAT-MAP-FOR-A-HOLDING-PLATE"
+      ],
+      "reason": "No owned plate fixture screened.",
+      "completionEvidence": "Marked and unmarked previews, with first-watch attention and shot-length decision."
+    }
+  ]
+}
