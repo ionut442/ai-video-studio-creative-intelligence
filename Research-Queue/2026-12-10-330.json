@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-330",
+  "queue": [
+    {
+      "id": "Q-20261210-330-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR"
+      ],
+      "reason": "Verified synthetic render geometry; no audience read or Studio delivery or layered contact motion tested.",
+      "completionEvidence": "Compare original protected versus whole-frame deformation at multiple crops and ask viewers to identify the pose and context before style preference."
+    }
+  ]
+}

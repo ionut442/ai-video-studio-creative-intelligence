@@ -24,7 +24,53 @@
       "Deform the whole scene as a control.",
       "Reduce shape movement and let texture streaks do the work."
     ],
-    "acceptance": "The main action and one object used to understand the room remain identifiable in moving and static versions. Inspect beginning/end and maximum distortion separately, with actual deliverable crops and less motion where appropriate."
+    "acceptance": "The main action and one object used to understand the room remain identifiable in moving and static versions. Inspect beginning/end and maximum distortion separately, with actual deliverable crops and less motion where appropriate.",
+    "originalGeometryProof": {
+      "scope": "Two 320×180, 25-frame, 24 fps FFV1 lossless variants; all decoded RGB bytes matched generation. Original nearest-neighbor x-axis affine stretch about x=160, maximum 1.7× at frame 12. Synthetic hand-raised figure and stable red fixture sampled by exact RGB, zero-based bounding boxes inclusive [x0,y0,x1,y1].",
+      "start": {
+        "figure": [
+          223,
+          48,
+          267,
+          139
+        ],
+        "fixture": [
+          89,
+          53,
+          105,
+          66
+        ]
+      },
+      "layeredMaximum": {
+        "figure": [
+          223,
+          48,
+          267,
+          139
+        ],
+        "fixture": [
+          89,
+          53,
+          105,
+          66
+        ]
+      },
+      "wholeFrameMaximum": {
+        "figure": [
+          267,
+          60,
+          319,
+          139
+        ],
+        "fixture": [
+          39,
+          53,
+          67,
+          66
+        ]
+      },
+      "reproduce": "Render background stripe and floor graphic; draw a separately colored raised arm and fixture. Stretch from centre x=160 by s=1+0.7*(1-abs(i-12)/12). Compare transform applied before or after overlay draw. Scan bounds by flat fill at every frame."
+    }
   },
   "sources": [
     {
@@ -47,6 +93,13 @@
       "accessed": "2026-12-10",
       "medium": "firsthand visual effects studio account",
       "notes": "Documents credited compositing participation; not a precise technique breakdown."
+    },
+    {
+      "id": "S4",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.transform",
+      "accessed": "2026-12-10",
+      "medium": "renderer documentation for original fixture",
+      "notes": "Defines transform operations; all pixel values and bounds measured in the original fixture."
     }
   ],
   "observations": [
@@ -67,6 +120,13 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At maximum stretch in the original full-frame control, the figure extended to the rightmost pixel and the uppermost colored pixel moved from y=48 to y=60. Background-only treatment kept all measured figure and fixture bounds unchanged. Every expected frame decoded byte-exact in both variants.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -78,11 +138,11 @@
   "implementation": "Use a short 2D layer-only synthetic scene with neutral original graphics. Record effect progress, protected mask and scene landmark. Inspect maximum stretch and transitions against a known unwarped test mark and check if readers can say which gesture triggered the change.",
   "limitations": [
     "Proposed graphical workflow, not a reconstruction of actual commercial set methods.",
-    "No test or motion validation in this publication."
+    "Actual lossless synthetic geometry and byte readback only; figure recognition, antialiasing, contact/midground integration and final delivery formats untested."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

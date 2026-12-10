@@ -1991,3 +1991,9 @@
 - Added 2 candidates and improved 0. Library total: 601 unique records.
 - Used directly compared concept and studio stills to document geometric scale versus readable performance; proposed a safe original layer-only rendering check.
 - [Batch manifest](Manifests/2026-12-10-329.json) · [Local validation queue](Research-Queue/2026-12-10-329.json)
+
+## CI-20261210-330 · 2026-12-10 · Measure lost gesture detail under a global environmental warp
+
+- Added 0 candidates and improved 1. Library total: 601 unique records.
+- Two original lossless encodes demonstrate when stretching the full frame loses the gesture that should stay readable.
+- [Batch manifest](Manifests/2026-12-10-330.json) · [Local validation queue](Research-Queue/2026-12-10-330.json)

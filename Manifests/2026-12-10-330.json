@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-330",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-DEFORM-ENVIRONMENT-PROTECT-PERFORMANCE-ANCHOR"
+  ],
+  "queue": "Research-Queue/2026-12-10-330.json",
+  "schema": "Schemas/record.schema.json"
+}
