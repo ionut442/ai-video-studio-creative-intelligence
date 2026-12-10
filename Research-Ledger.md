@@ -1823,3 +1823,9 @@
 - Added 1 candidate and improved 0. Library total: 568 unique records.
 - Programme and credits-based reference; added NZ On Screen public archive to the discovery index.
 - [Batch manifest](Manifests/2026-12-10-301.json) · [Local validation queue](Research-Queue/2026-12-10-301.json)
+
+## CI-20261210-302 · 2026-12-10 · Separate identity systems from names viewers need to read
+
+- Added 2 candidates and improved 0. Library total: 570 unique records.
+- Two Pacific design cases distinguish masterbrand recognition from reading a service name, and festival atmosphere from identifying a named stage.
+- [Batch manifest](Manifests/2026-12-10-302.json) · [Local validation queue](Research-Queue/2026-12-10-302.json)

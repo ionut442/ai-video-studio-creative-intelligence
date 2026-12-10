@@ -1,0 +1,93 @@
+{
+  "id": "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+  "recordType": "reference",
+  "title": "Whakaata Māori: a master symbol and a readable sub-brand wordmark",
+  "summary": "One redesigned mark unites the channels, but the service name still has to read when the mark becomes part of a word.",
+  "categories": [
+    "broadcast identity",
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "masterbrand continuity",
+    "linguistic fidelity",
+    "mark versus word recognition"
+  ],
+  "knowledge": {
+    "distinction": "A standalone masthead mark can be abstract; an integrated mark in a word bears a second responsibility to preserve reading and orthography.",
+    "proof": "Compare separate live label, hybrid symbol-letter, and a fallback live label on vertical and wide graphics. Hold color, scale, and exposure time constant.",
+    "failure": "If a viewer recognizes the channel family but misreads or cannot type the service name, the masterbrand succeeded and the wordmark failed. Keep the name as accessible text and distinguish the tests."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://formfunction.nz/work/whakaata-maori",
+      "accessed": "2026-12-10",
+      "medium": "creator case study",
+      "notes": "Form & Function documents the redesign, Good Viking's direction and Leon Senf's motion design."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.whakaatamaori.co.nz/media-releases/the-dawn-of-a-new-era-maori-television-unveil-new-name-whakaata-maori-mi",
+      "accessed": "2026-12-10",
+      "medium": "broadcaster statement",
+      "notes": "Names the trading name and MĀORI+ service, placing naming in the context of revitalising te reo Māori."
+    },
+    {
+      "id": "S3",
+      "url": "https://formfunction.nz/img/asset/YXNzZXRzL3doYWthYXRhLW1hb3JpL3doYWthYXRhLW1hb3JpX2hlcm8uanBn?s=4b406e4dcd9fbb4e9cd28660a81727b6",
+      "accessed": "2026-12-10",
+      "medium": "studio still",
+      "notes": "Master symbol image directly inspected."
+    },
+    {
+      "id": "S4",
+      "url": "https://formfunction.nz/img/asset/YXNzZXRzL3doYWthYXRhLW1hb3JpL3doYWthYXRhLW1hb3JpX3BsdXMuanBn?s=6e8d63c1be09aaac8e6390e6236a7864",
+      "accessed": "2026-12-10",
+      "medium": "studio artwork",
+      "notes": "Wordmark and spacing diagram directly inspected."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The design studio describes the redesigned koru as central to a family spanning on-air, online, corporate and news applications.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still isolates a white koru on a red-orange field. The MĀORI+ still repeats the color relationship but adapts the symbol into the wordmark; the macron remains visible. A lighter spacing diagram uses repeats of the symbol.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A sub-brand can share a mark with the masterbrand without making viewers decode the name from the mark alone.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE",
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+    "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design a neutral geometric signature for an original brand. Export a separate live-text title and an optional symbol-letter treatment at portrait and landscape delivery sizes; capture a smallest-size frame and record exact viewer transcription, with the original plain-text title as the scoring key.",
+  "limitations": [
+    "Two static assets are not evidence of ident motion, audio, or demonstrated audience recognition.",
+    "Do not extract the broadcaster's brand artwork or reuse the koru as a generic production ingredient."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

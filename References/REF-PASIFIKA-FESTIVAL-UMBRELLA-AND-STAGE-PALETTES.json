@@ -1,0 +1,61 @@
+{
+  "id": "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES",
+  "recordType": "reference",
+  "title": "Pasifika Festival: a mixed festival palette versus stage-specific identities",
+  "summary": "The design uses a composite visual language for the entire festival, then constrains color and pattern when it needs to identify a specific stage.",
+  "categories": [
+    "festival identity",
+    "colour",
+    "graphic systems"
+  ],
+  "dimensions": [
+    "umbrella versus unit identity",
+    "categorical colour",
+    "wayfinding redundancy"
+  ],
+  "knowledge": {
+    "distinction": "A mixed palette signals gathering; a stable palette subset can label a venue or programme track. Palette system and legend are different production assets.",
+    "proof": "Build an overview slate, stage-only slate and an ambiguous cross-stage transition. Strip color and test whether identification survives through a written stage name and independent layout marker.",
+    "failure": "If the stage becomes identifiable only after the viewer decodes hue or an undocumented symbol, retain the stage name throughout any cut or transition where wayfinding matters."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bestawards.co.nz/graphic/colour-award-graphics/tataki-auckland-unlimited-1/pasifika-festival-rebrand-colour/",
+      "accessed": "2026-12-10",
+      "medium": "entrant project documentation",
+      "notes": "Tātaki Auckland Unlimited credits Luke Hedley, Isaac Reihana and Emma Andrews, and describes the overall-versus-stage design rule."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The entrant describes a broad juxtaposed mixture of color and symbols at festival level and island-specific colors and symbols for each nation's performance stage. It credits Pacific tapa designs as an inspiration.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Make overview and named stage two separately testable graphic modes: one is an invitation, the other is a wayfinding cue.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original event, assign named program tracks stable color tokens and persistent written labels; build a reduced-color export and a switched-track transition that changes labels before any color blend could make the track ambiguous. Compare correct identification in full color and grayscale.",
+  "limitations": [
+    "This record uses the entrant's written description; it does not assert how the gallery visuals, movement, or sound actually appear.",
+    "Do not extract tapa designs or treat Pacific cultures as interchangeable imagery. Use original neutral tokens for validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

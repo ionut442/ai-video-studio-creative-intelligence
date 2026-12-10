@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-302",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+      "type": "reference",
+      "path": "References/REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES",
+      "type": "reference",
+      "path": "References/REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-302.json",
+  "schema": "Schemas/record.schema.json"
+}

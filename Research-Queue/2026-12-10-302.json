@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-302",
+  "queue": [
+    {
+      "id": "Q-20261210-302-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+        "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+      ],
+      "reason": "Check whether labels remain readable and identifying under scale, short exposure and grayscale.",
+      "completionEvidence": "Original wide/portrait card renders plus comparison sheet, label transcriptions and stage identification results."
+    },
+    {
+      "id": "Q-20261210-302-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK"
+      ],
+      "reason": "Two public stills support layout but not motion.",
+      "completionEvidence": "If an authorized public ident plays, log bounded timestamps for mark-to-name relationship and record audio as verified only if auditioned."
+    }
+  ]
+}
