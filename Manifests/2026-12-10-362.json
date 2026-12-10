@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-362",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+      "type": "reference",
+      "path": "References/REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+      "type": "reference",
+      "path": "References/REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING"
+  ],
+  "queue": "Research-Queue/2026-12-10-362.json",
+  "schema": "Schemas/record.schema.json"
+}

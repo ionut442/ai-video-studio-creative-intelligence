@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-362",
+  "queue": [
+    {
+      "id": "Q-20261210-362-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+        "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS"
+      ],
+      "reason": "Audit authorized process footage and actual comparable landmark views before timing or geography claims.",
+      "completionEvidence": "Record title edition, still/clip locator, matched viewpoints where available and distinct inference."
+    },
+    {
+      "id": "Q-20261210-362-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+        "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+        "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING"
+      ],
+      "reason": "Test original draw-over with contact and 3D layout revision, and chapter continuity over altered environment surfaces.",
+      "completionEvidence": "Submit camera and landmark overlays, readable cue comparison and explicit evidence of unchanged structural relationships."
+    }
+  ]
+}

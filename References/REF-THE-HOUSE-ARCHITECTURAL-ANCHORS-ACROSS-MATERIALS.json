@@ -1,0 +1,99 @@
+{
+  "id": "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+  "recordType": "reference",
+  "title": "The House: preserve architectural recognition while changing material history",
+  "summary": "The stop-motion anthology carries a house across distinct eras, teams and material treatments. Production coverage names the hall and stair as continuity anchors while separate studio stills show sharply different light and surfaces.",
+  "categories": [
+    "animation",
+    "production design",
+    "colour"
+  ],
+  "dimensions": [
+    "chapter continuity",
+    "architectural anchors",
+    "surface treatment",
+    "physical fabrication"
+  ],
+  "knowledge": {
+    "documented": "Nexus lists three separate story teams and dates the worlds to the nineteenth century, present and near future. AIGA's filmmaker reporting identifies entrance hall and staircase as preserved elements, and Baeza describes layered weathering and soft photographic treatment in the third part.",
+    "specimens": "Story 1 still: worn red textile over a staircase, cream railing and hard shadow around pale felt faces. Story 2: cool sconces, mirror, shiny floor and tiled surfaces around a suited character. Story 3: warm diffuse light, worn pink knit, foliage and wicker around two figures. These sampled frames do not prove a matched viewpoint, same room or transformation duration.",
+    "adapt": "Preserve two recognition landmarks and the functional route between them. Later states may alter wear, domestic objects, haze, palette and optical softness. Compare with people/props removed before deciding a shared house reads."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://nexusstudios.com/work/the-house/",
+      "accessed": "2026-12-10",
+      "medium": "official producer case study",
+      "notes": "Story titles/team division and three separate linked images."
+    },
+    {
+      "id": "S2",
+      "url": "https://eyeondesign.aiga.org/behind-the-scenes-of-the-house-netflixs-new-ode-to-stop-motion-animation/",
+      "accessed": "2026-12-10",
+      "medium": "director interviews and production reporting",
+      "notes": "Baeza on worn texture and camera collaboration; continuity elements described in production coverage."
+    },
+    {
+      "id": "S3",
+      "url": "https://cdn.nexusstudios.com/uploads/2021/11/The_House_00_15_50_07-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected producer still",
+      "notes": "Story 1 gallery example, no timecode inferred from filename."
+    },
+    {
+      "id": "S4",
+      "url": "https://cdn.nexusstudios.com/uploads/2021/12/NexusStudios_Netflix_TheHouse_Story2_Stills_4-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected producer still",
+      "notes": "Story 2 example, single photograph."
+    },
+    {
+      "id": "S5",
+      "url": "https://cdn.nexusstudios.com/uploads/2021/11/The_House_01_07_19_16-1-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected producer still",
+      "notes": "Story 3 example, no confirmed release position."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Producer describes three settings and directorial teams; production interviews name controlled wear and continuity features.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The assigned gallery stills visibly contrast a worn stair with sharp shadows, a reflective cool tiled space, and a soft warm plant-filled setting.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserving circulation and landmark relationships can ground changing materials even when the chapter's palette and subject change.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a simple original room across three circumstances with a consistent stair/door relation. Take comparable survey frames, then separate time cues for textile, surface, light and objects. In a blind greyscale comparison test which fixed landmarks remain recognizable before adding atmospheric or narrative labels.",
+  "limitations": [
+    "Three separated curated stills, not matched views, a continuous storyboard or playback. No materials identified from lab inspection or certified lighting plan.",
+    "No Netflix assets reproduced."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

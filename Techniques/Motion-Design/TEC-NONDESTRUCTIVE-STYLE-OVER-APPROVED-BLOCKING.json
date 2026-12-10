@@ -18,7 +18,8 @@
     "freezeFirst": [
       "Approved camera viewpoints and contact points.",
       "Major silhouettes and readable title zones.",
-      "Character or prop identification landmarks and palette anchors."
+      "Character or prop identification landmarks and palette anchors.",
+      "Declare what kind of invariant is owned by each stage: camera path and contact plane for a draw-over; surveyed doorway or stair relation for a chapter location. Keep texture and line responses editable. If a substantial viewpoint revision comes after drawing, reissue an annotated layout rather than applying a blanket transform to locked artwork."
     ],
     "variants": [
       "Use a reproducible hand-designed material pass as a control.",
@@ -62,7 +63,9 @@
   "relatedIds": [
     "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
     "TEC-LINE-BOIL-KEEP-STRUCTURE-READABLE",
-    "TEC-SELECTIVE-POSE-CADENCE"
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+    "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use only an original simple scene, a low-detail baseline and two alternate treatments. Create a matched timeline evidence sheet across a hold and a transition; use no paid services or undeclared third-party visual inputs.",
@@ -73,5 +76,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,83 @@
+{
+  "id": "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+  "recordType": "reference",
+  "title": "I Lost My Body: lock the spatial performance before giving line style to drawing",
+  "summary": "Jérémy Clapin describes blocking camera and animation in simple CG then handing over to 2D for contour, expression, cloth, hair and effects rather than expecting the CG to carry final surface character.",
+  "categories": [
+    "animation",
+    "motion design",
+    "cinematography"
+  ],
+  "dimensions": [
+    "draw-over handoff",
+    "camera lock",
+    "contour versus volume",
+    "role of in-betweens"
+  ],
+  "knowledge": {
+    "sequence": "Clapin describes story/animatic, basic 3D layout/animation with camera moves locked, drawing over the CG, then compositing. The director reports 2D designers could introduce details and selected in-betweens rather than merely trace every contour.",
+    "observed": "The published still places a bandaged finger in the small opening between two differently scaled heads and shoulders, with dark drawn contours and a lighter low-detail background strip. That demonstrates legibility of a contact-related accent in a composed still, not how its rig, occlusion or exposure timing was executed.",
+    "adapt": "Make a simple occluding proxy for the interaction and a separate hand-drawn gesture layer. Agree on contact, anatomy/silhouette identity and whether camera parallax may change after drawing. Preserve the 3D shot as auditable structural evidence, not the default final visual style."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cartoonbrew.com/how-to/how-they-did-it-layering-2d-drawings-onto-3d-animation-in-i-lost-my-body-183151.html",
+      "accessed": "2026-12-10",
+      "medium": "director walkthrough",
+      "notes": "Clapin describes layout/animation lock, drawing freedoms and compositing with four published process stages listed; videos not played."
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.siggraph.org/2020/02/the-making-of-jeremy-clapin-i-lost-my-body.html/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Basic surfaces and freedom to stage and photograph 3D before pictorial treatment."
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.siggraph.org/wp-content/uploads/2020/01/JPMC_visuel_26-1024x436.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected still credited to Netflix by SIGGRAPH",
+      "notes": "One still of two characters and a central hand detail; no timeline position certified."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Clapin describes locking camera moves during layout/animation, then refining drawings and incorporating detail in 2D.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still shows dark contours, foreground silhouettes and a small bandaged finger in the lighter opening between the figures.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve interaction geometry and camera projection while letting a later contour pass remain expressive.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up a non-injury scene of an actor reaching for a paper tag across an occluding foreground post. Export camera version and contact/occlusion overlays. Review the expressive stand-alone drawing against near and far key frames before applying lighting/compositing.",
+  "limitations": [
+    "One directly inspected credited promotional still and firsthand process testimony, not a reconstruction or observation of ordered making-of clips.",
+    "No exact scene timestamps, film playback, motion cadence or sound reviewed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

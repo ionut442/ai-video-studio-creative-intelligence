@@ -2183,3 +2183,9 @@
 - Added 2 candidates and improved 0. Library total: 645 unique records.
 - A credited Unity toolkit case plus four decoded original frame-ID outputs demonstrate preserving intro, minimum hold and exit, rejecting impossible lengths unless an approved fallback fits.
 - [Batch manifest](Manifests/2026-12-10-361.json) · [Local validation queue](Research-Queue/2026-12-10-361.json)
+
+## CI-20261210-362 · 2026-12-10 · Separate protected spatial structure from final material treatment
+
+- Added 2 candidates and improved 1. Library total: 647 unique records.
+- Combined firsthand Clapin and Nexus accounts with four directly inspected stills, updated nondestructive styling workflow, and kept continuity/process timing distinct from promotional image evidence.
+- [Batch manifest](Manifests/2026-12-10-362.json) · [Local validation queue](Research-Queue/2026-12-10-362.json)
