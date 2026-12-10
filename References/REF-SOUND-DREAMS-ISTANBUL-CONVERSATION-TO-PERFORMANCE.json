@@ -1,0 +1,75 @@
+{
+  "id": "REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE",
+  "recordType": "reference",
+  "title": "Sound Dreams of Istanbul: use conversation to design an original performance",
+  "summary": "Anıl Eraslan selected material from recorded discussions before filming and then used plans and storyboards to turn some sonic memories into new filmed performance.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "pre-edit",
+    "improvisation",
+    "source provenance"
+  ],
+  "knowledge": {
+    "documented": "Eraslan describes recording and annotating conversations with artists, selecting parts before the shoot, planning locations and repeated statements, and later editing sound for Alexis Baskind to mix. The festival programme documents the invitation to turn sound dreams into musical performances.",
+    "transfer": "Distinguish a reported memory, a statement repeated for camera, new performance, and designed sound. The categories can be adjacent in a poetic portrait without implying that one is actuality of another.",
+    "contrast": "Eraslan’s Dream Works album explicitly describes re-editing independent recordings into a collage; that is context for his practice, not evidence that a specific film scene used the same recording method."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmhafizasi.com/en/an-interview-with-anil-eraslan-on-sound-dreams-of-istanbul-2025/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Eraslan describes conversation recordings, planning, and the division of sound edit and mix."
+    },
+    {
+      "id": "S2",
+      "url": "https://film.iksv.org/en/the-44th-istanbul-film-festival-2025/sound-dreams-of-istanbul",
+      "accessed": "2026-12-10",
+      "medium": "festival programme",
+      "notes": "Documents the performance premise."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.anileraslan.com/dream-works-1",
+      "accessed": "2026-12-10",
+      "medium": "artist’s album notes",
+      "notes": "Explains independent recordings and collage in a separate project."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Recording and selection informed a pre-edit before the film shoot; some later contributions were planned rather than simply observed.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Dream Works describes combining performances recorded independently at different times and locations.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With consenting collaborators, record a description of a familiar pleasant sound, storyboard a new performance that interprets it, and cut an original short with a distinct marker when interpretation starts. In a blind read, ask which part was a recollection, which was performed, and which sounds were constructed. Keep a log keyed to each clip.",
+  "limitations": [
+    "Written sources only; no film or album playback, no timing or detailed sound claims."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

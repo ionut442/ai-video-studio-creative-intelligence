@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-252",
+  "queue": [
+    {
+      "id": "Q-20261210-252-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE",
+        "REF-COLLECTIVE-STORYLINE-HANDOFF-WITH-CURIOSITY"
+      ],
+      "reason": "Verify stated provenance boundaries and orientation patterns separately in authorized material.",
+      "completionEvidence": "Private notes distinguishing source statements from observed edit points."
+    },
+    {
+      "id": "Q-20261210-252-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE",
+        "REF-COLLECTIVE-STORYLINE-HANDOFF-WITH-CURIOSITY"
+      ],
+      "reason": "Test explicit provenance and clear perspective changes with original stories.",
+      "completionEvidence": "Blind checks on perceived source type, incoming role and unresolved story question."
+    }
+  ]
+}

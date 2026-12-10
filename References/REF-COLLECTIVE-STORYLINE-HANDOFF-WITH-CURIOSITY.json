@@ -1,0 +1,67 @@
+{
+  "id": "REF-COLLECTIVE-STORYLINE-HANDOFF-WITH-CURIOSITY",
+  "recordType": "reference",
+  "title": "Collective: hand off a storyline by creating a question, not a biography",
+  "summary": "Alexander Nanau describes testing how much advance information a new point of view needed and choosing curiosity over a full introductory explanation.",
+  "categories": [
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "point of view",
+    "observer handoff",
+    "exposition budget"
+  ],
+  "knowledge": {
+    "documented": "Nanau describes trying many versions of the handoff and weighing an extensive explanation against making the viewer interested in the incoming person. The European Film Academy credits editing to Nanau, George Cragg and Dana Lucretia Bunescu and publishes the director's description of an observational approach without narration.",
+    "transfer": "When the same story question survives a change of access or perspective, orient the audience to the new person's role and relationship to that question, not their complete biography.",
+    "guardrail": "A viewer being confused about identity is not the same as being curious. Retain the smallest accurate orientation and never imply chronology or a connection the footage does not establish."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://philjandaly.com/2021/04/06/collective-alexander-nanau-talks-through-his-filmmaking-process-in-the-run-up-to-the-oscars/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Nanau discusses alternate cuts, exposition and curiosity."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.europeanfilmawards.eu/efa-movie/collective/",
+      "accessed": "2026-12-10",
+      "medium": "awards catalogue and director statement",
+      "notes": "Corroborates editing credits and observational method."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Nanau considered more explanatory ways to enter the incoming storyline and developed a version centered on curiosity.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Role clarity and unresolved outcome are different things and can be tested independently.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DOCUMENTARY-STRUCTURE-TEST",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a consented, low-stakes documentary about a community garden. At the point where access moves from organizer to caretaker, cut a minimal introduction and a fuller introduction using the same evidence. Ask viewers who the new person is, what connects both people, and what they want to know next. Reject ambiguity about responsibility or chronology.",
+  "limitations": [
+    "No film playback or timing analysis. The example transfers editing structure only, not subject matter or original material."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

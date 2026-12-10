@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-252",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE",
+      "type": "reference",
+      "path": "References/REF-SOUND-DREAMS-ISTANBUL-CONVERSATION-TO-PERFORMANCE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-COLLECTIVE-STORYLINE-HANDOFF-WITH-CURIOSITY",
+      "type": "reference",
+      "path": "References/REF-COLLECTIVE-STORYLINE-HANDOFF-WITH-CURIOSITY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-252.json",
+  "schema": "Schemas/record.schema.json"
+}

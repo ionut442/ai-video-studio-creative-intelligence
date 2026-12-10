@@ -1523,3 +1523,9 @@
 - Added 1 candidate and improved 0. Library total: 523 unique records.
 - Festival-hosted account by the director; document the boundary between rediscovery and misrepresentation.
 - [Batch manifest](Manifests/2026-12-10-251.json) · [Local validation queue](Research-Queue/2026-12-10-251.json)
+
+## CI-20261210-252 · 2026-12-10 · Two observational edit choices: mark a performed memory and cue a new point of view
+
+- Added 2 candidates and improved 0. Library total: 525 unique records.
+- Firsthand interviews and organizer sources, with distinct original proof criteria. No playback or media committed.
+- [Batch manifest](Manifests/2026-12-10-252.json) · [Local validation queue](Research-Queue/2026-12-10-252.json)
