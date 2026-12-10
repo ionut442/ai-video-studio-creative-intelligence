@@ -1145,3 +1145,9 @@
 - Added 2 candidates and improved 0. Library total: 418 unique records.
 - Inspected public portfolio imagery, did not access the private embed, and designed an original quiet-versus-expressive promo test.
 - [Batch manifest](Manifests/2026-12-10-188.json) · [Local validation queue](Research-Queue/2026-12-10-188.json)
+
+## CI-20261210-189 · 2026-12-10 · Tòkunbọ̀: plan key-art and motion capture before wrap
+
+- Added 2 candidates and improved 0. Library total: 420 unique records.
+- Used the design studio’s firsthand campaign process and official title metadata, then added a preproduction proof and a separate South African discovery source.
+- [Batch manifest](Manifests/2026-12-10-189.json) · [Local validation queue](Research-Queue/2026-12-10-189.json)

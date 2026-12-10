@@ -1,0 +1,69 @@
+{
+  "id": "REF-TOKUNBO-CAMPAIGN-SCAMP-AND-SET-PHOTOGRAPHY",
+  "recordType": "reference",
+  "title": "Tòkunbọ̀: brief campaign photography while the film is still in production",
+  "summary": "Design Teem describes consulting the script, sketching poster directions and coordinating photography during filming. Graphic treatments and campaign outputs then developed in parallel.",
+  "categories": [
+    "campaign design",
+    "production methodology",
+    "Nigeria"
+  ],
+  "dimensions": [
+    "preproduction handoff",
+    "title treatment",
+    "field capture",
+    "deliverable planning"
+  ],
+  "knowledge": {
+    "contributors": "Design Teem describes its own campaign work. Netflix’s official title listing confirms release identity; it does not credit the artwork.",
+    "scope": "The studio says it planned selected photographs with the shoot schedule, then developed teasers, posters, banners, motion graphics and title treatment from approved sketches and images. This does not establish that the released film uses the campaign treatment in its opening.",
+    "transfer": "Design for each asset’s rights and display role. Acquire missing raw components in a coordinated shoot rather than forcing unsuitable source imagery into a new crop."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://guardian.ng/news/were-pioneering-innovative-branding-strategies-for-film-success-in-nollywood-design-teem-boss/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand interview with design studio lead",
+      "notes": "Campaign account includes sketch approval, shoot coordination, on-set capture and parallel deliverables."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.netflix.com/ng/title/81729081",
+      "accessed": "2026-12-10",
+      "medium": "official country title metadata",
+      "notes": "Confirms official title and year only. No stream viewed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a photography plan derived from approved poster sketches, executed during production and followed by multiple collateral types.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Agree on crop-safe stills and moving inserts early so the crew can capture both before set access ends.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART",
+    "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small production prepare one artwork sketch and a motion take list. Agree who needs retouchable stills, clean reusable footage and a privacy-safe approval preview.",
+  "limitations": [
+    "Written sources only; no poster traits, motion/audio or final campaign performance confirmed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,57 @@
+{
+  "id": "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART",
+  "recordType": "playbook",
+  "title": "Brief reusable key-art and motion pickup assets before the set wraps",
+  "summary": "Let the approved thumbnail determine what capture is missing. Build a small acquisition plan across art and motion while crew, set and permissions are available.",
+  "categories": [
+    "production methodology",
+    "campaign design",
+    "motion design"
+  ],
+  "dimensions": [
+    "intent",
+    "safe crops",
+    "editable layers",
+    "permission"
+  ],
+  "knowledge": {
+    "input": "One original brief, approved shot shortlist, photographer/camera consent, permitted likenesses and delivery matrix with wide and tall placements.",
+    "capture": [
+      "Each concept gets a still, a separate motion fragment and a clean plate if needed. List what footage may legally be used for marketing rather than assuming production access grants reuse.",
+      "Mark where required title or date sits in wide and tall versions. Request alternate eyeline or object position only if it solves a crop or hierarchy problem.",
+      "Schedule one short planned opportunity with named producer/editor ownership; save default artwork if a take cannot be repeated."
+    ],
+    "acceptance": "The editor can make vertical, wide and small-thumbnail tests without covering the only readable visual fact or expanding the asset’s approved rights."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://guardian.ng/news/were-pioneering-innovative-branding-strategies-for-film-success-in-nollywood-design-teem-boss/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand studio workflow",
+      "notes": "Case motivates planning and testing; checklist and roles are original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly requesting still, live fragment and clean plate early provides a reversible route to both fixed and motion outputs.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOKUNBO-CAMPAIGN-SCAMP-AND-SET-PHOTOGRAPHY",
+    "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS",
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short handoff with four columns: version, capture direction, candidate crops, rights/use. Keep the final reference and no-effect artwork independently usable.",
+  "limitations": [
+    "No actual sets contacted, no media captured and no campaign performance claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

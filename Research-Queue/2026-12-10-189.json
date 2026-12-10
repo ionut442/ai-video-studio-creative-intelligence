@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-189",
+  "queue": [
+    {
+      "id": "Q-20261210-189-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TOKUNBO-CAMPAIGN-SCAMP-AND-SET-PHOTOGRAPHY"
+      ],
+      "reason": "Written scope only.",
+      "completionEvidence": "Authorized campaign asset and clear separation from the film’s original opener."
+    },
+    {
+      "id": "Q-20261210-189-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART"
+      ],
+      "reason": "Owned asset matrix not tested.",
+      "completionEvidence": "Crop-safe stills and motion fixture with approval and usage notes."
+    }
+  ]
+}

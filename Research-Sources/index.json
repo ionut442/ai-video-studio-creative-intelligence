@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 37,
+  "total": 38,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1291,6 +1291,43 @@
         "https://www.straymotion.com/",
         "https://www.straymotion.com/about",
         "https://www.straymotion.com/work/the-railway-men"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "blackbelt-south-africa-motion",
+      "name": "BlackBelt broadcast and motion portfolio",
+      "url": "https://black-belt.co.za/work/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "broadcast promo",
+        "sports identity",
+        "motion design",
+        "South African design"
+      ],
+      "contentCategories": "South African studio cases on sports and entertainment idents, promo, motion and finishing.",
+      "searchAndFilters": "Named work directory and case categories. No automated search verified.",
+      "productionCredits": "Use project page for credited client/studio scope. Some cases name individual collaborators but not all roles.",
+      "writtenEvidence": "Work index and M-Net case descriptions inspected.",
+      "visualEvidence": "Three public image regions on Mnet Movies sampled separately.",
+      "audiovisualEvidence": "No playback. Mnet Movies embedded video displayed private; public stills on the page were inspected separately.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented catalogue API substantiated in targeted public search."
+      },
+      "access": "Case copy and stills are public. Do not retry private assets or attempt login/access to them.",
+      "licensing": "No public portfolio-asset reuse licence verified; link only and provide original analysis. Project assets remain with their holders.",
+      "researchValue": "Find firsthand South African branding and promo cases that connect production overlap to editorial and typography tests.",
+      "limitations": "Case pages sometimes omit comprehensive credits; descriptions do not establish release timing or client metrics.",
+      "evidenceUrls": [
+        "https://black-belt.co.za/",
+        "https://black-belt.co.za/work/",
+        "https://black-belt.co.za/2026/04/18/mnet-movies/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
