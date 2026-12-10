@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-310",
+  "queue": [
+    {
+      "id": "Q-20261210-310-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+      ],
+      "reason": "Graphic stills verify the distinction but not identification under motion or small rendering.",
+      "completionEvidence": "Create an original compact design and compare umbrella, named location and one-color exports for text read and track recognition."
+    }
+  ]
+}

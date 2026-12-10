@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-310",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES",
+      "type": "reference",
+      "path": "References/REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+  ],
+  "queue": "Research-Queue/2026-12-10-310.json",
+  "schema": "Schemas/record.schema.json"
+}

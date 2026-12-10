@@ -1871,3 +1871,9 @@
 - Added 1 candidate and improved 0. Library total: 580 unique records.
 - Added a visitor-to-identity case and verified two first-party discovery routes for the next researcher.
 - [Batch manifest](Manifests/2026-12-10-309.json) · [Local validation queue](Research-Queue/2026-12-10-309.json)
+
+## CI-20261210-310 · 2026-12-10 · Verify festival umbrella and named-village visuals
+
+- Added 0 candidates and improved 1. Library total: 580 unique records.
+- Compared the actual entrant-published umbrella, named-village and device/application images and sharpened the evidence boundary.
+- [Batch manifest](Manifests/2026-12-10-310.json) · [Local validation queue](Research-Queue/2026-12-10-310.json)
