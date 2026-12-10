@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-53",
+  "queue": [
+    {
+      "id": "Q-20261210-53-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MANK-MONOCHROME-CAPTURE",
+        "REF-ROMA-GRAY-VALUE-DESIGN"
+      ],
+      "reason": "Confirm tonal continuity across cuts in an authorized version.",
+      "completionEvidence": "Version and direct locators, distinguish observations from stills."
+    },
+    {
+      "id": "Q-20261210-53-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+      ],
+      "reason": "Compare production and grading approaches to a subject/background clash.",
+      "completionEvidence": "Original paired renders and scene-level separation review."
+    }
+  ]
+}

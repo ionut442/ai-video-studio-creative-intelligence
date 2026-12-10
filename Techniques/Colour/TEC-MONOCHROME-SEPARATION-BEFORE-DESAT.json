@@ -1,0 +1,91 @@
+{
+  "id": "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+  "recordType": "technique",
+  "title": "Design subject separation before converting to monochrome",
+  "summary": "Keep photographed relationships readable when hue goes away, instead of trying to rescue every scene with more global contrast.",
+  "categories": [
+    "colour",
+    "cinematography"
+  ],
+  "dimensions": [
+    "monochrome",
+    "production design",
+    "contrast"
+  ],
+  "knowledge": {
+    "setup": [
+      "Identify the few tonal relationships the viewer must recognize.",
+      "Photograph chosen skin, wardrobe and surfaces together under representative lighting.",
+      "Preview a neutral grayscale baseline and chosen output transform.",
+      "For colour capture compare a controlled channel-weight or selective treatment.",
+      "For native monochrome use tested lighting, filters, placement and masks; don't promise a hue key from absent hue information."
+    ],
+    "qa": [
+      "Inspect actual output for near-equal subject and background luminance.",
+      "Separate dark detail, bright practicals and readable faces without applying one value target to every scene.",
+      "Test adjacent cuts at the same viewing brightness."
+    ],
+    "variants": [
+      "Contemporary, visibly clean monochrome",
+      "Period texture defined separately from tonal design"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/case-studies/mank.php",
+      "medium": "colourist interview text",
+      "notes": "Eric Weidt describes monochrome acquisition, production tests and luminance isolation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.architecturaldigest.com/story/how-memory-and-history-came-together-to-create-alfonso-cuarons-roma",
+      "medium": "production-design interview text and public header image",
+      "notes": "Eugenio Caballero on palette; rooftop image credited to Carlos Somonte/Netflix.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.arri.com/news-en/arri-behind-the-scenes-of-oscar-winning-films",
+      "medium": "director-cinematographer interview text",
+      "notes": "Cuarón describes wanting a contemporary monochrome image rather than a nostalgic film-stock treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://theasc.com/article/roma-memories-of-mexico/",
+      "medium": "colourist interview indexed text",
+      "notes": "Steve Scott example about using chromatic differences to isolate tonal controls; direct article lookup did not load.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The most useful grayscale test is whether a viewer can identify the relationship the scene needs after hue is removed.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MANK-MONOCHROME-CAPTURE",
+    "REF-ROMA-GRAY-VALUE-DESIGN",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Shoot an original scene where a prop nearly merges with wardrobe in grayscale. Compare reblocking/relighting and grading-only approaches using matched outputs.",
+  "limitations": [
+    "No fixture recorded or measured. Still appearances cannot reveal exact filters or grade parameters."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

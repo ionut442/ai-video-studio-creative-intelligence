@@ -329,3 +329,9 @@
 - Added 2 candidates and improved 1. Library total: 196 unique records.
 - Adds a documentary toolkit reference and derivative review fixture, and strengthens an existing archive technique. No real materials or rights decisions used.
 - [Batch manifest](Manifests/2026-12-10-52.json) · [Local validation queue](Research-Queue/2026-12-10-52.json)
+
+## CI-20261210-53 · 2026-12-10 · Monochrome: make the subject readable before the grade
+
+- Added 3 candidates and improved 0. Library total: 199 unique records.
+- Compared three Mank gallery stills and a public Roma image against practitioner accounts, then proposed an original tonal-separation test.
+- [Batch manifest](Manifests/2026-12-10-53.json) · [Local validation queue](Research-Queue/2026-12-10-53.json)

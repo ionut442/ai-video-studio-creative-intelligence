@@ -1,0 +1,86 @@
+{
+  "id": "REF-MANK-MONOCHROME-CAPTURE",
+  "recordType": "reference",
+  "title": "Mank: tonal control in native monochrome",
+  "summary": "Choose subject separation before capture when the grade cannot isolate hue from the recording.",
+  "categories": [
+    "colour",
+    "cinematography"
+  ],
+  "dimensions": [
+    "monochrome",
+    "luminance",
+    "look preproduction"
+  ],
+  "knowledge": {
+    "cinematographer": "Erik Messerschmidt",
+    "colourist": "Eric Weidt",
+    "capture": "Monochrome camera",
+    "productionNotes": [
+      "Tested lenses, cameras and lighting.",
+      "Grading relied on luminance isolation; some VFX alpha channels were useful for localized objects."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/case-studies/mank.php",
+      "medium": "colourist interview text",
+      "notes": "Eric Weidt describes monochrome acquisition, production tests and luminance isolation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmlight.ltd.uk/images/carousel/carousel_netflix_mank1.jpg",
+      "medium": "published still visually inspected",
+      "notes": "Mank gallery 1; not timecoded.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmlight.ltd.uk/images/carousel/carousel_netflix_mank2.jpg",
+      "medium": "published still visually inspected",
+      "notes": "Mank gallery 2; not timecoded.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.filmlight.ltd.uk/images/carousel/carousel_netflix_mank4.jpg",
+      "medium": "published still visually inspected",
+      "notes": "Mank gallery 4; not timecoded.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Weidt describes native monochrome photography, dependence on luminance keys and a selected in-camera filter approach to controlling skies.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In gallery 1 dark tailored clothing reads against lighter exterior walls; gallery 2 sets a car passenger’s light hair and face against a dark cabin; gallery 4 places dark equipment and people around bright diagonal beams and haze.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROMA-GRAY-VALUE-DESIGN",
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Test wardrobe, skin, practicals and haze under the intended grayscale preview and revisit roles when neighboring regions merge.",
+  "limitations": [
+    "Three stills, not an identical comparison sequence or a measured capture pipeline."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

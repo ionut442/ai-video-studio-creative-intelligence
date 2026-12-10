@@ -1,0 +1,75 @@
+{
+  "id": "REF-ROMA-GRAY-VALUE-DESIGN",
+  "recordType": "reference",
+  "title": "Roma: design the set for gray values without aging the image",
+  "summary": "The grayscale target shaped the design palette, but a monochrome final image did not have to look archival.",
+  "categories": [
+    "colour",
+    "cinematography"
+  ],
+  "dimensions": [
+    "tonal palette",
+    "production design",
+    "contemporary monochrome"
+  ],
+  "knowledge": {
+    "directorCinematographer": "Alfonso Cuarón",
+    "productionDesigner": "Eugenio Caballero",
+    "colourist": "Steven J. Scott",
+    "scope": "Appearance target and one credited public still, not a reconstruction of the complete grade."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.architecturaldigest.com/story/how-memory-and-history-came-together-to-create-alfonso-cuarons-roma",
+      "medium": "production-design interview text and public header image",
+      "notes": "Eugenio Caballero on palette; rooftop image credited to Carlos Somonte/Netflix.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/news-en/arri-behind-the-scenes-of-oscar-winning-films",
+      "medium": "director-cinematographer interview text",
+      "notes": "Cuarón describes wanting a contemporary monochrome image rather than a nostalgic film-stock treatment.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/roma-memories-of-mexico/",
+      "medium": "colourist interview indexed text",
+      "notes": "Steve Scott example about using chromatic differences to isolate tonal controls; direct article lookup did not load.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cuarón describes aiming for a pristine black-and-white image rather than depending on nostalgia; Scott’s indexed interview distinguishes keeping useful hue information for isolating tones.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The public rooftop header image separates pale laundry and sky from darker foreground masonry; pattern and value differences keep the figures’ clothing readable against the slab.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MANK-MONOCHROME-CAPTURE",
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Under a grayscale preview compare wall, skin and fabric; use light and surface variables before relying on a global contrast curve.",
+  "limitations": [
+    "One public still, not a timecoded frame. No full comparison, pixel measurement or access behind the public cover."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
