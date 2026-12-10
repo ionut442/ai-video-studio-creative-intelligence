@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-03",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 2,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-PAST-LIVES-COLOUR",
+      "type": "reference",
+      "path": "References/REF-PAST-LIVES-COLOUR.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SMALL-AXE-TEXTURE",
+      "type": "reference",
+      "path": "References/REF-SMALL-AXE-TEXTURE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOOK-CAUSE-LEDGER",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-LOOK-CAUSE-LEDGER.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-INPUT-OUTPUT-LOOK-SEPARATION.json",
+      "version": 1
+    },
+    {
+      "id": "RES-ACES-RGC-REVIEW",
+      "type": "resource",
+      "path": "Resources/RES-ACES-RGC-REVIEW.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CINEMATOGRAPHY-LOOK-PREPRO.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-03.json",
+  "schema": "Schemas/record.schema.json"
+}

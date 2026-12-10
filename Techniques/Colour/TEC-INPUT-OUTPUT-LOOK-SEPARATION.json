@@ -1,0 +1,78 @@
+{
+  "id": "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+  "recordType": "technique",
+  "title": "Separate input, look and display transforms",
+  "summary": "Recover a consistent correctly rendered baseline before evaluating or transferring creative colour choices.",
+  "categories": [
+    "colour grading",
+    "quality control"
+  ],
+  "dimensions": [
+    "gamut",
+    "exposure",
+    "conform"
+  ],
+  "knowledge": {
+    "setup": "Original/proxy tags, acquisition-format evidence, delivery display spec, representative neutral and saturated shots.",
+    "steps": [
+      "Record camera encoding, processing stage, primaries, and version from camera metadata or producer notes. Mark unknowns; do not guess from low contrast.",
+      "Use the correct input transform only on material that needs it, and one intended output transform unless the workflow calls for another explicit step.",
+      "Separate creative adjustments and compare source, technical baseline, and look under the same display. Resolve proxy originals and check transform parity."
+    ],
+    "avoid": "Applying a display LUT twice, treating LogC3 and LogC4 as interchangeable, or interpreting output roll-off as evidence of a creative grade.",
+    "qa": "Compare renders and scopes for neutral patches, display clipping and consistent skin/product tones; verify actual delivery tags after export."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.acescentral.com/system-components/input-transforms/",
+      "medium": "official colour pipeline documentation",
+      "notes": "Capture-to-working-space transform role",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.acescentral.com/system-components/output-transforms/",
+      "medium": "official colour pipeline documentation",
+      "notes": "Output rendering and display conversion",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.arri.com/en/learn/image-science/log-c",
+      "medium": "camera manufacturer technical documentation",
+      "notes": "Log encoding and version distinction",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ACES distinguishes input from output transforms; ARRI documentation distinguishes LogC generations and explains the role of its log encoding.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Recover a consistent correctly rendered baseline before evaluating or transferring creative colour choices.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-ACES-RGC-REVIEW",
+    "TEC-LOOK-CAUSE-LEDGER"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Recover a consistent correctly rendered baseline before evaluating or transferring creative colour choices.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

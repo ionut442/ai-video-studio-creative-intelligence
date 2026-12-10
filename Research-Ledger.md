@@ -24,3 +24,9 @@
 - Added 7 candidates (2 reference, 3 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 40 unique records.
 - New sound gap coverage: source-provenance Foley, ambience seams, listening perspective and loudness-controlled comparisons. Written crew interviews/technical sources only; no audio verified or demos run.
 - [Batch manifest](Manifests/2026-12-10-02.json) · [Local validation queue](Research-Queue/2026-12-10-02.json)
+
+## CI-20261210-03 · 2026-12-10 · Distinguishing capture, grade and output rendering
+
+- Added 6 candidates (2 reference, 2 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 46 unique records.
+- Added cinematography and colour coverage without assuming original grade settings: crew account references, transform checks, gamut diagnostics and a look-development playbook. First-party text only; playback and technical tests are queued.
+- [Batch manifest](Manifests/2026-12-10-03.json) · [Local validation queue](Research-Queue/2026-12-10-03.json)

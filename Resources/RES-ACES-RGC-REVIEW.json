@@ -1,0 +1,65 @@
+{
+  "id": "RES-ACES-RGC-REVIEW",
+  "recordType": "resource",
+  "title": "ACES reference gamut compression diagnostic",
+  "summary": "Test whether artifact reduction, not global desaturation, solves an extreme-colour problem on a controlled source.",
+  "categories": [
+    "colour implementation",
+    "quality control"
+  ],
+  "dimensions": [
+    "gamut",
+    "saturated colour",
+    "render consistency"
+  ],
+  "knowledge": {
+    "material": "Read RGC User Guide sections Introduction and suggested workflows and compare with Output Transforms documentation. Identify the installed colour pipeline/version before evaluation.",
+    "fixture": "Use owned or generated highly saturated patches and an affected shot. Compare correct input/output baseline, supported gamut correction, and a deliberate creative variant. Avoid duplicating conversions or changing reference constants.",
+    "success": "Same output specification; smooth hue transitions, preserved intended saturation in unaffected areas; documented placement and version."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.acescentral.com/rgc/guides/rgc-user/",
+      "medium": "official technical guidance",
+      "notes": "Reference gamut compression and workflow placement",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.acescentral.com/system-components/output-transforms/",
+      "medium": "official colour pipeline documentation",
+      "notes": "Output rendering and display conversion",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The ACES user guide documents the 1.3 reference gamut compression operation as a correction for problematic RGB values, with creative decisions downstream. The output transform serves a different rendering role.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test whether artifact reduction, not global desaturation, solves an extreme-colour problem on a controlled source.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Link and original methods only; verify exact implementation/component license separately before reuse.",
+  "implementation": "Test whether artifact reduction, not global desaturation, solves an extreme-colour problem on a controlled source.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

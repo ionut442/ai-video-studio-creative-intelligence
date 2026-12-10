@@ -1,0 +1,56 @@
+{
+  "id": "REF-SMALL-AXE-TEXTURE",
+  "recordType": "reference",
+  "title": "Small Axe: format and texture without a universal look",
+  "summary": "Design consistent texture principles across deliverables without demanding identical grain, contrast or image geometry.",
+  "categories": [
+    "narrative anthology",
+    "period drama"
+  ],
+  "dimensions": [
+    "texture",
+    "cinematography",
+    "colour"
+  ],
+  "knowledge": {
+    "localReview": "Compare permitted footage or published frames of Mangrove and Education; record observed texture and framing separately from interview-stated workflow. Do not guess exact grade, scanner or filtration from final images."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/small-axe-anthology/",
+      "medium": "cinematographer account published by film manufacturer",
+      "notes": "Shabier Kirchner on stocks, formats, lenses, lab processing and final grade",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kirchner describes using related 500T negative stocks in 35mm and 16mm for a degree of continuity, with format, lenses and laboratory processing differing by story. He distinguishes final-grade corrections from capture choices.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Design consistent texture principles across deliverables without demanding identical grain, contrast or image geometry.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PAST-LIVES-COLOUR",
+    "TEC-LOOK-CAUSE-LEDGER",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Design consistent texture principles across deliverables without demanding identical grain, contrast or image geometry.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

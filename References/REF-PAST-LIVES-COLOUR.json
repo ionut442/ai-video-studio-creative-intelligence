@@ -1,0 +1,56 @@
+{
+  "id": "REF-PAST-LIVES-COLOUR",
+  "recordType": "reference",
+  "title": "Past Lives: cinematography as a scene-level language",
+  "summary": "Study how scene intentions hold together across a film before borrowing a grade aesthetic.",
+  "categories": [
+    "narrative feature",
+    "naturalistic drama"
+  ],
+  "dimensions": [
+    "cinematography",
+    "production design",
+    "colour"
+  ],
+  "knowledge": {
+    "localReview": "On authorized playback, label narrative purpose, observable light direction, relative contrast and set colours separately. Keep film-stock and format facts from the interview, not from visual inference.",
+    "transfer": "Write a palette and contrast brief around a story unit, not a film-stock preset."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+      "medium": "cinematographer account published by film manufacturer",
+      "notes": "Shabier Kirchner on preparation and film capture",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kirchner describes developing a shared visual language through scene-by-scene preparation with Celine Song. The first-party account documents 35mm 3-perf capture.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Study how scene intentions hold together across a film before borrowing a grade aesthetic.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOOK-CAUSE-LEDGER",
+    "REF-SMALL-AXE-TEXTURE"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Study how scene intentions hold together across a film before borrowing a grade aesthetic.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

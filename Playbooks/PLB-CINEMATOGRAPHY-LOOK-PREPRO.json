@@ -1,0 +1,91 @@
+{
+  "id": "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+  "recordType": "playbook",
+  "title": "Design a look before grading it",
+  "summary": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
+  "categories": [
+    "cinematography",
+    "colour grading",
+    "production methodology"
+  ],
+  "dimensions": [
+    "exposure",
+    "light control",
+    "art direction",
+    "grading"
+  ],
+  "knowledge": {
+    "fixture": "Shoot an owned interior with a neutral patch, coloured prop and subject. Keep baseline lens/framing constant. Record capture version and lighting conditions.",
+    "passes": [
+      "A: factual colour and display transforms only.",
+      "B: alter light ratios or source colour at capture while retaining correct transforms.",
+      "C: carry A into a controlled grade, reproducing only the creative effect called for."
+    ],
+    "decision": "Choose capture for changes requiring real directionality, reflections or shadow geometry; select grading for approved tonal relationships that do not require inferred geometry. Keep both roles in the production note.",
+    "qa": "Compare under same output; preserve important skin and product detail; prevent double transforms and document unknown reference causes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/past-lives/",
+      "medium": "cinematographer account published by film manufacturer",
+      "notes": "Shabier Kirchner on preparation and film capture",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.kodak.com/en/motion/blog-post/small-axe-anthology/",
+      "medium": "cinematographer account published by film manufacturer",
+      "notes": "Shabier Kirchner on stocks, formats, lenses, lab processing and final grade",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://docs.acescentral.com/system-components/input-transforms/",
+      "medium": "official colour pipeline documentation",
+      "notes": "Capture-to-working-space transform role",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://docs.acescentral.com/system-components/output-transforms/",
+      "medium": "official colour pipeline documentation",
+      "notes": "Output rendering and display conversion",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Production accounts articulate capture choices while the ACES documentation separates technical transforms from rendering; neither supplies the creative grade settings for these references.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PAST-LIVES-COLOUR",
+    "REF-SMALL-AXE-TEXTURE",
+    "TEC-LOOK-CAUSE-LEDGER",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "RES-ACES-RGC-REVIEW"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

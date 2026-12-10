@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-03",
+  "queue": [
+    {
+      "id": "Q-20261210-03-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PAST-LIVES-COLOUR",
+        "REF-SMALL-AXE-TEXTURE",
+        "TEC-LOOK-CAUSE-LEDGER"
+      ],
+      "reason": "Prevent look references from collapsing into a generic LUT.",
+      "completionEvidence": "An authorized firsthand frame/playback log that separates directly seen properties from sourced capture and grading facts."
+    },
+    {
+      "id": "Q-20261210-03-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+        "RES-ACES-RGC-REVIEW",
+        "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+      ],
+      "reason": "Verify creative looks and technical delivery as separate decisions.",
+      "completionEvidence": "An owned fixture rendered through a correctly versioned pipeline, with metadata and a controlled baseline/variant comparison."
+    }
+  ]
+}
