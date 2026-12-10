@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 47,
+  "total": 48,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1663,6 +1663,44 @@
         "https://www.efis.ee/page/efdb-copyright",
         "https://efis.ee/en/festivals",
         "https://efis.ee/en/keywords"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "romanian-design-week-public-project-cases",
+      "name": "Romanian Design Week project portfolios and contributor credits",
+      "url": "https://romaniandesignweek.ro/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Romanian visual identity",
+        "animation",
+        "illustration",
+        "production credits"
+      ],
+      "contentCategories": "Public designer and project presentations, event archives and portfolios.",
+      "searchAndFilters": "Browse public portfolio entries and designer categories; no formal API verified.",
+      "productionCredits": "Use project role fields where available; distinguish from general artist page.",
+      "writtenEvidence": "Reviewed official portfolio, studio profile, public project archive and site copyright terms.",
+      "visualEvidence": "Three public FAR Talks sample images inspected separately.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official programme/project API verified through public search."
+      },
+      "access": "Public project and designer pages; no forms, subscriptions, purchases or back-end access used.",
+      "licensing": "Published site terms discuss copyright; no blanket project-asset reuse rights verified. Link and independently analyze.",
+      "researchValue": "Find credible credits and localized production design or animation studies.",
+      "limitations": "Images are selected and may not prove motion sequence or delivery version.",
+      "evidenceUrls": [
+        "https://romaniandesignweek.ro/portofoliu/far-talks",
+        "https://romaniandesignweek.ro/bio/vana-animation-studio",
+        "https://projects.romaniandesignweek.ro/",
+        "https://www.romaniandesignweek.ro/sites/default/files/Termeni_si_conditii.pdf#page=1"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

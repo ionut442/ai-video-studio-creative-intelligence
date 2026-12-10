@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-245",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-FAR-TALKS-GUIDE-ACROSS-DRAWN-AND-3D-WORLDS",
+      "type": "reference",
+      "path": "References/REF-FAR-TALKS-GUIDE-ACROSS-DRAWN-AND-3D-WORLDS.json",
+      "version": 1
+    },
+    {
+      "id": "STY-POSE-LED-MIXED-MEDIA",
+      "type": "style",
+      "path": "Styles/STY-POSE-LED-MIXED-MEDIA.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "STY-POSE-LED-MIXED-MEDIA"
+  ],
+  "queue": "Research-Queue/2026-12-10-245.json",
+  "schema": "Schemas/record.schema.json"
+}

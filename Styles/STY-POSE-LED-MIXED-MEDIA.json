@@ -17,7 +17,8 @@
     "use": "Brand interstitials, action-led editorial and short expressive explainers.",
     "avoid": "Precision demos and small UI controls whose continuously updating states are essential.",
     "rules": "One focal pose, explicit hold map, stable legible hierarchy and sound accents only on key events.",
-    "quality": "A/B against smooth motion with identical artwork. Keep the stepped version only when viewers read clearer poses, not when they merely notice lower resolution or stutter."
+    "quality": "A/B against smooth motion with identical artwork. Keep the stepped version only when viewers read clearer poses, not when they merely notice lower resolution or stutter.",
+    "variantForEvent": "When several segments must carry different panelist or topic cues, keep one presenter/guide action recognizable while demonstrating each mixed-media environment separately. Check that the topic can still be identified from its own visual cue and that sound is not used to cover a weak visual join."
   },
   "sources": [
     {
@@ -32,6 +33,13 @@
       "url": "https://www.imageworks.com/news/mitchells-vs-machines-combines-animation-styles",
       "medium": "first-party production article",
       "notes": "Combination of animation styles",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://romaniandesignweek.ro/portofoliu/far-talks",
+      "medium": "credited studio case published by exhibition organizer",
+      "notes": "VÂNĂ describes mixing drawing, 2D and 3D while a main character guides through distinct settings.",
       "accessed": "2026-12-10"
     }
   ],
@@ -48,12 +56,20 @@
       "classification": "proposed_interpretation",
       "claim": "Make the key poses read as designed stills and let sparse drawn accents communicate texture or viewpoint.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio case describes a recurring guide in topic-specific mixed-media settings, a distinct use from shot-level texture treatments.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-SELECTIVE-POSE-CADENCE",
     "TEC-ANCHORED-GRAPHIC-ACCENT",
-    "REF-SPIDER-VERSE-ILLUSTRATION"
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "REF-FAR-TALKS-GUIDE-ACROSS-DRAWN-AND-3D-WORLDS"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Make the key poses read as designed stills and let sparse drawn accents communicate texture or viewpoint.",
@@ -64,5 +80,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,72 @@
+{
+  "id": "REF-FAR-TALKS-GUIDE-ACROSS-DRAWN-AND-3D-WORLDS",
+  "recordType": "reference",
+  "title": "FAR Talks: a recurring guide can connect speaker-specific graphic worlds",
+  "summary": "VÂNĂ Animation Studio describes a short created for a discussion, using one guide character and a mix of 2D, 3D and drawn elements to give different ideas their own visual environments.",
+  "categories": [
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "mixed media",
+    "event chapter structure",
+    "character anchor"
+  ],
+  "knowledge": {
+    "documented": "The studio identifies the guiding character and says the different environments were inspired by the invited speakers’ work. Credit roles include Ionuț Anghel for animation direction and compositing and Alexandru Florea for sound design.",
+    "sample": "Three separate intervention images on the Romanian Design Week case were inspected. No motion sequence or timing is implied by the site's table.",
+    "transfer": "Design a common guide action and two role-specific entry states. Let the sets change visual grammar while keeping body orientation, title priority or action legible."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://romaniandesignweek.ro/portofoliu/far-talks",
+      "accessed": "2026-12-10",
+      "medium": "Romanian Design Week published maker case with credits and gallery",
+      "notes": "Documents the mixed workflow and provides the three inline reference images ending foto_2, foto_3 and foto_4."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.vana.ro/about",
+      "accessed": "2026-12-10",
+      "medium": "official studio about",
+      "notes": "Corroborates Bucharest studio and areas of work."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a guide and different places created by combining 2D, 3D and drawn animation.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three separate available gallery stills were inspected; not a temporal sequence.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserving one guide action can keep otherwise distinct environments readable without a generic uniform treatment.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "STY-POSE-LED-MIXED-MEDIA",
+    "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE",
+    "PLB-STATIC-MASCOT-GRAPH-TO-FRAME-ACTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up an invented talk with a new guide and two fictitious topics. Test original motion in and out of a flat grid and a layered space while keeping the on-screen name readable.",
+  "limitations": [
+    "Three static images and public descriptions only; no talk material, artwork, playback or actual score copied or tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

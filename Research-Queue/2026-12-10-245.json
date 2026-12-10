@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-245",
+  "queue": [
+    {
+      "id": "Q-20261210-245-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FAR-TALKS-GUIDE-ACROSS-DRAWN-AND-3D-WORLDS",
+        "STY-POSE-LED-MIXED-MEDIA"
+      ],
+      "reason": "Check guide recognition and each topic’s distinct cues.",
+      "completionEvidence": "Two original graphic settings, guide reference and sound-off interpretation results."
+    }
+  ]
+}

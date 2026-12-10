@@ -1481,3 +1481,9 @@
 - Added 1 candidate and improved 1. Library total: 513 unique records.
 - Reviewed Unicode and Microsoft’s primary documentation. Added an editable/rendered language fixture and extended the grapheme stagger technique.
 - [Batch manifest](Manifests/2026-12-10-244.json) · [Local validation queue](Research-Queue/2026-12-10-244.json)
+
+## CI-20261210-245 · 2026-12-10 · FAR Talks: retain a guide across speaker-specific graphic worlds
+
+- Added 1 candidate and improved 1. Library total: 514 unique records.
+- Compared three public Romanian studio case stills, improved the mixed-media style record and added Romanian Design Week to credited discovery.
+- [Batch manifest](Manifests/2026-12-10-245.json) · [Local validation queue](Research-Queue/2026-12-10-245.json)
