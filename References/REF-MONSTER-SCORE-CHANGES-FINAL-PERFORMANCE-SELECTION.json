@@ -1,0 +1,84 @@
+{
+  "id": "REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION",
+  "recordType": "reference",
+  "title": "Monster: when a score cue changes which performance belongs at the end",
+  "summary": "Hirokazu Kore-eda describes revisiting the final action after trying a Ryuichi Sakamoto piece. The test shifted the chosen performance, not merely the cut's alignment to musical time.",
+  "categories": [
+    "editing",
+    "music direction",
+    "performance"
+  ],
+  "dimensions": [
+    "late cue-to-picture feedback",
+    "ending gesture choice",
+    "temporary versus cleared music"
+  ],
+  "knowledge": {
+    "distinction": "Music can affect which gesture feels like closure. An export that locks every recorded action before listening can lose a stronger emotional reading; that does not make the audio grid an authority on time.",
+    "decision": "Keep an alternate end gesture with the same cue in a review branch. Compare both without music, then reintroduce the identical cleared or original cue, and note what expectation changes.",
+    "sourceBoundary": "Production notes distinguish existing authorized music and separately composed tracks; the retrospective director interview identifies an existing piece's relevance to the ending. Do not copy music, performance or film blocking."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/f/kaibutsu/",
+      "accessed": "2026-12-10",
+      "medium": "official festival film and credits",
+      "notes": "Separately credits director/editor, composer and screenwriter and describes multiple character perspectives."
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159499.pdf#page=11",
+      "accessed": "2026-12-10",
+      "medium": "official press kit",
+      "notes": "Reports use of rough edited footage and earlier works in composer discussions, then two new tracks plus earlier material."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.koreatimes.co.kr/entertainment/films/20240212/interview-director-kore-eda-describes-monster-final-scene-as-blessing",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Kore-eda compares a last look into the camera with continuing movement after selecting the cue. No frame or audio directly observed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "During production, Kore-eda tested music against a rough edit. The score includes both newly composed material and earlier music, a distinction described in the official press notes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Kore-eda reports that trying the existing cue led him to prefer a different end gesture because the emotional effect changed.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep an optional performance choice open until music and scene are reviewed together, but retain an unscored version and rights-cleared contingency.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+    "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
+    "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film an original neutral tabletop action with alternative finish gestures. Align both to the same semantic exit rather than the music beat; vary only cue presence and close action version in a small review matrix. Do not record identifiable participants without consent.",
+  "limitations": [
+    "Firsthand testimony only; no footage or audio directly played and no timings, note values or precise edit chronology beyond the director's account."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

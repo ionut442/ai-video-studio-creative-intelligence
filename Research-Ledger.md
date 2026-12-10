@@ -2033,3 +2033,9 @@
 - Added 2 candidates and improved 0. Library total: 609 unique records.
 - Four directly inspected organizer images and two maker interviews anchor a new Thai discovery route and contrasting selection rules.
 - [Batch manifest](Manifests/2026-12-10-336.json) · [Local validation queue](Research-Queue/2026-12-10-336.json)
+
+## CI-20261210-337 · 2026-12-10 · Separate final performance choice from score-grid timing
+
+- Added 1 candidate and improved 1. Library total: 610 unique records.
+- Added Kore-eda's documented cue-to-performance revision and a constrained late review branch to the score workflow.
+- [Batch manifest](Manifests/2026-12-10-337.json) · [Local validation queue](Research-Queue/2026-12-10-337.json)

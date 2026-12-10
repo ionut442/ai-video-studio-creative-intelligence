@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-337",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION",
+      "type": "reference",
+      "path": "References/REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+  ],
+  "queue": "Research-Queue/2026-12-10-337.json",
+  "schema": "Schemas/record.schema.json"
+}

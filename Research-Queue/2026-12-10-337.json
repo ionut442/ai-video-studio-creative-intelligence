@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-337",
+  "queue": [
+    {
+      "id": "Q-20261210-337-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION",
+        "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+      ],
+      "reason": "A/B based on firsthand testimony, no local content or audience trial.",
+      "completionEvidence": "Compare two original closure gestures with and without the same rights-cleared music and record the changed interpretation without leading prompts."
+    }
+  ]
+}
