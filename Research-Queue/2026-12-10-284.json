@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-284",
+  "queue": [
+    {
+      "id": "Q-20261210-284-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-KYRGYZ-CIP-FIXED-ENDS-FLEXIBLE-PATH"
+      ],
+      "reason": "Check recognition across original short, extended and purposefully occluded states.",
+      "completionEvidence": "Minimum widths, unchanged label/endpoint rules and spontaneous identification at the crop limit."
+    }
+  ]
+}

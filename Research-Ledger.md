@@ -1715,3 +1715,9 @@
 - Added 1 candidate and improved 0. Library total: 552 unique records.
 - Primary interview and official catalogue; added a verified independent animation discovery source.
 - [Batch manifest](Manifests/2026-12-10-283.json) · [Local validation queue](Research-Queue/2026-12-10-283.json)
+
+## CI-20261210-284 · 2026-12-10 · Creative Industries Park: compare flexible routes with invariant end forms
+
+- Added 1 candidate and improved 0. Library total: 553 unique records.
+- Directly compared three credit-linked identity visuals, including a narrow fallback sheet and curved mock-up.
+- [Batch manifest](Manifests/2026-12-10-284.json) · [Local validation queue](Research-Queue/2026-12-10-284.json)

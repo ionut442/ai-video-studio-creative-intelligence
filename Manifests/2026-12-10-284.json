@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-284",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-KYRGYZ-CIP-FIXED-ENDS-FLEXIBLE-PATH",
+      "type": "reference",
+      "path": "References/REF-KYRGYZ-CIP-FIXED-ENDS-FLEXIBLE-PATH.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-284.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "REF-KYRGYZ-CIP-FIXED-ENDS-FLEXIBLE-PATH",
+  "recordType": "reference",
+  "title": "Creative Industries Park: fix the ends and vary the path between them",
+  "summary": "Alexey Lysogorov's Kyrgyz identity makes a central element flexible while keeping graphic endpoints recognizable; compare the compact and extended states rather than only the hero treatment.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "mark adaptability",
+    "path continuity",
+    "static fallback"
+  ],
+  "knowledge": {
+    "documented": "The entrant text credits Alexey Lysogorov for art direction/design and names Balasagyn Musaev as composer. It describes the middle i becoming a line while the start and end letters remain stable.",
+    "directComparison": "A wide black/white artwork places opposing letterforms at the ends of a horizontal rule and uses a separate three-line name. A logo-book sheet shows short, middle and wide widths, orthogonal rerouting, alternate text placement and frame-like line uses. A product mock-up intentionally separates the end marks across two views of a curved surface.",
+    "transfer": "Keep the start/end symbol anchors and obvious text label invariant. Change one dimension at a time: extension for wide, routing for one rich state, and static compact for small surfaces. A fallback is a separately approved shape, not merely a squeezed wide lockup.",
+    "failure": "If one cropped end is unknown to the viewer, the line can read as anonymous decoration. Use the actual label and full mark on low-context placements."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2026/entry/1323/?list_type=longlist",
+      "accessed": "2026-12-10",
+      "medium": "entrant case on official awards archive",
+      "notes": "Design concept and owner-provided credit list."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.jolbors.com/media/entry_1323/06818e2a-8962-4477-bd55-d5c62cf0f415.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio still directly inspected",
+      "notes": "Wide black and white mark."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.jolbors.com/media/entry_1323/0fd4627e-5290-4e33-b751-18abf71c91c9.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio still directly inspected",
+      "notes": "Grid of mark guideline pages and route options."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.jolbors.com/media/entry_1323/32a41661-f38b-49df-9553-d7e0a6877ee6.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio still directly inspected",
+      "notes": "Curved product mock-up shown in two views."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The guideline sheet contrasts straight-line lengths with reroutes and separate placements for the identifying copy; the product view shows the two ends separated.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Lysogorov describes the central component as a flexible route between stable ends.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Wide, compact and partly occluded states deserve separate recognition tests.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-OYU-FESTIVAL-RADIAL-VARIATION-BOUNDED",
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+    "TEC-MODULAR-DENSITY-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design an original pair of geometric endpoint symbols and an unrelated word label; test a shortest path using visible ends, a long route and a compact fixed state. Make a viewport crop that clips one end to see if the label and function still read. Do not copy the CIP letterforms or route shape. Use continuous endpoint order at all animation transitions.",
+  "limitations": [
+    "Three submitted stills; no actual film playback, composer audibility, easing or logo-system source files inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
