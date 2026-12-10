@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-192",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE",
+      "type": "reference",
+      "path": "References/REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REHEARSE-BLOCKING-IN-LAYERS",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-REHEARSE-BLOCKING-IN-LAYERS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-192.json",
+  "schema": "Schemas/record.schema.json"
+}

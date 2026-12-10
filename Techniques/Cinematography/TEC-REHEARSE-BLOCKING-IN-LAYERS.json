@@ -1,0 +1,58 @@
+{
+  "id": "TEC-REHEARSE-BLOCKING-IN-LAYERS",
+  "recordType": "technique",
+  "title": "Rehearse the intention first, then add blocking cues one by one",
+  "summary": "Mentally tracking too many marks can make a short scene feel mechanically driven. Add constraints in tiers and identify which marks camera can adapt around.",
+  "categories": [
+    "production methodology",
+    "cinematography",
+    "performance direction"
+  ],
+  "dimensions": [
+    "layered choreography",
+    "camera/actor coordination",
+    "safe rehearsal",
+    "coverage"
+  ],
+  "knowledge": {
+    "fixture": "An owned two-person exchange about a misplaced notebook with consenting participants. Keep the exercise benign and comfortable; no required physical strain or pressure to repeat large numbers of takes.",
+    "tiers": [
+      "Natural pass: actors play only the objective, camera identifies the detail that best expresses it.",
+      "Fixed spatial pass: retain one shared eyeline or placement, allowing reasonable variations to timing.",
+      "Layered pass: add one doorway, crossing or foreground relationship. Allow the camera to adapt to a later reaction unless a specified composition is essential."
+    ],
+    "qa": "Review separately for recognizable action, natural performance and clear space. If an extra mark improves one dimension and makes another less coherent, keep the natural single-angle fallback or combine only after consent and continuity review.",
+    "constraint": "Do not add marks mechanically because time remains. Stop once agreed coverage and performance are captured."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinemajove.com/en/interview-with-abdullah-mohammad-saad-director-of-rehana/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Gradual rehearsal and camera attentiveness motivate the fixture; no exact shot or workload copied."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A small comparison separates the contribution of an extra mark from the crew’s accumulated rehearsal familiarity.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE",
+    "PLB-BLOCKING-PERSPECTIVE-AB",
+    "TEC-PARALLEL-PROCESS-ARRIVAL-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Keep original takes distinct; log fixed, optional and discarded blocking rules for camera and edit. Compare unprompted reaction recall at normal speed.",
+  "limitations": [
+    "No actors directed or original scene filmed; fixture does not prescribe the reference’s lengthy rehearsal regime."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

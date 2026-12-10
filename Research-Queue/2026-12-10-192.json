@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-192",
+  "queue": [
+    {
+      "id": "Q-20261210-192-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE"
+      ],
+      "reason": "Stills are not cadence evidence.",
+      "completionEvidence": "Authorized excerpts with layered framing and actual camera behavior coded separately."
+    },
+    {
+      "id": "Q-20261210-192-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REHEARSE-BLOCKING-IN-LAYERS"
+      ],
+      "reason": "Owned tiered rehearsal not conducted.",
+      "completionEvidence": "Controlled benign scene with clear performance and geography observations."
+    }
+  ]
+}

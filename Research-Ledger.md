@@ -1163,3 +1163,9 @@
 - Added 2 candidates and improved 0. Library total: 423 unique records.
 - Cross-checked Cannes credits and firsthand intent. Added a sound-picture cue variant without making any audio or order claims.
 - [Batch manifest](Manifests/2026-12-10-191.json) · [Local validation queue](Research-Queue/2026-12-10-191.json)
+
+## CI-20261210-192 · 2026-12-10 · Rehana Maryam Noor: preserve performance while adding framing constraints
+
+- Added 2 candidates and improved 0. Library total: 425 unique records.
+- Compared two published pictures and the maker’s rehearsal approach; queued a benign staged-constraint comparison rather than copying the shoot.
+- [Batch manifest](Manifests/2026-12-10-192.json) · [Local validation queue](Research-Queue/2026-12-10-192.json)

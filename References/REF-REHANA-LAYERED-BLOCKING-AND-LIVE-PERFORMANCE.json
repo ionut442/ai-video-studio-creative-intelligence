@@ -1,0 +1,85 @@
+{
+  "id": "REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE",
+  "recordType": "reference",
+  "title": "Rehana Maryam Noor: add precise blocking in layers without freezing performance",
+  "summary": "Abdullah Mohammad Saad describes allowing performers and camera to internalize a scene, then progressively adding positions. Two credited festival stills show different uses of the same cool enclosed space vocabulary.",
+  "categories": [
+    "cinematography",
+    "directing craft",
+    "Bangladesh"
+  ],
+  "dimensions": [
+    "blocking",
+    "rehearsal",
+    "performance",
+    "framing"
+  ],
+  "knowledge": {
+    "contributors": "Cannes credits Abdullah Mohammad Saad as director and writer, Tuhin Tamijul as cinematographer, Ali Afjal Uzzal for production design and Sayba Talukder and Nikola Medic for sound.",
+    "locators": "Cannes film page → Images, second and third items (first two landscape stills following vertical poster), viewed in lightbox; both credited Potocol and Metro Video.",
+    "creatorIntent": "The director says core actions are rehearsed before more marks and layers are added, and emphasizes the camera operator’s attention to unfolding performance.",
+    "comparison": "One frame separates performers with a vertical partition and greater apparent gap; the other puts opposing profiles close to each other in similar cool light. They are separate examples, not sequential shots."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/f/rehana-maryam-noor/",
+      "accessed": "2026-12-10",
+      "medium": "festival credits and two directly inspected credited film stills",
+      "notes": "Positions second and third in images carousel, after poster."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cinemajove.com/en/interview-with-abdullah-mohammad-saad-director-of-rehana/",
+      "accessed": "2026-12-10",
+      "medium": "published first-person director Q&A",
+      "notes": "Director discusses gradual layering, rehearsals and collaboration with camera."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Second image puts a seated figure with raised hands opposite a standing figure separated by a bright-toned partition and darker horizontal panel.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Third image shows two close opposing profiles against a bright cool interior, with tight head and shoulder framing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Saad describes giving camera and performers essential scene information first and adding positions once the essentials are familiar.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A simple route can be fixed while allowing reactions and small performance variation to remain spontaneous.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-REHEARSE-BLOCKING-IN-LAYERS",
+    "PLB-BLOCKING-PERSPECTIVE-AB",
+    "REF-BAD-GENIUS-SPACE-AND-EYELINE-FRAMING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original non-distressing scene, keep a simple objective and one positioning invariant. Test whether a second frame layer improves orientation or buries the live reaction.",
+  "limitations": [
+    "Two discrete images, no handheld movement, camera behavior, dialogue, chronology, duration or regional color norms assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
