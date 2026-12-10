@@ -15,8 +15,16 @@
   ],
   "knowledge": {
     "documented": "Özbek specifies a shared 1920×1080 coordinate system for live, location, logo and rating elements. Programme cards retained the same field layout while colour keys and separator moods changed by editorial function.",
-    "transfer": "Keep utility slots stable across assets and galleries. Let content type change the palette and motion accent; never require colour to infer a state. Leave space for a motion hold that works even if transmission joins late.",
-    "caution": "A creator portfolio documents designed deliverables rather than independently proving channel carriage, regulatory compliance, or that every gallery used the rules."
+    "transfer": "Keep utility slots stable across assets and galleries. Let content type change the palette and motion accent; never require colour to infer a state. Leave space for a motion hold that works even if transmission joins late. Audit the poster frame separately from the opening playback sample: a finished poster does not guarantee the headline reads when playback starts.",
+    "caution": "A creator portfolio documents designed deliverables rather than independently proving channel carriage, regulatory compliance, or that every gallery used the rules.",
+    "directSampleLocators": {
+      "stills": [
+        "Main-news separator artwork, page 29 of portfolio visual.",
+        "Commercial-break separator artwork, page 31 of portfolio visual.",
+        "Öğle Vakti programme card."
+      ],
+      "video": "On the case-study page, Visuals → Ayvaz Şef’le Çarşıdan Sofraya · titles. The paused pre-play poster showed the finished title; the earliest observed playing frame, captured after 0.02 and before 0.50 seconds, did not. A paused playback still at about 6.39 seconds showed the full central lockup with imagery at the outer edges. Treat the early sample as a bracket, not an exact time."
+    }
   },
   "sources": [
     {
@@ -32,6 +40,27 @@
       "accessed": "2026-12-10",
       "medium": "firsthand brand guide case study",
       "notes": "Describes the shared mark and brand application system."
+    },
+    {
+      "id": "S3",
+      "url": "https://kadirozbek.com/assets/img/projects/istanbul-now-yayin/cover.webp",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still inspected",
+      "notes": "Public designer still, brand book page 29: main-news separator."
+    },
+    {
+      "id": "S4",
+      "url": "https://kadirozbek.com/assets/img/projects/istanbul-now-yayin/separators-3.webp",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still inspected",
+      "notes": "Public designer still, brand book page 31: commercial separator."
+    },
+    {
+      "id": "S5",
+      "url": "https://kadirozbek.com/assets/img/projects/istanbul-now-yayin/program-cards-2.webp",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still inspected",
+      "notes": "Public designer still: Öğle Vakti programme card."
     }
   ],
   "observations": [
@@ -49,6 +78,22 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The main-news and commercial-separator design pages share the eye mark and large white role wording; the news page places a detailed dark globe under the label, while the commercial separator uses a pink field and more space below the mark. The promo shifts the portrait to the left and uses separate title/presenter and weekday/time groups on the right.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The pre-play poster on the cooking-title player had a finished title, an early playing sample had a textured orange field with edge ingredients but no readable title, and the sample around 6.39 seconds had a complete two-line lockup clearly separated from edge imagery.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
@@ -58,11 +103,11 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Mock up several original shows with shared title/day/time layouts but varying long titles, missing hosts and image placement. Render with representative live, location and caption overlays; simulate a late join into the readable hold. Flag overflow, information hidden by overlays, or dependence on palette to identify the format. Confirm actual specs with the commissioning broadcaster.",
   "limitations": [
-    "Designer text and supplied image descriptions inspected. No pixels or animation timings independently measured; no on-air monitoring or confirmation of launch/distribution."
+    "Three portfolio stills and two visual states sampled during public cooking-title playback/pausing, with the pre-play image treated as a separate poster. No continuous sequence, precise transition frame, soundtrack, broader schedule, field-safe behavior or local render verified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

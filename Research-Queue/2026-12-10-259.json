@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-259",
+  "queue": [
+    {
+      "id": "Q-20261210-259-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM"
+      ],
+      "reason": "Prove separate poster and autoplay states, plus title slots with overlays in an original package.",
+      "completionEvidence": "First actual readable and later stable frames, poster, late-join overlay check and smallest-size comprehension results."
+    }
+  ]
+}

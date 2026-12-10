@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-259",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM",
+      "type": "reference",
+      "path": "References/REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM"
+  ],
+  "queue": "Research-Queue/2026-12-10-259.json",
+  "schema": "Schemas/record.schema.json"
+}

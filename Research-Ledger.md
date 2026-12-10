@@ -1565,3 +1565,9 @@
 - Added 1 candidate and improved 0. Library total: 532 unique records.
 - Executed an original integer boundary fixture with full-versus-partial coverage counts; actual encodes and legibility queued.
 - [Batch manifest](Manifests/2026-12-10-258.json) · [Local validation queue](Research-Queue/2026-12-10-258.json)
+
+## CI-20261210-259 · 2026-12-10 · Visually verify three broadcast comparisons and a poster-versus-playback distinction
+
+- Added 0 candidates and improved 1. Library total: 532 unique records.
+- Directly inspected three public stills, the prefatory video poster and two sampled playback states. No screenshots, soundtrack or source media committed.
+- [Batch manifest](Manifests/2026-12-10-259.json) · [Local validation queue](Research-Queue/2026-12-10-259.json)
