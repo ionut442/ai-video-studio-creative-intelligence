@@ -1,0 +1,73 @@
+{
+  "id": "TEC-KEY-SOFT-EDGE-HOLDOUT-AND-DESPILL",
+  "recordType": "technique",
+  "title": "Separate soft coverage, opaque holdouts and colour spill in a key",
+  "summary": "Do not fix a green contour by tightening the entire matte or restore translucent detail with a hard holdout. Inspect alpha and colour independently, then recheck the effect in motion.",
+  "categories": [
+    "compositing",
+    "finishing",
+    "visual effects"
+  ],
+  "dimensions": [
+    "soft coverage",
+    "holdout",
+    "spill suppression",
+    "motion QA"
+  ],
+  "knowledge": {
+    "fixture": "An owned tabletop plate: one opaque object with a small green or screen-coloured detail and a separate translucent light fabric or soft fine edge against an even screen. Use no risky materials or private footage.",
+    "passes": [
+      "Inspect the original. Draw a loose garbage matte only to remove unrelated background, leaving room for movement.",
+      "Build a base key around the most intricate representative frame. On an alpha-only view, protect accidentally keyed opaque regions with a localized holdout while preserving graded alpha on genuine soft edges.",
+      "Add restrained local despill downstream and compare foreground color on dark, light and intended plates. If the alpha is sound but colour remains contaminated, do not erode the silhouette to hide the tint.",
+      "Review detail frames during motion and at lighting extremes. Test a no-treatment pass and a localized matte proof so the source of any edge improvement is clear."
+    ],
+    "acceptance": "The opaque detail stays solid, the soft shape still looks translucent, no unintended screen is exposed at the matte boundary during motion, and the foreground retains recognizable hue over plausible backgrounds."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/keying/keying.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe keying guide",
+      "notes": "Focus on intricate hair/semipermeable features, separate garbage and holdout matte roles."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/work-with-keying-effects/keying-effects.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe keying effects guide",
+      "notes": "Describes local restriction of Key Cleaner and separate spill suppression."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes holdout and garbage mattes and recommends examining a difficult representative detail frame when keying evenly lit footage.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Showing coverage and residual tint over multiple plates prevents colour changes from masquerading as matte repair.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "RES-OPENEXR-ALPHA-HANDOFF",
+    "RES-CRYPTOMATTE-ID-COVERAGE-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In the current compositor log input settings, key, holdout, colour correction and fallback matte separately. Deliver a clean foreground as appropriate to the target pipeline only after checking representation on reimport.",
+  "limitations": [
+    "Original fixture not filmed or run; no effect parameters, tool version or specific screen preference inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

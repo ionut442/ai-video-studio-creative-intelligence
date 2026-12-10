@@ -1097,3 +1097,9 @@
 - Added 2 candidates and improved 0. Library total: 407 unique records.
 - Used a filmmaker Q&A and festival credits; proposed a draft screening that separates association, recollection and proven events without copying personal source material.
 - [Batch manifest](Manifests/2026-12-10-180.json) · [Local validation queue](Research-Queue/2026-12-10-180.json)
+
+## CI-20261210-181 · 2026-12-10 · Compositing: preserve soft coverage while repairing screen spill
+
+- Added 1 candidate and improved 0. Library total: 408 unique records.
+- Researched the official matte and colour controls and queued an original fixture with screen-coloured opaque detail and translucent edges.
+- [Batch manifest](Manifests/2026-12-10-181.json) · [Local validation queue](Research-Queue/2026-12-10-181.json)
