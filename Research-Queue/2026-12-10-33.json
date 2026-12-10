@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-33",
+  "queue": [
+    {
+      "id": "Q-20261210-33-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-ACES-AMF-PLATE-VIEW-RECIPE",
+        "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+      ],
+      "reason": "Run a one-plate round trip with a known-good and a deliberately wrong decode.",
+      "completionEvidence": "Encoding and transform lineage, readback and approval comparison."
+    }
+  ]
+}

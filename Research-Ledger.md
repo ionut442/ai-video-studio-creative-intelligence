@@ -209,3 +209,9 @@
 - Added 3 candidates and improved 0. Library total: 145 unique records.
 - Credits two colourists and applies a held-out material check to continuity. Written evidence only; no grades or charts run.
 - [Batch manifest](Manifests/2026-12-10-32.json) · [Local validation queue](Research-Queue/2026-12-10-32.json)
+
+## CI-20261210-33 · 2026-12-10 · VFX colour handoff: separate pixels from the viewing recipe
+
+- Added 1 candidates and improved 1. Library total: 146 unique records.
+- Adds an ACES AMF handoff resource and strengthens the existing transform-separation technique. No round trip run.
+- [Batch manifest](Manifests/2026-12-10-33.json) · [Local validation queue](Research-Queue/2026-12-10-33.json)

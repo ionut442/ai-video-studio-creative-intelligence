@@ -17,7 +17,8 @@
     "steps": [
       "Record camera encoding, processing stage, primaries, and version from camera metadata or producer notes. Mark unknowns; do not guess from low contrast.",
       "Use the correct input transform only on material that needs it, and one intended output transform unless the workflow calls for another explicit step.",
-      "Separate creative adjustments and compare source, technical baseline, and look under the same display. Resolve proxy originals and check transform parity."
+      "Separate creative adjustments and compare source, technical baseline, and look under the same display. Resolve proxy originals and check transform parity.",
+      "For a VFX return, compare the plate to the approved review through one explicit display pipeline; verify metadata support before relying on it."
     ],
     "avoid": "Applying a display LUT twice, treating LogC3 and LogC4 as interchangeable, or interpreting output roll-off as evidence of a creative grade.",
     "qa": "Compare renders and scopes for neutral patches, display clipping and consistent skin/product tones; verify actual delivery tags after export."
@@ -63,7 +64,9 @@
   ],
   "relatedIds": [
     "RES-ACES-RGC-REVIEW",
-    "TEC-LOOK-CAUSE-LEDGER"
+    "TEC-LOOK-CAUSE-LEDGER",
+    "RES-ACES-AMF-PLATE-VIEW-RECIPE",
+    "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
   "implementation": "Recover a consistent correctly rendered baseline before evaluating or transferring creative colour choices.",
@@ -74,5 +77,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
