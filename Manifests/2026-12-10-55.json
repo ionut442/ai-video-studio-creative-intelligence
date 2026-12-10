@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-55",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-RODEN-ASYMMETRIC-FOLEY-WALK",
+      "type": "reference",
+      "path": "References/REF-RODEN-ASYMMETRIC-FOLEY-WALK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-ADVENTURE-TIME-SIGNATURE-FOLEY",
+      "type": "reference",
+      "path": "References/REF-ADVENTURE-TIME-SIGNATURE-FOLEY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-55.json",
+  "schema": "Schemas/record.schema.json"
+}

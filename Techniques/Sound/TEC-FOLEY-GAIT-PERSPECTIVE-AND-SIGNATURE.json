@@ -1,0 +1,92 @@
+{
+  "id": "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE",
+  "recordType": "technique",
+  "title": "Separate Foley sync, performance and listening distance",
+  "summary": "Make footsteps tell the viewer who moved and how they moved, without turning every contact into an accent or a false sync cue.",
+  "categories": [
+    "sound",
+    "Foley"
+  ],
+  "dimensions": [
+    "Foley",
+    "point of audition",
+    "performance"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Mark obvious contacts, pauses and changes in body weight.",
+      "Record one continuous performance with the intended cadence before considering spot replacements.",
+      "Make accessory/surface cues separate from the main footfall pass.",
+      "Track perspective with separate near and room cues or a deliberate distance treatment; avoid changing the perceived scale mid-shot for no reason.",
+      "Match key visual contacts, but preserve lead-ins, scuffs and natural differences between steps."
+    ],
+    "alternatives": [
+      "Restrained live-action gait",
+      "Small stylized accessory cue",
+      "Library-only controls for effects that are noncritical"
+    ],
+    "acceptance": [
+      "Viewer identifies the intended change of character attitude or distance without essential dialogue being masked.",
+      "No repeated identical sample or unsupported audible contact dominates the cue.",
+      "The cue still integrates after final mix, not just when soloed."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/foley-noises-for-talkies/",
+      "medium": "first-person Foley interview text",
+      "notes": "Shelley Roden on asymmetric shoes and footfalls, and Alyson Dee Moore on near/room perspective.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/",
+      "medium": "first-person sound designer interview text",
+      "notes": "Tim Borquez on understated character cues and dialogue priority.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://designingsound.org/2013/12/17/an-interview-with-john-roesch/",
+      "medium": "first-person Foley interview text",
+      "notes": "John Roesch on characterization beyond syncing impacts and collaborative performance revision.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Moore describes blending room and close microphone perspectives during an approach; Roesch emphasizes characterization beyond synchronization.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a whole performance as the creative baseline, then separately compare a few signal-bearing accents.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-RODEN-ASYMMETRIC-FOLEY-WALK",
+    "REF-ADVENTURE-TIME-SIGNATURE-FOLEY",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record an original five-step walk approaching the camera. Compare a repeated single sample, a performed walk and a performed walk with one accessory cue. Keep dialogue and listening levels stable.",
+  "limitations": [
+    "No recording or listening run. Design choices do not establish tactile or spatial properties for the cited productions."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

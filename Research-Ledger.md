@@ -341,3 +341,9 @@
 - Added 2 candidates and improved 1. Library total: 201 unique records.
 - Adds a vendor-backed failure mode and original easing comparison, plus an improvement to the anticipation technique.
 - [Batch manifest](Manifests/2026-12-10-54.json) · [Local validation queue](Research-Queue/2026-12-10-54.json)
+
+## CI-20261210-55 · 2026-12-10 · Foley: a gait is a performance, not a row of impacts
+
+- Added 3 candidates and improved 0. Library total: 204 unique records.
+- Credits live-action and animation specialists, and proposes a test separating gait, accessory signature and listening perspective. No audio auditioned.
+- [Batch manifest](Manifests/2026-12-10-55.json) · [Local validation queue](Research-Queue/2026-12-10-55.json)

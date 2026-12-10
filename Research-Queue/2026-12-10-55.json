@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-55",
+  "queue": [
+    {
+      "id": "Q-20261210-55-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-RODEN-ASYMMETRIC-FOLEY-WALK",
+        "REF-ADVENTURE-TIME-SIGNATURE-FOLEY"
+      ],
+      "reason": "Check authorized examples without attributing individual sound effects beyond source documentation.",
+      "completionEvidence": "Version and direct locators, or an explicit listening access limitation."
+    },
+    {
+      "id": "Q-20261210-55-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE"
+      ],
+      "reason": "Compare three original takes with picture and dialogue fixed.",
+      "completionEvidence": "Sync log, near/far observations and first-listen responses."
+    }
+  ]
+}

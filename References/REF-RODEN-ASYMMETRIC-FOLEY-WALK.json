@@ -1,0 +1,52 @@
+{
+  "id": "REF-RODEN-ASYMMETRIC-FOLEY-WALK",
+  "recordType": "reference",
+  "title": "Shelley Roden: perform a gait rather than assemble generic steps",
+  "summary": "Left and right feet may tell different parts of a performance; a full take preserves the interaction between them.",
+  "categories": [
+    "sound",
+    "Foley"
+  ],
+  "dimensions": [
+    "Foley",
+    "gait",
+    "live-action performance"
+  ],
+  "knowledge": {
+    "artist": "Shelley Roden",
+    "work": "A Love Song for Bobby Long",
+    "contrast": "One differently shod foot limps while the other carries a conventional step sound, per Roden."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/foley-noises-for-talkies/",
+      "medium": "first-person Foley interview text",
+      "notes": "Shelley Roden on asymmetric shoes and footfalls, and Alyson Dee Moore on near/room perspective.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Roden uses the example of playing an asymmetric walk, where scuffing, landing and irregular footfalls are part of the continuous performance.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ADVENTURE-TIME-SIGNATURE-FOLEY",
+    "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Where personality carries over multiple steps, record the whole walk and then edit sync rather than repeatedly dropping in the same isolated contact.",
+  "limitations": [
+    "Practitioner text only; sound not independently auditioned."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

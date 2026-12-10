@@ -1,0 +1,54 @@
+{
+  "id": "REF-ADVENTURE-TIME-SIGNATURE-FOLEY",
+  "recordType": "reference",
+  "title": "Adventure Time: give each character one readable sonic gesture",
+  "summary": "Character-specific sound can come from clothing or an accessory instead of declaring itself through every step.",
+  "categories": [
+    "sound",
+    "Foley"
+  ],
+  "dimensions": [
+    "animation",
+    "Foley",
+    "character sound"
+  ],
+  "knowledge": {
+    "designer": "Tim Borquez",
+    "examples": [
+      "Finn’s backpack movement",
+      "Jake’s stretch, balanced against lines"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/",
+      "medium": "first-person sound designer interview text",
+      "notes": "Tim Borquez on understated character cues and dialogue priority.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Borquez describes using backpack movement as a comparatively subtle cue for Finn and designing Jake’s stretching sound around the need to leave space for dialogue.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-RODEN-ASYMMETRIC-FOLEY-WALK",
+    "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Give each original character only as much signature as the scene can carry, and choose an accessory or repeated motion that makes sense for the performance.",
+  "limitations": [
+    "Practitioner text only; sound not independently auditioned."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
