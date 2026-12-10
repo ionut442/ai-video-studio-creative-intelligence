@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-231",
+  "queue": [
+    {
+      "id": "Q-20261210-231-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SIERRA-ARCHIVE-COLOUR-AND-REPURPOSED-END-CUE",
+        "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION"
+      ],
+      "reason": "Check alternate placement, source labeling and tonal payoff.",
+      "completionEvidence": "Original alternative mixes, compared cue function and source-role ledger."
+    }
+  ]
+}

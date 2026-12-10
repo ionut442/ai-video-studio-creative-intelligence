@@ -22,7 +22,8 @@
       "A complete-looking duration cuts the decay or changes the song's emotional resolution",
       "An accidental lyric juxtaposition introduces a semantic claim",
       "A newly prominent ending signals a joke or a climax that the picture does not want"
-    ]
+    ],
+    "repurposeGate": "Audition a cue rejected from another scene only after naming the new scene’s desired function. Preserve the rejected placement as a labeled alternate. Check whether the end becomes unexpectedly comic, conclusive or reflective before adjusting duration or assuming approval carries over."
   },
   "sources": [
     {
@@ -37,6 +38,13 @@
       "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-tool-considerations-in-premiere.html",
       "medium": "Adobe documentation text",
       "notes": "Documents preserved clip ends, numerical target caveats, unsupervised lyrical meaning and visible edit review.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.animationscoop.com/interview-sierra-director-on-oscar-shortlist-for-auto-racing-short/",
+      "medium": "firsthand director interview",
+      "notes": "Sander Joon describes moving a piece of score from a planned middle scene to the ending.",
       "accessed": "2026-12-10"
     }
   ],
@@ -53,11 +61,19 @@
       "classification": "proposed_interpretation",
       "claim": "Protect a cue's selected ending function at the brief stage, not just its start time and target length.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Joon says a piece intended for a middle passage did not fit there but supported a tonal turn at the end.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "RES-PREMIERE-REMIX-ANCHOR-REVIEW",
-    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS",
+    "REF-SIERRA-ARCHIVE-COLOUR-AND-REPURPOSED-END-CUE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Mark the picture lock, dialogue landing and remaining tail budget. Compare a sourced ending, a retained phrase and a hand-shaped fade on the same rough cut at comparable level. Hear both isolated joins and the encoded full mix; confirm license allows the use and edit.",
@@ -69,5 +85,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

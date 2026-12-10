@@ -1,0 +1,92 @@
+{
+  "id": "REF-SIERRA-ARCHIVE-COLOUR-AND-REPURPOSED-END-CUE",
+  "recordType": "reference",
+  "title": "Sierra: give inherited footage, period-inspired colour and a moved cue different roles",
+  "summary": "Estonian director Sander Joon describes drawing on his father’s early animation, taking contemporary colour motifs from rally graphics, and relocating a composed cue after finding a better function in the edit.",
+  "categories": [
+    "Colour",
+    "Motion-Design",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "family archive",
+    "palette references",
+    "cue placement"
+  ],
+  "knowledge": {
+    "roles": [
+      "The director identifies black-and-white footage as footage shot and animated by his father. Keep family authorship separate from the newly created animated story and never infer reusable rights from the anecdote.",
+      "Joon says historical racing graphics influenced the modern animation palette. This establishes influence, not source image equivalence.",
+      "Joon says a middle-of-film cue was replaced at its original placement and used at the end. Misha Panfilov is named for music and Matis Rei for sound in production credits."
+    ],
+    "sample": "One public distributor image, Sierra still 3, was directly inspected. It is not attributed here to the father’s source or to the described cue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.animationscoop.com/interview-sierra-director-on-oscar-shortlist-for-auto-racing-short/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Documents source film origin, emerging palette, sound collaborators and relocated end cue."
+    },
+    {
+      "id": "S2",
+      "url": "https://aaacreative.ee/SIERRA-web",
+      "accessed": "2026-12-10",
+      "medium": "first-party project credits",
+      "notes": "Confirms film’s production origin and contributor roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://squareeyesfilm.com/shorts/sierra/",
+      "accessed": "2026-12-10",
+      "medium": "distributor case and still gallery",
+      "notes": "One static sample: Sierra-Still-3-1536x864.jpg."
+    },
+    {
+      "id": "S4",
+      "url": "https://efis.ee/en/film/20772",
+      "accessed": "2026-12-10",
+      "medium": "indexed national filmography entry",
+      "notes": "Lists production and sound credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Joon identifies his father’s animation, period graphic palette inspiration and a separately repurposed music cue.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One distributor still was viewed, not an earlier source or a sound sample.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A tight source–role map lets an editor adapt different aspects without falsely blending them into one historical author or source.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Animate a fictional kinetic sequence from plain shapes and use a harmless owned insert with clearly different source labeling. Audition an original cue at a rejected middle placement, at the end, and with no cue; assess story function first.",
+  "limitations": [
+    "One distributor still and written sources; film, sound, family footage and source palette samples were not inspected as a moving sequence. No motorsport instruction or media reuse."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 46,
+  "total": 47,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1626,6 +1626,43 @@
         "https://www.oneclub.org/awards/tdcawards/-award/53628/live-visuals-don-g/",
         "https://www.oneclub.org/awards/tdcawards/-archive/awards/2024/all/32/Motion/Brand%2BIdentity%2BSystem",
         "https://www.oneclub.org/store/-archive-access"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "efdb-estonian-filmography-and-credits",
+      "name": "Estonian Film Database filmography and specialist credits",
+      "url": "https://efis.ee/en/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "Estonian cinema",
+        "animation",
+        "sound credits",
+        "festival research"
+      ],
+      "contentCategories": "Public film, person, organization, festival and collection metadata.",
+      "searchAndFilters": "Search and advanced search plus named film/person/company/keyword/festival categories. No programmatic integration used.",
+      "productionCredits": "Use project-specific film and role entries as discovery and corroborate makers’ individual statements.",
+      "writtenEvidence": "Reviewed filmography entry, index/navigation and copyright statements.",
+      "visualEvidence": "No EFDB media used in this pass; distributor still separately consulted for Sierra.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official catalogue API substantiated through targeted search."
+      },
+      "access": "Public metadata only. No account, archive copies or film viewing requested.",
+      "licensing": "Database states attribution terms for metadata and explicitly treats film, images and trailers separately. This project reproduces no media.",
+      "researchValue": "Find credible Baltic specialist metadata without mistaking a catalogue entry for a finished-film observation.",
+      "limitations": "Metadata scope and availability can differ by record; exact asset licensing must be checked with holders separately.",
+      "evidenceUrls": [
+        "https://efis.ee/en/film/20772",
+        "https://www.efis.ee/page/efdb-copyright",
+        "https://efis.ee/en/festivals",
+        "https://efis.ee/en/keywords"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

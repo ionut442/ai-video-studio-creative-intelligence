@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-231",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-SIERRA-ARCHIVE-COLOUR-AND-REPURPOSED-END-CUE",
+      "type": "reference",
+      "path": "References/REF-SIERRA-ARCHIVE-COLOUR-AND-REPURPOSED-END-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-MUSIC-END-FUNCTION-BEFORE-DURATION.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION"
+  ],
+  "queue": "Research-Queue/2026-12-10-231.json",
+  "schema": "Schemas/record.schema.json"
+}

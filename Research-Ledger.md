@@ -1397,3 +1397,9 @@
 - Added 2 candidates and improved 0. Library total: 490 unique records.
 - Compared three credited production stills across editions, read the studio’s primary case and added a cross-edition compatibility check.
 - [Batch manifest](Manifests/2026-12-10-230.json) · [Local validation queue](Research-Queue/2026-12-10-230.json)
+
+## CI-20261210-231 · 2026-12-10 · Sierra: separate family footage, palette influence and a relocated score cue
+
+- Added 1 candidate and improved 1. Library total: 491 unique records.
+- Reviewed an Estonian producer, director and one distributor still; upgraded ending-cue testing and added the public filmography discovery source.
+- [Batch manifest](Manifests/2026-12-10-231.json) · [Local validation queue](Research-Queue/2026-12-10-231.json)
