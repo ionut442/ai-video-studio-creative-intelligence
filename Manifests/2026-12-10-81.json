@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-81",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MULTILINGUAL-TITLE-FIT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MULTILINGUAL-TITLE-FIT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MULTILINGUAL-TITLE-FIT"
+  ],
+  "queue": "Research-Queue/2026-12-10-81.json",
+  "schema": "Schemas/record.schema.json"
+}

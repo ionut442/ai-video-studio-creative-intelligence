@@ -19,7 +19,8 @@
       "Fallback font with expected marks and punctuation"
     ],
     "routing": "Try allowed reflow, adjustable box dimensions and approved editorial shortening before changing size.",
-    "qa": "Check descenders and accent marks at start, full hold and exit; compare reading priority rather than line-count equality."
+    "qa": "Check descenders and accent marks at start, full hold and exit; compare reading priority rather than line-count equality.",
+    "localeChecks": "Use script-specific constraints: in Japanese, check allowed punctuation at line boundaries and, where required, the association of ruby reading with its base. Letter fit alone cannot catch wrong breaks."
   },
   "sources": [
     {
@@ -34,6 +35,13 @@
       "url": "https://www.pentagram.com/work/design-doha-biennial",
       "medium": "studio case study",
       "notes": "Samar Maakaroun’s team describes equal presence for Arabic and English and letterform connections.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/jlreq/?lang=en",
+      "medium": "W3C Japanese layout note",
+      "notes": "Line-boundary classes and ruby placement support a language-specific layout gate.",
       "accessed": "2026-12-10"
     }
   ],
@@ -50,12 +58,20 @@
       "claim": "Test real approved strings rather than setting one fixed expansion percentage.",
       "classification": "proposed_interpretation",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "JLREQ lists Japanese line-start and line-end requirements and specific association constraints for ruby.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
     "TEC-WIDTH-BUDGET-TYPE",
-    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Load each locale into an editable script-specific paragraph layer. Flag clipping, shrink-to-fit and broken placement before locking in masks.",
@@ -66,5 +82,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

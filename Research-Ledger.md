@@ -497,3 +497,9 @@
 - Added 2 candidates and improved 0. Library total: 265 unique records.
 - Inspected the contextual BFI still and used first-person accounts without claiming documented playback. Queued a truthful coverage comparison. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-80.json) · [Local validation queue](Research-Queue/2026-12-10-80.json)
+
+## CI-20261210-81 · 2026-12-10 · Japanese title layout: line breaks, punctuation and reading attachments
+
+- Added 1 candidate and improved 1. Library total: 266 unique records.
+- Added a Japanese-script QA technique and improved the general localization record. Grounded requirements in JLREQ without assuming software behavior. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-81.json) · [Local validation queue](Research-Queue/2026-12-10-81.json)

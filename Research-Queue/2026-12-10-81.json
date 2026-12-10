@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-81",
+  "queue": [
+    {
+      "id": "Q-20261210-81-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY",
+        "TEC-MULTILINGUAL-TITLE-FIT"
+      ],
+      "reason": "No native-reader or application render checks performed.",
+      "completionEvidence": "Three original approved strings, two crops and comparable static/animated checks with fluent-reader feedback."
+    }
+  ]
+}

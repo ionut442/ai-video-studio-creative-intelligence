@@ -1,0 +1,80 @@
+{
+  "id": "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY",
+  "recordType": "technique",
+  "title": "Keep Japanese punctuation and reading aids attached in title cards",
+  "summary": "Choose Japanese title breaks by line-start and line-end constraints as well as width. If a graphic includes pronunciation aids, keep each aid visually associated with its intended base through every readable animation state.",
+  "categories": [
+    "motion design",
+    "typography",
+    "localization"
+  ],
+  "dimensions": [
+    "Japanese typography",
+    "line breaking",
+    "ruby",
+    "readability"
+  ],
+  "knowledge": {
+    "terms": "Kinsoku refers here to rules restricting where certain character classes can appear at the start or end of lines. Ruby is a small reading or explanatory annotation associated with base characters.",
+    "workflow": [
+      "Get the approved Japanese characters, intended breakpoints and explicit base-to-ruby associations from a fluent editor.",
+      "At the narrowest approved card width, check the adopted punctuation rule set, particularly misplaced opening and closing brackets.",
+      "For mono-ruby, preserve the base and attached reading as a unit. If composing manually, keep editable source text and synchronize the base and annotation positions.",
+      "Test full reveal, hold and exit in wide and tall crops, and flag floating annotations, cramped line spacing, or orphaned punctuation.",
+      "If an automatic wrap fails, use a locale-approved rebreak or larger box rather than arbitrarily shrinking annotations."
+    ],
+    "fixtures": [
+      "A quoted show title with closing punctuation near the wrap",
+      "A short name with mono-ruby",
+      "A title with Latin letters or numerals",
+      "A compact version without optional annotations, approved for comparison"
+    ],
+    "acceptance": "A fluent reader identifies the exact base that the reading belongs to in every supported crop and any legible intermediate state."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/jlreq/?lang=en",
+      "medium": "W3C Japanese layout note",
+      "notes": "See sections 3.1.7–3.1.8 on start/end classes and 3.3 on ruby, including mono-ruby constraints.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/jp/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+      "medium": "Adobe After Effects Japanese text-layer documentation",
+      "notes": "Documents text-layer creation/editing. Not used to claim automatic ruby or complete kinsoku support.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "JLREQ gives line-break restrictions with variants and specifies that a mono-ruby annotation remains with its base for internal line breaking.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Set the verified static layout first and use grouped visual reveals where separating annotations creates ambiguity.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build a two-line editable card and two narrow crops with approved Japanese strings. Compare default wrap, corrected layout and grouped reveal. Document app/version, typeface and fallback, and fluent-reader notes.",
+  "limitations": [
+    "JLREQ is a general layout reference, not a guarantee of tool behavior or a broadcast house style.",
+    "No local After Effects testing. Never assume a manual annotation layout will reflow automatically."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
