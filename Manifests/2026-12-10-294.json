@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-294",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA",
+      "type": "playbook",
+      "path": "Playbooks/PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA"
+  ],
+  "queue": "Research-Queue/2026-12-10-294.json",
+  "schema": "Schemas/record.schema.json"
+}

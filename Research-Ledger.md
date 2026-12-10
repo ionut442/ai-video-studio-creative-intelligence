@@ -1775,3 +1775,9 @@
 - Added 0 candidates and improved 1. Library total: 561 unique records.
 - A controlled 4:4:4/4:2:0 FFV1 fixture and independent stripe widths were encoded, decoded, and inspected numerically.
 - [Batch manifest](Manifests/2026-12-10-293.json) · [Local validation queue](Research-Queue/2026-12-10-293.json)
+
+## CI-20261210-294 · 2026-12-10 · Measure a date-only graphic slipping by one day through instant formatting
+
+- Added 0 candidates and improved 1. Library total: 561 unique records.
+- Three explicit runtime zones checked with a synthetic date; distinguished venue time from calendar-only publishing.
+- [Batch manifest](Manifests/2026-12-10-294.json) · [Local validation queue](Research-Queue/2026-12-10-294.json)

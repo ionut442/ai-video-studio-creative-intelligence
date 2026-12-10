@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-294",
+  "queue": [
+    {
+      "id": "Q-20261210-294-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA"
+      ],
+      "reason": "Run a render-environment date shift rehearsal across event calendar formats.",
+      "completionEvidence": "Same calendar-only approved day in both build environments and venue-local timestamp controls."
+    }
+  ]
+}
