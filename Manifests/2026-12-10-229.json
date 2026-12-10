@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-229",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO",
+      "type": "reference",
+      "path": "References/REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-229.json",
+  "schema": "Schemas/record.schema.json"
+}

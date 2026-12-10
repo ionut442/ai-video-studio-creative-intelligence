@@ -1,0 +1,87 @@
+{
+  "id": "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO",
+  "recordType": "reference",
+  "title": "PÖFF30: keep an anniversary ensemble separate from utility information",
+  "summary": "Estonia’s Tallinn Black Nights Film Festival commissioned Priit Pärn’s folklore-inspired filmmaking group for the 2026 anniversary while separately listing general marks and edition-specific materials.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "festival campaign",
+    "ensemble illustration",
+    "identity hierarchy"
+  ],
+  "knowledge": {
+    "brief": "Pärn describes casting familiar Estonian folklore figures as makers of a film. The organization says the characters would appear across advertising and decor and names AD Angels as collaborator.",
+    "visualScope": "The festival’s published A1 poster was directly inspected as a single composition, showing a strong yellow field with a group of drawn figures supporting the subject of filmmaking. It does not show how any campaign assets move.",
+    "transfer": "Design a single useful action for each owned character motif and a stable separate slot for title/date/location. Which assets can be removed in a small output without losing event recognition?"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://poff.ee/en/news/priit-paern-brings-estonia-s-beloved-kilplased-to-p-oe-ff-s-anniversary-visuals/",
+      "accessed": "2026-12-10",
+      "medium": "first-party festival announcement and artist statement",
+      "notes": "Documents Priit Pärn’s commission, the filmmaking ensemble concept and agency collaboration."
+    },
+    {
+      "id": "S2",
+      "url": "https://assets.poff.ee/img/P_Oe_FF_30_plakat_A1_vaeike_4b15eb5084.jpeg",
+      "accessed": "2026-12-10",
+      "medium": "first-party published poster image",
+      "notes": "One 2026 A1 campaign image sampled directly."
+    },
+    {
+      "id": "S3",
+      "url": "https://poff.ee/en/about/festival-materials/",
+      "accessed": "2026-12-10",
+      "medium": "first-party festival asset index",
+      "notes": "Distinguishes anniversary graphics, general marks and award laurels; linked artwork and brandbook did not need to be opened for this research."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Pärn describes the illustrated cast as a reinterpretation of folklore characters for a filmmaking scene.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One yellow-ground campaign poster was reviewed as static ensemble art.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The festival materials page lists anniversary and general visual assets separately.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One recognizable action can carry an ensemble campaign into a smaller motion piece while utility text remains stable.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an invented event, draw three unrelated original characters with one distinctive action each. Compare the full ensemble poster, a reduced single-action card and a text-only schedule state at minimum useful sizes.",
+  "limitations": [
+    "One static poster; no animation, footage, music, brandbook rendering rules or rights beyond public viewing established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

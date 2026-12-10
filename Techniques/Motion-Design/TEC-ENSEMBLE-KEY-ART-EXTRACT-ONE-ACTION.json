@@ -1,0 +1,67 @@
+{
+  "id": "TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION",
+  "recordType": "technique",
+  "title": "Extract one clear action from ensemble key art for small motion placements",
+  "summary": "Instead of shrinking a rich group scene wholesale, select the interaction that tells the viewer what kind of event it is and keep essential event text in an independent stable layer.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "ensemble illustration",
+    "small-view layouts",
+    "event recognition"
+  ],
+  "knowledge": {
+    "steps": [
+      "Write down one role/action per original figure. Mark necessary visual relationships and remove purely decorative objects at small sizes.",
+      "Compare the same words on an ensemble card, one highlighted action and a utility-only fallback. Keep the date/venue relationship constant.",
+      "For motion, animate one clear action with a stable identity endpoint and a static option. Avoid using several competing gestures during the required read window."
+    ],
+    "pass": "A viewer can name the event and recover its practical details, and the reduced version still conveys the selected action."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://poff.ee/en/news/priit-paern-brings-estonia-s-beloved-kilplased-to-p-oe-ff-s-anniversary-visuals/",
+      "accessed": "2026-12-10",
+      "medium": "first-party festival announcement and artist statement",
+      "notes": "Documents Priit Pärn’s commission, the filmmaking ensemble concept and agency collaboration."
+    },
+    {
+      "id": "S2",
+      "url": "https://poff.ee/en/about/festival-materials/",
+      "accessed": "2026-12-10",
+      "medium": "first-party festival asset index",
+      "notes": "Distinguishes anniversary graphics, general marks and award laurels; linked artwork and brandbook did not need to be opened for this research."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The organizer distinguishes the current poster cast and separately listed event administration assets.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A one-action reduction is an alternative to shrinking every member of an ensemble and hoping the story remains legible.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO",
+    "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original scene silhouettes and mock up layouts at stage and thumbnail size, test end states with sound off, and record which interaction and facts readers recover unaided.",
+  "limitations": [
+    "Original fixture has not been run, and the festival’s characters, assets and wording must not be copied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

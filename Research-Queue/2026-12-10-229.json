@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-229",
+  "queue": [
+    {
+      "id": "Q-20261210-229-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO",
+        "TEC-ENSEMBLE-KEY-ART-EXTRACT-ONE-ACTION"
+      ],
+      "reason": "Check ensemble reduction and independent event details.",
+      "completionEvidence": "Original large/small/end-state variants with unaided recall of action and information."
+    }
+  ]
+}

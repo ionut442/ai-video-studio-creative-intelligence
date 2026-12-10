@@ -1385,3 +1385,9 @@
 - Added 2 candidates and improved 0. Library total: 486 unique records.
 - Added Latvian feature previsualization research with three official gallery samples, firsthand accounts and a controlled virtual-camera test.
 - [Batch manifest](Manifests/2026-12-10-228.json) · [Local validation queue](Research-Queue/2026-12-10-228.json)
+
+## CI-20261210-229 · 2026-12-10 · PÖFF30: extract one ensemble action without losing the festival details
+
+- Added 2 candidates and improved 0. Library total: 488 unique records.
+- Inspected the first-party Estonian anniversary poster and public asset index; created an original ensemble-to-small-format technique and did not access linked drives.
+- [Batch manifest](Manifests/2026-12-10-229.json) · [Local validation queue](Research-Queue/2026-12-10-229.json)
