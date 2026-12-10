@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-251",
+  "queue": [
+    {
+      "id": "Q-20261210-251-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ANGELS-FALL-OUTTAKE-POOL-FINE-EDIT"
+      ],
+      "reason": "Check whether a bounded rescan adds an expressive beat without disrupting already clear context.",
+      "completionEvidence": "Baseline and alternate with timecoded selections, purpose and continuity notes."
+    }
+  ]
+}

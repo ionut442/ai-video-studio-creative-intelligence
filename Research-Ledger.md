@@ -1517,3 +1517,9 @@
 - Added 1 candidate and improved 0. Library total: 522 unique records.
 - Firsthand director interview; story-neutral original edit proof queued. No playback or media committed.
 - [Batch manifest](Manifests/2026-12-10-250.json) · [Local validation queue](Research-Queue/2026-12-10-250.json)
+
+## CI-20261210-251 · 2026-12-10 · Angel’s Fall: a fresh outtake scan after a working rough cut
+
+- Added 1 candidate and improved 0. Library total: 523 unique records.
+- Festival-hosted account by the director; document the boundary between rediscovery and misrepresentation.
+- [Batch manifest](Manifests/2026-12-10-251.json) · [Local validation queue](Research-Queue/2026-12-10-251.json)

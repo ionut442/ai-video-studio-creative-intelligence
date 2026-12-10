@@ -1,0 +1,59 @@
+{
+  "id": "REF-ANGELS-FALL-OUTTAKE-POOL-FINE-EDIT",
+  "recordType": "reference",
+  "title": "Angel’s Fall: rescan the footage the rough cut left behind",
+  "summary": "Producer-director Semih Kaplanoğlu recalls Ayhan Ergürsel reviewing footage rejected by the rough cut and trying combinations beyond the script-first view.",
+  "categories": [
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "outtake review",
+    "fine cut",
+    "editorial independence"
+  ],
+  "knowledge": {
+    "practice": "Kaplanoğlu and Hande Güneri Ağdaş had made a rough cut before inviting Ergürsel. The new editor requested the complete rushes including flawed takes, repeatedly watched sections and tried unexpected frame combinations.",
+    "transfer": "Keep the already-good cut as a baseline. Invite a fresh review for overlooked usable fragments such as a settle, an aftermath or a nonverbal hesitation, not wholesale replacement of the director’s selected takes.",
+    "guardrail": "For nonfiction, an outtake cannot make a rejected or later event appear contemporaneous. Preserve actual time, consent and provenance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://film.iksv.org/en/news/discovering-the-film-within-a-film-about-ayhan-ergursel",
+      "accessed": "2026-12-10",
+      "medium": "festival-hosted firsthand account",
+      "notes": "Kaplanoğlu describes the rough cut, full rushes review, repeated watches and unexpected combinations."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Ergürsel reviewed material outside the rough cut including footage initially considered erroneous.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A bounded independent rescan can find an expressive transition without losing a working scene.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-ROUGH-CUT-FIRST-RESPONSE",
+    "REF-ANATOLIA-DIALOGUE-OVER-NONLITERAL-CUTAWAY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Duplicate a working scene and give a second editor an unlabeled, rights-cleared bin plus the scene's required facts. Have them log up to five usable fragments with timecodes and what each adds. Re-review selected alternates against the baseline with the production context restored. Accept only if the alternate improves a named beat without harming geography or clarity.",
+  "limitations": [
+    "Firsthand retrospective only. No rushes, rough cut or final sequence were played or independently compared."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
