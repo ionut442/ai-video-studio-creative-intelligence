@@ -1,0 +1,71 @@
+{
+  "id": "TEC-FICTION-REPLAY-INFLECTION-SOURCE-TEST",
+  "recordType": "technique",
+  "title": "Test a replay’s new meaning separately from a cleaner recording",
+  "summary": "When a fictional replay is meant to change interpretation, compare better signal quality, different surrounding context and an actual alternate inflection as distinct editorial choices.",
+  "categories": [
+    "sound editing",
+    "film narrative",
+    "performance"
+  ],
+  "dimensions": [
+    "prosody",
+    "subjectivity",
+    "source integrity",
+    "viewer inference"
+  ],
+  "knowledge": {
+    "test": [
+      "Record two consented performances of a harmless scripted sentence. Keep the text the same and stress different words. Label file provenance and role before doing any cleanup.",
+      "A: repeat exactly the same source with surrounding shots/knowledge changed. B: keep source delivery and reduce masking only. C: switch to an explicitly treated subjective performance variant, if justified by the script. Keep playback loudness and phrasing windows close enough to avoid bias.",
+      "Ask first listeners to paraphrase each interpretation and say whether the recording felt the same. In documentary, reported speech and evidence work, preserve the original meaning and do not substitute a different delivery to change factual implications."
+    ],
+    "acceptance": "The intended dramatic reveal is distinguishable from simple legibility gains, and the producer/editor can always recover the unmodified performance and mark the variant correctly."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://soundenvironments.wordpress.com/wp-content/uploads/2011/11/01_constantini_murch_intellect.pdf#page=9",
+      "accessed": "2026-12-10",
+      "medium": "practitioner interview transcript",
+      "notes": "Workflow distinction between the regular replay and a different performance taken during recording."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=O2RRaw08og8",
+      "accessed": "2026-12-10",
+      "medium": "oral-history transcript and title metadata",
+      "notes": "First-person corroboration; not audition evidence."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The source case used an alternate performance rather than ordinary cleanup of a single take.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding lexical content and playback level fixed is a useful original test of inflection against a context-only edit.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-CONVERSATION-ALTERNATE-LINE-READING",
+    "TEC-CROSSTALK-CLEAN-HANDOFF-WORDS",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "A short spoken line, no real recording of an unwitting subject, and three matched exports are enough to compare the story effect.",
+  "limitations": [
+    "No test recorded or listener study conducted. This procedure is for scripted fictional interpretation; it does not authorize alteration of witness meaning."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,73 @@
+{
+  "id": "REF-THE-CONVERSATION-ALTERNATE-LINE-READING",
+  "recordType": "reference",
+  "title": "The Conversation: an alternate line reading changes the listener’s interpretation",
+  "summary": "Walter Murch attributes a key change in story comprehension to a new inflection of the same words, not to noise removal revealing a different set of words.",
+  "categories": [
+    "picture editing",
+    "fiction sound",
+    "dialogue performance"
+  ],
+  "dimensions": [
+    "prosody",
+    "listener viewpoint",
+    "repetition",
+    "source identity"
+  ],
+  "knowledge": {
+    "distinction": [
+      "A fictional character can believe they are hearing the same recording while the soundtrack supplies another delivery to convey a changed interpretation. This is a deliberate narrative device, not evidence that a processing tool changed the speaker’s meaning.",
+      "Murch reports capturing a separate clean performance and later using an alternate emphasis. Clean same-take audio and alternate-performance audio must not be conflated in the assembly.",
+      "Keep a second comparison where exactly the same recorded performance repeats in a different context, so perspective can shift without changing the source at all."
+    ],
+    "scope": "Fictional editorial analysis only. Do not treat this example as acceptable treatment of nonfiction recordings or as advice on acquiring recordings of real people."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://soundenvironments.wordpress.com/wp-content/uploads/2011/11/01_constantini_murch_intellect.pdf#page=9",
+      "accessed": "2026-12-10",
+      "medium": "published first-person Walter Murch Q&A",
+      "notes": "Discusses the alternate reading, its emphasis, and changing a sound that had until then recurred consistently."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=O2RRaw08og8",
+      "accessed": "2026-12-10",
+      "medium": "official interviewer-published oral-history page and transcript text",
+      "notes": "Murch independently recounts recalling the previously recorded alternate. Video audio not auditioned."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch reports replacing a previously repeated delivery with an alternate to change how the scene reads.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "The alternate is best understood as an editorial performance and viewpoint choice, rather than a claim about a cleaner transfer or an effect restoring meaning.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-FICTION-REPLAY-INFLECTION-SOURCE-TEST",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use original scripted dialogue with a deliberately ambiguous harmless line. Compare same audio in two contexts and a genuinely new emphasis before deciding which kind of revelation the story requires.",
+  "limitations": [
+    "No feature audio heard or timed. No line reproduced; no claims about the released waveform or original recorded setup."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

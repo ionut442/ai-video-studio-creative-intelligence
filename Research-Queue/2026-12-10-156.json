@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-156",
+  "queue": [
+    {
+      "id": "Q-20261210-156-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-CONVERSATION-ALTERNATE-LINE-READING"
+      ],
+      "reason": "No authorized release audio auditioned.",
+      "completionEvidence": "Versioned speech locators with documented performance difference, not analysis or instructions on recording acquisition."
+    },
+    {
+      "id": "Q-20261210-156-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FICTION-REPLAY-INFLECTION-SOURCE-TEST"
+      ],
+      "reason": "No own fictional audio fixture compared.",
+      "completionEvidence": "Same source/context swap, source cleanup and alternate inflection with matched levels and paraphrases."
+    }
+  ]
+}

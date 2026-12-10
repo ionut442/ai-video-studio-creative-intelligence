@@ -947,3 +947,9 @@
 - Added 1 candidates and improved 1. Library total: 370 unique records.
 - Synthesized three separately evidenced cases into an original style and connected the Bait reference to the comparison. No new audiovisual claims.
 - [Batch manifest](Manifests/2026-12-10-155.json) · [Local validation queue](Research-Queue/2026-12-10-155.json)
+
+## CI-20261210-156 · 2026-12-10 · Replayed dialogue: separate a cleaner source from a changed performance
+
+- Added 2 candidates and improved 0. Library total: 372 unique records.
+- Used Murch’s first-person accounts and queued a harmless original replay comparison; explicitly separated fiction from nonfiction provenance.
+- [Batch manifest](Manifests/2026-12-10-156.json) · [Local validation queue](Research-Queue/2026-12-10-156.json)
