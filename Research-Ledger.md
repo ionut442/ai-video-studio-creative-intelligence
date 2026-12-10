@@ -1019,3 +1019,9 @@
 - Added 1 candidate and improved 1. Library total: 388 unique records.
 - Used creator accounts and one article image; extended the earlier mutable-material test with a layer handoff rather than duplicating it.
 - [Batch manifest](Manifests/2026-12-10-167.json) · [Local validation queue](Research-Queue/2026-12-10-167.json)
+
+## CI-20261210-168 · 2026-12-10 · Birds of Passage: ground act palettes in a recurring location baseline
+
+- Added 1 candidate and improved 1. Library total: 389 unique records.
+- Compared two enlarged producer gallery stills and the cinematographer’s firsthand design rationale. Added a preproduction continuity control without inferring an exact grade.
+- [Batch manifest](Manifests/2026-12-10-168.json) · [Local validation queue](Research-Queue/2026-12-10-168.json)

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-168",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE",
+      "type": "reference",
+      "path": "References/REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    {
+      "id": "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CINEMATOGRAPHY-LOOK-PREPRO.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-168.json",
+  "schema": "Schemas/record.schema.json"
+}

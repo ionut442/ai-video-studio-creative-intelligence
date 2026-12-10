@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-168",
+  "queue": [
+    {
+      "id": "Q-20261210-168-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE"
+      ],
+      "reason": "Same gallery is not a continuous scene and does not specify act order.",
+      "completionEvidence": "Authorized film locators for act differences, with sequence evidence and comparable surfaces."
+    },
+    {
+      "id": "Q-20261210-168-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+      ],
+      "reason": "Three-card look proposed, not rendered.",
+      "completionEvidence": "Controlled cards with shared transform, protected neutrals, and independently reviewed narrative distinction."
+    }
+  ]
+}

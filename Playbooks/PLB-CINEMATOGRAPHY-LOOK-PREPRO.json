@@ -22,7 +22,8 @@
       "C: carry A into a controlled grade, reproducing only the creative effect called for."
     ],
     "decision": "Choose capture for changes requiring real directionality, reflections or shadow geometry; select grading for approved tonal relationships that do not require inferred geometry. Keep both roles in the production note.",
-    "qa": "Compare under same output; preserve important skin and product detail; prevent double transforms and document unknown reference causes."
+    "qa": "Compare under same output; preserve important skin and product detail; prevent double transforms and document unknown reference causes.",
+    "multiSceneControl": "For a second preproduction proof, keep a location-derived neutral anchor across three story cards and vary a single costume accent, shadow relationship or colour range on each pass. Screen random cards before screening story order; if shared place no longer reads, use less drift before attempting a technical grade fix."
   },
   "sources": [
     {
@@ -52,6 +53,13 @@
       "medium": "official colour pipeline documentation",
       "notes": "Output rendering and display conversion",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.moviemaker.com/birds-of-passage-david-gallego/",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer-authored case article",
+      "notes": "Location-based chromatic structure across acts and restrained separation for dream imagery."
     }
   ],
   "observations": [
@@ -69,6 +77,13 @@
       "classification": "proposed_interpretation",
       "claim": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "David Gallego describes deriving a shared palette from location colours and varying its ranges by act.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
@@ -76,7 +91,8 @@
     "REF-SMALL-AXE-TEXTURE",
     "TEC-LOOK-CAUSE-LEDGER",
     "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
-    "RES-ACES-RGC-REVIEW"
+    "RES-ACES-RGC-REVIEW",
+    "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
   "implementation": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
@@ -87,5 +103,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

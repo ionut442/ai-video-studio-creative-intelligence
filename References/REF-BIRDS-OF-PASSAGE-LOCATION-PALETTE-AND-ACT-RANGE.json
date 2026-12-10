@@ -1,0 +1,85 @@
+{
+  "id": "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE",
+  "recordType": "reference",
+  "title": "Birds of Passage: extract the shared earth palette before designing each act",
+  "summary": "Cinematographer David Gallego describes developing an act-to-act chromatic structure from the film’s locations. Two producer gallery stills illustrate distinct uses of accent and texture without proving act order.",
+  "categories": [
+    "cinematography",
+    "colour design",
+    "Colombia"
+  ],
+  "dimensions": [
+    "location palette",
+    "act differentiation",
+    "costume accents",
+    "day exterior"
+  ],
+  "knowledge": {
+    "contributors": "Bord Cadre identifies Cristina Gallego and Ciro Guerra as directors and David Gallego as cinematographer.",
+    "locators": "Bord Cadre film page → Gallery, enlarged image 1/3 and 2/3. No poster or trailer image treated as film colour evidence.",
+    "distinction": "The cinematographer describes act-specific ranges and subtle casts chosen as a structure from the existing warm environment, and says dream imagery was kept relatively close to the ordinary story. The post pipeline and relative contributions of grade versus capture are not established by the stills.",
+    "comparison": "One shot gives colour a broad visual role through fabric against a sparse horizon; the other embeds warmth in surfaces, textiles and contrasts of open sky versus shelter. Do not prescribe an ethnic or emotional meaning based on hue alone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.moviemaker.com/birds-of-passage-david-gallego/",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer-authored craft article",
+      "notes": "Author describes location colour, five act ranges and preserving connection between dream and story imagery."
+    },
+    {
+      "id": "S2",
+      "url": "https://bordcadrefilms.com/films/birds-of-passage",
+      "accessed": "2026-12-10",
+      "medium": "producer credits and two directly inspected enlarged gallery stills",
+      "notes": "Observed only numbered photos 1/3 and 2/3. The gallery does not label their act or source grading chain."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Gallery 1/3 puts two seated figures under a rough canopy, with warm tan and cream hammock materials, a pale patterned green shirt and bright openings beyond shade.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Gallery 2/3 places two separated standing figures against a largely empty brown field and blue sky. A large red fabric extends from the right figure and creates a single concentrated accent.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "David Gallego describes warm colours drawn from the location, with act-specific ranges and a less abrupt separation between dreams and the rest of the film.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A story can preserve common substrates while giving a particular surface a new role as an accent.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+    "REF-BANEL-ADAMA-PALETTE-DRYING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original three-act treatment photograph the constant location neutral, use one agreed visual change per narrative beat, and include a calm baseline before approving accent strength or tonal shift.",
+  "limitations": [
+    "Two web gallery images, not consecutive frames; no act mapping, calibrated values, film projection or custom grade verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
