@@ -1751,3 +1751,9 @@
 - Added 1 candidate and improved 0. Library total: 558 unique records.
 - Three directly inspected Ulaanbaatar studio images inform an original comparison. No source artwork or commercial efficacy claim.
 - [Batch manifest](Manifests/2026-12-10-289.json) · [Local validation queue](Research-Queue/2026-12-10-289.json)
+
+## CI-20261210-290 · 2026-12-10 · Measure priming and decoded cue alignment across PCM, M4A and raw AAC
+
+- Added 1 candidate and improved 0. Library total: 559 unique records.
+- Executed an original 48 kHz fixture. Packet metadata was not used as a substitute for decoded onset; auditioning remains queued.
+- [Batch manifest](Manifests/2026-12-10-290.json) · [Local validation queue](Research-Queue/2026-12-10-290.json)

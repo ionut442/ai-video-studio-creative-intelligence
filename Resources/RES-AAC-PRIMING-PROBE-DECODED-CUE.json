@@ -1,0 +1,99 @@
+{
+  "id": "RES-AAC-PRIMING-PROBE-DECODED-CUE",
+  "recordType": "resource",
+  "title": "AAC cue sync: audit decoded onset separately from first-packet time",
+  "summary": "One synthetic export preserved a cue’s decoded onset with MP4 timing metadata but not with the tested raw AAC transport. Check the actual delivery path before moving an edit.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "audio priming",
+    "container timing",
+    "decoded onset"
+  ],
+  "knowledge": {
+    "distinction": "Encoder priming, the first packet timestamp, stream duration and the listener's first audible cue are separate. Container edit/timing data and decoder handling can change which samples are presented.",
+    "fixture": {
+      "scope": "FFmpeg 7.1.6, generated 48 kHz mono, one 440 Hz tone at peak 0.25 between 250 and 330 ms, otherwise silence. AAC 128 kb/s, WAV float PCM control. Compare entry timestamp of the first ffprobe audio packet and first aligned 1 ms decoded block above RMS 0.05; do not infer sample-accurate perceptual onset.",
+      "results": [
+        {
+          "path": "WAV float PCM",
+          "firstPacketSeconds": "0.000000",
+          "firstDecodedCueMs": 250,
+          "decodedSamples": 48000
+        },
+        {
+          "path": "M4A container with AAC",
+          "firstPacketSeconds": "-0.021333",
+          "firstPacketSkipSamples": 1024,
+          "firstDecodedCueMs": 250,
+          "decodedSamples": 48128
+        },
+        {
+          "path": "ADTS raw AAC",
+          "firstPacketSeconds": "0.000000",
+          "firstDecodedCueMs": 271,
+          "decodedSamples": 49152
+        }
+      ]
+    },
+    "guard": "Do not remove 1,024 samples or nudge a video based on this fixture. Prove onset in the destination player's actual format and note the detector's time window and any decoding of priming/padding."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://developer.apple.com/documentation/quicktime-file-format/appendix_g_audio_priming_handling_encoder_delay_in_aac",
+      "accessed": "2026-12-10",
+      "medium": "official Apple developer documentation",
+      "notes": "Explains priming and in-container timeline representation; not a claim about a fixed FFmpeg delay."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "accessed": "2026-12-10",
+      "medium": "official ffprobe documentation",
+      "notes": "Packet, stream and frame inspection; fixture values are original measured observations."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "The tested M4A had a negative first packet timestamp and 1,024 Skip Samples, yet its decoded cue matched the PCM control at 250 ms. The raw ADTS file had a first packet starting at zero but a later estimated decoded cue at 271 ms.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "AAC priming can be represented in container timeline information rather than as an editorial offset.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A cue can have correct alignment even when metadata starts negative; test delivery decode before fixing sync.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MULTICAM-SYNC-HEAD-AND-TAIL",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original visual hit plus synthetic audio, export the actual handoff format, preserve the pre-export cue sheet, measure onset and one late control, and review decoded outputs in the target player and a neutral reference. A failed transfer should be diagnosed before changing the source cut. Use independent listening if creative sync is important.",
+  "limitations": [
+    "Three actual synthetic audio encodes and decodes measured; no playback, production codec/player behavior or generalized AAC priming length asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

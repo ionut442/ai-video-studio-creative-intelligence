@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-290",
+  "queue": [
+    {
+      "id": "Q-20261210-290-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-AAC-PRIMING-PROBE-DECODED-CUE"
+      ],
+      "reason": "Check both head and tail cue alignment through actual target audio/video export and playback.",
+      "completionEvidence": "Packet traces, decoded thresholds and human sync acceptance per container."
+    }
+  ]
+}
