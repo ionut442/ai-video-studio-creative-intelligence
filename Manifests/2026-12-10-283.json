@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-283",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE",
+      "type": "reference",
+      "path": "References/REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-283.json",
+  "schema": "Schemas/record.schema.json"
+}

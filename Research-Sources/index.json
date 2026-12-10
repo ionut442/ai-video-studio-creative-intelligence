@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 50,
+  "total": 51,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1776,6 +1776,43 @@
         "https://www.jolbors.com/en/festival/",
         "https://www.jolbors.com/en/awards/awards-central-asia-2025/archive/shortlist/",
         "https://ratings.sostav.ru/works/2389"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "zippy-frames-independent-animation-firsthand-interviews",
+      "name": "Zippy Frames independent animation interviews",
+      "url": "https://www.zippyframes.com/about",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "independent stop motion",
+        "short animation",
+        "collective authorship",
+        "sound and animation"
+      ],
+      "contentCategories": "Public interviews, practitioner guest accounts, festival coverage and selected public stills.",
+      "searchAndFilters": "Browse interviews and shorts, then follow credited work to its makers or commissioning source.",
+      "productionCredits": "Use project-specific film roles and distinguish quoted participant evidence from journalist interpretation.",
+      "writtenEvidence": "Reviewed About, a filmmaker interview and a first-person regional animator’s essay.",
+      "visualEvidence": "Three public stills from the Central Asian guest article directly inspected.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official programme/content API verified."
+      },
+      "access": "Public editorial pages inspected without account; individual embeds can require separate permissions or availability.",
+      "licensing": "Site and underlying works have separate rights. No public asset reuse permission inferred; cite and independently analyze.",
+      "researchValue": "Find sound-led and materials-led animation process plus regional filmmaking sources.",
+      "limitations": "The site publishes analysis and guest views as well as firsthand interview words. Stills do not provide timing.",
+      "evidenceUrls": [
+        "https://www.zippyframes.com/about",
+        "https://www.zippyframes.com/news/production/collective-animation-practices-in-central-asia",
+        "https://www.zippyframes.com/shorts/xylem-michael-hughes?highlight=WyJ0aGUiLCJpbiIsInRvIiwiaXQiLCJ0aGUiLCJ0aGUgaW4iLCJpbiB0byIsInRvIGl0IiwidG8gaXQgdGhlIiwiaXQgdGhlIl0%3D"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

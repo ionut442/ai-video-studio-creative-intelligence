@@ -1,0 +1,69 @@
+{
+  "id": "REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE",
+  "recordType": "reference",
+  "title": "Xylem: hand a rough visual bin to sound before locking the edit",
+  "summary": "Michael Hughes describes starting with loosely assembled textures, then letting Keith Duncan’s soundtrack establish a structure for the images.",
+  "categories": [
+    "Motion Design",
+    "Editing",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "sound-led edit",
+    "abstract imagery",
+    "rough bin to form"
+  ],
+  "knowledge": {
+    "documented": "Hughes says he showed Duncan an unworked sequence of acquired images to communicate texture. Duncan made the audio response and Hughes treated that as a starting point. The British Council entry credits Hughes and Duncan and describes an animation based on microscopic images.",
+    "transfer": "When an abstract sequence has texture but no trajectory, give sound a rough bin or an unordered mood sheet rather than a locked picture. Ask for a few distinct sonic roles, then move visual events toward or away from those roles deliberately.",
+    "contrast": "Keep at least one visual action independent of the pulse. Compare a strictly beat-aligned edit and an alternative that can lead, delay or sustain visual motifs while keeping the sound structure."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.zippyframes.com/shorts/xylem-michael-hughes?highlight=WyJ0aGUiLCJpbiIsInRvIiwiaXQiLCJ0aGUiLCJ0aGUgaW4iLCJpbiB0byIsInRvIGl0IiwidG8gaXQgdGhlIiwiaXQgdGhlIl0%3D",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Hughes describes rough ordering, the collaborator’s audio response and subsequent structure."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmsandfestivals.britishcouncil.org/projects/xylem",
+      "accessed": "2026-12-10",
+      "medium": "official film catalogue",
+      "notes": "Confirms source format and credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hughes used a rough unworked image string for the initial collaboration and credits Duncan’s audio with shaping the structural starting point.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Giving a sound collaborator unresolved visual order makes it possible to test audio-led story rhythm rather than only adding ornament after picture lock.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original macro photographs of non-biological paper and cloth textures and a rights-cleared original pulse with texture. Ask a collaborator to map three sections without a picture lock. Cut one tightly aligned version and one with selected held counter-rhythms. Compare silent and audio review for flow, fatigue and whether apparent sync was intentional.",
+  "limitations": [
+    "Written maker interview and catalogue information. No visual or audio playback or biological interpretation; no reuse permission for the original imagery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

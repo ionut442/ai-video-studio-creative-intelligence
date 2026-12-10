@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-283",
+  "queue": [
+    {
+      "id": "Q-20261210-283-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-XYLEM-SOUND-LED-STRUCTURE-ON-ROUGH-TEXTURE"
+      ],
+      "reason": "Compare original sound-led abstract edits against a locked-picture control.",
+      "completionEvidence": "Alternate builds plus silent/audio notes and cleared source log."
+    }
+  ]
+}

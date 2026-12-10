@@ -1709,3 +1709,9 @@
 - Added 1 candidate and improved 0. Library total: 551 unique records.
 - A public architecture description inspired a discrete original two-mask experiment; no source geometry or construction reproduced.
 - [Batch manifest](Manifests/2026-12-10-282.json) · [Local validation queue](Research-Queue/2026-12-10-282.json)
+
+## CI-20261210-283 · 2026-12-10 · Xylem: hand sound an unresolved image sequence and let rhythm shape the cut
+
+- Added 1 candidate and improved 0. Library total: 552 unique records.
+- Primary interview and official catalogue; added a verified independent animation discovery source.
+- [Batch manifest](Manifests/2026-12-10-283.json) · [Local validation queue](Research-Queue/2026-12-10-283.json)
