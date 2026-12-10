@@ -821,3 +821,9 @@
 - Added 2 candidates and improved 1. Library total: 339 unique records.
 - Used editorial and mixing accounts for two distinct scenes, queued a clean-vs-marked original fixture, and clarified a packaging observation without changing the evidence.
 - [Batch manifest](Manifests/2026-12-10-134.json) · [Local validation queue](Research-Queue/2026-12-10-134.json)
+
+## CI-20261210-135 · 2026-12-10 · Monochrome versioning: distinguish a deliberate regrade from a playback filter
+
+- Added 1 candidates and improved 1. Library total: 340 unique records.
+- Used the director’s statement and edition metadata; separated native monochrome, a neutral conversion, and a shot-by-shot regrade. No version playback or pixel comparisons.
+- [Batch manifest](Manifests/2026-12-10-135.json) · [Local validation queue](Research-Queue/2026-12-10-135.json)

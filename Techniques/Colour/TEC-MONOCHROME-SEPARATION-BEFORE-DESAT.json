@@ -28,6 +28,11 @@
     "variants": [
       "Contemporary, visibly clean monochrome",
       "Period texture defined separately from tonal design"
+    ],
+    "retrofit": [
+      "When the cut already exists, preserve the approved colour master and branch the grade. Establish a neutral conversion baseline on each scene before giving exceptions isolated controls.",
+      "Compare subject–background boundaries and important props in cut order; a prettier standalone still can break the sequence. Review matching outputs at identical format and viewing brightness where possible.",
+      "Log the approved recipe by shot grouping and keep a clean fallback. Keep a fictional period look separate from readability fixes."
     ]
   },
   "sources": [
@@ -58,6 +63,13 @@
       "medium": "colourist interview indexed text",
       "notes": "Steve Scott example about using chromatic differences to isolate tonal controls; direct article lookup did not load.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.filmlinc.org/films/parasite-bw-version/",
+      "accessed": "2026-12-10",
+      "medium": "official screening page featuring director’s statement",
+      "notes": "Bong recalls shot-level contrast and density work with cinematographer Hong on the separate B&W film version."
     }
   ],
   "observations": [
@@ -70,13 +82,21 @@
         "S3",
         "S4"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The released Parasite monochrome version is an after-the-fact conversion, and Bong attributes specific contrast and density work by shot rather than a single untuned pass.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
     "REF-MANK-MONOCHROME-CAPTURE",
     "REF-ROMA-GRAY-VALUE-DESIGN",
     "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
-    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+    "TEC-GRAIN-MASTER-ENCODE-PAIR",
+    "REF-PARASITE-BW-RELEASE-REINTERPRETATION"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Shoot an original scene where a prop nearly merges with wardrobe in grayscale. Compare reblocking/relighting and grading-only approaches using matched outputs.",
@@ -87,5 +107,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

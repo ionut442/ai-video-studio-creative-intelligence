@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-135",
+  "queue": [
+    {
+      "id": "Q-20261210-135-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PARASITE-BW-RELEASE-REINTERPRETATION"
+      ],
+      "reason": "No matched released frames compared.",
+      "completionEvidence": "Authorized same-scene locators for both versions; document display transforms and separate measurements from impressions."
+    },
+    {
+      "id": "Q-20261210-135-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+      ],
+      "reason": "No original textural or adjacency fixture tested.",
+      "completionEvidence": "Baseline and selective B&W exports matched to an unchanged colour master and verified tonal relationships across cuts."
+    }
+  ]
+}

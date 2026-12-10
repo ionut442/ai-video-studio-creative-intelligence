@@ -1,0 +1,77 @@
+{
+  "id": "REF-PARASITE-BW-RELEASE-REINTERPRETATION",
+  "recordType": "reference",
+  "title": "Parasite black-and-white edition: regrade an approved colour story instead of applying a preset",
+  "summary": "Bong Joon Ho attributes the separate version to a shot-by-shot monochrome adjustment with cinematographer Hong Kyung Pyo, a useful counterpoint to planning mono capture from the start.",
+  "categories": [
+    "colour grading",
+    "cinematography",
+    "version management",
+    "South Korean cinema"
+  ],
+  "dimensions": [
+    "density",
+    "tonal contrast",
+    "alternate master",
+    "attention"
+  ],
+  "knowledge": {
+    "version": "Film at Lincoln Center identifies its early-2020 B&W screenings and separately links the original. Criterion lists distinct approved colour and B&W 4K masters in its UHD release description.",
+    "production": "Bong describes contrast and density adjustment on every shot with Hong. His reported subjective impressions changed between his own viewings; they are not tested audience effects.",
+    "comparison": "Capture decisions constrain available separation: a colour source may have chromatic differences available to remap, while native B&W acquisition must preserve separation principally through what is physically present and recorded."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlinc.org/films/parasite-bw-version/",
+      "accessed": "2026-12-10",
+      "medium": "official screening page with first-person statement",
+      "notes": "Director describes the re-filter and shot-by-shot density and contrast work."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.criterion.com/films/30619-parasite",
+      "accessed": "2026-12-10",
+      "medium": "official edition and credit listing",
+      "notes": "Product features distinguish two director- and DP-approved masters. No disc viewed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bong attributes the contrast and density adjustment to a shot-level collaborative pass with Hong.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Criterion page distinguishes two approved 4K masters, not merely a player filter.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A grayscale condition and a deliberately rebalanced monochrome condition should be separate controls in an original studio test.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+    "REF-MANK-MONOCHROME-CAPTURE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the example to define a color/neutral convert/grade comparison for original content. Match edit positions, carry activation and reset instructions in version metadata, and protect the colour master.",
+  "limitations": [
+    "No paired release frames or metadata files compared. Do not infer the original channel weights, transfer curve, cropping or mastering equivalence from these statements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-135",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-PARASITE-BW-RELEASE-REINTERPRETATION",
+      "type": "reference",
+      "path": "References/REF-PARASITE-BW-RELEASE-REINTERPRETATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-MONOCHROME-SEPARATION-BEFORE-DESAT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "queue": "Research-Queue/2026-12-10-135.json",
+  "schema": "Schemas/record.schema.json"
+}
