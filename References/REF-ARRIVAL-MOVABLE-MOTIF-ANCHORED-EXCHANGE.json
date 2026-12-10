@@ -1,0 +1,57 @@
+{
+  "id": "REF-ARRIVAL-MOVABLE-MOTIF-ANCHORED-EXCHANGE",
+  "recordType": "reference",
+  "title": "Arrival: separate movable impressions from anchored exchanges",
+  "summary": "Joe Walker distinguishes flexible motifs from scripted events that need a specific narrative location.",
+  "categories": [
+    "editing",
+    "narrative structure"
+  ],
+  "dimensions": [
+    "temporal order",
+    "visual echoes",
+    "information dependency"
+  ],
+  "knowledge": {
+    "makers": "Director Denis Villeneuve, editor Joe Walker, cinematographer Bradford Young.",
+    "movable": "Walker's examples include an out-of-focus horse and a twig near water; he relates them to imagery elsewhere.",
+    "anchor": "Thematically explicit dialogue about a non-zero-sum game is his example of placement that followed the script."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.provideocoalition.com/art-of-the-cut-joe-walker-arrival/",
+      "medium": "editor's first-person interview text",
+      "notes": "Walker describes flexible image material and a fixed discussion in the script.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Walker says much of the lakeside material could move in the edit whereas some set pieces had intended locations.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Planning for images with weak literal chronology and strong thematic association gives temporal experiments a lever without moving plot facts.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Back-map motif appearances versus explicit narrative facts. Keep the unambiguous story exchange locked while comparing where the lower-information images land.",
+  "limitations": [
+    "Interview discussion, not firsthand film observations or timing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

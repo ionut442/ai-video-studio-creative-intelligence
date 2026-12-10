@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-67",
+  "queue": [
+    {
+      "id": "Q-20261210-67-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ARRIVAL-MOVABLE-MOTIF-ANCHORED-EXCHANGE",
+        "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE"
+      ],
+      "reason": "Interviews do not identify the exact sample ordering or visible effect sequence.",
+      "completionEvidence": "Authorized edition with exact locators and literal visual observation before interpretation."
+    },
+    {
+      "id": "Q-20261210-67-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+      ],
+      "reason": "First-pass orientation and second-pass recognition should be measured separately.",
+      "completionEvidence": "Three original edits and blind first-pass/second-pass viewer notes."
+    }
+  ]
+}

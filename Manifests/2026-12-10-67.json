@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-67",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ARRIVAL-MOVABLE-MOTIF-ANCHORED-EXCHANGE",
+      "type": "reference",
+      "path": "References/REF-ARRIVAL-MOVABLE-MOTIF-ANCHORED-EXCHANGE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE",
+      "type": "reference",
+      "path": "References/REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-67.json",
+  "schema": "Schemas/record.schema.json"
+}

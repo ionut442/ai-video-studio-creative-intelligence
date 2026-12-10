@@ -1,0 +1,66 @@
+{
+  "id": "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE",
+  "recordType": "reference",
+  "title": "Eternal Sunshine: give memory degradation a material sign",
+  "summary": "The director and writer framed memory as something that changes from within the scene, not merely an event announced by an edit.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "narrative structure"
+  ],
+  "dimensions": [
+    "memory",
+    "temporal orientation",
+    "practical transformation"
+  ],
+  "knowledge": {
+    "makers": "Director Michel Gondry, writer Charlie Kaufman, editor Valdís Óskarsdóttir and cinematographer Ellen Kuras.",
+    "designQuestion": "How can the viewer experience the loss of a recollection while the character still occupies it?"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://kevinlallyonfilm.com/2022/10/21/you-are-on-the-right-track/",
+      "medium": "director's first-person interview text",
+      "notes": "Gondry discusses how the characters' recollections decay and the desire to embody that absence in effects.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://bfidatadigipres.github.io/member%20picks/2024/12/19/eternal-sunshine/",
+      "medium": "archived director interview and programme credits",
+      "notes": "Read the Gondry interview and credits, not film playback.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Gondry describes finding a visual vocabulary for Kaufman's memory decay and says many effects were done in camera with modest techniques.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A missing or changing piece of a believable scene can act as a temporal cue without changing the grade of every shot.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ARRIVAL-MOVABLE-MOTIF-ANCHORED-EXCHANGE",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "For an original scene, stage one stable anchor and one diminishing visual element. See whether viewers can tell what memory is being affected even if they cannot immediately place the chronology.",
+  "limitations": [
+    "No actual shot, effect, edit point or timecode verified from playback."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -413,3 +413,9 @@
 - Added 2 candidates and improved 0. Library total: 233 unique records.
 - Used firsthand public-radio scoring notes and Adobe's documented edit behavior. Separated end-of-cue purpose from target duration; no mixes were made. Next: rotate sequence design and visual references.
 - [Batch manifest](Manifests/2026-12-10-66.json) · [Local validation queue](Research-Queue/2026-12-10-66.json)
+
+## CI-20261210-67 · 2026-12-10 · Nonlinear editing: movable motifs and visible memory cues
+
+- Added 3 candidates and improved 0. Library total: 236 unique records.
+- Read primary editor and director accounts; distinguished factual anchors from images whose interpretation can change. No footage study. Next: rotate across graphics and finishing.
+- [Batch manifest](Manifests/2026-12-10-67.json) · [Local validation queue](Research-Queue/2026-12-10-67.json)
