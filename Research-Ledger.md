@@ -719,3 +719,9 @@
 - Added 2 candidates and improved 0. Library total: 314 unique records.
 - Used a republished firsthand interview and registry context to document the registration premise. Queued local safe examples without replicating physical set action.
 - [Batch manifest](Manifests/2026-12-10-117.json) · [Local validation queue](Research-Queue/2026-12-10-117.json)
+
+## CI-20261210-118 · 2026-12-10 · Preproduction colour: test skin and material reflectance with the actual light
+
+- Added 2 candidates and improved 0. Library total: 316 unique records.
+- Used firsthand DP and colourist accounts and separated design intent from unobserved grades. Queued a consented representative look test.
+- [Batch manifest](Manifests/2026-12-10-118.json) · [Local validation queue](Research-Queue/2026-12-10-118.json)

@@ -1,0 +1,77 @@
+{
+  "id": "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+  "recordType": "technique",
+  "title": "Preflight a grade with real skin, wardrobe and practical highlights",
+  "summary": "A look that works on a chart or hero image can fail on the actual combination of face, makeup, wardrobe and reflective surroundings. Review the intended choices with a small original camera test before production locks the creative look.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "production methodology"
+  ],
+  "dimensions": [
+    "look development",
+    "skin fidelity",
+    "material response",
+    "continuity"
+  ],
+  "knowledge": {
+    "packet": [
+      "Representative consenting participants and intended wardrobe/background materials, with at least one dark, textured or reflective item.",
+      "Controlled neutral reference plus a motivated highlight and a changing practical zone.",
+      "A reference grade kept separate from the camera originals and written notes about what must stay consistent across the storyline."
+    ],
+    "review": [
+      "Discuss which reflections convey heat, dryness, intimacy or place instead of removing shine by default.",
+      "Judge a face and adjacent materials in the same display context. Retain material character unless a story choice intentionally changes it.",
+      "Compare baseline and candidate looks across alternate setups; include transition shots if different chapters or environments have different treatments.",
+      "Use scopes to evaluate channel/exposure issues, not to mandate one universal skin hue. Check small and intended-grade displays separately."
+    ],
+    "acceptance": "The intended emotional role survives and subject readability remains consistent enough without making naturally different complexions or materials look identical."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/james-laxton-moonlight/",
+      "medium": "firsthand DP account",
+      "notes": "Reports that real production reflectance decisions informed and were informed by tests with the colorist.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.uncsa.edu/filmmaking/alumni/alex-bickel.aspx",
+      "medium": "colorist quoted in institutional profile",
+      "notes": "Describes working with lighting, makeup, costume and props to support story point of view.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production and colorist accounts describe collaborating across lighting, photographed materials and early review.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Evaluate actual photographed materials in representative lighting setups before calling a look portable across scenes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS",
+    "TEC-HDR-SDR-FOCAL-HIERARCHY",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use existing lighting and consenting participants in an original preproduction exercise. Record two motivated situations and compare ungraded, balanced and candidate looks through one monitored output path.",
+  "limitations": [
+    "No real production shot, skin treatment, make-up or display tested. Conditions and permissions matter; no numerical complexion target advised."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

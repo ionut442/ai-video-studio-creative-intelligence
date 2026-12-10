@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-118",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS",
+      "type": "reference",
+      "path": "References/REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-118.json",
+  "schema": "Schemas/record.schema.json"
+}

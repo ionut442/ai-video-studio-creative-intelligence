@@ -1,0 +1,75 @@
+{
+  "id": "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS",
+  "recordType": "reference",
+  "title": "Moonlight — test skin reflectance before committing to the grade",
+  "summary": "James Laxton describes choosing how light reflected from skin as part of the production design of Miami’s heat and sending preproduction test images to colorist Alex Bickel before shooting.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "production design"
+  ],
+  "dimensions": [
+    "skin reflectance",
+    "climate",
+    "makeup lighting coordination",
+    "look testing"
+  ],
+  "knowledge": {
+    "choice": "In his account, the goal was allowing perspiration-like reflectivity to register rather than flattening every highlight. It depended on makeup and light, not solely on digital shaping.",
+    "preproduction": "Laxton says Bickel graded test shots to inform lighting and exposure choices on set.",
+    "structure": "A24 describes the film as three defining chapters. The record does not infer a color transform for each chapter from a still or frame.",
+    "transfer": "Decide how surfaces are meant to respond to light in a particular story setting, then review across multiple subjects and shots instead of going after a single complexion prescription."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/james-laxton-moonlight/",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Laxton describes perspiration/lighting, finish and graded preproduction test footage.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.uncsa.edu/filmmaking/alumni/alex-bickel.aspx",
+      "medium": "colorist interview and institutional profile",
+      "notes": "Bickel describes creative input as part of the filmmaker's point of view and early collaboration across crafts.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://a24films.com/films/moonlight",
+      "medium": "distributor film page",
+      "notes": "Identifies the film's three-chapter structure.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Laxton describes an intentional reflective quality for skin and using Alex Bickel’s preproduction grade to inform set decisions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An agreed skin and surface response can connect distinct chapters without requiring each to use identical light or palette.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the interview as a briefing example for a consented, original wardrobe/lighting look test, not a one-click recreation of the film.",
+  "limitations": [
+    "No actual shot, skin sample, colour values or transforms inspected. No makeup products or universal technique prescribed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

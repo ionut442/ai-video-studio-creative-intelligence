@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-118",
+  "queue": [
+    {
+      "id": "Q-20261210-118-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS"
+      ],
+      "reason": "No sequence or grade observed.",
+      "completionEvidence": "Authorized frame locators and description of observed reflections without attributing unseen settings."
+    },
+    {
+      "id": "Q-20261210-118-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+      ],
+      "reason": "No original camera tests conducted.",
+      "completionEvidence": "Two original setups, reference images and readback notes for contrast and lighting intent."
+    }
+  ]
+}
