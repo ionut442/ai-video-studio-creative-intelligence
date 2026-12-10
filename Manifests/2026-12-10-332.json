@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-332",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "creator": 1
+  },
+  "records": [
+    {
+      "id": "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+      "type": "reference",
+      "path": "References/REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT.json",
+      "version": 1
+    },
+    {
+      "id": "CRE-MOBIUS-DESIGN-STUDIO-SCRIPT-AND-MATERIAL-RESEARCH",
+      "type": "creator",
+      "path": "Creators/CRE-MOBIUS-DESIGN-STUDIO-SCRIPT-AND-MATERIAL-RESEARCH.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-332.json",
+  "schema": "Schemas/record.schema.json"
+}

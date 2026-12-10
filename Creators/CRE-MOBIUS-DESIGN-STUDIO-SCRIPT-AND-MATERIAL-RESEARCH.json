@@ -1,0 +1,86 @@
+{
+  "id": "CRE-MOBIUS-DESIGN-STUDIO-SCRIPT-AND-MATERIAL-RESEARCH",
+  "recordType": "creator",
+  "title": "Möbius Design Studio: bilingual lettering as a process-led research practice",
+  "summary": "Tashkeel profiles the Dubai studio and archives a specific shared Arabic/Latin experiment. The reusable method is to document relationships between scripts through a common action without assuming equivalent forms.",
+  "categories": [
+    "creator profile",
+    "Arabic typography",
+    "visual communication"
+  ],
+  "dimensions": [
+    "bilingual art direction",
+    "process prototypes",
+    "institutional attribution"
+  ],
+  "knowledge": {
+    "creditedFounders": [
+      "Hadeyeh Badri",
+      "Hala Al-Ani",
+      "Riem Ibrahim"
+    ],
+    "case": "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+    "portfolioMethod": "Use the studio profile to find process-driven projects; verify specific roles in each catalogue because a studio's founder credits are not automatically individual authorship for every work.",
+    "reviewPrompts": [
+      "Does the shared gesture fit both texts' roles?",
+      "Does each final form retain its own script logic?",
+      "Are decorative and essential read states independent?"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tashkeel.org/artists/m%C3%B6bius-design-studio",
+      "accessed": "2026-12-10",
+      "medium": "organizer profile",
+      "notes": "Names founders and describes the relationship between studio-initiated research and commissioned design."
+    },
+    {
+      "id": "S2",
+      "url": "https://tashkeel.org/volumes/exhibitions/Turning-Point/Catalogue-Turning-Point.pdf#page=49",
+      "accessed": "2026-12-10",
+      "medium": "organizer's exhibit catalogue",
+      "notes": "Documents specific bilingual research in Kinetic Typeface."
+    },
+    {
+      "id": "S3",
+      "url": "https://tashkeel.org/artists/hadeyeh-badri",
+      "accessed": "2026-12-10",
+      "medium": "organizer's credited artist profile",
+      "notes": "Notes kinetic-typography experiments and broader collaborative practice."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The public profile separates research and commissioned work and credits the three founders. Catalogue corroborates a bilingual experimental study.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve the interplay between related effect timing and independent typographic forms when borrowing the approach, not the designs.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+    "REF-DESIGN-DOHA-BILINGUAL-IDENTITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Write one shared abstract movement rule and two separate safe-read constraints for a native-reviewed design. Generate new specimens and ask which state remains readable before styling.",
+  "limitations": [
+    "Institutional/profile sources only; not exhaustive and no claim of contact, direct studio interview, or use of proprietary lettering."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

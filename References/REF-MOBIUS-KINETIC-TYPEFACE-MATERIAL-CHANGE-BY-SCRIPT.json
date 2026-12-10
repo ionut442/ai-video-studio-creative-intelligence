@@ -1,0 +1,85 @@
+{
+  "id": "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+  "recordType": "reference",
+  "title": "Möbius Kinetic Typeface: share a material transformation, not a Latin glyph rule",
+  "summary": "A 2014 exhibition catalogue pairs photo-based Arabic and Latin letterform experiments. A directly inspected plate shows a common ink-like progression, with a different recognition anchor in each script.",
+  "categories": [
+    "kinetic typography",
+    "material process",
+    "bilingual design"
+  ],
+  "dimensions": [
+    "script-specific silhouette anchors",
+    "material motion grammar",
+    "experimental versus functional type"
+  ],
+  "knowledge": {
+    "distinction": "A common action can hold both languages together even if each letterform must protect a different feature. Match material event rather than requiring shared letter shape, automated direction or per-letter timing.",
+    "observed": "The upper paired picture set shows Arabic letterform specimens with a loop/counter and connected bowl shape that become irregular. The lower Latin T set holds the broad crossbar and stem through lighter and darker rough marks. Catalogue labels these film stills, not frame sequence or measured speed.",
+    "productionProof": "Pick a native-reviewed word in each language and a shared paper/ink action with no copied lettering. Write each text's legibility invariant and render a plainly readable hold before the expressive material change."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tashkeel.org/volumes/exhibitions/Turning-Point/Catalogue-Turning-Point.pdf#page=49",
+      "accessed": "2026-12-10",
+      "medium": "organizer's exhibit catalogue project text",
+      "notes": "Describes Möbius' parallel photo-based typographic research using manual processes."
+    },
+    {
+      "id": "S2",
+      "url": "https://tashkeel.org/volumes/exhibitions/Turning-Point/Catalogue-Turning-Point.pdf#page=50",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected catalogue plate",
+      "notes": "PDF ordinal 50, top Arabic study and below Latin study; independent stills."
+    },
+    {
+      "id": "S3",
+      "url": "https://tashkeel.org/artists/m%C3%B6bius-design-studio",
+      "accessed": "2026-12-10",
+      "medium": "organizer's artist archive",
+      "notes": "Credits Hadeyeh Badri, Hala Al-Ani and Riem Ibrahim as the founders and describes process-centered research."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The catalogue describes experimenting manually with Arabic and Latin forms before yielding photo-based kinetic type studies. It identifies the specimens as film stills.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One page pairs dark Arabic shapes whose body and white interior evolve across specimens with Latin T shapes whose crossbar and stem remain recognizable at several levels of print distress.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve different script-specific decoding cues while repeating one material change; expressive studies are not evidence of legible animated running typesetting.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "CRE-MOBIUS-DESIGN-STUDIO-SCRIPT-AND-MATERIAL-RESEARCH",
+    "TEC-RTL-SHAPED-REVEAL",
+    "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original pairs as separate layers with a shared effect envelope. Define which connected contours, counters, dots, and marks the selected text requires. Review both early and late recognizable frames with a fluent reviewer and export a plain readable title equivalent.",
+  "limitations": [
+    "One paired page inspected, not animation, duration, motion order, actual material, target-font availability, or user comprehension verified.",
+    "Do not trace or copy the catalogue artwork or derive a font from it."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

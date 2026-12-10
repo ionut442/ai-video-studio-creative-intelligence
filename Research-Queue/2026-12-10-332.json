@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-332",
+  "queue": [
+    {
+      "id": "Q-20261210-332-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+        "CRE-MOBIUS-DESIGN-STUDIO-SCRIPT-AND-MATERIAL-RESEARCH"
+      ],
+      "reason": "Static experimental art evidence; no original local kinetic prototype or language review.",
+      "completionEvidence": "Compare native-reviewed original stable text to material-effect frames at actual crop and size for both scripts."
+    }
+  ]
+}

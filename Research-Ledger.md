@@ -2003,3 +2003,9 @@
 - Added 1 candidate and improved 1. Library total: 602 unique records.
 - Executed three font raster controls and a separate alpha-over proof, then added mid-fade QA to the linked RTL technique.
 - [Batch manifest](Manifests/2026-12-10-331.json) · [Local validation queue](Research-Queue/2026-12-10-331.json)
+
+## CI-20261210-332 · 2026-12-10 · Compare material-led kinetic choices across Arabic and Latin
+
+- Added 2 candidates and improved 0. Library total: 604 unique records.
+- Inspected the paired Möbius catalogue plate, connected the study to script-specific QA, and added a public UAE design discovery route.
+- [Batch manifest](Manifests/2026-12-10-332.json) · [Local validation queue](Research-Queue/2026-12-10-332.json)

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 55,
+  "total": 56,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1968,6 +1968,44 @@
         "https://territorystudio.com/sci-fi-interfaces-and-emerging-technology-3/",
         "https://territorystudio.com/terms/",
         "https://danielhojlund.com/the-martian/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "tashkeel-exhibition-and-artist-archive",
+      "name": "Tashkeel exhibition catalogues and Artist Finder",
+      "url": "https://tashkeel.org/about",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "UAE contemporary art and design",
+        "bilingual typography",
+        "print and installation craft",
+        "experimental moving image"
+      ],
+      "contentCategories": "Public exhibition pages, catalogue PDFs, artist profiles and selected artwork; membership/commerce is separate.",
+      "searchAndFilters": "Start with Artist Finder and exhibition entries, then check catalogue PDFs for attributed project text and images.",
+      "productionCredits": "Use project attribution and current exhibition labels; founder lists represent studio history, not every piece's individual roles.",
+      "writtenEvidence": "Reviewed About, Artist Finder and Turning Point catalogue and studio profile pages.",
+      "visualEvidence": "Directly inspected the Arabic and Latin Kinetic Typeface film-still plates on page ordinal 50.",
+      "audiovisualEvidence": "No material viewed in motion.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official public catalogue API substantiated in targeted public search."
+      },
+      "access": "Referenced reading and stills publicly accessible; no account or fee used. Facilities and commerce have separate access.",
+      "licensing": "Treat public works as viewing references only. The catalogue carries an institutional copyright notice; no third-party art or font redistribution rights established.",
+      "researchValue": "Find regional maker statements and trace physical-to-digital lettering/visual experiments to credited sources.",
+      "limitations": "A PDF still plate cannot establish temporal behavior. No licensing permission, native readability, or asset export inferred.",
+      "evidenceUrls": [
+        "https://tashkeel.org/about",
+        "https://tashkeel.org/artists",
+        "https://tashkeel.org/artists/m%C3%B6bius-design-studio",
+        "https://tashkeel.org/volumes/exhibitions/Turning-Point/Catalogue-Turning-Point.pdf#page=50"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
