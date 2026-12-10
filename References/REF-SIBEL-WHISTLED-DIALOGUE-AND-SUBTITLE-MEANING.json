@@ -1,0 +1,85 @@
+{
+  "id": "REF-SIBEL-WHISTLED-DIALOGUE-AND-SUBTITLE-MEANING",
+  "recordType": "reference",
+  "title": "Sibel: preserve the meaning of language carried by a whistle",
+  "summary": "Çağla Zencirci and Guillaume Giovanetti describe learned whistled dialogue with subtitles representing actual meaning rather than merely labeling the sound.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "semantic audio",
+    "translation provenance",
+    "caption audience"
+  ],
+  "knowledge": {
+    "documented": "The directors describe Damla Sönmez learning with a teacher from the local community and say the whistled lines have the meanings shown by the subtitles. UNESCO separately documents the method as a way to articulate words, not just environmental sound.",
+    "transfer": "Log the intended words and the audience intended to understand them, not just a sound label. Confirm actual meaning and what the shot discloses with fluent reviewers. In the accessibility track preserve relevant acoustic and speaker information without silently spoiling intended ambiguity just because another track translates a later line.",
+    "rights": "Respect this living practice and local authorship; do not generate, transpose or present imitations as authentic. Use a simple invented benign cue system only as a stand-in to test caption roles."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cineuropa.org/en/interview/364603",
+      "accessed": "2026-12-10",
+      "medium": "firsthand directors interview",
+      "notes": "Describes learning process and the author-reported accuracy of subplot dialogue subtitles."
+    },
+    {
+      "id": "S2",
+      "url": "https://ich.unesco.org/en/usl/whistled-language-00658",
+      "accessed": "2026-12-10",
+      "medium": "UNESCO living heritage dossier",
+      "notes": "Describes a method of linguistic communication."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "accessed": "2026-12-10",
+      "medium": "W3C accessibility guidance",
+      "notes": "Distinguishes necessary speech and non-speech sound information."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The directors say the whistled text is meaningful and the subtitles convey that meaning.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C captions preserve both spoken and non-speech information needed to understand content.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A caption pipeline should track communication meaning and audible mode separately, then apply the project's disclosure and accessibility rules.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CAPTION-SOUND-STORY-CUE",
+    "TEC-CAPTION-SEMANTIC-GROUPING",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a staged, low-stakes proof in which consenting performers use an original neutral soft chime as an encoded acknowledgement and a different chime as ambience, with a written legend defining the staged cue. Compare a generic effects-only caption and context-aware treatment. Ask Deaf or hard-of-hearing reviewers and other muted viewers which cue was meaningful and what they understood, without implying equivalence to the whistled language.",
+  "limitations": [
+    "Written sources only. No film or audio playback, subtitle inspection, tacit language instruction or voice recreation was performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

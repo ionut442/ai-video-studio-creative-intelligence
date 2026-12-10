@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-262",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-SIBEL-WHISTLED-DIALOGUE-AND-SUBTITLE-MEANING",
+      "type": "reference",
+      "path": "References/REF-SIBEL-WHISTLED-DIALOGUE-AND-SUBTITLE-MEANING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CAPTION-SOUND-STORY-CUE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-CAPTION-SOUND-STORY-CUE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-CAPTION-SOUND-STORY-CUE"
+  ],
+  "queue": "Research-Queue/2026-12-10-262.json",
+  "schema": "Schemas/record.schema.json"
+}

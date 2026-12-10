@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-262",
+  "queue": [
+    {
+      "id": "Q-20261210-262-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SIBEL-WHISTLED-DIALOGUE-AND-SUBTITLE-MEANING",
+        "TEC-CAPTION-SOUND-STORY-CUE"
+      ],
+      "reason": "Verify meaning/ambient separation and audience disclosure in an original accessibility proof.",
+      "completionEvidence": "Reviewer-confirmed cue log and comprehension without spoilers or loss of necessary meaning."
+    }
+  ]
+}

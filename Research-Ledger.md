@@ -1583,3 +1583,9 @@
 - Added 1 candidate and improved 0. Library total: 534 unique records.
 - Directly compared a muted teaser sample and two visible specimen states; credited both creators and queued an original scale test.
 - [Batch manifest](Manifests/2026-12-10-261.json) · [Local validation queue](Research-Queue/2026-12-10-261.json)
+
+## CI-20261210-262 · 2026-12-10 · Sibel: distinguish dialogue meaning from an acoustic description
+
+- Added 1 candidate and improved 1. Library total: 535 unique records.
+- Firsthand directors and UNESCO documentation, with a cross-linked original caption test. No imitation or playback claims.
+- [Batch manifest](Manifests/2026-12-10-262.json) · [Local validation queue](Research-Queue/2026-12-10-262.json)

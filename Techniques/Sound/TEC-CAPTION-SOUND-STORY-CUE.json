@@ -25,7 +25,8 @@
       "Muted viewer detects the clue without learning the source earlier.",
       "Dialogue and cues both remain readable.",
       "The target player renders the labels at the intended times."
-    ]
+    ],
+    "semanticChannel": "If a production uses a different acoustic carrier for language, a sound-effect label is not a substitute for the translated line. Put verified meaning in the dialogue cue, and add an origin or mode label only where it resolves relevant ambiguity. Separate actual learned language from a deliberately nonsemantic designed signal."
   },
   "sources": [
     {
@@ -60,7 +61,8 @@
   ],
   "relatedIds": [
     "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
-    "PLB-CAPTION-TWO-DELIVERABLES"
+    "PLB-CAPTION-TWO-DELIVERABLES",
+    "REF-SIBEL-WHISTLED-DIALOGUE-AND-SUBTITLE-MEANING"
   ],
   "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
   "implementation": "Make a short original scene with an offscreen clue and later reveal. Compare sound-on viewing with muted captions and record when viewers identify the sound and source.",
@@ -71,5 +73,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
