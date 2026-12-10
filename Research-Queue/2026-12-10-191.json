@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-191",
+  "queue": [
+    {
+      "id": "Q-20261210-191-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ALL-WE-IMAGINE-AS-LIGHT-TRAIN-IN-IMAGE-AND-SOUND"
+      ],
+      "reason": "Only text inspected.",
+      "completionEvidence": "Authorized excerpts with seen, heard and implied manifestations separately tagged."
+    },
+    {
+      "id": "Q-20261210-191-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM"
+      ],
+      "reason": "Owned cart fixture not recorded.",
+      "completionEvidence": "Three level-matched versions with blind orienting and cue-recognition notes."
+    }
+  ]
+}

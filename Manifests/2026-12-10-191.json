@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-191",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ALL-WE-IMAGINE-AS-LIGHT-TRAIN-IN-IMAGE-AND-SOUND",
+      "type": "reference",
+      "path": "References/REF-ALL-WE-IMAGINE-AS-LIGHT-TRAIN-IN-IMAGE-AND-SOUND.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-191.json",
+  "schema": "Schemas/record.schema.json"
+}

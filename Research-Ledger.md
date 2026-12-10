@@ -1157,3 +1157,9 @@
 - Added 1 candidate and improved 1. Library total: 421 unique records.
 - Compared two published pictures and the cinematographer’s firsthand intent; extended the earlier grayscale proof without turning it into an exposure prescription.
 - [Batch manifest](Manifests/2026-12-10-190.json) · [Local validation queue](Research-Queue/2026-12-10-190.json)
+
+## CI-20261210-191 · 2026-12-10 · All We Imagine as Light: change the medium, keep the sense of place
+
+- Added 2 candidates and improved 0. Library total: 423 unique records.
+- Cross-checked Cannes credits and firsthand intent. Added a sound-picture cue variant without making any audio or order claims.
+- [Batch manifest](Manifests/2026-12-10-191.json) · [Local validation queue](Research-Queue/2026-12-10-191.json)

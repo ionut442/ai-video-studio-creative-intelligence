@@ -1,0 +1,77 @@
+{
+  "id": "REF-ALL-WE-IMAGINE-AS-LIGHT-TRAIN-IN-IMAGE-AND-SOUND",
+  "recordType": "reference",
+  "title": "All We Imagine as Light: let a place motif alternate between heard, seen and implied",
+  "summary": "Payal Kapadia describes making the train and its associated spaces recur across picture and sound. A place can retain continuity when its most familiar object is offscreen.",
+  "categories": [
+    "sound design",
+    "editorial geography",
+    "India"
+  ],
+  "dimensions": [
+    "environmental motif",
+    "offscreen presence",
+    "place continuity",
+    "cross-modal cues"
+  ],
+  "knowledge": {
+    "contributors": "Cannes credits Payal Kapadia for directing and writing, and Benjamin Silvestre, Romain Ozanne and Olivier Voisin for sound.",
+    "makerAccount": "Kapadia identifies the train as a recurring idea that can be carried by a ride, the sound or a route to it. She also describes wanting sound to build immersion beyond literal documentation.",
+    "boundary": "The maker speaks to intent and motifs. No statement about recordings, source permissions, sound placement, dialogue audibility, actual transition order or intervals is derived from these accounts."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://povmagazine.com/payal-kapadia-captures-the-heart-of-mumbai-in-all-we-imagine-as-light/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Kapadia describes the train, its sound and the access architecture as facets of a motif."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/all-we-imagine-as-light/",
+      "accessed": "2026-12-10",
+      "medium": "official festival credits",
+      "notes": "Title and sound credits; no clip played."
+    },
+    {
+      "id": "S3",
+      "url": "https://bollyspice.com/payal-kapadia-the-light-is-another-character-and-it-is-an-emotion-in-all-we-imagine-as-light/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Director’s statements on sound and immersion; audio not inspected."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kapadia wished to recur to the train in more than one sense or space.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A meaningful recurrence need not repeat the same composition or audible cue if a viewer recognizes its wider relationship to place.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP",
+    "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small room sequence, establish an ambient source with permission; return to its sound in a different shot and show its adjacent access point separately. Compare the same sequence without cue repetition.",
+  "limitations": [
+    "Written evidence only, no scene, trailer, sound or specific source recording inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM",
+  "recordType": "technique",
+  "title": "Move one place cue between picture and sound rather than repeating the clip",
+  "summary": "An environmental motif can connect scenes through a moving object, the path to it, or a distant sound. Each reuse must preserve orientation without asserting a source the image has not established.",
+  "categories": [
+    "sound editing",
+    "film editing",
+    "production planning"
+  ],
+  "dimensions": [
+    "auditory identity",
+    "image association",
+    "motif schedule",
+    "local context"
+  ],
+  "knowledge": {
+    "fixture": "A fictional, owned maker space with an innocuous rolling cart. Capture one consensual original shot of the cart, one path to the workshop and one distant version of its rhythm, with no identifiable bystanders.",
+    "treatments": [
+      "Establish the source once and make it plainly recognizable.",
+      "Return with the acoustic signature in another room and a believable change of level/perspective. Then show an associated spatial cue without forcing the sound under every appearance.",
+      "Compare exact loop replay, changed carrier, and no reprise with the same durations. Ask what remained the same and whether people mistakenly thought the literal source was visible at every moment."
+    ],
+    "boundary": "For documentary use keep the sound source authentic and labeled; do not make a cut imply synch when it was neither synch nor cleared. Prioritize a recognizable room and spoken line over a decorative recurring cue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://povmagazine.com/payal-kapadia-captures-the-heart-of-mumbai-in-all-we-imagine-as-light/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director craft account",
+      "notes": "The environmental motif motivates this original proof; no sourced audio used."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Varying a recurring cue’s medium can sustain a sense of place without becoming a repetitious effect.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-WE-IMAGINE-AS-LIGHT-TRAIN-IN-IMAGE-AND-SOUND",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET",
+    "TEC-MOTIF-REPRISE-INVARIANT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a timeline cue sheet naming source, distance/perspective, medium and story purpose, then export matched silent and mixed review variants.",
+  "limitations": [
+    "Original fixture not recorded or listened to; no fixed cue timings or volume prescribed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
