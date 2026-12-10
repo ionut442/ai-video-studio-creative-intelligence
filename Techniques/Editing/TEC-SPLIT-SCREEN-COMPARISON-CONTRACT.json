@@ -1,0 +1,76 @@
+{
+  "id": "TEC-SPLIT-SCREEN-COMPARISON-CONTRACT",
+  "recordType": "technique",
+  "title": "Split screen: define what each panel proves",
+  "summary": "Choose between counterfactuals and simultaneous viewpoints before designing the layout or filming coverage.",
+  "categories": [
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "split screen",
+    "viewer attention",
+    "continuity"
+  ],
+  "knowledge": {
+    "beatFields": [
+      "master frame",
+      "panel A source and meaning",
+      "panel B source and meaning",
+      "primary audio",
+      "focus cue",
+      "exit trigger"
+    ],
+    "variants": [
+      "Counterfactual: anchor versions to a common dramatic beat but mark each version’s status.",
+      "Dual performance: synchronize source media if claiming simultaneity; preserve the otherwise missing reaction.",
+      "Sequential fallback: cut between the two if the smallest aspect ratio makes a required cue unreadable."
+    ],
+    "acceptance": [
+      "First-time viewer identifies the difference and each panel’s role.",
+      "Original sync or an explicit reconstruction label supports any claim of simultaneity.",
+      "Necessary cues remain legible in a muted, captioned, phone-sized delivery."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.seattlepi.com/ae/movies/article/Marc-Webb-talks-500-Days-of-Summer-cheesy-vs-1305158.php",
+      "medium": "director interview transcript",
+      "notes": "Marc Webb’s response about the split-screen scene and its preparation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmfesthamburg.de/en/film-info/conversations-with-other-women/",
+      "medium": "official festival programme",
+      "notes": "Synopsis and production credits.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use labels when a counterfactual could be mistaken for a second actual event. With simultaneous viewpoints, avoid making two different visual cues indispensable on the same beat.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-500-DAYS-COUNTERFACTUAL-PANELS",
+    "REF-CONVERSATIONS-DUAL-PERFORMANCE",
+    "TEC-CAPTION-SEMANTIC-GROUPING"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Build a 12-second original fixture. Keep audio, duration and captions stable across parallel and sequential cuts; use first-view responses to compare cue and panel-role errors.",
+  "limitations": [
+    "Fixture duration is a starting point, not a timing from either film. No local fixture rendered."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

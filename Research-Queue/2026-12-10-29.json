@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-29",
+  "queue": [
+    {
+      "id": "Q-20261210-29-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-500-DAYS-COUNTERFACTUAL-PANELS",
+        "REF-CONVERSATIONS-DUAL-PERFORMANCE"
+      ],
+      "reason": "Check panel role, information handoff and audio focus in authorized editions.",
+      "completionEvidence": "Exact editions and locators with separately classified observations."
+    },
+    {
+      "id": "Q-20261210-29-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SPLIT-SCREEN-COMPARISON-CONTRACT"
+      ],
+      "reason": "Test comprehension and caption clearance on original media.",
+      "completionEvidence": "Dual and sequential renders with sync and first-view response logs."
+    }
+  ]
+}

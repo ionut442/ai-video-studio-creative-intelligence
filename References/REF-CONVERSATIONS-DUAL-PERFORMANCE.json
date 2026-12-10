@@ -1,0 +1,57 @@
+{
+  "id": "REF-CONVERSATIONS-DUAL-PERFORMANCE",
+  "recordType": "reference",
+  "title": "Conversations with Other Women: dual performance framing",
+  "summary": "Dual-frame presentation offers access to two sides of an encounter rather than comparing a fantasy with a fact.",
+  "categories": [
+    "editing",
+    "split screen"
+  ],
+  "dimensions": [
+    "performance",
+    "viewpoint"
+  ],
+  "knowledge": {
+    "directorEditor": "Hans Canosa",
+    "screenwriter": "Gabrielle Zevin",
+    "cinematographer": "Steve Yedlin",
+    "comparison": "Complementary viewpoints"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmfesthamburg.de/en/film-info/conversations-with-other-women/",
+      "medium": "official festival programme",
+      "notes": "Synopsis and production credits.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Filmfest Hamburg identifies dual-frame filming and credits Canosa as director and editor, Zevin as screenwriter and Yedlin as cinematographer.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "In an original dual-performance scene, the second panel earns space when it preserves a reaction the principal angle cannot supply.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-500-DAYS-COUNTERFACTUAL-PANELS",
+    "TEC-SPLIT-SCREEN-COMPARISON-CONTRACT"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Shoot an original dialogue exercise with an uninterrupted reaction angle. Test a conventional cut first, then run angles in parallel only over the beat with useful extra information.",
+  "limitations": [
+    "Festival documentation only; no panel switching or sync claim for any individual shot."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

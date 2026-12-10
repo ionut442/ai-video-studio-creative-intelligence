@@ -1,0 +1,56 @@
+{
+  "id": "REF-500-DAYS-COUNTERFACTUAL-PANELS",
+  "recordType": "reference",
+  "title": "(500) Days of Summer: counterfactual comparison",
+  "summary": "Split screen gives competing versions of an encounter a shared viewing surface.",
+  "categories": [
+    "editing",
+    "split screen"
+  ],
+  "dimensions": [
+    "narrative framing",
+    "comparison"
+  ],
+  "knowledge": {
+    "director": "Marc Webb",
+    "comparison": "Expected outcome versus encountered outcome",
+    "transfer": "Plan both versions against the same dramatic beats."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.seattlepi.com/ae/movies/article/Marc-Webb-talks-500-Days-of-Summer-cheesy-vs-1305158.php",
+      "medium": "director interview transcript",
+      "notes": "Marc Webb’s response about the split-screen scene and its preparation.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Webb credits Scott Weber with the expectations-versus-reality idea and describes detailed storyboards and time-constrained performances.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Parallel panels help when the viewer needs to compare an imagined consequence with what actually happened before the first image fades from memory.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CONVERSATIONS-DUAL-PERFORMANCE",
+    "TEC-SPLIT-SCREEN-COMPARISON-CONTRACT"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Give two original versions one unmistakable common anchor. Introduce a difference at that anchor before adding a second.",
+  "limitations": [
+    "Interview text only; no panel placement, sound or timing verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

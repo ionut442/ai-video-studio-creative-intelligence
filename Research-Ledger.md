@@ -185,3 +185,9 @@
 - Added 3 candidates and improved 1. Library total: 133 unique records.
 - Credits cinematography, finishing and colour specialists; separates capture latitude from final luminance and hue. First-person accounts only, direct comparison queued.
 - [Batch manifest](Manifests/2026-12-10-28.json) · [Local validation queue](Research-Queue/2026-12-10-28.json)
+
+## CI-20261210-29 · 2026-12-10 · Split screen: mark what each panel contributes
+
+- Added 3 candidates and improved 0. Library total: 136 unique records.
+- Compares a counterfactual scene with dual-performance framing and adds a controlled editorial test. Written evidence only; direct viewing remains queued.
+- [Batch manifest](Manifests/2026-12-10-29.json) · [Local validation queue](Research-Queue/2026-12-10-29.json)

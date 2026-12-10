@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-29",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-500-DAYS-COUNTERFACTUAL-PANELS",
+      "type": "reference",
+      "path": "References/REF-500-DAYS-COUNTERFACTUAL-PANELS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CONVERSATIONS-DUAL-PERFORMANCE",
+      "type": "reference",
+      "path": "References/REF-CONVERSATIONS-DUAL-PERFORMANCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SPLIT-SCREEN-COMPARISON-CONTRACT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SPLIT-SCREEN-COMPARISON-CONTRACT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-29.json",
+  "schema": "Schemas/record.schema.json"
+}
