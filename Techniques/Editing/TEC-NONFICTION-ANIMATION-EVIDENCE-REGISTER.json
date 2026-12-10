@@ -1,0 +1,75 @@
+{
+  "id": "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER",
+  "recordType": "technique",
+  "title": "Give nonfiction animation an explicit evidence register",
+  "summary": "Define when visuals represent a described memory, provide geographic context, or are recorded material. Use consistent hints and labels without making a polished reconstruction pass for an observed event.",
+  "categories": [
+    "documentary editing",
+    "animation",
+    "production ethics"
+  ],
+  "dimensions": [
+    "source type",
+    "recollection",
+    "drawn reconstruction",
+    "provenance"
+  ],
+  "knowledge": {
+    "registers": [
+      "Recorded material: identify exact source, purpose and relationship to the event.",
+      "First-person recollection: attribute the statement and use approved imagery, avoiding invented factual details.",
+      "Illustrative compression: simplify descriptive gaps rather than filling them with a plausible but unverified face, route or actor.",
+      "Historical context: identify if an archive image shows the actual event, a related place/time or only a general setting."
+    ],
+    "review": [
+      "Have a fresh reviewer classify example scenes without an explanation, then ask what made them decide.",
+      "Keep source disclosure available through translation and cutdown; treat voice and setting as potential identifying details too.",
+      "For actual sensitive stories, agree protective handling with the participant and responsible production team. Animation on its own is not proof of anonymity."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.awn.com/animationworld/jonas-poher-rasmussen-talks-flee",
+      "medium": "firsthand documentary director interview",
+      "notes": "Rasmussen identifies different roles for the animated record, recalled moments and archival context.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.finalcutforreal.dk/flee/",
+      "medium": "producer documentation",
+      "notes": "Corroborates the mixed documentary-animation production context.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes distinct source and style roles, including archive used as context or research.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly testing whether viewers distinguish source categories guards against the full-render-as-recorded assumption.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build a fictional labeled example using original illustration and original filmed context. Compare an unlabeled version with a clearly sourced version, then test whether the audience can tell what was recorded and what is represented.",
+  "limitations": [
+    "No real participant details or original evidence used. Does not provide a complete privacy, risk or production-clearance assessment."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

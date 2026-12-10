@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-107",
+  "queue": [
+    {
+      "id": "Q-20261210-107-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+      ],
+      "reason": "The producer image is not evidence of register switches or sound.",
+      "completionEvidence": "Exact authorized sequence locators and separate description of visually and audibly observed states."
+    },
+    {
+      "id": "Q-20261210-107-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER"
+      ],
+      "reason": "No disclosure or source-recognition test completed.",
+      "completionEvidence": "Fictional example with plain and labeled versions and viewer source-classification results."
+    }
+  ]
+}

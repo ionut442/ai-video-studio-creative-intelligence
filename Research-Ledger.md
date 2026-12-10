@@ -653,3 +653,9 @@
 - Added 2 candidates and improved 0. Library total: 300 unique records.
 - Inspected three LOBO stills and attributed the documented process separately from the visible image. Queued movement stability and original design tests.
 - [Batch manifest](Manifests/2026-12-10-106.json) · [Local validation queue](Research-Queue/2026-12-10-106.json)
+
+## CI-20261210-107 · 2026-12-10 · Flee and nonfiction animation: distinguish memory, testimony and archival context
+
+- Added 2 candidates and improved 0. Library total: 302 unique records.
+- Inspected one producer still and traced firsthand explanations of media roles. Queued scene and evidence-class recognition checks.
+- [Batch manifest](Manifests/2026-12-10-107.json) · [Local validation queue](Research-Queue/2026-12-10-107.json)

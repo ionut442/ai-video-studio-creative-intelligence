@@ -1,0 +1,86 @@
+{
+  "id": "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE",
+  "recordType": "reference",
+  "title": "Flee — distinct visual treatments for interview, memory and context",
+  "summary": "Director Jonas Poher Rasmussen distinguishes interview voices, stylized renderings of recalled events and archival footage used to situate the larger history. One producer still establishes the detailed illustrated register, not the transitions between registers.",
+  "categories": [
+    "documentary editing",
+    "animation",
+    "visual development"
+  ],
+  "dimensions": [
+    "memory",
+    "recorded testimony",
+    "archival context",
+    "identity protection"
+  ],
+  "knowledge": {
+    "illustratedStill": "Producer asset FLEE_still_12.jpg depicts a drawn seated figure, with a large window dividing the cool soft city/bridge backdrop and the sharply drawn foreground.",
+    "makerAccount": {
+      "voice": "Rasmussen reports retaining the actual interview voices while representing the interview with drawn appearances.",
+      "memory": "He describes simplifying the graphical style during some difficult or hard-to-recall passages.",
+      "archive": "He says archival inserts situate the work historically and archival imagery was also used as research for animation."
+    },
+    "limit": "A specific texture is not a credibility score. The still is not attributed to a particular narrative time, location or source beyond the producer's publication."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.awn.com/animationworld/jonas-poher-rasmussen-talks-flee",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Separates voice, graphically simplified sections, archive and decisions around identity.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.finalcutforreal.dk/flee/",
+      "medium": "production company film page",
+      "notes": "Lists production and creative credits including art director Jess Nicholls and animation director Kenneth Ladekjær.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/5719f1128a65e2cccb5d1a04/1612954873232-ET16U800NCSRZDX3NGOD/FLEE_still_12.jpg",
+      "medium": "directly inspected producer-published still",
+      "notes": "Still 12: rendered figure and landscape through the window.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still shows a sharply outlined illustrated character against a softer window view of buildings and a bridge.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Rasmussen describes keeping interview audio, distinguishing difficult memories through visual simplification, and using archive for historical context.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Source distinctions can be preserved without visual literalism; a fully rendered image need not be observational footage.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build a factual illustration brief with explicit source types and identity protection reviewed in advance. Use only a permitted fictional exercise for learning.",
+  "limitations": [
+    "One still and maker testimony; no scene playback, exact cue or anonymization effectiveness assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
