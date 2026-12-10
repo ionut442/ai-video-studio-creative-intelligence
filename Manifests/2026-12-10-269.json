@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-269",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-LAST-SCREENING-PERSONAL-AND-COLLECTIVE-SCREEN",
+      "type": "reference",
+      "path": "References/REF-LAST-SCREENING-PERSONAL-AND-COLLECTIVE-SCREEN.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-269.json",
+  "schema": "Schemas/record.schema.json"
+}

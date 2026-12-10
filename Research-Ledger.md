@@ -1625,3 +1625,9 @@
 - Added 1 candidate and improved 0. Library total: 538 unique records.
 - Executed synthetic frame flag/scale comparisons and FFV1 round-trip readback; preserved a measured output caveat without guessing the cause.
 - [Batch manifest](Manifests/2026-12-10-268.json) · [Local validation queue](Research-Queue/2026-12-10-268.json)
+
+## CI-20261210-269 · 2026-12-10 · Last Screening: design screen attention with reaction before insert
+
+- Added 1 candidate and improved 0. Library total: 539 unique records.
+- Firsthand director context and credited production staff; muted original exercise queued without claiming source shot or audio evidence.
+- [Batch manifest](Manifests/2026-12-10-269.json) · [Local validation queue](Research-Queue/2026-12-10-269.json)

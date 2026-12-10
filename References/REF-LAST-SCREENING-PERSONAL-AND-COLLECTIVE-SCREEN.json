@@ -1,0 +1,67 @@
+{
+  "id": "REF-LAST-SCREENING-PERSONAL-AND-COLLECTIVE-SCREEN",
+  "recordType": "reference",
+  "title": "Last Screening: distinguish collective and personal screen attention",
+  "summary": "Darezhan Omirbayev discusses cinema and personal screens as different parts of ordinary attention, an editorial contrast that need not moralize either medium.",
+  "categories": [
+    "Editing",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "screen scale",
+    "look direction",
+    "audience context"
+  ],
+  "knowledge": {
+    "documented": "In a discussion of his short, Omirbayev distinguishes the encounter with cinema from the small screens that accompany everyday life, without treating new technology itself as a moral problem. East Wind lists Boris Troshev for cinematography, Azamat Altybasov for editing and Kairat Kaiyrbekov for sound.",
+    "transfer": "Composition can distinguish a common off-screen focus from parallel individualized attention before any screen insert. Then an insert earns its place only if it answers a content question that a reaction cannot."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://limiterevista.com/2022/08/12/interview-with-darezhan-omirbayev/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Discussion of personal screens and cinema in Last Screening."
+    },
+    {
+      "id": "S2",
+      "url": "https://eastwind.kz/last-screening/",
+      "accessed": "2026-12-10",
+      "medium": "production company credits",
+      "notes": "Confirms makers and the public synopsis."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Omirbayev talks about personal screens as present-day reality, rather than a technology to condemn.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Show collective versus individual screen attention through reaction and direction before showing the actual images.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SEARCHING-NESTED-SCREEN-CAMERA",
+    "TEC-NONVERBAL-ESSAY-PLACE-AND-GAZE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With consenting performers and invented onscreen materials, shoot the same group first looking to a shared off-camera source and then looking to separate handheld planes. Test a reaction-only cut and a reaction-plus-device insert. Independently ask what people were watching together and where an insert materially changed understanding.",
+  "limitations": [
+    "Written interview and production credits only. No source playback, frame, exact stage position, or soundtrack claim."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

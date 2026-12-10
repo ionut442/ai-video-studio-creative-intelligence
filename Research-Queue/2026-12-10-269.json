@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-269",
+  "queue": [
+    {
+      "id": "Q-20261210-269-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LAST-SCREENING-PERSONAL-AND-COLLECTIVE-SCREEN"
+      ],
+      "reason": "Check whether group direction discloses screen scale prior to a content insert.",
+      "completionEvidence": "Two original cuts and unaided response on shared versus private attention."
+    }
+  ]
+}
