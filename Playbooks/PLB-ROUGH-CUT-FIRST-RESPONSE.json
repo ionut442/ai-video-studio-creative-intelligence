@@ -1,0 +1,87 @@
+{
+  "id": "PLB-ROUGH-CUT-FIRST-RESPONSE",
+  "recordType": "playbook",
+  "title": "Capture first impressions before debating the rough cut",
+  "summary": "Record unprompted audience responses separately from ratings, group influence and proposed fixes.",
+  "categories": [
+    "editing",
+    "production",
+    "screening"
+  ],
+  "dimensions": [
+    "first-pass interpretation",
+    "feedback triage",
+    "revision tracking"
+  ],
+  "knowledge": {
+    "sequence": [
+      "Screen the same version under reasonably consistent conditions",
+      "Collect a short individual account: central action, intended feeling or actual reaction, first moment of lost attention",
+      "Ask focused craft questions next and discuss after responses are saved",
+      "Tag possible causes separately from reported symptoms and change one variable for the next comparison"
+    ],
+    "noteFields": [
+      "version",
+      "beat locator",
+      "viewer symptom",
+      "suspected cause",
+      "counterexample",
+      "change to test",
+      "what success would look like"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://johnaugust.com/2008/test-screening-questionnaires",
+      "medium": "maker's practical write-up",
+      "notes": "August discusses his own screening form and making notes on lag and confusion short and specific.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.frame.io/2017/07/06/successful-test-screening-tips/",
+      "medium": "director's first-person guide",
+      "notes": "Ask specific questions after open feedback and diagnose the intent of the note.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://digital.copcomm.com/i/637797-winter-2016/19",
+      "medium": "editor's trade column",
+      "notes": "Adam Lichtenstein advocates recording individual responses before group conversation.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Practitioners describe collecting brief independent responses, withholding leading questions and interpreting notes instead of deploying a literal fix.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Record disagreements and target audience fit. A small internal viewing is useful for diagnostic hypotheses, not a population survey or a vote.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original or approved private clip; keep source notes private. Pick one editorial question, write neutral prompts, and save open response before asking about its suspected cause. Compare revisions using equivalent questions and the same version metadata.",
+  "limitations": [
+    "No actual test or external recipient contacted.",
+    "Do not assume generic feedback validates accessibility or market appeal."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

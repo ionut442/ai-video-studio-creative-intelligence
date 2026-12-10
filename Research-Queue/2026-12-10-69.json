@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-69",
+  "queue": [
+    {
+      "id": "Q-20261210-69-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ROUGH-CUT-FIRST-RESPONSE",
+        "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION"
+      ],
+      "reason": "Feedback collected after group discussion cannot establish clean first impressions.",
+      "completionEvidence": "Two versions, fixed neutral prompts, independent beat-located notes, and one deliberate orientation revision."
+    }
+  ]
+}

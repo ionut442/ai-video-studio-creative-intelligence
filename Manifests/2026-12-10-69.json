@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-69",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "PLB-ROUGH-CUT-FIRST-RESPONSE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ROUGH-CUT-FIRST-RESPONSE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CURIOSITY-VERSUS-LOST-ORIENTATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-69.json",
+  "schema": "Schemas/record.schema.json"
+}

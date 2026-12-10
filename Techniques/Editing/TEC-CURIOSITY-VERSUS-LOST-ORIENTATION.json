@@ -1,0 +1,70 @@
+{
+  "id": "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION",
+  "recordType": "technique",
+  "title": "Distinguish a mystery viewers want solved from a scene they cannot follow",
+  "summary": "Test whether the viewer can state the current action and remaining question before adding explanation.",
+  "categories": [
+    "editing",
+    "story rhythm"
+  ],
+  "dimensions": [
+    "productive ambiguity",
+    "orientation",
+    "viewer expectation"
+  ],
+  "knowledge": {
+    "desired": "Viewer understands the immediate action but wants a specific answer.",
+    "failure": "Viewer cannot identify the active objective or scene relationship and has no clear question to carry forward.",
+    "revisionOptions": [
+      "Add the smallest orienting cue without revealing the answer",
+      "Move one clue earlier",
+      "Remove an irrelevant clue that suggests an accidental question"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://johnaugust.com/2016/scriptnotes-ep-269-mystery-vs-confusion-transcript",
+      "medium": "first-person filmmaker podcast transcript",
+      "notes": "John August discusses test-screen questions used to separate productive mystery from friction.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.frame.io/2017/07/06/successful-test-screening-tips/",
+      "medium": "director's first-person guide",
+      "notes": "Ask specific questions after open feedback and diagnose the intent of the note.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "August explains that he asked about bad confusion to avoid removing intentional uncertainty, and Baranovsky recommends looking beyond generic notes about confusion.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Ask for a verb and an unresolved question, not an overall clarity score. If the verb is shared and the question is specific, keep ambiguity unless another objective fails.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ROUGH-CUT-FIRST-RESPONSE",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create versions with no extra cue and with one extra cue. Ask separately what just happened, what the viewer wants to find out, and when they stopped trusting the thread. Compare the same sequence locally, without leading viewers to identify the intended twist.",
+  "limitations": [
+    "Orientation check is an original QA proposal; no result or requirement about audience unanimity.",
+    "No project footage used."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

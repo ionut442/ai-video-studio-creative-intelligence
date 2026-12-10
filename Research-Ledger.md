@@ -425,3 +425,9 @@
 - Added 3 candidates and improved 0. Library total: 239 unique records.
 - Read Adobe and Netflix technical docs. Separated effect dither, conversion, compression and metric triage. No commands or test chart executed. Next: rotate camera and motion references.
 - [Batch manifest](Manifests/2026-12-10-68.json) · [Local validation queue](Research-Queue/2026-12-10-68.json)
+
+## CI-20261210-69 · 2026-12-10 · Rough-cut feedback and productive uncertainty
+
+- Added 2 candidates and improved 0. Library total: 241 unique records.
+- Used firsthand screening practices to separate independent reader symptoms from fixes and curiosity from lost orientation. No screening conducted. Next: rotate into more visual reference comparisons.
+- [Batch manifest](Manifests/2026-12-10-69.json) · [Local validation queue](Research-Queue/2026-12-10-69.json)
