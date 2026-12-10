@@ -1,0 +1,84 @@
+{
+  "id": "REF-DIATIPO-SP23-EXPANSION-WITH-TWO-MODULES",
+  "recordType": "reference",
+  "title": "DiaTipo São Paulo 2023: build an expandable letterform from a tiny module set",
+  "summary": "Cyla Costa Studio describes expansion from squares and quarter circles. The published poster band and photographed objects demonstrate a shared grammar used at different densities and scales.",
+  "categories": [
+    "kinetic typography reference",
+    "event identity",
+    "Brazil"
+  ],
+  "dimensions": [
+    "letterform modules",
+    "density",
+    "product scale",
+    "readable identity"
+  ],
+  "knowledge": {
+    "contributors": "Cyla Costa Studio lists Cyla Costa for concept/execution and Daniel Duda for motion design. The official event site establishes the 2023 edition.",
+    "locators": "Maker portfolio: saturated red/green/pink modular band against dark background near the opening gallery; paired gallery photograph of participant with print/badge and adjacent diagonal textile close-up further down.",
+    "comparison": "The digital graphic uses expanded bands that can become personal visual expression, while the badge separates a small graphic header from text. The textile photograph can carry a larger density of bars and rounded details without serving as a schedule.",
+    "transfer": "Design a fixed contour or seam for one original letter group and distribute density by object function. Stop before functional type becomes pattern."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cylacosta.com/projects/dtsp23",
+      "accessed": "2026-12-10",
+      "medium": "primary case and two separately inspected gallery examples",
+      "notes": "Maker states two base shapes and gradients; two static page captures interpreted independently."
+    },
+    {
+      "id": "S2",
+      "url": "https://2023.diatiposp.com/",
+      "accessed": "2026-12-10",
+      "medium": "organizer’s archive for the edition",
+      "notes": "Verifies event edition and editorial venue context; no program media inspected."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The wide graphic band shows columns of coloured rectangular strokes with repeated rounded quarter-like edges and dark negative spaces.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The paired photographs show a small coloured badge header above a narrow text block and larger, dense red, teal and pink geometry across light textile.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio attributes the visual grammar to squares and quarter circles with gradients, organized around expansion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Small identity type and larger decorative applications can share a constructive vocabulary without sharing visual density.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MODULAR-DENSITY-STATE",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small event, build a family from two own shapes. Reserve a density limit for the schedule; let the hero expand or tile; print or render a grayscale and narrow delivery proof.",
+  "limitations": [
+    "Two discrete page compositions only; no motion playback, frame sampling, gradients quantified or asset rights asserted. The gallery contains additional unseen assets."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

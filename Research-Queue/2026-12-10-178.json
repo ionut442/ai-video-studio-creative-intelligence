@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-178",
+  "queue": [
+    {
+      "id": "Q-20261210-178-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DIATIPO-SP23-EXPANSION-WITH-TWO-MODULES"
+      ],
+      "reason": "Only discrete webpage samples observed.",
+      "completionEvidence": "Authorized motion asset showing whether core strokes remain stable under expansion."
+    },
+    {
+      "id": "Q-20261210-178-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MODULAR-DENSITY-STATE"
+      ],
+      "reason": "No original shape family built.",
+      "completionEvidence": "Matched dense versus sparse title and badge with size, grayscale and read-core checks."
+    }
+  ]
+}

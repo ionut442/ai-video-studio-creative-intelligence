@@ -23,7 +23,8 @@
       "Dense-to-sparse subtraction revealing the strongest form",
       "Keep density unchanged as a control"
     ],
-    "failure": "If the dense state turns into a new texture, enlarge spacing or retire peripheral modules before animating."
+    "failure": "If the dense state turns into a new texture, enlarge spacing or retire peripheral modules before animating.",
+    "typeDensityProof": "Keep each critical glyph’s opening and dominant stem readable at the smallest size. Allow add-on modules outside a designated reading core at hero scale, and give the smallest badge a lower cap on participating modules."
   },
   "sources": [
     {
@@ -53,6 +54,13 @@
       "medium": "filmmaker interview",
       "notes": "Hallée describes pen-and-paper sequencing, simultaneous audio/visual prototyping, shared transforms and beat-frame alignment.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://cylacosta.com/projects/dtsp23",
+      "accessed": "2026-12-10",
+      "medium": "maker case and directly inspected public display and badge/textile image samples",
+      "notes": "Two base shapes, multiple density roles and printed artifacts."
     }
   ],
   "observations": [
@@ -76,12 +84,20 @@
       "classification": "proposed_interpretation",
       "claim": "Use a change in occupied space as the primary signal and hold color constant in a first experiment.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare two vocabularies with identical module geometry: one density grows around the reading core; the other compresses the core until it risks becoming ornament.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
     "REF-RENAUD-HALLEE-PLUS",
     "TEC-IDENTITY-STATE-GATES",
-    "TEC-SHAPE-MORPH"
+    "TEC-SHAPE-MORPH",
+    "REF-DIATIPO-SP23-EXPANSION-WITH-TWO-MODULES"
   ],
   "licensing": "Public research links and original analysis. No underlying media, scripts, artwork or fonts recreated or licensed by inclusion.",
   "implementation": "Animate rail-to-grid and grid-to-rail with original modules. Test the center of attention at small size, with sound off, before adding secondary rhythm.",
@@ -92,5 +108,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

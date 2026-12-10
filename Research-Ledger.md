@@ -1079,3 +1079,9 @@
 - Added 2 candidates and improved 0. Library total: 403 unique records.
 - Compared two published compositions with firsthand camera and design accounts; queued a controlled foreground-versus-grade fixture.
 - [Batch manifest](Manifests/2026-12-10-177.json) · [Local validation queue](Research-Queue/2026-12-10-177.json)
+
+## CI-20261210-178 · 2026-12-10 · DiaTipo São Paulo: expand the pattern without shrinking the reading core
+
+- Added 1 candidate and improved 1. Library total: 404 unique records.
+- Compared first-party identity applications and maker documentation; extended modular-density QA to a small functional type role.
+- [Batch manifest](Manifests/2026-12-10-178.json) · [Local validation queue](Research-Queue/2026-12-10-178.json)
