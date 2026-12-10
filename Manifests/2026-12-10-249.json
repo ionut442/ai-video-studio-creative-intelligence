@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-249",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-TURIN-HORSE-REPEATED-SCORE-AND-ENVIRONMENT-LEAD",
+      "type": "reference",
+      "path": "References/REF-TURIN-HORSE-REPEATED-SCORE-AND-ENVIRONMENT-LEAD.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REPEAT-A-SCENE-SWAP-SOUND-LEAD-NOT-LEVEL",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-REPEAT-A-SCENE-SWAP-SOUND-LEAD-NOT-LEVEL.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-249.json",
+  "schema": "Schemas/record.schema.json"
+}

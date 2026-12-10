@@ -1505,3 +1505,9 @@
 - Added 1 candidate and improved 1. Library total: 519 unique records.
 - Read filmmaker and restoration interviews and updated the color-script tool with a succession/alternate-context check. No media or colors measured.
 - [Batch manifest](Manifests/2026-12-10-248.json) · [Local validation queue](Research-Queue/2026-12-10-248.json)
+
+## CI-20261210-249 · 2026-12-10 · The Turin Horse: vary environmental and musical leads without replaying the same mix
+
+- Added 2 candidates and improved 0. Library total: 521 unique records.
+- Read firsthand director/composer reports and added an original repeated-action mix proof. No source audio or video played.
+- [Batch manifest](Manifests/2026-12-10-249.json) · [Local validation queue](Research-Queue/2026-12-10-249.json)

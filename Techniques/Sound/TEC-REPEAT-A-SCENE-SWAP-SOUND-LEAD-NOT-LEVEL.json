@@ -1,0 +1,68 @@
+{
+  "id": "TEC-REPEAT-A-SCENE-SWAP-SOUND-LEAD-NOT-LEVEL",
+  "recordType": "technique",
+  "title": "Vary which sound leads a repeated action instead of making it louder",
+  "summary": "Keep the recognizable visual repeat and change the mix relationship, arrangement or perceived source. Name the new listening purpose before changing gain.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "repetition",
+    "arrangement",
+    "priority"
+  ],
+  "knowledge": {
+    "exercise": [
+      "Use the same owned video of an ordinary repeated gesture and one quiet environmental recording.",
+      "Make three independently reviewable versions: environment leads, sparse original motif leads, and a single contact leads. Keep duration and dialogue legibility comparable.",
+      "Compare at matched comfortable playback and silent picture. Document whether changing role, instrument density or pause made a previously unimportant detail understandable."
+    ],
+    "pass": "Reviewer identifies the same repeated act but hears a newly intentional focus on each recurrence without needing a loudness increase."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/this-definitely-closing-movie-because-i-collected-everything-bela-tarr-his-final-film-turin-horse",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Tarr discusses music and noise as collaborators, sometimes exposed, absent or returning."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.hammertonail.com/interviews/a-conversation-with-bela-tarr-the-turin-horse/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director Q&A",
+      "notes": "Tarr describes reducing the music arrangement and varying it against the environmental track."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Tarr describes using different combinations of wind/noise and instruments across the film’s sound flow.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Testing lead-role changes at comparable listening level disentangles new meaning from simple gain escalation.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TURIN-HORSE-REPEATED-SCORE-AND-ENVIRONMENT-LEAD",
+    "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS",
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a short original staged edit, keep all stems and a role map, and audition the repeat in three variants before fixing what is loudest in the final mix.",
+  "limitations": [
+    "Original listening test unrun; no content copied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

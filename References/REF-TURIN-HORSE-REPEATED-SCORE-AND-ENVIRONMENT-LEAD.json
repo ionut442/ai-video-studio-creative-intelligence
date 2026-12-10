@@ -1,0 +1,81 @@
+{
+  "id": "REF-TURIN-HORSE-REPEATED-SCORE-AND-ENVIRONMENT-LEAD",
+  "recordType": "reference",
+  "title": "The Turin Horse: repeat the world while changing what leads the soundtrack",
+  "summary": "Béla Tarr describes wind, partial music arrangements and other sound changing prominence in a story structured around recurrence.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "environment and music",
+    "repetition",
+    "dynamic arrangement"
+  ],
+  "knowledge": {
+    "documented": "Tarr describes working with Mihály Víg and sound colleagues to create a shifting relationship. In separate accounts he notes neither one component nor a full arrangement leads at every point.",
+    "scope": "The interview frames this as ongoing variation in a repeated world. It does not establish exact signal levels, number of repetitions or cue transitions.",
+    "transfer": "Keep the scene’s repeated action the same and explore whether the environmental bed, a restrained motif or a silence leads the next recurrence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/this-definitely-closing-movie-because-i-collected-everything-bela-tarr-his-final-film-turin-horse",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Tarr discusses music and noise as collaborators, sometimes exposed, absent or returning."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.hammertonail.com/interviews/a-conversation-with-bela-tarr-the-turin-horse/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director Q&A",
+      "notes": "Tarr describes reducing the music arrangement and varying it against the environmental track."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.siff.com/english/content?aid=101260620131839838006494044622853270",
+      "accessed": "2026-12-10",
+      "medium": "festival masterclass report with firsthand composer comments",
+      "notes": "Mihály Víg describes environmental sound as an important compositional element."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Tarr says the balance between environmental noise and music changes and that some moments use a reduced instrumentation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Víg discusses environmental noise as part of the sound world rather than merely background.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Varying role rather than volume may make the audience experience repeated action as progression rather than recycled footage.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-REPEAT-A-SCENE-SWAP-SOUND-LEAD-NOT-LEVEL",
+    "PLB-ENVIRONMENT-FIRST-SCORE-SPOTTING",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Practice on a harmless owned routine with a soft room or fan recording. Alternate environmental lead, quiet motif lead and matched transient lead while keeping vantage and comfortable level stable.",
+  "limitations": [
+    "Written sources only; no film or sound played, and no recreating physical conditions or the original score."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-249",
+  "queue": [
+    {
+      "id": "Q-20261210-249-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TURIN-HORSE-REPEATED-SCORE-AND-ENVIRONMENT-LEAD",
+        "TEC-REPEAT-A-SCENE-SWAP-SOUND-LEAD-NOT-LEVEL"
+      ],
+      "reason": "Check whether perceived focus changes at stable playback levels.",
+      "completionEvidence": "Three original versions, retained stems and independent role/recognition notes."
+    }
+  ]
+}
