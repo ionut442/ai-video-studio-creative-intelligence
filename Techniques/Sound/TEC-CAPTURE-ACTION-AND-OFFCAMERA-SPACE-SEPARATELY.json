@@ -1,0 +1,67 @@
+{
+  "id": "TEC-CAPTURE-ACTION-AND-OFFCAMERA-SPACE-SEPARATELY",
+  "recordType": "technique",
+  "title": "Capture off-camera space as a separate editorial choice",
+  "summary": "In a staged scene with a recognizable background, preserve what the character does and what the room does as distinguishable sources that can be shaped independently.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "sound coverage",
+    "blocking",
+    "perspective continuity"
+  ],
+  "knowledge": {
+    "exercise": [
+      "Plan a close and a wide take of an original consenting performer. Capture a clearly identified offscreen activity in an authorized quiet location plus a matching room bed.",
+      "Compare effects anchored to the person, one environment cue and unchanged recording for the edit. Do not mix multiple mics of the same foreground automatically; check phase and delay if combining sources.",
+      "Mark whether an off-camera event is chronological, staged sound or general ambience. Keep other voices protected."
+    ],
+    "review": "At matched comfortable levels, ask what changed off-screen and whether the viewer still understands the line. Compare across shot size and one alternate cut."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmmenu.wordpress.com/2014/11/10/interviu-dana-bunescu/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Romanian editor/sound designer interview",
+      "notes": "Dana Bunescu describes Fleancu capturing foreground and behind-camera activity separately and discusses the rough sound pass."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.icr.ro/pagini/felicia-inainte-de-toate",
+      "accessed": "2026-12-10",
+      "medium": "Romanian Cultural Institute screening and credits",
+      "notes": "Confirms Dana Bunescu as editor and Constantin Fleancu for sound."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bunescu describes the sound team capturing two areas of attention and handing editing more usable choices.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Nested foreground/space listening tests can catch an impressive ambience that unintentionally changes scene action.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FELICIA-FOREGROUND-AND-OFFCAMERA-SOUND-OPTIONS",
+    "RES-TRANSOM-ROOM-TONE-HANDOFF",
+    "TEC-ADR-MATCH-ROOM-BEFORE-LONG-TAIL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original scene with two coverage sizes and separate off-screen recordings, then deliver an early two-track sound sketch and annotated alternative locations of the designed cue.",
+  "limitations": [
+    "Proposed rehearsal unrun. Does not require gathering ambient sound in real transit or public spaces."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

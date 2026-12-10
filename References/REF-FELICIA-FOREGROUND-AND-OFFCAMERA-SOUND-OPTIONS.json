@@ -1,0 +1,73 @@
+{
+  "id": "REF-FELICIA-FOREGROUND-AND-OFFCAMERA-SOUND-OPTIONS",
+  "recordType": "reference",
+  "title": "Felicia, înainte de toate: capture the action and what happens behind the camera",
+  "summary": "Dana Bunescu describes having useful production sound options in a busy airport setting because the sound team listened to what was behind the lens as well as what was in front.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "location sound",
+    "foreground versus offscreen",
+    "editorial sound sketch"
+  ],
+  "knowledge": {
+    "documented": "Bunescu recalls separate boom attention to on-screen activity and the space behind the camera. The ICR listing credits Bunescu for editing and Constantin Fleancu for sound. Her description does not establish exact routing in the final mix.",
+    "roughCut": "Bunescu describes incorporating an early sound sketch even when not responsible for finish. It can expose rhythmic problems and continuity between coverage sizes while pickups are achievable.",
+    "transfer": "Collect a stable base and distinguish a nearby performance from background activity with clear roles. Then choose which space matters in a given cut instead of letting whatever bleeds into one dialogue take determine it."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmmenu.wordpress.com/2014/11/10/interviu-dana-bunescu/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Romanian editor/sound designer interview",
+      "notes": "Dana Bunescu describes Fleancu capturing foreground and behind-camera activity separately and discusses the rough sound pass."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.icr.ro/pagini/felicia-inainte-de-toate",
+      "accessed": "2026-12-10",
+      "medium": "Romanian Cultural Institute screening and credits",
+      "notes": "Confirms Dana Bunescu as editor and Constantin Fleancu for sound."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bunescu describes foreground and off-camera coverage during airport filming and says it provided useful material for sound editing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The production roles are separately listed by ICR.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Source-role alternatives can keep editorial options available without making off-camera sound constant or distractingly literal.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CAPTURE-ACTION-AND-OFFCAMERA-SPACE-SEPARATELY",
+    "PLB-DIALOGUE-RESCUE-PICKUP-WINDOW",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a consented, quiet mock counter scene. Record a performer, planned offscreen movement and a neutral hold independently. Make a picture-cut pass with a readable voice and compare how off-camera alternatives affect the sense of place.",
+  "limitations": [
+    "Written sources only. No film or sound played, no recordings of airports or bystanders, and no reconstruction of the original mic setup."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

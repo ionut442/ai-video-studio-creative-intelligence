@@ -1457,3 +1457,9 @@
 - Added 2 candidates and improved 0. Library total: 507 unique records.
 - Added Romanian animation craft from two firsthand interviews and distributor credits; queued a small continuity and integration proof.
 - [Batch manifest](Manifests/2026-12-10-240.json) · [Local validation queue](Research-Queue/2026-12-10-240.json)
+
+## CI-20261210-241 · 2026-12-10 · Felicia: give foreground and off-camera sound separate editorial roles
+
+- Added 2 candidates and improved 0. Library total: 509 unique records.
+- Consulted Dana Bunescu’s Romanian interview and ICR credits; queued a consented capture/rough-edit comparison without direct listening claims.
+- [Batch manifest](Manifests/2026-12-10-241.json) · [Local validation queue](Research-Queue/2026-12-10-241.json)

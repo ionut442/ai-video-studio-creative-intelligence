@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-241",
+  "queue": [
+    {
+      "id": "Q-20261210-241-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FELICIA-FOREGROUND-AND-OFFCAMERA-SOUND-OPTIONS",
+        "TEC-CAPTURE-ACTION-AND-OFFCAMERA-SPACE-SEPARATELY"
+      ],
+      "reason": "Check foreground intelligibility and scene space across shot sizes.",
+      "completionEvidence": "Original takes and editable role-labelled ambience alternatives, plus matched listening notes."
+    }
+  ]
+}
