@@ -1913,3 +1913,9 @@
 - Added 2 candidates and improved 1. Library total: 586 unique records.
 - Added a credited Mizero craft profile and a materially grounded visual grammar, then linked both to the inspected film reference.
 - [Batch manifest](Manifests/2026-12-10-316.json) · [Local validation queue](Research-Queue/2026-12-10-316.json)
+
+## CI-20261210-317 · 2026-12-10 · Study quieter scenes that first establish an audible space
+
+- Added 2 candidates and improved 0. Library total: 588 unique records.
+- Added a detailed Normal People case and a role-specific sound-design profile with an original playback test.
+- [Batch manifest](Manifests/2026-12-10-317.json) · [Local validation queue](Research-Queue/2026-12-10-317.json)

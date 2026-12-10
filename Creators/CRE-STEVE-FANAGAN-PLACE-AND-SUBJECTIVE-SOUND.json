@@ -1,0 +1,106 @@
+{
+  "id": "CRE-STEVE-FANAGAN-PLACE-AND-SUBJECTIVE-SOUND",
+  "recordType": "creator",
+  "title": "Steve Fanagan: location detail as the baseline for subjective sound",
+  "summary": "A role-specific profile linking Fanagan's preproduction capture and subjective shaping across Normal People and The Quiet Girl.",
+  "categories": [
+    "creator profile",
+    "sound design",
+    "mixing"
+  ],
+  "dimensions": [
+    "repeatable location inventory",
+    "subjective geography",
+    "collaborative early temp sound"
+  ],
+  "knowledge": {
+    "creditedWork": [
+      {
+        "title": "Normal People",
+        "roles": "sound design, supervising sound editing, sound re-recording mix",
+        "study": "Location capture supplied early to picture; withdraw broad space when attention narrows."
+      },
+      {
+        "title": "The Quiet Girl",
+        "roles": "sound design and supervision/re-recording per portfolio",
+        "study": "Build different exterior-permeability rules for two homes rather than assuming locations sound alike."
+      }
+    ],
+    "brief": "Before asking for a more immersive mix, say which environmental cues should enter the room, which stay outside, and what the character stops noticing during the beat.",
+    "relationship": "Role-specific sources distinguish the sound designer's written account from director observations and location recording contributions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.martincarr.co.uk/?p=722",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Documents Fanagan's process on Normal People and collaboration with other sound and picture contributors."
+    },
+    {
+      "id": "S2",
+      "url": "https://steve-fanagan.squarespace.com/filmcredits",
+      "accessed": "2026-12-10",
+      "medium": "creator credit ledger",
+      "notes": "Lists the specific sound roles for both works."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.berlinale.de/en/2022/programme/202204521.html",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Corroborates The Quiet Girl sound design credit."
+    },
+    {
+      "id": "S4",
+      "url": "https://moveablefest.com/colm-bairead-quiet-girl/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Bairéad describes designing different aural identities for homes. Use official credit spelling."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fanagan credits his work in sound design, supervision and re-recording on both cited works, and describes early project-specific recording on Normal People.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "In The Quiet Girl, the director describes different relationships between room and outside sounds as a point of view choice.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Write a two-axis sound brief: what the location actually contributes and what the character attends to. Develop and review the axes independently.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original scene, capture or synthesize an unobtrusive empty-room tone, a harmless exterior source and a room response. Supply isolated role-labeled stems to picture and compare physical versus attention-led treatment before mix approval.",
+  "limitations": [
+    "Selected professional roles only, not an exhaustive profile or any claim of direct listening or collaboration here.",
+    "No assets reused, no interviews commissioned and no field recordings made."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

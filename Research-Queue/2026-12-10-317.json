@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-317",
+  "queue": [
+    {
+      "id": "Q-20261210-317-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+        "CRE-STEVE-FANAGAN-PLACE-AND-SUBJECTIVE-SOUND"
+      ],
+      "reason": "Workflow from firsthand testimony; no listening validation.",
+      "completionEvidence": "Fixed picture and speech gain, establish-first vs constant-room stems, and listener notes on attention/geography at the chosen beat."
+    },
+    {
+      "id": "Q-20261210-317-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION"
+      ],
+      "reason": "Examples are reported by a maker, not auditioned here.",
+      "completionEvidence": "If a lawful and actually corresponding excerpt is available, log the location-to-attention boundary as heard without inferring settings."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+  "recordType": "reference",
+  "title": "Normal People: establish a room before withdrawing its sound",
+  "summary": "Steve Fanagan describes recording location detail for editorial reuse and gradually narrowing an established acoustic world to the details of an exchange.",
+  "categories": [
+    "sound design",
+    "editing",
+    "episodic drama"
+  ],
+  "dimensions": [
+    "environmental baseline",
+    "attention-led subtraction",
+    "production sound library"
+  ],
+  "knowledge": {
+    "sequence": [
+      "Establish outside place cues and interior size while the audience has time to learn them.",
+      "Withdraw some environment and shorten the perceived reflections as attention moves closer to the performers.",
+      "Keep a thin neutral foundation and a recognizable detail instead of treating quieter as completely silent."
+    ],
+    "scaleChoice": "Do not confuse a change in perceived attention with an acoustic event such as a door closing. Distinguish an intentional subjective departure from a continuity defect, and let either be reviewed separately.",
+    "handoff": "Fanagan recounts cataloging project-specific location sounds early and sharing them with picture editorial, so the baseline was available well before final mixing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.martincarr.co.uk/?p=722",
+      "accessed": "2026-12-10",
+      "medium": "firsthand sound designer interview",
+      "notes": "Fanagan describes early location capture, differing properties of homes, and creating space for an exchange by narrowing exterior cues and apparent reflections."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.stevefanagan.com/normal-people/",
+      "accessed": "2026-12-10",
+      "medium": "sound designer project page",
+      "notes": "Confirms his design, editing and mix attribution and links to creative context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fanagan recorded project-specific location audio early and supplied organized material to picture editors and sound crew.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Fanagan describes establishing outside sounds and interior reflections before withholding broad environmental information to give attention to finer details.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try changing sound-world width and tails at fixed dialogue level before compressing or boosting a private exchange; the contrast depends on the viewer having learned an earlier baseline.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "CRE-STEVE-FANAGAN-PLACE-AND-SUBJECTIVE-SOUND",
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original scene about passing a note across a room, mix an establish-and-withdraw version and a consistently quiet comparison. Keep picture, speech gain, key beat and total duration fixed. Track when listeners feel attention tighten and whether they think physical geography changed.",
+  "limitations": [
+    "Firsthand testimony, no audition of the original scenes, actual reverb times or DSP settings.",
+    "Test in an original harmless scene, not by replicating a performance or using actual production assets."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

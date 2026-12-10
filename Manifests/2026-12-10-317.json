@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-317",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "creator": 1
+  },
+  "records": [
+    {
+      "id": "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+      "type": "reference",
+      "path": "References/REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION.json",
+      "version": 1
+    },
+    {
+      "id": "CRE-STEVE-FANAGAN-PLACE-AND-SUBJECTIVE-SOUND",
+      "type": "creator",
+      "path": "Creators/CRE-STEVE-FANAGAN-PLACE-AND-SUBJECTIVE-SOUND.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-317.json",
+  "schema": "Schemas/record.schema.json"
+}
