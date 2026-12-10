@@ -1,0 +1,68 @@
+{
+  "id": "PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION",
+  "recordType": "playbook",
+  "title": "Stress-test an oral-history draft with two independent review lenses",
+  "summary": "Review the same short assembly for newcomer comprehension and for provenance accuracy. Keep conflicting responses visible instead of flattening them into an approval score.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "documentary editing",
+    "historical orientation",
+    "draft acceptance"
+  ],
+  "knowledge": {
+    "exercise": "Use owned interview takes or volunteer actors in a fictional local history. Insert one genuine-in-fiction timeline point, a later recollection and an abstract illustration without claiming a nonexistent archival record.",
+    "review": [
+      "Ask a new viewer to reconstruct event order and identify what was recollected, sourced or illustrated.",
+      "Ask the fact/consent reviewer to match the claimed facts with the original take, source slate or disclosure and identify any statement distorted by the sequence.",
+      "Track findings separately: timeline confusion, attribution/rights concern, aesthetic preference and edit fix. Recheck a shortened cut specifically for source-label visibility."
+    ],
+    "gate": "Repair a wrong factual impression before adjusting visual polish; if a provenance distinction continues to disappear at normal playback, change the design, not just the end-credit note."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://whenwomenspeakfilm.com/faqs/",
+      "accessed": "2026-12-10",
+      "medium": "film project’s production FAQ",
+      "notes": "Describes history timelines, illustrative animation, location/time sound and an advanced cut workshop across stakeholder groups."
+    },
+    {
+      "id": "S2",
+      "url": "https://act.uni-freiburg.de/en/what-we-are-doing-1/news-1/interview-with-ghanaian-filmmaker-aseye-tamakloe-when-women-speak?set_language=en",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Tamakloe explains using historical footage, animation, stills, sound and music to structure dense testimony."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production used timelines to reach audiences unfamiliar with the history and held draft screenings with multiple stakeholder groups.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate chronology and provenance prompts reveal errors that a single overall reaction can hide.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Run both review lenses on a 45-second owned draft. Maintain the source-role map; re-cut the one most commonly misunderstood beat and repeat the same prompts with someone who has not seen the first version.",
+  "limitations": [
+    "Proposed test not run. Do not contact this film’s participants or reuse its archive for the exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

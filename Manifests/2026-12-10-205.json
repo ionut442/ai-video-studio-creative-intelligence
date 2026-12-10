@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-205",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES",
+      "type": "reference",
+      "path": "References/REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION",
+      "type": "playbook",
+      "path": "Playbooks/PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-205.json",
+  "schema": "Schemas/record.schema.json"
+}

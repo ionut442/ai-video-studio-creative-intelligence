@@ -1241,3 +1241,9 @@
 - Added 1 candidate and improved 1. Library total: 444 unique records.
 - Reviewed the title designer’s process account, three public process boards and production credits. Added in-context acceptance to the existing title material technique.
 - [Batch manifest](Manifests/2026-12-10-204.json) · [Local validation queue](Research-Queue/2026-12-10-204.json)
+
+## CI-20261210-205 · 2026-12-10 · When Women Speak: give timeline, archive and illustration different jobs
+
+- Added 2 candidates and improved 0. Library total: 446 unique records.
+- Added a documented Ghanaian oral-history case and a two-lens draft review fixture. Written sources only; no film or sound played.
+- [Batch manifest](Manifests/2026-12-10-205.json) · [Local validation queue](Research-Queue/2026-12-10-205.json)

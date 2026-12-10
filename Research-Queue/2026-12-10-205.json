@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-205",
+  "queue": [
+    {
+      "id": "Q-20261210-205-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES",
+        "PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION"
+      ],
+      "reason": "Check that unfamiliar viewers and source reviewers can independently distinguish story order from evidence.",
+      "completionEvidence": "Annotated draft, separate review notes and corrected cut with provenance intact."
+    }
+  ]
+}

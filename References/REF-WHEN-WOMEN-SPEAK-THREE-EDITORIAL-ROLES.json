@@ -1,0 +1,78 @@
+{
+  "id": "REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES",
+  "recordType": "reference",
+  "title": "When Women Speak: distinguish historical orientation, testimony and illustration",
+  "summary": "The Ghanaian documentary team describes using timelines to orient unfamiliar viewers, archive to substantiate context and abstract illustration when a compatible visual record was missing.",
+  "categories": [
+    "Editing",
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "oral-history editing",
+    "documentary animation",
+    "audience orientation"
+  ],
+  "knowledge": {
+    "roles": [
+      "Timeline for the chronology a viewer needs before an interview returns.",
+      "Testimony or identified archive as a traceable source rather than a texture.",
+      "Animation as illustration and breathing space, not evidence that the depicted details occurred exactly as drawn."
+    ],
+    "sound": "The team says sound was shaped for location and time and that animation changed the aural choices. Do not assign any specific effect or heard layer without playback.",
+    "review": "The film project reports an advanced-draft screening with interview participants, youth groups, researchers and civil-society groups. Distinguish that reported method from any findings not published."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://whenwomenspeakfilm.com/faqs/",
+      "accessed": "2026-12-10",
+      "medium": "film project’s production FAQ",
+      "notes": "Describes history timelines, illustrative animation, location/time sound and an advanced cut workshop across stakeholder groups."
+    },
+    {
+      "id": "S2",
+      "url": "https://act.uni-freiburg.de/en/what-we-are-doing-1/news-1/interview-with-ghanaian-filmmaker-aseye-tamakloe-when-women-speak?set_language=en",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Tamakloe explains using historical footage, animation, stills, sound and music to structure dense testimony."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production differentiated timelines, archive stills/footage, dialogue and illustrative animated sections when building narrative structure.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "An advanced draft went through stakeholder screenings and workshops in Ghana before completion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Multiple viewer groups can identify ambiguities that chronology-only or source-only review would miss.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original exercise about a harmless community event, label the source for every line and picture. Insert one orientation beat and one clearly designed illustrative bridge, then ask viewers to label which images they think were recorded at the event.",
+  "limitations": [
+    "Production account, not audiovisual analysis. No archival rights, actual viewer outcomes or detailed timeline design assumed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
