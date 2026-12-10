@@ -1,0 +1,81 @@
+{
+  "id": "TEC-COMEDIC-REACTION-BEAT-PASS",
+  "recordType": "technique",
+  "title": "Run a reaction-beat pass at scene and sequence scale",
+  "summary": "Give each reaction an editorial purpose and let the preceding beat finish. Review repeated reaction types in an assembled sequence because something funny in isolation can make the full rhythm predictable.",
+  "categories": [
+    "editing",
+    "comedy",
+    "performance"
+  ],
+  "dimensions": [
+    "reaction timing",
+    "viewer alignment",
+    "pacing",
+    "coverage"
+  ],
+  "knowledge": {
+    "tags": [
+      "Witness sees the mistake before the speaker",
+      "Witness changes the social stakes after the reveal",
+      "Audience confidant adds private subtext",
+      "No new information; candidate for removal"
+    ],
+    "passes": [
+      "Scene: compare staying on speaker through the turn, cutting just after comprehension, and relying on a meaningful reaction already visible in a wide.",
+      "Sequence: review the surrounding scenes unbroken; mark when a punchline pattern becomes too easy to anticipate.",
+      "Remove the duplicate reaction first, then compare the silent hold and the turn into the next action."
+    ],
+    "acceptance": [
+      "A fresh viewer can tell who understands the awkward event and when.",
+      "The reaction changes the interpretation or supplies room for comprehension, rather than simply commanding a laugh.",
+      "Skipping a reaction does not erase the shift in the relationship or scene's intent."
+    ],
+    "caution": "For nonfiction, do not transplant an unrelated response or present a different event as the actual reaction."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.provideocoalition.com/art-of-the-cut-with-gary-dollner-ace-editor-of-fleabag-and-killing-eve/amp/",
+      "medium": "editor interview transcript",
+      "notes": "Describes local versus assembled-episode selection of funny asides.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/the-paper-and-its-cuts-the-team-behind-the-peacock-mockumentary-tells-all/",
+      "medium": "editors guild interview text",
+      "notes": "Describes social interpretation and audience-proxy reaction roles.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The editor interviews support multiple uses for reactions and the need to check recurring devices in context.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Tagging the addressee and information job before comparing variants can diagnose a repeated punchline pattern.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FLEABAG-PAPER-REACTION-ECONOMY",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original scripted two-scene exchange with synchronized coverage. Keep the line read and mix fixed; compare no cutaway, one intentional cutaway and repeated cutaways. Ask fresh viewers which person noticed and when.",
+  "limitations": [
+    "No universal pre/post-line interval. No local edit or screening tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

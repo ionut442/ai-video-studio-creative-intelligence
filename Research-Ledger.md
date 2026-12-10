@@ -473,3 +473,9 @@
 - Added 1 candidate and improved 0. Library total: 258 unique records.
 - Added Afrika Designers and Motif Studios to the permanent inventory (25 sources). Added a credit verification recipe grounded in an actual metadata conflict. Next: verify case-specific credits and rotate craft.
 - [Batch manifest](Manifests/2026-12-10-76.json) · [Local validation queue](Research-Queue/2026-12-10-76.json)
+
+## CI-20261210-77 · 2026-12-10 · Comedy reactions: private asides, collective witnesses and diminishing returns
+
+- Added 2 candidates and improved 0. Library total: 260 unique records.
+- Compared two editor interviews and queued an original performance edit. No screen timing claimed. Next: rotate platform-neutral implementation or research on motion.
+- [Batch manifest](Manifests/2026-12-10-77.json) · [Local validation queue](Research-Queue/2026-12-10-77.json)

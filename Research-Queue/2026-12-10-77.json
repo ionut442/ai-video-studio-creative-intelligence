@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-77",
+  "queue": [
+    {
+      "id": "Q-20261210-77-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-FLEABAG-PAPER-REACTION-ECONOMY"
+      ],
+      "reason": "The reference comparison is testimony, not observed scene timing.",
+      "completionEvidence": "Authorized sequences with exact anchors for address and reaction shape; no copied media."
+    },
+    {
+      "id": "Q-20261210-77-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-COMEDIC-REACTION-BEAT-PASS"
+      ],
+      "reason": "No test of recognition or rhythm has been run.",
+      "completionEvidence": "Original two-scene comparison with three edit variants and first-viewer recognition notes."
+    }
+  ]
+}

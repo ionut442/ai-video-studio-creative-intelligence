@@ -1,0 +1,73 @@
+{
+  "id": "REF-FLEABAG-PAPER-REACTION-ECONOMY",
+  "recordType": "reference",
+  "title": "Fleabag and The Paper — private asides versus collective reactions",
+  "summary": "Two editors describe very different uses of the audience's extra look: culling appealing direct addresses at episode scale versus selecting reactions to reveal the room's social dynamics.",
+  "categories": [
+    "editing",
+    "comedy",
+    "television"
+  ],
+  "dimensions": [
+    "reaction",
+    "viewer alignment",
+    "rhythm",
+    "scene assembly"
+  ],
+  "knowledge": {
+    "fleabag": "Gary Dollner describes assembling individual scenes with potentially more appealing direct looks than an episode can sustain, then cutting to the strongest once scenes are joined.",
+    "thePaper": "Editor Cohen describes marking awkward or surprising material in dailies and using reactions either as a social read on the characters or as a response akin to the viewer's.",
+    "difference": "An aside can give the viewer special access to one character. An ensemble cutaway can instead show that a line lands differently around the room. One should not be used merely as a generic reaction overlay for the other."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.provideocoalition.com/art-of-the-cut-with-gary-dollner-ace-editor-of-fleabag-and-killing-eve/amp/",
+      "medium": "editor interview transcript",
+      "notes": "Dollner on fourth-wall looks and cutting them at scene and assembled-episode scales.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/the-paper-and-its-cuts-the-team-behind-the-peacock-mockumentary-tells-all/",
+      "medium": "editors guild interview text",
+      "notes": "Cohen on unexpected beats, cast reaction shots, and relationship information.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Dollner describes removing additional looks after seeing the assembled episode because the cumulative emphasis changed.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Cohen describes a reaction as a way to reveal the reacting character or reflect the audience's view of an awkward situation.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Select by reaction’s information job and addressee, rather than by facial intensity alone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMEDIC-REACTION-BEAT-PASS",
+    "REF-PLAYTIME-WIDE-COMEDY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Log one representative source-side reference per reaction job. For an original scene, compare holding the speaker, showing a witness and showing a direct aside only if the story already uses direct address.",
+  "limitations": [
+    "No episode playback or reaction interval measured. No comparison of the shows’ overall cutting speed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
