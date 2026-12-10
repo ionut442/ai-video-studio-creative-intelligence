@@ -1,0 +1,57 @@
+{
+  "id": "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE",
+  "recordType": "playbook",
+  "title": "Test what viewers believe a diary collage is asserting",
+  "summary": "A fragment can supply a place, a memory or an inference. Before release, check what the edit causes a first viewer to infer about the source or relationship between fragments.",
+  "categories": [
+    "experimental editing",
+    "editorial QA",
+    "documentary methodology"
+  ],
+  "dimensions": [
+    "text-image meaning",
+    "permission",
+    "ambiguity",
+    "first viewer review"
+  ],
+  "knowledge": {
+    "fixture": "An original short collage of a room change, a consenting performer’s spoken memory and newly written fictional message text. No private messages, recognizable nonconsenting people or third-party archival media.",
+    "iterations": [
+      "Cut A: group by actual time and documented source. Cut B: group by visual or emotional rhyme and move interpretive commentary. Keep length and available facts similar.",
+      "Use simple provenance markers where a novel juxtaposition could be mistaken for proof, and a distinct visual style for fictional text. Do not frame speculative chronology as factual.",
+      "Screen without a synopsis first. Ask which images were direct records, which words represented recollection, and what causal story the edit suggested. Label intentional ambiguity separately from accidental source confusion."
+    ],
+    "decision": "Keep a strong association if the viewer recognizes its role as a thought or memory. Move, label or drop the cue if people repeatedly think it proves something unsupported."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.international.ucla.edu/ccs/article/70687",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Rough-screening and collage development inspire this original procedure."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Asking what was directly seen versus inferred reveals more about a rough diary edit than asking whether it made sense.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TODO-TODO-TEROS-DIARY-COLLAGE-EDIT",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Maintain one sheet with asset ID, source/permission, editorial function, possible unintended inference and correction. Share only cleared candidate cuts to authorized reviewers in a future local proof.",
+  "limitations": [
+    "Original exercise, nothing shot or shared. Does not limit all experimental films to strict linear explanation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

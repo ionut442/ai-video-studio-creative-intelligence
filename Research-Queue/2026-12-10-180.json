@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-180",
+  "queue": [
+    {
+      "id": "Q-20261210-180-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TODO-TODO-TEROS-DIARY-COLLAGE-EDIT"
+      ],
+      "reason": "Release not watched.",
+      "completionEvidence": "Authorized sequence with locators and exact distinction between images, text and narration."
+    },
+    {
+      "id": "Q-20261210-180-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE"
+      ],
+      "reason": "No new media cut or shared.",
+      "completionEvidence": "Original cleared chronological and associative cuts, scored for inference and source clarity."
+    }
+  ]
+}

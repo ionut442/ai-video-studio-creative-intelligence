@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-180",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-TODO-TODO-TEROS-DIARY-COLLAGE-EDIT",
+      "type": "reference",
+      "path": "References/REF-TODO-TODO-TEROS-DIARY-COLLAGE-EDIT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-180.json",
+  "schema": "Schemas/record.schema.json"
+}

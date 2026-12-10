@@ -1,0 +1,70 @@
+{
+  "id": "REF-TODO-TODO-TEROS-DIARY-COLLAGE-EDIT",
+  "recordType": "reference",
+  "title": "Todo todo teros: let rough-cut discussion reveal a diary collage’s throughline",
+  "summary": "Filmmaker John Torres describes adding writing and narration to varied material and soliciting peers’ readings of a rough cut while developing the film’s form. The festival record credits him as editor.",
+  "categories": [
+    "experimental editing",
+    "essay film",
+    "Philippines"
+  ],
+  "dimensions": [
+    "personal collage",
+    "editorial viewpoint",
+    "rough-cut screening",
+    "text overlays"
+  ],
+  "knowledge": {
+    "contributors": "IFFR identifies the Philippine film and lists Torres’s credited creative roles. The interview explicitly acknowledges peers’ contribution to the developing edit.",
+    "workflow": "Torres describes integrating screen writing, SMS and narration from the materials around him rather than beginning with an entirely predetermined piece. He credits showing an intermediate version as part of discovering what the film was.",
+    "boundary": "These author reflections establish an experimental process, not the claimed meaning of every transition. Historical and private material should not be replicated or shared as example assets."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.international.ucla.edu/ccs/article/70687",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Torres’s answers on footage, writing and rough-cut discussion."
+    },
+    {
+      "id": "S2",
+      "url": "https://iffr.com/en/iffr/2007/films/todo-todo-teros",
+      "accessed": "2026-12-10",
+      "medium": "festival catalogue and maker credits",
+      "notes": "Release identification and credits; programme interpretation is not direct observation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Torres describes incorporating on-screen writing and narration and discussing rough cuts with peers.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A screening can expose unintended semantic links between image and commentary in a collage before the team commits to a single interpretation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIARY-COLLAGE-SCREENING-WITH-PROVENANCE",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use your own cleared fragments and original fictional correspondence. Screen two rough cuts with different ordering and ask where viewers believe they saw factual evidence versus interpretation.",
+  "limitations": [
+    "No film, soundtrack, cut order or timing inspected. No private correspondence retrieved; published story interpretation not treated as fact."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

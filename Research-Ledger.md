@@ -1091,3 +1091,9 @@
 - Added 1 candidate and improved 1. Library total: 405 unique records.
 - Checked EBU’s two scopes and proposed a programme/dialogue measurement plus listening proof. No delivery standards were assumed for the user’s projects.
 - [Batch manifest](Manifests/2026-12-10-179.json) · [Local validation queue](Research-Queue/2026-12-10-179.json)
+
+## CI-20261210-180 · 2026-12-10 · Todo todo teros: check the factual inferences an experimental edit creates
+
+- Added 2 candidates and improved 0. Library total: 407 unique records.
+- Used a filmmaker Q&A and festival credits; proposed a draft screening that separates association, recollection and proven events without copying personal source material.
+- [Batch manifest](Manifests/2026-12-10-180.json) · [Local validation queue](Research-Queue/2026-12-10-180.json)
