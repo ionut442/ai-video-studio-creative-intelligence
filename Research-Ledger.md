@@ -575,3 +575,9 @@
 - Added 1 candidate and improved 1. Library total: 283 unique records.
 - Added a documented rate-inheritance comparison and improved the stepped-motion technique. No renderer or codec tested. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-93.json) · [Local validation queue](Research-Queue/2026-12-10-93.json)
+
+## CI-20261210-94 · 2026-12-10 · Stop motion: separate deliberate light beats from capture flicker
+
+- Added 1 candidate and improved 0. Library total: 284 unique records.
+- Used Dragonframe’s documented causes to design static capture controls before an intentional light cue. No new hardware or local test. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-94.json) · [Local validation queue](Research-Queue/2026-12-10-94.json)

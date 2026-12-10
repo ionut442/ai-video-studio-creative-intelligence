@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-94",
+  "queue": [
+    {
+      "id": "Q-20261210-94-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STOPMOTION-STATIC-FLICKER-CONTROL"
+      ],
+      "reason": "No still sequence captured.",
+      "completionEvidence": "Baseline and planned-variation tests with fixed patch observations and delivery-cadence review."
+    }
+  ]
+}
