@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-326",
+  "queue": [
+    {
+      "id": "Q-20261210-326-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE"
+      ],
+      "reason": "Synthetic raster measurement complete; practical paper and real export untested.",
+      "completionEvidence": "Shoot two original practical shapes, verify centre-frame silhouette and protected hold in the delivered render, and ask about perceived continuity and texture."
+    }
+  ]
+}

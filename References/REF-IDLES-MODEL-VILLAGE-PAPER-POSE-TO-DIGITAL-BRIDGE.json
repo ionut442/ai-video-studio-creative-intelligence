@@ -21,7 +21,46 @@
       "List of transitions allowed to warp and exact frames that must remain literal",
       "Annotated reference exports showing what may drift, what is intended to feel stepped, and duration of the hold"
     ],
-    "countertest": "Compare all-step and selectively blended versions on an original silhouette. Reject a bridge that erases the visible action, obscures the first or last recognizable pose, or homogenizes paper texture into digital noise."
+    "countertest": "Compare all-step and selectively blended versions on an original silhouette. Reject a bridge that erases the visible action, obscures the first or last recognizable pose, or homogenizes paper texture into digital noise.",
+    "originalGeometryProof": {
+      "scope": "Pillow generated original polygons on flat neutral paper-colour backgrounds. This is a geometry fixture, not photographed paper, physical texture analysis or a recreation of the actual video.",
+      "declaredPose": "240×140 RGB canvas. Triangle centered at x=62 or x=174 with base y=92, apex y=46 and base half-width 26. Scan y=82 and group contiguous pixels with R<180.",
+      "methods": [
+        {
+          "name": "Hard step",
+          "Ahold": 4,
+          "Bhold": 4,
+          "middleSilhouetteRuns": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Short translated bridge",
+          "Ahold": 3,
+          "Bhold": 3,
+          "bridgeCenterX": [
+            99,
+            137
+          ],
+          "middleSilhouetteRuns": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Full span crossfade",
+          "Ahold": 1,
+          "Bhold": 1,
+          "alpha": "i/7, for zero-based frames i=0…7",
+          "middleSilhouetteRuns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "results": "Every treatment starts and ends with the original pose bytes. At the two middle frames the fully blended version produces two separate silhouettes, each 41 px across the sample row; the other two variants retain a single 41 px support."
+    }
   },
   "sources": [
     {
@@ -37,6 +76,13 @@
       "accessed": "2026-12-10",
       "medium": "firsthand comparison source",
       "notes": "A different project describes anchoring a scene with an image and using material changes in the following process."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.blend",
+      "medium": "renderer documentation for original interpolation comparison",
+      "notes": "Documents Image.blend; geometry and pixel counts here are from original generated frames.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -54,6 +100,13 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The eight-frame original crossfade kept exact source pose pixels only once per endpoint and had two disjoint supports at its middle frames; the selective translated variant kept exact source pose pixels three times at each end and one support during bridging.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
@@ -64,12 +117,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Photograph an original geometric paper tile in two clearly readable positions using fixed overhead framing. Save unmodified pose frames and a separate transition track. Compare the authored hold, a two-frame digital bridge, and an intentionally over-smoothed comparison.",
   "limitations": [
-    "Firsthand testimony only; no confirmed frame counts, playback, screen artwork analysis, timecode, or exact software inferred.",
+    "Firsthand reference testimony and original synthetic geometry measurement only; no original-film playback, real paper behavior, encoded result or audience assessment documented.",
     "No film shots, music, art or paper characters incorporated."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

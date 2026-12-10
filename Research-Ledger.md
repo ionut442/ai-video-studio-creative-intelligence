@@ -1967,3 +1967,9 @@
 - Added 1 candidate and improved 0. Library total: 596 unique records.
 - Added a primary-source collaboration case and a bounded pose-to-composite handoff recipe.
 - [Batch manifest](Manifests/2026-12-10-325.json) · [Local validation queue](Research-Queue/2026-12-10-325.json)
+
+## CI-20261210-326 · 2026-12-10 · Measure preserved poses against crossfade ghosting
+
+- Added 0 candidates and improved 1. Library total: 596 unique records.
+- Tested three original eight-frame bridges and documented when interpolation changes both bookend holds and silhouette count.
+- [Batch manifest](Manifests/2026-12-10-326.json) · [Local validation queue](Research-Queue/2026-12-10-326.json)
