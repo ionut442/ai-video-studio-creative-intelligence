@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-223",
+  "queue": [
+    {
+      "id": "Q-20261210-223-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS",
+        "PLB-EVENT-OPENER-PROGRESSION-VERSUS-ANNIVERSARY-COLLAGE"
+      ],
+      "reason": "Check which original opener payoff fits a fixed fictional brief.",
+      "completionEvidence": "Two timed animatics, matched end states and brief-specific recall ratings."
+    }
+  ]
+}

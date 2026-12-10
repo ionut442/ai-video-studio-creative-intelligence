@@ -1349,3 +1349,9 @@
 - Added 2 candidates and improved 0. Library total: 475 unique records.
 - Added Filipino motion/sound research, sampled three independent stills and verified distinct vocal, music and sound-design credits. No audio or moving frames played.
 - [Batch manifest](Manifests/2026-12-10-222.json) · [Local validation queue](Research-Queue/2026-12-10-222.json)
+
+## CI-20261210-223 · 2026-12-10 · Graphika Manila: compare a single character journey with an anniversary assembly
+
+- Added 2 candidates and improved 0. Library total: 477 unique records.
+- Compared two maker-led edition accounts, sampled two 2025 stills and added the public organizer archive to discovery. No paired video or audio playback.
+- [Batch manifest](Manifests/2026-12-10-223.json) · [Local validation queue](Research-Queue/2026-12-10-223.json)

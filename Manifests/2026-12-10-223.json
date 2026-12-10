@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-223",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS",
+      "type": "reference",
+      "path": "References/REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-EVENT-OPENER-PROGRESSION-VERSUS-ANNIVERSARY-COLLAGE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-EVENT-OPENER-PROGRESSION-VERSUS-ANNIVERSARY-COLLAGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-223.json",
+  "schema": "Schemas/record.schema.json"
+}

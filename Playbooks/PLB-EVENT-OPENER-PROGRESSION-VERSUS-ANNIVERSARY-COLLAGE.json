@@ -1,0 +1,67 @@
+{
+  "id": "PLB-EVENT-OPENER-PROGRESSION-VERSUS-ANNIVERSARY-COLLAGE",
+  "recordType": "playbook",
+  "title": "Choose one dominant payoff for a creative event opener",
+  "summary": "Prototype a single protagonist’s change and a many-element assembly before adding polished transitions. Choose whichever better delivers the particular commission’s promise.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "conference motion",
+    "storyboard evaluation",
+    "creative direction"
+  ],
+  "knowledge": {
+    "variants": [
+      "Character route: one action starts unfinished, reaches an obstacle and ends with a legible change. Let typography mark only the meaningful beat.",
+      "Collective route: three motifs contribute different roles and form a stable shared mark. Choose motifs that stand for documented participants or themes, not random variety.",
+      "Keep end-card copy, total test duration and presentation conditions constant and place a stable read in both. Make original proofs without borrowed characters."
+    ],
+    "review": "Ask what changed, who the event is for, and what the viewer would remember about the event after the opener ends. Do not pick the busiest storyboard unless it conveys the right story."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cookie.studio/job/graphika-manila/",
+      "accessed": "2026-12-10",
+      "medium": "firstparty 2023 opener producer’s case",
+      "notes": "Cookie Studio describes a character journey using a subdued-to-vivid colour progression."
+    },
+    {
+      "id": "S2",
+      "url": "https://statedesign.tv/work/graphika-manila/",
+      "accessed": "2026-12-10",
+      "medium": "firstparty 2025 opener producer’s case",
+      "notes": "State describes a commissioned anniversary image, cel work, key art and studio credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two producers frame their projects around different stated creative intentions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched briefing comparison is useful before committing to polished cel or hybrid production.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw two short original animatics from an invented event brief, set a muted large-room and a minimum-size preview, then score event recognition and payoff without showing which version is preferred.",
+  "limitations": [
+    "Neither original fixture completed nor event behavior assumed. No file, schedule or remote workflow needed to run the test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

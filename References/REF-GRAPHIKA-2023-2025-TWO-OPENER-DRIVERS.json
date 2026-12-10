@@ -1,0 +1,86 @@
+{
+  "id": "REF-GRAPHIKA-2023-2025-TWO-OPENER-DRIVERS",
+  "recordType": "reference",
+  "title": "Graphika Manila: compare a character journey with an anniversary collage",
+  "summary": "Two event commissions serve different story jobs: Cookie Studio describes a character and colour progression for 2023; State describes celebratory key art and cel animation for the 2025 anniversary.",
+  "categories": [
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "conference titles",
+    "opener editorial structure",
+    "key art"
+  ],
+  "knowledge": {
+    "compare": "Position the brief before the motion: a protagonist changes state, or an institution with many contributors is celebrated. Do not rank the two works as if both deliver the same promise.",
+    "samples": "Only two sampled public gallery stills associated with the 2025 State piece were directly inspected. The 2023 observations are text-based. These are different commissioned programs, not a before/after workflow from one studio.",
+    "production": "State distinguishes design development, storyboards and cel collaborators. Cookie lists character and art/animation roles. A promotional still should not be used to infer soundtrack cues."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cookie.studio/job/graphika-manila/",
+      "accessed": "2026-12-10",
+      "medium": "firstparty 2023 opener producer’s case",
+      "notes": "Cookie Studio describes a character journey using a subdued-to-vivid colour progression."
+    },
+    {
+      "id": "S2",
+      "url": "https://statedesign.tv/work/graphika-manila/",
+      "accessed": "2026-12-10",
+      "medium": "firstparty 2025 opener producer’s case",
+      "notes": "State describes a commissioned anniversary image, cel work, key art and studio credits."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.stashmedia.tv/graphika-manila-2025-opens-with-states-stampede/",
+      "accessed": "2026-12-10",
+      "medium": "curated publisher displaying project stills",
+      "notes": "The first and fifth gallery images (State5.jpg and State7.jpg) were sampled; no 2023 still was explicitly verified in this pass."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cookie describes a contrast between a subdued starting palette and a vivid transformation accompanying a character arc.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "State describes anniversary key art and a moving celebration derived through handcrafted/cel work and transitions.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two project stills from the 2025 gallery were sampled and are not an uninterrupted shot sequence.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An opener can cover the same event brand but have a different dominant payoff depending on the commission’s story job.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-EVENT-OPENER-PROGRESSION-VERSUS-ANNIVERSARY-COLLAGE",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "REF-HINABI-CONTRASTING-VISUAL-SYSTEMS-AND-VOICE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Storyboard one fictional event in two versions using the same read window and words. Let one version build to a change in a single character, and the other assemble varied independent elements into a common event mark.",
+  "limitations": [
+    "No audio or motion played. Do not infer frame timing; the curated samples cover only the State case and artwork is not licensed by inclusion."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

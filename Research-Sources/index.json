@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 43,
+  "total": 44,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1514,6 +1514,44 @@
         "https://proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2106&lang=en",
         "https://proimagenescolombia.com/secciones/cine_colombiano/perfiles/perfil_persona.php?id_perfil=4024&lang=en",
         "https://www.proimagenescolombia.com/secciones/buzon/terminosycondiciones.php"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "graphika-manila-public-edition-archive",
+      "name": "Graphika Manila public edition archive",
+      "url": "https://www.graphikamanila.com/about.html",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "Philippine conference design",
+        "opening titles",
+        "creative directions",
+        "animation credits"
+      ],
+      "contentCategories": "Public organizer pages by edition and archived speaker lineups; use commissioned studios for project-level creative claims.",
+      "searchAndFilters": "Browse known historical edition pages and speakers. No specialized API verified.",
+      "productionCredits": "Organizer lineups identify dates and speakers; follow official maker pages and distinguish speakers from creators of the title package.",
+      "writtenEvidence": "Reviewed historical organizer pages and distinct 2023/2025 studio cases.",
+      "visualEvidence": "No organizer assets used; two stills were separately inspected on a curated project page.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official event archive API substantiated through targeted search."
+      },
+      "access": "Public historical/event pages only; no reservations, submissions or paid experiences used.",
+      "licensing": "Viewing archive and credit pages does not grant recording or artwork reuse; no public asset-reuse license verified.",
+      "researchValue": "Trace motion title commissions and collaborators through dated editions instead of assuming they are one continuous project.",
+      "limitations": "Historical event pages and resources may move. Verify directly by edition.",
+      "evidenceUrls": [
+        "https://www.graphikamanila.com/about.html",
+        "https://www.graphikamanila.com/2012/",
+        "https://graphika2025.webflow.io/about",
+        "https://cookie.studio/job/graphika-manila/",
+        "https://statedesign.tv/work/graphika-manila/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
