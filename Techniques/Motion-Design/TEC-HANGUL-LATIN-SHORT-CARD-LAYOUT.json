@@ -1,0 +1,86 @@
+{
+  "id": "TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT",
+  "recordType": "technique",
+  "title": "Keep Hangul syllable blocks, particles and optical weight intact in bilingual cards",
+  "summary": "Separate layout breaks, copy attachment and animation segmentation; a readable Korean/Latin card does not require the two scripts to have the same box or reveal units.",
+  "categories": [
+    "typography",
+    "motion design",
+    "localization"
+  ],
+  "dimensions": [
+    "graphemes",
+    "optical weight",
+    "line breaks",
+    "Korean",
+    "Latin"
+  ],
+  "knowledge": {
+    "fixture": "Use approved original Korean copy including a word with multiple Hangul syllables, a Latin label immediately followed by a Korean grammatical particle, punctuation, and a long English companion line.",
+    "workflow": [
+      "Compose on the actual rendering engine with the chosen licensed faces. Tune apparent weight and spacing per script before adding motion, rather than forcing identical font size.",
+      "Use whole line or word reveals by default. When segmenting by written unit, preserve conjoining Hangul Jamo and test a canonically equivalent decomposed input as well as precomposed input. Keep approved Korean text/particle relationships and avoid inventing a space to improve the animation.",
+      "Compare word-controlled wraps with character-capable wraps in the target design; have a fluent reader choose the approved short-card break. Preview the most compact include/exclude variants on the actual target renderer."
+    ],
+    "acceptance": "A fluent reviewer can identify the intended title and its hierarchy in repeated first views. No split syllable, stranded particle, accidental ASCII fallback, or differing readable hold introduced by a longer translation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/International/klreq/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Korean layout requirements project",
+      "notes": "Describes rendering options for line breaks and Latin-to-Korean grammatical particle adjacency."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode text segmentation specification",
+      "notes": "Conjoining Hangul boundary rules and examples of equivalent syllable representations."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sulki-min.com/wp/songeun/",
+      "accessed": "2026-12-10",
+      "medium": "credited identity case study",
+      "notes": "Optical pairing example, not a normative Korean typography rule."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Korean layout requirements describe both word-based and character-based line break conventions and no added space before an attached Korean particle after Latin text.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Unicode default grapheme rules do not place a boundary within conjoining sequences covered by its Hangul syllable rules.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A fluent reader’s comparison is needed even if strings pass structural checks; correct Unicode boundaries do not by themselves guarantee a good semantic grouping or visual hierarchy.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SONGEUN-OPTICAL-CROSS-SCRIPT-GRIP",
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Approve static proof and line breaks first, then compare identical-copy word and full-line reveals at actual size. Never use code-unit slicing as a syllable policy.",
+  "limitations": [
+    "No multilingual output was rendered, no locale or app implementation was tested, and the source’s named type rights are not implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

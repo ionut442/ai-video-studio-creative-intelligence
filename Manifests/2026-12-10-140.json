@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-140",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-SONGEUN-OPTICAL-CROSS-SCRIPT-GRIP",
+      "type": "reference",
+      "path": "References/REF-SONGEUN-OPTICAL-CROSS-SCRIPT-GRIP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-140.json",
+  "schema": "Schemas/record.schema.json"
+}

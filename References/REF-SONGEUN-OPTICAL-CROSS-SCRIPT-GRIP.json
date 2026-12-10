@@ -1,0 +1,75 @@
+{
+  "id": "REF-SONGEUN-OPTICAL-CROSS-SCRIPT-GRIP",
+  "recordType": "reference",
+  "title": "Songeun: give Hangul and Latin equivalent force without identical forms",
+  "summary": "Sulki & Min’s identity pairs a deliberately matched Korean display face with a condensed Latin face, keeping typographic character across separate script specimens.",
+  "categories": [
+    "Korean graphic design",
+    "visual identity",
+    "typography"
+  ],
+  "dimensions": [
+    "optical weight",
+    "Hangul",
+    "Latin",
+    "display type"
+  ],
+  "knowledge": {
+    "credits": "Sulki & Min identity; Korean typeface by Yoon Mingoo; Latin basis Söhne Schmal Fett by Kris Sowersby/Klim, with custom alternates described by the studio.",
+    "visualLocator": "Main specimen grid on designer project page: Hangul row with dense black glyphs on light and white on black, above the Latin names and quote row. These are portfolio graphics, not motion playback.",
+    "reading": "The shared feel comes from dark mass, narrow forms and prominent horizontal fields, while line counts, counters and exact glyph structures differ between the specimens."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sulki-min.com/wp/songeun/",
+      "accessed": "2026-12-10",
+      "medium": "first-party case text and directly inspected visual specimen grid",
+      "notes": "Compare the Hangul specimen next to reverse Korean type and the stacked Latin row below."
+    },
+    {
+      "id": "S2",
+      "url": "https://yoonmingoo.tf/",
+      "accessed": "2026-12-10",
+      "medium": "type designer’s portfolio",
+      "notes": "Discovery and attribution cross-check; not permission to use commissioned type."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The Hangul row uses heavy strokes on pale and dark panels, and the Latin row is densely stacked in narrow uppercase with angular counters visible in some letters.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio names the two type lineages and says it commissioned new Hangul to work with the Latin basis.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Matching the perceived weight and use of negative space is a more useful goal than enforcing identical point size, line count or letter construction across scripts.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-HANGUL-LATIN-SHORT-CARD-LAYOUT",
+    "TEC-BOUNDED-FONT-AXIS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the specimen as a comparison principle. Put three original messages in both scripts at minimum output size, and test apparent hierarchy in both positive and reversed contrast.",
+  "limitations": [
+    "Static specimens only. No font files, glyph coverage, usage license or motion treatment verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

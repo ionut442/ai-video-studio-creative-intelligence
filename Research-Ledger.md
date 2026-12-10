@@ -851,3 +851,9 @@
 - Added 1 candidates and improved 0. Library total: 345 unique records.
 - Inspected three credited festival stills, used one for the visual claim, and added the AFC discovery index with API and reuse unknowns marked explicitly.
 - [Batch manifest](Manifests/2026-12-10-139.json) · [Local validation queue](Research-Queue/2026-12-10-139.json)
+
+## CI-20261210-140 · 2026-12-10 · Hangul and Latin title cards: preserve readable groups before adding motion
+
+- Added 2 candidates and improved 0. Library total: 347 unique records.
+- Inspected the studio’s bilingual specimen panels and grounded an original test in W3C and Unicode material. No reference motion or renderer outputs inspected.
+- [Batch manifest](Manifests/2026-12-10-140.json) · [Local validation queue](Research-Queue/2026-12-10-140.json)
