@@ -395,3 +395,9 @@
 - Added 1 candidate and improved 1. Library total: 227 unique records.
 - Added a segmentation fixture and incremented the mixed-script AE resource with selector evidence. No render validation. Next: typography case studies or editing sources outside established inventory.
 - [Batch manifest](Manifests/2026-12-10-63.json) · [Local validation queue](Research-Queue/2026-12-10-63.json)
+
+## CI-20261210-64 · 2026-12-10 · Paper replacement opacity and multiplane cutouts
+
+- Added 3 candidates and improved 0. Library total: 230 unique records.
+- Inspected one Tekla presentation still and one documented cutout set photograph; compared how backing and plane separation solve different problems. No stop-motion playback. Next: rotate audio, production or editorial references.
+- [Batch manifest](Manifests/2026-12-10-64.json) · [Local validation queue](Research-Queue/2026-12-10-64.json)

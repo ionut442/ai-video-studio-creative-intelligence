@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-64",
+  "queue": [
+    {
+      "id": "Q-20261210-64-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TEKLA-OPAQUE-PAPER-REPLACEMENTS",
+        "REF-KAPEL-CUTOUT-PLANES-AND-REVERSE"
+      ],
+      "reason": "Stills cannot establish how paper motion, lighting or a reverse reveal play out.",
+      "completionEvidence": "Authorized viewing with verified timecodes and an evidence label for any observed change."
+    },
+    {
+      "id": "Q-20261210-64-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+      ],
+      "reason": "Registration, transmission and silhouette overlap need separate controls.",
+      "completionEvidence": "Contact sheet and encoded head-to-head prototype with same exposure and matched start/end positions."
+    }
+  ]
+}

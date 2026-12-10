@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-64",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-TEKLA-OPAQUE-PAPER-REPLACEMENTS",
+      "type": "reference",
+      "path": "References/REF-TEKLA-OPAQUE-PAPER-REPLACEMENTS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-KAPEL-CUTOUT-PLANES-AND-REVERSE",
+      "type": "reference",
+      "path": "References/REF-KAPEL-CUTOUT-PLANES-AND-REVERSE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-64.json",
+  "schema": "Schemas/record.schema.json"
+}

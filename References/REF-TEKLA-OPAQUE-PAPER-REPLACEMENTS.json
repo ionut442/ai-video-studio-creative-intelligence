@@ -1,0 +1,73 @@
+{
+  "id": "REF-TEKLA-OPAQUE-PAPER-REPLACEMENTS",
+  "recordType": "reference",
+  "title": "Tekla: opaque backings for cut paper replacements",
+  "summary": "A studio converted a 2D character sequence into physical textured cutouts and addressed opacity separately from surface appearance.",
+  "categories": [
+    "motion design",
+    "stop motion",
+    "practical craft"
+  ],
+  "dimensions": [
+    "replacement animation",
+    "opacity",
+    "light separation"
+  ],
+  "knowledge": {
+    "makers": "Scale Model Studios, director Anaïs Herd-Smith, production company Amelia, client Tekla.",
+    "process": "The studio describes a white textured front layer and separately cut black backing for individual character replacement frames."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://scalemodelstudios.squarespace.com/tekla",
+      "medium": "production studio case-study text",
+      "notes": "Explains cut replacement frames and black backings to prevent light bleed.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://images.squarespace-cdn.com/content/v1/5ff6e03cbf871670ce2aa78a/69de7649-daff-465d-9793-b1e338d0c816/IMG_9683.jpg",
+      "medium": "directly inspected studio still",
+      "notes": "Dark bluish façade, glowing windows and raised product display.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Scale Model Studios describes printing and cutting the replacement character again in black to limit light bleeding through the textured white front.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The inspected studio still presents rows of luminous window panes and a warm display recess, set against a dark cool façade with repeated window divisions.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "That visible contrast makes a useful test condition for silhouette opacity; it is not evidence that backing is discernible in the finished image.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-KAPEL-CUTOUT-PLANES-AND-REVERSE",
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH",
+    "REF-JUNO-PAPER-ROUNDTRIP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use background highlights to stress-test whether a thin front sheet becomes translucent. Make a separate backed/unbacked sample rather than brightening the whole character.",
+  "limitations": [
+    "The still shows set lighting, not the physical backing itself.",
+    "No playback or material measurements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

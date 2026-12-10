@@ -1,0 +1,72 @@
+{
+  "id": "REF-KAPEL-CUTOUT-PLANES-AND-REVERSE",
+  "recordType": "reference",
+  "title": "Studio Liran Kapel: separate paper planes and reverse removal",
+  "summary": "A cut-out workflow separates depth staging from motion construction, gaining replaceable scenery and a controlled growth effect.",
+  "categories": [
+    "motion design",
+    "stop motion",
+    "practice reference"
+  ],
+  "dimensions": [
+    "multiplane staging",
+    "replacement sequence",
+    "reverse timing"
+  ],
+  "knowledge": {
+    "makers": "Studio Liran Kapel; Hilli Noy credited by the maker as illustrator.",
+    "scope": "Production process only; no endorsement or assessment of the commissioning campaign."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lirankapel.com/kkl-jnf-stop-motion-paper-cutout/",
+      "medium": "production studio worklog text",
+      "notes": "Documents artwork preparation, plane separation and growth from reversed progressive removal.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lirankapel.com/wp-content/uploads/2019/02/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA-%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A7%D7%9C%D7%A2%D7%99%D7%9D-%D7%A7%D7%98%D7%A0%D7%94-3-scaled.jpg",
+      "medium": "directly inspected studio setup photo",
+      "notes": "Physical image layers with crew member reaching between areas; no motion examined.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio reports using separate glass layers for foreground, subject and horizon, and reversing sequentially removed sections to depict a building appearing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The production still shows a large yellow foreground shape and a teal cutout tree above a lower group of buildings, with a crew member reaching through the setup.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Designing the layer order separately can keep a replaceable middle shape moving without disturbing the foreground silhouette.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TEKLA-OPAQUE-PAPER-REPLACEMENTS",
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Sketch overlaps from the camera's view before cutting. For a reveal meant to read as growth, compare physical additions with a reverse-removal test and inspect undesired reversals in moving shadows.",
+  "limitations": [
+    "One production still, not final playback.",
+    "No exact camera movement, lens or screen time established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
