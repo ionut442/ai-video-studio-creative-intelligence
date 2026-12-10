@@ -17,7 +17,8 @@
     "distinction": "If the story needs viewers to feel coexistence before recognizing a time distinction, maintain direction, softness or daylight relationship and let selective design details signal the boundary.",
     "workflow": "The director says exterior material was shot first and then used to guide studio interior work. Mathon describes the autumn exterior intervention, stage interior palettes and collaboration with colourist Jérôme Bigueur on viewing across colour conditions.",
     "handoff": "Keep one page per cross-space handoff: intended time inference, paired source stills, which branch supplies the light anchor, compatible textiles/props, and one contrast deliberately not exaggerated.",
-    "test": "Match shots from an original window-facing and stage-facing tabletop, then make an intentionally obvious era-split grade. Ask where/when the cut feels like another world; check whether the intended subtle clue is still available."
+    "test": "Match shots from an original window-facing and stage-facing tabletop, then make an intentionally obvious era-split grade. Ask where/when the cut feels like another world; check whether the intended subtle clue is still available.",
+    "visualCounterpoint": "Three non-sequential references: a warm face before a cooler luminous window, a room split by reading positions and warm/blue surfaces, and an exterior where orange leaf and textile accents sit in a largely green surround. Light fluency is a documented intention, rather than a claim that the stills match exposure or color temperature."
   },
   "sources": [
     {
@@ -40,6 +41,27 @@
       "accessed": "2026-12-10",
       "medium": "official festival program",
       "notes": "Verifies production and cinematography attribution."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cinematography.world/wp-content/uploads/2021/11/5.-Petite-maman_detective.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published still",
+      "notes": "Intimate frontal sitting portrait, bright cooler window behind, warm readable face and table."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.cinematography.world/wp-content/uploads/2021/11/10.-Petite-maman_lecture.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published still",
+      "notes": "Room view with two readers at different levels, a warm timber side and distinct blue textile."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.berlinale.de/media/filmstills/2021/wettbewerb-2021/202111238_1_RWD_1380.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected published still",
+      "notes": "Lilies Films exterior still via Berlinale: autumn-coloured focal cluster, green surround and foreground pair."
     }
   ],
   "observations": [
@@ -64,6 +86,15 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The frontal interior still pairs a warmer face/table with a cooler brighter window; the second interior layers readers at different heights around a warm bed frame and blue textile. The exterior places concentrated orange foliage and a rust cloth against greener trees.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
@@ -75,12 +106,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Photograph two original shots of the same harmless craft task and one distinctive, non-branded prop variation. Hold white balance, shadow softness, window orientation and exposure intent where appropriate. Annotate what you changed and compare a stylized hard split before choosing the gentler treatment.",
   "limitations": [
-    "Firsthand testimony only; no specific shot match, lighting ratio, framework version, LUT, waveform or playback measured.",
+    "Three non-sequential published stills and firsthand testimony only; no calibrated ratios, waveforms, transition time or exact shot match measured.",
     "The exercise is for original subjects or objects, not a reconstruction of the film's scenes."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

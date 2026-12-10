@@ -1937,3 +1937,9 @@
 - Added 2 candidates and improved 0. Library total: 592 unique records.
 - Added a sourced Petite Maman case and a Claire Mathon profile with two distinct, practical preproduction decisions.
 - [Batch manifest](Manifests/2026-12-10-320.json) · [Local validation queue](Research-Queue/2026-12-10-320.json)
+
+## CI-20261210-321 · 2026-12-10 · Check visual counterpoints in Petite Maman stills
+
+- Added 0 candidates and improved 1. Library total: 592 unique records.
+- Added three directly inspected stills while distinguishing documented continuity from unverified inter-shot exposure or timing.
+- [Batch manifest](Manifests/2026-12-10-321.json) · [Local validation queue](Research-Queue/2026-12-10-321.json)

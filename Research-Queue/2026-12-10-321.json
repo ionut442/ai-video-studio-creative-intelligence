@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-321",
+  "queue": [
+    {
+      "id": "Q-20261210-321-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES"
+      ],
+      "reason": "Still observations and firsthand rationale are recorded; no original matched scene tested.",
+      "completionEvidence": "Shoot or render neutral, independently warm/cool and deliberate hard-split variants, then test continuity impressions without naming preferred result."
+    }
+  ]
+}

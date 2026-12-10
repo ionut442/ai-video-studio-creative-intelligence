@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-321",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+      "type": "reference",
+      "path": "References/REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES"
+  ],
+  "queue": "Research-Queue/2026-12-10-321.json",
+  "schema": "Schemas/record.schema.json"
+}
