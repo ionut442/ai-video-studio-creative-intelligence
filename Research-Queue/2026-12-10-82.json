@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-82",
+  "queue": [
+    {
+      "id": "Q-20261210-82-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT"
+      ],
+      "reason": "No blind audition or sync review performed.",
+      "completionEvidence": "Original line, four versions and reviewer notes on intelligibility, emphasis, mouth sync and artifacts."
+    }
+  ]
+}

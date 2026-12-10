@@ -503,3 +503,9 @@
 - Added 1 candidate and improved 1. Library total: 266 unique records.
 - Added a Japanese-script QA technique and improved the general localization record. Grounded requirements in JLREQ without assuming software behavior. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-81.json) · [Local validation queue](Research-Queue/2026-12-10-81.json)
+
+## CI-20261210-82 · 2026-12-10 · Sound editorial: shorten dialogue without losing the performance beat
+
+- Added 1 candidate and improved 0. Library total: 267 unique records.
+- Used first-party audio stretch documentation and proposed a comparison against original cadence, valid gap edits and shorter takes. No audio auditioned. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-82.json) · [Local validation queue](Research-Queue/2026-12-10-82.json)

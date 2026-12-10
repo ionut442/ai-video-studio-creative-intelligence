@@ -1,0 +1,85 @@
+{
+  "id": "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT",
+  "recordType": "technique",
+  "title": "Shorten a dialogue beat without silently rewriting the performance",
+  "summary": "Choose between a shorter approved recording, trimming an unneeded gap and modest pitch-preserving stretch. Compare mouth timing, consonants, emphasis and meaning rather than trusting pitch alone.",
+  "categories": [
+    "sound design",
+    "editing",
+    "postproduction"
+  ],
+  "dimensions": [
+    "dialogue time stretch",
+    "mouth sync",
+    "performance",
+    "nonfiction integrity"
+  ],
+  "knowledge": {
+    "order": [
+      "Mark the emphasized syllable, visible mouth closures/releases, breath and required end point.",
+      "Compare an unaltered faster approved take where available.",
+      "Try a truthful removal of a neutral gap where meaning and pacing survive, before altering voiced material.",
+      "If still needed, stretch one unobtrusive section on a duplicate with pitch preservation. Review the rendered result, not only realtime preview."
+    ],
+    "test": [
+      "Dry solo: listen for frayed consonants, double transients and an altered vocal character.",
+      "In picture: align visible mouth actions and the emotional turn; check in and out of any covered section.",
+      "In mix: level-match and compare gaps, breath and room tone before music masks them.",
+      "In nonfiction: do not manipulate a hesitation, response timing or emphasis if it would misrepresent a person."
+    ],
+    "recovery": "If variants still sound synthetic, rewrite only approved scripted lines, re-record, or free time elsewhere. Do not select a fixed stretch percentage as a universal threshold."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/change-clip-speed-using-the-speedduration-option.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Distinguishes rendered and legacy audio processing, material-specific algorithms, pitch and picture interpolation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.avid.com/pro-tools/user-guide/elastic-audio",
+      "medium": "Avid Pro Tools guide",
+      "notes": "Describes selecting Elastic Audio algorithms by material and warping timing.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://apps.avid.com/ProToolsHelp/versioncurrent/enu/Content/Pro%20Tools%20Reference%20Guide/Part8_Processing/Elastic_Audio_Plug_Ins.htm",
+      "medium": "Avid reference manual",
+      "notes": "Distinguishes algorithm roles and rendered from realtime processing.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Premiere documents pitch-preserving audio stretch modes and separate picture interpolation; Avid documents material-dependent algorithms.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pitch preservation is not an acceptance test for intelligibility, cadence, mouth sync or fidelity to the original intent.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use one original scripted phrase and duplicate it four ways: baseline, shorter take, gap edit, and rendered pitch-preserving stretch. Randomize comparable outputs, review solo and in context, and log perceived speaker change, the intelligible line and visible sync.",
+  "limitations": [
+    "No locally tested retime ratios or algorithm rankings. Out-of-sync or misleading variants should not ship."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
