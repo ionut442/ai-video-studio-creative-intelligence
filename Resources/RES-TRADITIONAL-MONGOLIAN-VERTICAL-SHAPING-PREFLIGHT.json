@@ -1,0 +1,177 @@
+{
+  "id": "RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT",
+  "recordType": "resource",
+  "title": "Traditional Mongolian vertical titles: verify shaping and nonzero advance",
+  "summary": "Check column flow, joining, positional variants and real text advance in the delivery path before treating visible ink as a pass.",
+  "categories": [
+    "Typography",
+    "Motion Design",
+    "Resources"
+  ],
+  "dimensions": [
+    "traditional Mongolian script",
+    "vertical typesetting",
+    "font advance failure"
+  ],
+  "knowledge": {
+    "documented": "W3C describes traditional Mongolian words arranged top to bottom and columns progressing left to right. Its vertical-text article describes vertical-lr on the web. Unicode documents contextual letters and script-specific variation selectors. Traditional script and Mongolian Cyrillic require different separately approved copy.",
+    "renderedFixture": {
+      "scope": "Original non-editorial diagnostic sequences, Noto Sans Mongolian Regular at 64 px, Pillow with RAQM 0.11.0 and FreeType 2.14.3. Visually inspected original raster; the target was identifying broken output, not certifying a correct Mongolian read.",
+      "metricRows": [
+        {
+          "points": [
+            "U+1828"
+          ],
+          "rows": [
+            {
+              "direction": "ltr",
+              "bbox": [
+                0,
+                52,
+                36,
+                106
+              ],
+              "advance": 36.28125
+            },
+            {
+              "direction": "ttb",
+              "bbox": [
+                0,
+                0,
+                34,
+                105
+              ],
+              "advance": 0
+            }
+          ]
+        },
+        {
+          "points": [
+            "U+1828",
+            "U+1820",
+            "U+1828"
+          ],
+          "rows": [
+            {
+              "direction": "ltr",
+              "bbox": [
+                0,
+                41,
+                77,
+                106
+              ],
+              "advance": 76.984375
+            },
+            {
+              "direction": "ttb",
+              "bbox": [
+                0,
+                0,
+                35,
+                105
+              ],
+              "advance": 0
+            }
+          ]
+        },
+        {
+          "points": [
+            "U+1828",
+            "U+1820",
+            "U+180B",
+            "U+1828"
+          ],
+          "rows": [
+            {
+              "direction": "ltr",
+              "bbox": [
+                0,
+                41,
+                95,
+                106
+              ],
+              "advance": 95.171875
+            },
+            {
+              "direction": "ttb",
+              "bbox": [
+                0,
+                0,
+                39,
+                105
+              ],
+              "advance": 0
+            }
+          ]
+        }
+      ],
+      "result": "Ink boxes existed for ttb despite zero reported advance for all three probes, and visual forms clustered near the top rather than proving a full joined vertical word. In this one implementation the lateral metrics were nonzero. The variant changed raster/metrics. Neither fallback drawing individual glyphs nor rotating independent characters fixes the semantics."
+    },
+    "transfer": "Typeset a complete approved word/line with script-aware support before animating. Use a single shaped run or reviewed vectors if the actual compositor cannot handle editable text; hold verified readable column order. Keep accessible literal text separate where appropriate."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/mlreq/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Mongolian layout requirements",
+      "notes": "Describes joining and traditional column direction."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/International/articles/vertical-text/",
+      "accessed": "2026-12-10",
+      "medium": "W3C vertical text guidance",
+      "notes": "Discusses vertical-lr and the need for renderer checks."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.unicode.org/reports/tr54/#page=13",
+      "accessed": "2026-12-10",
+      "medium": "Unicode Mongolian positional forms chart",
+      "notes": "Documents script-specific variation selectors. The fixture is synthetic and not a spelling example."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Traditional Mongolian script joins, reads top to bottom, and arranges columns from left to right.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Three synthetic inputs returned zero ttb advance but nonempty ink boxes in one RAQM/FreeType setup; horizontal advance was nonzero. This is a failure probe for that setup, not an engine-wide claim.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The synthetic ttb raster bunched ink for joined samples and separated per-glyph draws into visibly distinct forms. Neither treatment was accepted as correctly typeset authentic copy.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "RES-UZBEK-LATIN-MODIFIER-KEEP-WORD-INTACT",
+    "RES-KAZAKH-CYRILLIC-GRAPHICS-CODEPOINT-AND-FONT-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Confirm actual fluent-approved copy, installed font, platform layout mode and advance for two lines and a variation-bearing word where appropriate. Validate visible line order, punctuation, and glyph continuity with a fluent reviewer both in still and in first fully readable motion state. If vertical advance is zero or joining changes, treat as blocked and use reviewed shapes from a supports-verified app with editable source retained.",
+  "limitations": [
+    "Original diagnostic raster actually produced; no final Mongolian graphic or authentic words validated, actual web/NLE output and artistic readability still queued. No font files or imagery committed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

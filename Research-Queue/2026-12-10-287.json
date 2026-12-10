@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-287",
+  "queue": [
+    {
+      "id": "Q-20261210-287-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-TRADITIONAL-MONGOLIAN-VERTICAL-SHAPING-PREFLIGHT"
+      ],
+      "reason": "Verify production vertical column layout and culturally correct copy before approving motion.",
+      "completionEvidence": "Fluent reviewer, exact font/render versions, positive advancing glyph metrics and approved output frames."
+    }
+  ]
+}

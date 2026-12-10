@@ -1733,3 +1733,9 @@
 - Added 2 candidates and improved 0. Library total: 556 unique records.
 - Two direct festival stills and an independent firsthand pressbook context; no soundtrack or full playback inferred.
 - [Batch manifest](Manifests/2026-12-10-286.json) · [Local validation queue](Research-Queue/2026-12-10-286.json)
+
+## CI-20261210-287 · 2026-12-10 · Measure and flag a traditional Mongolian vertical layout failure in one render setup
+
+- Added 1 candidate and improved 0. Library total: 557 unique records.
+- Generated and inspected original synthetic raster and metrics. The failed ttb advance is a specific measured limitation, not a supported typesetting workaround.
+- [Batch manifest](Manifests/2026-12-10-287.json) · [Local validation queue](Research-Queue/2026-12-10-287.json)
