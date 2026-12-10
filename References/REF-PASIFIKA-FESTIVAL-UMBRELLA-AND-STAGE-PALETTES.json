@@ -16,7 +16,8 @@
   "knowledge": {
     "distinction": "A mixed palette signals gathering; a stable palette subset can label a venue or programme track. Palette system and legend are different production assets.",
     "proof": "Build an overview slate, stage-only slate and an ambiguous cross-stage transition. Strip color and test whether identification survives through a written stage name and independent layout marker.",
-    "failure": "If the stage becomes identifiable only after the viewer decodes hue or an undocumented symbol, retain the stage name throughout any cut or transition where wayfinding matters."
+    "failure": "If the stage becomes identifiable only after the viewer decodes hue or an undocumented symbol, retain the stage name throughout any cut or transition where wayfinding matters.",
+    "productionCheck": "The linked numerical fixture demonstrates that readable white text can coexist with virtually indistinguishable gray plate colors; measure contrast and stage identification as separate outcomes."
   },
   "sources": [
     {
@@ -45,7 +46,8 @@
   ],
   "relatedIds": [
     "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
-    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES"
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
+    "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "For an original event, assign named program tracks stable color tokens and persistent written labels; build a reduced-color export and a switched-track transition that changes labels before any color blend could make the track ambiguous. Compare correct identification in full color and grayscale.",
@@ -57,5 +59,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

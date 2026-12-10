@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-304",
+  "queue": [
+    {
+      "id": "Q-20261210-304-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES",
+        "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES"
+      ],
+      "reason": "Numeric sRGB fixtures verified; no picture export or human task tested.",
+      "completionEvidence": "Export a named-stage cut and dissolve, sample every read-window frame in delivery media, and record unprompted identification in color and grayscale."
+    }
+  ]
+}

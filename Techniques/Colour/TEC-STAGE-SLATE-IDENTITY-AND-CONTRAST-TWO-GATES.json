@@ -1,0 +1,132 @@
+{
+  "id": "TEC-STAGE-SLATE-IDENTITY-AND-CONTRAST-TWO-GATES",
+  "recordType": "technique",
+  "title": "Stage-slate colour: separate track identification from text contrast",
+  "summary": "A readable label and an identifiable track are separate gates. Test the first across intermediate frames and the second without colour.",
+  "categories": [
+    "colour",
+    "motion design",
+    "accessibility"
+  ],
+  "dimensions": [
+    "temporal text contrast",
+    "redundant stage identity",
+    "background interpolation"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Assign a real text label and a shape or position cue before assigning a colour token. Where a time-critical stage is named, make the label visible without requiring interpretation of a hue.",
+      "Check text versus its own immediate background across the graphic's intended read windows, including cross-dissolves; test that the outgoing and incoming titles do not overlap as two competing labels.",
+      "Audit meaning after taking colour away; a title that reads should also identify the correct stage. A grayscale proof catches some failures but does not model all colour vision or audience reading."
+    ],
+    "originalFixture": {
+      "method": "101 inclusive 1% steps, numerical interpolation of sRGB-encoded 8-bit channel values rounded to integers, then WCAG relative luminance and contrast against #000000 and #FFFFFF. Not linear-light mixing or encoded video.",
+      "pairA": {
+        "hex": [
+          "#C5353A",
+          "#0E7674"
+        ],
+        "luminance": [
+          0.14722,
+          0.143112
+        ],
+        "linearYMappedBackToGray8": [
+          107,
+          106
+        ],
+        "whiteMinimumRatio": 5.324,
+        "blackFailedSamples": 101,
+        "whiteFailedSamples": 0
+      },
+      "pairB": {
+        "hex": [
+          "#FFCC34",
+          "#5C2F9E"
+        ],
+        "blackFailedSamples": 36,
+        "whiteFailedSamples": 63,
+        "step50": {
+          "rgb": [
+            174,
+            126,
+            105
+          ],
+          "blackRatio": 5.988,
+          "whiteRatio": 3.507
+        },
+        "neutralPlate": {
+          "plate": "#171717",
+          "caption": "#FFFFFF",
+          "contrastApprox": 17.93
+        }
+      },
+      "testThreshold": "4.5:1 reference for normal-size web text used as a fixture threshold, not a broadcast conformance claim."
+    },
+    "creativeChoice": "Keep the animated palette in the surround and an opaque title plate stationary. Where that feels too heavy, cut the title and background as a synchronized pair and prove both states and every required visible in-between."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/wcag22/#contrast-minimum",
+      "accessed": "2026-12-10",
+      "medium": "technical standard",
+      "notes": "Applicable web text contrast criterion and luminance definition; the library's colour samples are original calculations, not a standards certification."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color",
+      "accessed": "2026-12-10",
+      "medium": "standards explanatory guide",
+      "notes": "Separates encoding information from colour used decoratively."
+    },
+    {
+      "id": "S3",
+      "url": "https://bestawards.co.nz/graphic/colour-award-graphics/tataki-auckland-unlimited-1/pasifika-festival-rebrand-colour/",
+      "accessed": "2026-12-10",
+      "medium": "entrant project documentation",
+      "notes": "Antecedent for mixed festival overview versus single identified stage, not source of the original swatches."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "The first synthetic endpoint pair mapped to nearly the same gray, 107 and 106, even though white text remained above 4.5:1 on all 101 interpolated samples.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "For the second original pair, fixed black fell below 4.5:1 at 36 samples and fixed white at 63 samples. A text colour approved only for one end state cannot be inherited by this whole transition.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable plate can protect contrast, while precise text and a non-colour shape or position variable carry stage identity.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES",
+    "TEC-MOVING-PLATE-TITLE-CONTRAST",
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For the actual animation, export a full sequence and sample the plate behind each essential label at every intended readable frame. Keep an opaque dark plate and white text as a baseline. Log the worst frame; compare known-label accuracy on full-colour and grayscale copies without requiring a legend lookup.",
+  "limitations": [
+    "Original numeric samples use one declared blend space; actual compositor opacity, antialiasing, resampling, gradients, and compression are not represented.",
+    "WCAG references inform a web-oriented test, not a claim of accessibility compliance, delivery certification, or audience validation.",
+    "Use original stage designs and authorized assets."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

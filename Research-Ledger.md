@@ -1835,3 +1835,9 @@
 - Added 1 candidate and improved 1. Library total: 571 unique records.
 - Built and measured an original three-font QA fixture; extended the display type technique with a separate motion-mask check.
 - [Batch manifest](Manifests/2026-12-10-303.json) · [Local validation queue](Research-Queue/2026-12-10-303.json)
+
+## CI-20261210-304 · 2026-12-10 · Test legibility and track identity separately
+
+- Added 1 candidate and improved 1. Library total: 572 unique records.
+- Measured two original colour-transition fixtures and linked the exact craft distinction to the Pasifika overview/stage case.
+- [Batch manifest](Manifests/2026-12-10-304.json) · [Local validation queue](Research-Queue/2026-12-10-304.json)
