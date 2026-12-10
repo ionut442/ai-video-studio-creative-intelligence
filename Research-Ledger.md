@@ -1469,3 +1469,9 @@
 - Added 1 candidate and improved 1. Library total: 510 unique records.
 - Added a cinematographer-led color reference with one festival still and extended the preflight with a cross-display continuity test.
 - [Batch manifest](Manifests/2026-12-10-242.json) · [Local validation queue](Research-Queue/2026-12-10-242.json)
+
+## CI-20261210-243 · 2026-12-10 · Dacia: design alternate contrast states around an unchanged identity cue
+
+- Added 2 candidates and improved 0. Library total: 512 unique records.
+- Sampled two first-party showroom photographs and studied the published visual-system case. Added an original light/dark comparison, no footage used.
+- [Batch manifest](Manifests/2026-12-10-243.json) · [Local validation queue](Research-Queue/2026-12-10-243.json)

@@ -1,0 +1,88 @@
+{
+  "id": "REF-DACIA-IDENTITY-OUTLINE-AND-DAY-NIGHT-STATES",
+  "recordType": "reference",
+  "title": "Dacia: change the sign’s light-state without changing its recognition structure",
+  "summary": "Dacia’s network case documents an illuminated exterior identity that behaves differently day and night, with stable structure and separate long-range and near-door information.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "environmental identity",
+    "contrast states",
+    "wayfinding hierarchy"
+  ],
+  "knowledge": {
+    "documented": "Dacia describes a consistent façade boundary, brand lettering with documented day/night modes, a distant recognition totem and a nearer information totem. The physical precedent does not prove a specific animation behavior.",
+    "sample": "Two first-party showroom photographs adjacent to the design account were inspected separately, not verified as a matched day–night pair.",
+    "transfer": "Translate the perceivable relationship instead of physically identical color values: preserve shape, position and nearby-text hierarchy across light and dark environments."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://media.dacia.com/new-visual-identity-for-the-dacia-network/?lang=eng",
+      "accessed": "2026-12-10",
+      "medium": "first-party showroom design case",
+      "notes": "Documents the pilot, daytime/nighttime sign states, stable outline and different totem functions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dacia.ro/noutati/corporate/noua-identitate-vizuala-dacia.html",
+      "accessed": "2026-12-10",
+      "medium": "first-party visual identity announcement",
+      "notes": "Distinguishes wordmark and emblem and describes intended recognizable values."
+    },
+    {
+      "id": "S3",
+      "url": "https://dacia.epresspack.me/storage/uploads/271/images/original/ae5a56f3d4e9b6209831311419c3db18.jpg",
+      "accessed": "2026-12-10",
+      "medium": "brand’s network case photograph",
+      "notes": "First sampled photograph."
+    },
+    {
+      "id": "S4",
+      "url": "https://dacia.epresspack.me/storage/uploads/271/images/original/7af2018f25c83e14ab3d9938977c2a18.jpg",
+      "accessed": "2026-12-10",
+      "medium": "brand’s network case photograph",
+      "notes": "Second sampled photograph."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The brand describes distinct letter treatments by illumination and separate distance-related information roles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two brand photographs of the showroom example were inspected as separate samples.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable geometry can preserve recognition while a designed foreground contrast state changes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-BRAND-POLARITY-SWAP-KEEP-STRUCTURE",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION",
+    "REF-LATINA-2024-TWO-SCREEN-BRAND"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design a fictional mark with an unchanging shape relationship. Test it on contrasting muted backplates and in a small type-only card before using a smooth theme shift.",
+  "limitations": [
+    "Two static public photos and written sources; no actual night/day video, display effects or readability metrics inspected. Do not copy the official mark."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

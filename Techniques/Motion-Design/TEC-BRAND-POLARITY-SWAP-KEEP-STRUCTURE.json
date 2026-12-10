@@ -1,0 +1,68 @@
+{
+  "id": "TEC-BRAND-POLARITY-SWAP-KEEP-STRUCTURE",
+  "recordType": "technique",
+  "title": "Keep a brand structural cue during light/dark motion adaptation",
+  "summary": "Choose which relationship keeps the identity recognizable and make a deliberate alternative for color polarity and constrained near-field information.",
+  "categories": [
+    "Motion-Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "contrast control",
+    "brand layout adaptation",
+    "read hierarchy"
+  ],
+  "knowledge": {
+    "exercise": [
+      "Pin silhouette, spacing and relative emphasis in a pair of owned light and dark alternatives. Choose any palette independently per background.",
+      "Stress-test a midtone and footage background; if mark/picture boundaries collide, add a stable clear space or fallback plate rather than turning a bright pulse into the only transition.",
+      "Separate what distant viewers need to recognize and what nearby viewers must read. Make static states for each."
+    ],
+    "pass": "The owner and intended detail stay recoverable in the smallest target view even with motion and sound disabled."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://media.dacia.com/new-visual-identity-for-the-dacia-network/?lang=eng",
+      "accessed": "2026-12-10",
+      "medium": "first-party showroom design case",
+      "notes": "Documents the pilot, daytime/nighttime sign states, stable outline and different totem functions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dacia.ro/noutati/corporate/noua-identitate-vizuala-dacia.html",
+      "accessed": "2026-12-10",
+      "medium": "first-party visual identity announcement",
+      "notes": "Distinguishes wordmark and emblem and describes intended recognizable values."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The network case treats illuminated identity and practical proximity information as distinct design tasks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Protecting one stable geometric relationship while allowing a contrast fallback supports reuse across environments.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DACIA-IDENTITY-OUTLINE-AND-DAY-NIGHT-STATES",
+    "RES-W3C-FLASH-REVIEW",
+    "TEC-TYPOGRAPHIC-ENERGY-DISAGGREGATE-SHAPE-AND-COLOUR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a minimal paired motion test on original assets with matched readings, use smooth motion or static states, and check independently in graphic, real-image and reduced-size contexts.",
+  "limitations": [
+    "Original fixture unrun and no signage standard, contrast compliance result or hardware performance claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

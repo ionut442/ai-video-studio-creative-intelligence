@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-243",
+  "queue": [
+    {
+      "id": "Q-20261210-243-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-DACIA-IDENTITY-OUTLINE-AND-DAY-NIGHT-STATES",
+        "TEC-BRAND-POLARITY-SWAP-KEEP-STRUCTURE"
+      ],
+      "reason": "Verify identity survives light and dark treatments without changes to information hierarchy.",
+      "completionEvidence": "Original light/dark, neutral and image overlay variants with unaided recognition."
+    }
+  ]
+}
