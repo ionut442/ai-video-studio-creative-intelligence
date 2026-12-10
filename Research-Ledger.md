@@ -2021,3 +2021,9 @@
 - Added 0 candidates and improved 1. Library total: 606 unique records.
 - Verified actual frame occupancy across three safe original edit strategies so picture and score ownership can be decided explicitly.
 - [Batch manifest](Manifests/2026-12-10-334.json) · [Local validation queue](Research-Queue/2026-12-10-334.json)
+
+## CI-20261210-335 · 2026-12-10 · Measure Thai title headroom and test animation-unit boundaries
+
+- Added 1 candidate and improved 0. Library total: 607 unique records.
+- Two font rasters and a grapheme control verify why both mask directions and review of the full shaped word matter.
+- [Batch manifest](Manifests/2026-12-10-335.json) · [Local validation queue](Research-Queue/2026-12-10-335.json)

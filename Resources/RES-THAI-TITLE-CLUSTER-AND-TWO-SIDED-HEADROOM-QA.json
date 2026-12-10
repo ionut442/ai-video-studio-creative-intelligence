@@ -1,0 +1,144 @@
+{
+  "id": "RES-THAI-TITLE-CLUSTER-AND-TWO-SIDED-HEADROOM-QA",
+  "recordType": "resource",
+  "title": "Thai titles: test vertical mark headroom and the motion unit separately",
+  "summary": "An original two-font test shows that safe margins need space above and below the baseline, and that generic grapheme clusters do not necessarily capture a full Thai visual vowel unit.",
+  "categories": [
+    "kinetic typography",
+    "localization",
+    "render quality control"
+  ],
+  "dimensions": [
+    "stacked vowel and tone marks",
+    "grapheme versus word animation",
+    "two-sided title-mask safety"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Obtain copy reviewed by a fluent speaker. Shape the title as a fixed word or phrase; do not strip marks, normalize with an aggressive transform, or reorder visually positioned spacing components by hand.",
+      "Compare an unmasked export with the actual ident mask at the moment the whole title must read. Compute mask support both above and below baseline and separately verify anchoring at legal crop sizes.",
+      "Compare whole-group and per-codepoint animator controls, but don't treat a successful grapheme split as approval of an orthographic unit."
+    ],
+    "fixture": {
+      "setup": "Pillow 13.0.0 RAQM 0.11.0, installed Noto Sans Thai Regular and Noto Serif Thai Regular, 72 px, left-baseline xy=(24,112) on 360×170 grayscale raster, language=th.",
+      "inkBoundingBoxes": {
+        "unicode": "original strings encoded as printed; zero-based box right/bottom exclusive",
+        "sans": {
+          "น้ำ": [
+            29,
+            39,
+            92,
+            113
+          ],
+          "เก้า": [
+            30,
+            51,
+            112,
+            113
+          ],
+          "กุ้ง": [
+            28,
+            51,
+            102,
+            131
+          ]
+        },
+        "serif": {
+          "น้ำ": [
+            25,
+            36,
+            98,
+            113
+          ],
+          "เก้า": [
+            31,
+            48,
+            121,
+            112
+          ],
+          "กุ้ง": [
+            29,
+            48,
+            98,
+            133
+          ]
+        }
+      },
+      "segmentation": "In one Node Intl.Segmenter('th',{granularity:'grapheme'}) run: น้ำ was one group; เก้า split into เ, ก้, า; กุ้ง split into กุ้, ง. This is measured fallback behavior, not a normative rule for phrasing.",
+      "negativeSources": "Do not add spaces or zero-width characters to force animation segmentation. Keep the native sequence and annotate grouping on a separate layer."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/2026/DNOTE-thai-lreq-20260315/",
+      "accessed": "2026-12-10",
+      "medium": "W3C script note",
+      "notes": "Discusses visually positioned pre-base vowels and above/below components, including composite vowels with multiple pieces."
+    },
+    {
+      "id": "S2",
+      "url": "https://learn.microsoft.com/th-th/typography/script-development/thai",
+      "accessed": "2026-12-10",
+      "medium": "OpenType shaping documentation",
+      "notes": "Separates Thai tone/vowel marks and writing-system clusters."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.unicode.org/versions/latest/ch16.pdf#page=6",
+      "accessed": "2026-12-10",
+      "medium": "Unicode core specification",
+      "notes": "Documents rendering placement involving sara am and tone marks."
+    },
+    {
+      "id": "S4",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-10",
+      "medium": "official renderer documentation",
+      "notes": "Right/left baseline and language settings contextualize the original raster fixture."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Thai includes spacing pre-base components and combining marks above and below the consonant; correctly displaying position is not reducible to counting code points.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In two local fonts กุ้ง reached below y=130 and น้ำ reached above y=40 at baseline y=112. The fit depends on actual script and font shaping, not plain text bounding heuristics.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Generic grapheme segmentation split the pre-base and final spacing components from the middle group in เก้า in the tested JavaScript engine.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
+    "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA",
+    "RES-MAORI-MACRON-RASTER-HEADROOM-QA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Pin the actual font and layout engine; compare shaped whole-word and visual-mask output. Test the first complete frame, maximum weight/width extreme, lowest and highest animated mark, and the final cropped delivery. Use word-level or full-line reveals unless the finer animation has been reviewed.",
+  "limitations": [
+    "Two installed fonts and one local renderer/segmenter only; no native copy review, After Effects or video host behavior verified.",
+    "The examples test geometry and segmentation, not a language lesson, universal vowel boundaries, or automatic spelling fixes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

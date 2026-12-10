@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-335",
+  "queue": [
+    {
+      "id": "Q-20261210-335-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-THAI-TITLE-CLUSTER-AND-TWO-SIDED-HEADROOM-QA"
+      ],
+      "reason": "Local raster and segmentation evidence only.",
+      "completionEvidence": "Export actual approved copy at the active app, check both mask edges and have a fluent reader inspect the entire readable interval."
+    }
+  ]
+}
