@@ -647,3 +647,9 @@
 - Added 2 candidates and improved 0. Library total: 298 unique records.
 - Used first-party dubbing references to separate a reusable effects base and voice perspective. Queued original rights-cleared checks, with no asset downloads.
 - [Batch manifest](Manifests/2026-12-10-105.json) · [Local validation queue](Research-Queue/2026-12-10-105.json)
+
+## CI-20261210-106 · 2026-12-10 · Festival motion: protect structural blocking while experimenting with surface
+
+- Added 2 candidates and improved 0. Library total: 300 unique records.
+- Inspected three LOBO stills and attributed the documented process separately from the visible image. Queued movement stability and original design tests.
+- [Batch manifest](Manifests/2026-12-10-106.json) · [Local validation queue](Research-Queue/2026-12-10-106.json)

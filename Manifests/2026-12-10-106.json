@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-106",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
+      "type": "reference",
+      "path": "References/REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-106.json",
+  "schema": "Schemas/record.schema.json"
+}

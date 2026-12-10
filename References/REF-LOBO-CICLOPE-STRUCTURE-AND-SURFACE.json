@@ -1,0 +1,101 @@
+{
+  "id": "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE",
+  "recordType": "reference",
+  "title": "LOBO’s CICLOPE opener — defined silhouettes with expressive surfaces",
+  "summary": "Three studio-supplied stills reproduced by Stash show a recognizable scene layout with concentrated texture and palette more variable than the major shapes. LOBO describes starting from built 3D geometry and adding a stylization pass.",
+  "categories": [
+    "motion design",
+    "animation",
+    "creative production"
+  ],
+  "dimensions": [
+    "blocking",
+    "art direction",
+    "surface treatment",
+    "silhouette"
+  ],
+  "knowledge": {
+    "stills": [
+      "Festival3: purple rocky masses frame turquoise water; scattered yellow highlights accent a small area near the pool.",
+      "Festival: repeated upright forms keep a simple external profile despite strong marbled surface stripes, against a pale ground and bright disk.",
+      "Festival2: a blue-magenta creature with one conspicuous eye is positioned between pink foreground forms, visually distinct from the flatter sky."
+    ],
+    "producerAccount": "LOBO describes a 3D build and guided machine-learning treatment using artwork made by studio artists. The written account does not independently verify rights terms, exact settings, or which component made each visible feature.",
+    "takeaway": "Treat simple silhouette and spacious compositional layout as design assets worth protecting when experimenting with a complex treatment."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.stashmedia.tv/diogo-kalil-and-lobo-open-the-2023-ciclope-festival/",
+      "medium": "producer statement and credits carried by craft publication",
+      "notes": "LOBO process attributed directly in text; director credit Diogo Kalil.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.stashmedia.tv/wp-content/uploads/Diogo-Kalil-and-LOBO-Open-2023-Ciclope-Festival3.jpg",
+      "medium": "directly inspected published still",
+      "notes": "Rock-lined cyan water and warm sparks.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.stashmedia.tv/wp-content/uploads/Diogo-Kalil-and-LOBO-Open-2023-Ciclope-Festival.jpg",
+      "medium": "directly inspected published still",
+      "notes": "Marbled vertical shapes and bright disk.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.stashmedia.tv/wp-content/uploads/Diogo-Kalil-and-LOBO-Open-2023-Ciclope-Festival2.jpg",
+      "medium": "directly inspected published still",
+      "notes": "Blue and pink creature composition.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://lobo.cx/work/ai-tech",
+      "medium": "first-party project index",
+      "notes": "Corroborates project listed in studio’s own lineup.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Published images present distinct simple silhouettes against more complex surfaces and several bright cyan/magenta combinations.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "LOBO describes using an authored 3D setup and guided stylization informed by studio artwork.",
+      "sourceIds": [
+        "S1",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable grouping and clear silhouettes can furnish continuity while the expressive treatment varies.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the stills as analysis references only. Compare an original blocked scene to two entirely original surface variants; maintain a separate plain pass for review.",
+  "limitations": [
+    "Three sampled stills, not contiguous frames or full sequence playback. No audio, renderer, training, or asset rights assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

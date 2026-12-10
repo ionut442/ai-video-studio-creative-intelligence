@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-106",
+  "queue": [
+    {
+      "id": "Q-20261210-106-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LOBO-CICLOPE-STRUCTURE-AND-SURFACE"
+      ],
+      "reason": "Still comparisons do not verify temporal stability or editor choices.",
+      "completionEvidence": "Authorized clip with exact frame locators and independent shape/texture evidence."
+    },
+    {
+      "id": "Q-20261210-106-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING"
+      ],
+      "reason": "No controlled treatment experiment run.",
+      "completionEvidence": "Original reference and variant renders with verified camera, contact and readability anchors."
+    }
+  ]
+}
