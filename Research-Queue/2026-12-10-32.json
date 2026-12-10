@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-32",
+  "queue": [
+    {
+      "id": "Q-20261210-32-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LION-MIXED-SOURCE-GRADE",
+        "REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE"
+      ],
+      "reason": "Review authorized material for output-relative visual continuity without inferring specific transforms.",
+      "completionEvidence": "Versioned locators and actual observations."
+    },
+    {
+      "id": "Q-20261210-32-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES"
+      ],
+      "reason": "Run paired-camera holdout review under two lighting contexts.",
+      "completionEvidence": "Encoding log, retained chart/surface pairs and a cut-by-cut QC note."
+    }
+  ]
+}

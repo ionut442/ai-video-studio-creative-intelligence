@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-32",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LION-MIXED-SOURCE-GRADE",
+      "type": "reference",
+      "path": "References/REF-LION-MIXED-SOURCE-GRADE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE",
+      "type": "reference",
+      "path": "References/REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-CAMERA-MATCH-HOLDOUT-TEXTURES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-32.json",
+  "schema": "Schemas/record.schema.json"
+}

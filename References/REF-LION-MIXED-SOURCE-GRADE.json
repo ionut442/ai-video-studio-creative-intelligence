@@ -1,0 +1,56 @@
+{
+  "id": "REF-LION-MIXED-SOURCE-GRADE",
+  "recordType": "reference",
+  "title": "Lion: a mixed-source grade with a separate VFX handoff",
+  "summary": "The grade involved multiple media origins while the colourist and VFX shared RAW material and a graded reference.",
+  "categories": [
+    "colour",
+    "cinematography"
+  ],
+  "dimensions": [
+    "continuity",
+    "VFX",
+    "delivery"
+  ],
+  "knowledge": {
+    "colourist": "Olivier Fontenay",
+    "inputs": [
+      "ARRIRAW",
+      "other drone camera files",
+      "VFX returns"
+    ],
+    "handoff": "Reference look communicated separately from ungraded DPX returns."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/olivier_fontenay.php",
+      "medium": "colourist interview text",
+      "notes": "Fontenay on mixed sources, VFX handoff and an HD review that affected the theatrical grade.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fontenay describes using ARRIRAW and drone material, with VFX working from the original RAW and a graded reference before returning ungraded DPX. He describes shadow concerns in HD leading to a revision of the P3 grade.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE",
+    "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Log the viewing reference and returned plate's encoding independently; compare each approved output separately instead of assuming a trim preserves shadow legibility.",
+  "limitations": [
+    "Interview text only; no source files, transforms or before/after inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

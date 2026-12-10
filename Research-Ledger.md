@@ -203,3 +203,9 @@
 - Added 3 candidates and improved 0. Library total: 142 unique records.
 - Compares tonal relief with character-motivated silhouette fabrication. Adds an original A/B brief; maker text only.
 - [Batch manifest](Manifests/2026-12-10-31.json) · [Local validation queue](Research-Queue/2026-12-10-31.json)
+
+## CI-20261210-32 · 2026-12-10 · Mixed-camera colour: check the scene, not only the chart
+
+- Added 3 candidates and improved 0. Library total: 145 unique records.
+- Credits two colourists and applies a held-out material check to continuity. Written evidence only; no grades or charts run.
+- [Batch manifest](Manifests/2026-12-10-32.json) · [Local validation queue](Research-Queue/2026-12-10-32.json)

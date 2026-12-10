@@ -1,0 +1,51 @@
+{
+  "id": "REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE",
+  "recordType": "reference",
+  "title": "Adam Dolniak: match the scene without forcing damaged detail",
+  "summary": "A documentary grade used decisions about contrast and what to preserve, not a promise to recover every source equally.",
+  "categories": [
+    "colour",
+    "documentary"
+  ],
+  "dimensions": [
+    "continuity",
+    "shadow contrast"
+  ],
+  "knowledge": {
+    "colourist": "Adam Dolniak",
+    "sources": "Primarily Canon C300 Rec.709 with other cameras and archive.",
+    "decision": "Keep effective backlit silhouettes rather than forcing detail recovery."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/adam_dolniak.php",
+      "medium": "colourist interview text",
+      "notes": "Dolniak on documentary camera and archive sources, grade constraints and working with silhouettes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Dolniak describes bright, saturated camera footage with hard blacks and highlights; the project also included other camera sources and archive. He retained useful silhouettes rather than trying to retrieve all shadow detail.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LION-MIXED-SOURCE-GRADE",
+    "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Flag clipped or noisy detail before grading. Agree which limitations can remain as intentional differences and which interrupt the story.",
+  "limitations": [
+    "Interview text only; no frame-level evaluation or numeric levels asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

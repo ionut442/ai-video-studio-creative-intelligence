@@ -1,0 +1,93 @@
+{
+  "id": "TEC-CAMERA-MATCH-HOLDOUT-TEXTURES",
+  "recordType": "technique",
+  "title": "Prove a camera match on materials not used to make the match",
+  "summary": "A neutral chart can guide a starting correction; it cannot substitute for testing the story-critical surfaces and lighting in the show.",
+  "categories": [
+    "colour",
+    "cinematography"
+  ],
+  "dimensions": [
+    "colour continuity",
+    "preproduction",
+    "QC"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Same lighting and framing across two cameras per setup.",
+      "Use chart/neutral references for initial balancing.",
+      "Hold out skin, wardrobe and product/prop materials; don’t use them to tune the initial balance.",
+      "Repeat under representative daylight and any critical mixed or narrow-spectrum illumination.",
+      "Review cuts under a common output transform, then label irrecoverable clipping/noise."
+    ],
+    "reportFields": [
+      "camera and encoding",
+      "lighting context",
+      "held-out object",
+      "scope and cut observation",
+      "global, per-camera or per-shot correction",
+      "accepted limitation"
+    ],
+    "acceptance": [
+      "Matching test isolates camera/encoding from lighting changes.",
+      "Held-out colours do not jump in a distracting way at real cuts.",
+      "Any scene-intent differences or unrecoverable information are explicit."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.color.org/resources/photography/spectral_calibration/",
+      "medium": "ICC technical resource",
+      "notes": "Camera characterization results illustrating dependence on representative training and test material.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/olivier_fontenay.php",
+      "medium": "colourist interview text",
+      "notes": "Fontenay on mixed sources, VFX handoff and an HD review that affected the theatrical grade.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.filmlight.ltd.uk/customers/meet-the-colourist/adam_dolniak.php",
+      "medium": "colourist interview text",
+      "notes": "Dolniak on documentary camera and archive sources, grade constraints and working with silhouettes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The ICC’s characterization example reports different errors when using different training data against one set of test objects.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a chart to start and test held-out scene objects before approving a camera-specific match or shared creative look.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LION-MIXED-SOURCE-GRADE",
+    "REF-DOLNIAK-LIMITED-RANGE-DOC-GRADE",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+  ],
+  "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
+  "implementation": "Use two short paired captures with controlled white balance and exposure settings recorded. Keep the common look off for the first review, on for the second; choose tolerances for the project rather than reusing ICC example numbers.",
+  "limitations": [
+    "No fixtures executed; this is a production QA exercise, not a prescription for camera calibration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
