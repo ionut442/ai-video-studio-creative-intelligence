@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-78",
+  "queue": [
+    {
+      "id": "Q-20261210-78-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-AE-PRECOMP-BOUNDARY-AUDIT"
+      ],
+      "reason": "Documented outcomes need version-specific verification for vector, group and 3D use cases.",
+      "completionEvidence": "Original fixture with version/renderer, exact settings and same-frame edge, blend and shadow comparisons."
+    }
+  ]
+}

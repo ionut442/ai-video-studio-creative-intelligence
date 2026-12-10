@@ -1,0 +1,85 @@
+{
+  "id": "RES-AE-PRECOMP-BOUNDARY-AUDIT",
+  "recordType": "resource",
+  "title": "Audit the render boundary of a reusable After Effects precomp",
+  "summary": "Choose a crisp expandable vector asset, an isolated graphic composite, or a child that interacts with the parent 3D scene. The same timeline switch location does not make these the same design choice.",
+  "categories": [
+    "motion design",
+    "After Effects",
+    "template QA"
+  ],
+  "dimensions": [
+    "render order",
+    "vector fidelity",
+    "nested compositions",
+    "3D interaction"
+  ],
+  "knowledge": {
+    "distinction": "Continuous rasterization and Collapse Transformations occupy the same switch position, but depend on the layer's kind. Adobe documents a different masks/effects/transform order for vector layers with continuous rasterization than for ordinary raster layers.",
+    "expectedBranches": [
+      {
+        "role": "Isolated graphic composite",
+        "question": "Must a texture, matte, glow, or grade remain isolated to the group?",
+        "check": "Review against white and black backplates; confirm the transparent group edges and appearance at enlarged size."
+      },
+      {
+        "role": "Scalable source",
+        "question": "Will any instance have opposing parent/child scale values?",
+        "check": "Compare a child scaled to 50% inside a precomp then enlarged to 200% in its parent, with and without collapse. Review identical crop at full output resolution."
+      },
+      {
+        "role": "Interactive 3D child",
+        "question": "Must it respond to parent lights/camera or intersect other layers?",
+        "check": "Compare a basic plane crossing and shadow; test again after adding any mask, style or effect to the nested layer."
+      }
+    ],
+    "exception": "Adobe documents flattening or isolation in certain adjustment-layer, mask, style and effect configurations; do not treat Collapse Transformations as a quality-on switch.",
+    "diagnostic": "Clone the parent, switch off one boundary operation at a time, and compare geometry, blur scale, blending and shadow independently."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html",
+      "medium": "Adobe render-order documentation",
+      "notes": "Documents render order, opposing scales, nested 3D interaction and boundary exceptions.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/manage-layers/layers.html",
+      "medium": "Adobe layer documentation",
+      "notes": "Documents the shared switch location and continuous-rasterization behavior.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes the native raster/vector render order, and lists nested effects or adjustment layers that can reintroduce a flattened boundary.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Publish the asset role and a tiny render test with reusable title templates rather than treating a visually crisp enlarged still as sufficient proof.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+    "RES-AE-GLYPH-STROKE-ORDER",
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Make a minimal original compass graphic, an intersecting plane and a neutral background. Render toggle-off, toggle-on and toggle-on-with-isolating-effect control cases at the same camera and resolution. Inspect the same frames and compare edge, blend and shadow separately.",
+  "limitations": [
+    "Official documented behavior only. Confirm renderer, version and effects in a local fixture before reusing a production precomp."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

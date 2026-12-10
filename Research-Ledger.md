@@ -479,3 +479,9 @@
 - Added 2 candidates and improved 0. Library total: 260 unique records.
 - Compared two editor interviews and queued an original performance edit. No screen timing claimed. Next: rotate platform-neutral implementation or research on motion.
 - [Batch manifest](Manifests/2026-12-10-77.json) · [Local validation queue](Research-Queue/2026-12-10-77.json)
+
+## CI-20261210-78 · 2026-12-10 · After Effects precomp boundaries: vector resolution, effects and parent 3D
+
+- Added 1 candidate and improved 0. Library total: 261 unique records.
+- Converted Adobe’s render-order guidance into a focused reusable template audit. No After Effects project touched. Next: rotate into other creative toolchains.
+- [Batch manifest](Manifests/2026-12-10-78.json) · [Local validation queue](Research-Queue/2026-12-10-78.json)
