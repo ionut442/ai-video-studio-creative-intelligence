@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-40",
+  "queue": [
+    {
+      "id": "Q-20261210-40-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CHURCH-PERSPECTIVE-IDENTITY",
+        "REF-TINDER-SWIPE-IDENTITY"
+      ],
+      "reason": "Check exact motion events if authorized versions expose playback and a locator.",
+      "completionEvidence": "Versioned sample and evidence distinguishing sequential frames from isolated observations."
+    },
+    {
+      "id": "Q-20261210-40-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-BRAND-GESTURE-TYPE-ROLE-TEST"
+      ],
+      "reason": "Compare gesture, perspective and reduced-motion versions.",
+      "completionEvidence": "Matched renders with first-view task results at two output sizes."
+    }
+  ]
+}

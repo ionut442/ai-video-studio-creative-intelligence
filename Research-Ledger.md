@@ -251,3 +251,9 @@
 - Added 3 candidates and improved 0. Library total: 160 unique records.
 - Compares temp-to-final handoff with early original scoring and adds a small cue-anchoring workflow. No audition or conform reported.
 - [Batch manifest](Manifests/2026-12-10-39.json) · [Local validation queue](Research-Queue/2026-12-10-39.json)
+
+## CI-20261210-40 · 2026-12-10 · Brand gestures: protect practical type from expressive motion
+
+- Added 3 candidates and improved 0. Library total: 163 unique records.
+- Compares public page visuals from two studio cases and distinguishes direct observations from documented motion intent. Local render and timing review queued.
+- [Batch manifest](Manifests/2026-12-10-40.json) · [Local validation queue](Research-Queue/2026-12-10-40.json)

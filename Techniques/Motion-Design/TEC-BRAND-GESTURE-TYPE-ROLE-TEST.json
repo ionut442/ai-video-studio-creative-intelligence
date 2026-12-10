@@ -1,0 +1,76 @@
+{
+  "id": "TEC-BRAND-GESTURE-TYPE-ROLE-TEST",
+  "recordType": "technique",
+  "title": "Let the brand gesture move, not every text role",
+  "summary": "Compare planar gesture and perspective when establishing brand behavior. Give utility text a separate movement policy and a stable reading state.",
+  "categories": [
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "brand gesture",
+    "rest state",
+    "identity"
+  ],
+  "knowledge": {
+    "designFields": [
+      "gesture source",
+      "semantic job",
+      "motion plane or perspective",
+      "protected text role",
+      "settled frame",
+      "static fallback"
+    ],
+    "variants": [
+      "Planar: translate a card or phrase in a direction that carries the product metaphor.",
+      "Spatial: reframe the signature element in depth while keeping names and instructions stable.",
+      "Reduced: preserve the hierarchy and final reading state with minimal displacement."
+    ],
+    "acceptance": [
+      "Without seeing the reference brands, a reviewer can name what the motion communicates.",
+      "Short labels, names and the primary call to action are readable at the smallest output.",
+      "Use originals or licensed type and do not imitate branded signifiers."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.portorocha.com/church",
+      "medium": "studio case text and browser visual samples",
+      "notes": "Opening black wordmark tile, preceding media tile with lower-left credits, and lime statement tile.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.portorocha.com/tinder",
+      "medium": "studio case text and browser visual samples",
+      "notes": "Opening coral/red hero samples, app-icon mockup tile, and campaign/chat example further down.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Expressive display moves can stay distinctive if essential copy does not have to share their speed or perspective distortion.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHURCH-PERSPECTIVE-IDENTITY",
+    "REF-TINDER-SWIPE-IDENTITY",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Render matched 16:9 and 9:16 treatments for one fictitious service. Use the same original copy and durations; compare perceived character, first-read accuracy and smallest-output cropping.",
+  "limitations": [
+    "No fixture rendered or motion timings derived from browser samples."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

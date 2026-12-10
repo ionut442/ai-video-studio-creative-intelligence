@@ -1,0 +1,67 @@
+{
+  "id": "REF-TINDER-SWIPE-IDENTITY",
+  "recordType": "reference",
+  "title": "Tinder: translating a product gesture into brand motion",
+  "summary": "An app gesture supplies motion logic, while the type system keeps expressive and practical text in distinct roles.",
+  "categories": [
+    "motion design",
+    "typography",
+    "brand"
+  ],
+  "dimensions": [
+    "product gesture",
+    "wordmark",
+    "graphic hierarchy"
+  ],
+  "knowledge": {
+    "studio": "PORTO ROCHA",
+    "motion": [
+      "Thales Muniz",
+      "Nabill Parvizi"
+    ],
+    "sampleLocators": [
+      "Opening brand hero card",
+      "Phone home-screen icon mockup",
+      "Campaign cards and chat example"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.portorocha.com/tinder",
+      "medium": "studio case text and browser visual samples",
+      "notes": "Opening coral/red hero samples, app-icon mockup tile, and campaign/chat example further down.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes a swipe-based motion language, typewriter-style movement and a deliberate pairing of expressive and technical typefaces.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Separate hero samples show an uppercase pale wordmark fragment on a coral field and a pale flame on red. A phone mockup shows the flame in a red app icon. A later campaign headline uses large serif lettering while the chat sample uses smaller plain text.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHURCH-PERSPECTIVE-IDENTITY",
+    "TEC-BRAND-GESTURE-TYPE-ROLE-TEST"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Extract a movement axis from your own product behavior, not Tinder’s exact assets. Preserve a clear resting state for app or offer copy.",
+  "limitations": [
+    "Public case-study viewport samples only. Not a verified sequence or app interaction test; no chronology, durations, easing or audio inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

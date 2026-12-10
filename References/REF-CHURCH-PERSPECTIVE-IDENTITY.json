@@ -1,0 +1,67 @@
+{
+  "id": "REF-CHURCH-PERSPECTIVE-IDENTITY",
+  "recordType": "reference",
+  "title": "Church: perspective as a signature for the editorial house",
+  "summary": "The brand uses expressive perspective and a separate typographic voice for practical information.",
+  "categories": [
+    "motion design",
+    "typography",
+    "brand"
+  ],
+  "dimensions": [
+    "perspective",
+    "graphic hierarchy"
+  ],
+  "knowledge": {
+    "studio": "PORTO ROCHA",
+    "motion": [
+      "Thales Muniz",
+      "Vincenzo Marchese Ragona"
+    ],
+    "wordmarkOrigin": "Chloe Corriveau",
+    "sampleLocators": [
+      "Opening black tile with white mark",
+      "Lower-left credits on J Christ example",
+      "Lime statement tile below"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.portorocha.com/church",
+      "medium": "studio case text and browser visual samples",
+      "notes": "Opening black wordmark tile, preceding media tile with lower-left credits, and lime statement tile.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio credits Corriveau for the wordmark concept and describes zooming, tilting, rotating and reframing in the motion system, alongside separate headline and small-copy voices.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The opening tile shows a white perspective-skewed mark isolated on black. The next media sample uses small aligned credit rows, and the lime tile centres two comparatively quiet lines of type.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TINDER-SWIPE-IDENTITY",
+    "TEC-BRAND-GESTURE-TYPE-ROLE-TEST"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a strong spatial gesture for brand emphasis, but let credits remain aligned and independently editable.",
+  "limitations": [
+    "Public case-study viewport samples only. Not a verified sequence or app interaction test; no chronology, durations, easing or audio inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
