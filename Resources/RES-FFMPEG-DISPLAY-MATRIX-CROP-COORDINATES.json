@@ -1,0 +1,128 @@
+{
+  "id": "RES-FFMPEG-DISPLAY-MATRIX-CROP-COORDINATES",
+  "recordType": "resource",
+  "title": "Verify coded versus display coordinates before a portrait crop",
+  "summary": "Four original lossless MOV specimens demonstrate that identical coded dimensions may yield different crops, and that attaching a 90° display matrix to already baked pixels can rotate the intended crop twice.",
+  "categories": [
+    "post-production",
+    "editing",
+    "delivery QC"
+  ],
+  "dimensions": [
+    "display matrix",
+    "crop coordinate systems",
+    "proxy orientation",
+    "metadata versus pixels"
+  ],
+  "knowledge": {
+    "experiment": "Original RGB quadrants on a 120×80 one-frame MOV with PNG video. Create source without matrix, stream-copy with display rotation 90, transcode that source through default autorotate to bake upright pixels, and stream-copy a 90 matrix again as a negative control. Use ffprobe stream width/height and Display Matrix, then exact RGB 30×30 top-left crop with and without autorotate.",
+    "results": [
+      {
+        "variant": "raw source",
+        "coded": [
+          120,
+          80
+        ],
+        "rotation": [],
+        "noAutorotateTopLeft": "red",
+        "defaultTopLeft": "red"
+      },
+      {
+        "variant": "90-degree tagged source",
+        "coded": [
+          120,
+          80
+        ],
+        "rotation": [
+          90
+        ],
+        "noAutorotateTopLeft": "red",
+        "defaultTopLeft": "green"
+      },
+      {
+        "variant": "baked source",
+        "coded": [
+          80,
+          120
+        ],
+        "rotation": [],
+        "noAutorotateTopLeft": "green",
+        "defaultTopLeft": "green"
+      },
+      {
+        "variant": "baked plus repeated matrix",
+        "coded": [
+          80,
+          120
+        ],
+        "rotation": [
+          90
+        ],
+        "noAutorotateTopLeft": "green",
+        "defaultTopLeft": "yellow"
+      }
+    ],
+    "coordinatePolicy": "Pick one internal convention (typically presentation coordinates) for crop tracks, subject boxes and overlays. Preserve rotation faithfully when referencing untransformed media, or bake it once into a mezzanine while confirming identity matrix/reset. Never mix a raw-coded x/y specification with an orientation-aware image decoded earlier without mapping."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffmpeg.html",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg command documentation",
+      "notes": "Documents display_rotation and autorotate while transcoding. The fixture ran on FFmpeg 7.1.6."
+    },
+    {
+      "id": "S2",
+      "url": "https://developer.apple.com/library/archive/qa/qa1744/_index.html",
+      "accessed": "2026-12-10",
+      "medium": "archived Apple video orientation technical note",
+      "notes": "Distinguishes track transforms from physically orienting pixel buffers; not a current device capability guarantee."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "accessed": "2026-12-10",
+      "medium": "official media inspection tool documentation",
+      "notes": "Width/height plus stream matrix probe; decoded RGB evidence is independently measured."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents when the display rotation is applied during filtering when transcoding rather than stream-copying.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "All 900 pixels in each top-left test crop matched its marker. Tag-only matrix changes metadata without changing coded dimensions; autorotate shifts top-left red to green. Baked upright with an additional 90 matrix yields yellow on default readback.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly keep track of the coordinate space in which previews, masks and subtitle safe zones were authored.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-VERTICAL-CROP-REFRAME-RECUT",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT",
+    "RES-FFPROBE-CONFORM-REPORT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For one authorized portrait clip with unmistakable corners, test source, validated proxy and export separately. Record orientation and exact transform handling before applying crop. Compare asset detector boxes and title anchors against a decoded frame after all transforms; test mirrored and EXIF cases separately if in scope.",
+  "limitations": [
+    "Two straight 90° applications on an original MOV/PNG fixture; no real phone, browser, NLE, mirrored transforms, Dolby metadata, or uploaded target tested.",
+    "Exact sign interpretation and side-data exposure scoped to tested FFmpeg route; do not infer rotation direction solely from a UI label."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-368",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-FFMPEG-DISPLAY-MATRIX-CROP-COORDINATES",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-DISPLAY-MATRIX-CROP-COORDINATES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-VERTICAL-CROP-REFRAME-RECUT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-VERTICAL-CROP-REFRAME-RECUT.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "PLB-VERTICAL-CROP-REFRAME-RECUT"
+  ],
+  "queue": "Research-Queue/2026-12-10-368.json",
+  "schema": "Schemas/record.schema.json"
+}

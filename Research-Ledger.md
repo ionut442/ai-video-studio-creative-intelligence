@@ -2219,3 +2219,9 @@
 - Added 2 candidates and improved 0. Library total: 655 unique records.
 - Four directly inspected Anagata studio specimens show two distinct approaches, with case and retail rights explicitly separated. Added the public studio catalogue to the discovery inventory.
 - [Batch manifest](Manifests/2026-12-10-367.json) · [Local validation queue](Research-Queue/2026-12-10-367.json)
+
+## CI-20261210-368 · 2026-12-10 · Measure source display orientation independently of crop coordinates
+
+- Added 1 candidate and improved 1. Library total: 656 unique records.
+- Four original decoded corner-marker MOVs distinguish unrotated, metadata-only, baked and accidentally re-tagged cases. Verified exact pixels; no NLE or device claims.
+- [Batch manifest](Manifests/2026-12-10-368.json) · [Local validation queue](Research-Queue/2026-12-10-368.json)

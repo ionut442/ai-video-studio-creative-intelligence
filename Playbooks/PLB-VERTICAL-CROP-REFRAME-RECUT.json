@@ -19,7 +19,8 @@
       "C": "vertical-native arrangement with alternate inserts and independently timed type"
     },
     "decision": "Reject any version that hides the proof or relies on text beneath a placement overlay; use the quickest remaining version that reads cleanly.",
-    "identityGate": "Before testing picture crops, define one identity invariant (symbol relationship, anchoring order or type/picture handoff). Implement in both aspect ratios at native proportions. Compare a static or low-motion fallback for each. Reject a version where changing aspect ratio forces distortion or changes which message is read first."
+    "identityGate": "Before testing picture crops, define one identity invariant (symbol relationship, anchoring order or type/picture handoff). Implement in both aspect ratios at native proportions. Compare a static or low-motion fallback for each. Reject a version where changing aspect ratio forces distortion or changes which message is read first.",
+    "orientationGate": "For rotated phone originals and proxy imports, record coded dimensions and display matrix independently. Use a frame evidence marker after the intended orientation path before placing crops, captions, or tracking ROIs. If pixels are already baked upright, make sure an inherited rotation does not apply twice."
   },
   "sources": [
     {
@@ -78,7 +79,8 @@
     "TEC-CROP-BUDGET-BY-STORY-BEAT",
     "RES-PREMIERE-REFRAME-HANDLE-QA",
     "PLB-CAPTION-TWO-DELIVERABLES",
-    "REF-LATINA-2024-TWO-SCREEN-BRAND"
+    "REF-LATINA-2024-TWO-SCREEN-BRAND",
+    "RES-FFMPEG-DISPLAY-MATRIX-CROP-COORDINATES"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Export all routes and compare muted on the target player through a placement preview. Ask a reviewer to explain the proof before seeing the other crops.",
@@ -89,5 +91,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }
