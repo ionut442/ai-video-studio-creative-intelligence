@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-141",
+  "queue": [
+    {
+      "id": "Q-20261210-141-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE",
+        "REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL"
+      ],
+      "reason": "No authorized sequence viewed.",
+      "completionEvidence": "Source/version and locators where a witness, actor or model changes representation class."
+    },
+    {
+      "id": "Q-20261210-141-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER"
+      ],
+      "reason": "No fictional exemplar reviewed.",
+      "completionEvidence": "Blind classification of current interaction vs represented past in full and short edits."
+    }
+  ]
+}

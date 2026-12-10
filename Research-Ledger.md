@@ -857,3 +857,9 @@
 - Added 2 candidates and improved 0. Library total: 347 unique records.
 - Inspected the studio’s bilingual specimen panels and grounded an original test in W3C and Unicode material. No reference motion or renderer outputs inspected.
 - [Batch manifest](Manifests/2026-12-10-140.json) · [Local validation queue](Research-Queue/2026-12-10-140.json)
+
+## CI-20261210-141 · 2026-12-10 · Documentary reconstruction: distinguish filmed participation from the past it represents
+
+- Added 2 candidates and improved 1. Library total: 349 unique records.
+- Compared two maker-led forms using official materials, inspected one production still, and extended the existing provenance register without claiming playback.
+- [Batch manifest](Manifests/2026-12-10-141.json) · [Local validation queue](Research-Queue/2026-12-10-141.json)

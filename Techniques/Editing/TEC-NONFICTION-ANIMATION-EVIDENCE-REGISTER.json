@@ -19,12 +19,14 @@
       "Recorded material: identify exact source, purpose and relationship to the event.",
       "First-person recollection: attribute the statement and use approved imagery, avoiding invented factual details.",
       "Illustrative compression: simplify descriptive gaps rather than filling them with a plausible but unverified face, route or actor.",
-      "Historical context: identify if an archive image shows the actual event, a related place/time or only a general setting."
+      "Historical context: identify if an archive image shows the actual event, a related place/time or only a general setting.",
+      "Recorded interaction around a representation: distinguish what the camera witnesses now (making, handling, discussing or rehearsing) from the past event represented by the model or performance."
     ],
     "review": [
       "Have a fresh reviewer classify example scenes without an explanation, then ask what made them decide.",
       "Keep source disclosure available through translation and cutdown; treat voice and setting as potential identifying details too.",
-      "For actual sensitive stories, agree protective handling with the participant and responsible production team. Animation on its own is not proof of anonymity."
+      "For actual sensitive stories, agree protective handling with the participant and responsible production team. Animation on its own is not proof of anonymity.",
+      "Check whether an excerpt alone retains this distinction, especially if a stand-in or miniature is temporarily believable on its own."
     ]
   },
   "sources": [
@@ -41,6 +43,20 @@
       "medium": "producer documentation",
       "notes": "Corroborates the mixed documentary-animation production context.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.documentary.org/online-feature/i-write-stories-using-light-asmae-el-moudir-discusses-mother-all-lies",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "The Mother of All Lies, physical reconstruction and participant involvement."
+    },
+    {
+      "id": "S4",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159327.pdf",
+      "accessed": "2026-12-10",
+      "medium": "festival press kit director interview",
+      "notes": "Four Daughters director discusses real participants’ exchanges with actor stand-ins."
     }
   ],
   "observations": [
@@ -55,12 +71,22 @@
       "classification": "proposed_interpretation",
       "claim": "Explicitly testing whether viewers distinguish source categories guards against the full-render-as-recorded assumption.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A now-filmed interaction with a representation is a distinct source class, regardless of how visually convincing the reenactment is.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE",
     "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
-    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
+    "REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE",
+    "REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Build a fictional labeled example using original illustration and original filmed context. Compare an unlabeled version with a clearly sourced version, then test whether the audience can tell what was recorded and what is represented.",
@@ -71,5 +97,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

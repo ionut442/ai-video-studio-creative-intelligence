@@ -1,0 +1,84 @@
+{
+  "id": "REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE",
+  "recordType": "reference",
+  "title": "The Mother of All Lies: show a model as a tool for memory, not as the missing archive",
+  "summary": "Asmae El Moudir’s maker account describes reconstructing spaces with relatives and set decorators; a festival still shows the physical gap between the model and a real person.",
+  "categories": [
+    "Moroccan documentary",
+    "miniatures",
+    "editorial form"
+  ],
+  "dimensions": [
+    "physical scale",
+    "recorded interaction",
+    "testimony",
+    "reconstruction"
+  ],
+  "knowledge": {
+    "distinction": "A recording of someone handling a memory object documents that action now, even when the object represents a story about the past. It is not contemporaneous evidence of the past event.",
+    "credit": "Writer/director Asmae El Moudir; her father Mohammed constructed miniatures with production collaborators/décor support. The English press notes attribute miniature wardrobe to her mother Ouarda.",
+    "locator": "Cannes project Images, last item labelled THE MOTHER OF ALL LIES, landscape close-up with a small figurine at the left of the visible eye."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.documentary.org/online-feature/i-write-stories-using-light-asmae-el-moudir-discusses-mother-all-lies",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Director’s account of building the models, collaborators, lighting and what could not be filmed."
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159505.pdf",
+      "accessed": "2026-12-10",
+      "medium": "Cannes press notes",
+      "notes": "Filmmaker on memory and family members making the miniatures."
+    },
+    {
+      "id": "S3",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzA1XC8xNTQ0OTYtc2NhbGVkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTM2MCwiZml0IjoiY292ZXIifX19",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected Cannes production still",
+      "notes": "Person and figure visible within the same tight frame."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A tiny painted-looking figure is held close to the side of a person’s face; emphasized skin and fabric texture dwarf the small figure.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "El Moudir says she asked her father to build replicas of places she could not shoot, with help from Moroccan set decorators.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A photograph of model and person sharing the image makes the representation tangible without asking the viewer to accept it as historical footage.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL",
+    "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "For an original low-risk exercise, pair a clearly sourced miniature world with a neutral shot showing its makers’ hands. Test which claims a new viewer thinks the model independently proves.",
+  "limitations": [
+    "No sequence, testimony audio, exact prop provenance or transition chronology independently reviewed. A still cannot establish the figure’s character identity."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

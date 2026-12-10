@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-141",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE",
+      "type": "reference",
+      "path": "References/REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL",
+      "type": "reference",
+      "path": "References/REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER"
+  ],
+  "queue": "Research-Queue/2026-12-10-141.json",
+  "schema": "Schemas/record.schema.json"
+}

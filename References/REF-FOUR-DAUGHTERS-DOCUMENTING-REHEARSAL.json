@@ -1,0 +1,75 @@
+{
+  "id": "REF-FOUR-DAUGHTERS-DOCUMENTING-REHEARSAL",
+  "recordType": "reference",
+  "title": "Four Daughters: film the exchange around a reenactment rather than passing it off as evidence",
+  "summary": "Kaouther Ben Hania describes an approach where professional actors’ encounters with real participants are central and an imagined fiction is a formal frame for discussing memory.",
+  "categories": [
+    "Tunisian documentary",
+    "editing",
+    "performance"
+  ],
+  "dimensions": [
+    "represented memory",
+    "role labeling",
+    "rehearsal",
+    "participant agency"
+  ],
+  "knowledge": {
+    "form": "In the official director interview, Ben Hania says she used actors to meet the participants and draw out exchanges, not merely to reconstruct literal memories. Kino Lorber describes how named actors stand in for absent people or share a role with a participant.",
+    "disclosure": "Record now-filmed interaction separately from recounting and represented past. A filmmaker’s interpretation of memory is not confirmation of a private event. Ethical and access choices require participant collaboration."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159327.pdf",
+      "accessed": "2026-12-10",
+      "medium": "official festival press kit with director Q&A",
+      "notes": "Director discusses documentary on preparing a fiction and how the actors engage with participants."
+    },
+    {
+      "id": "S2",
+      "url": "https://kinolorber.com/press/kino-lorber-acquires-u-s-rights-to-kaouther-ben-hania-s-cannes-prizewinning-doc-four-daughters",
+      "accessed": "2026-12-10",
+      "medium": "official distributor press release",
+      "notes": "Identifies the participants/actor distinction and restaging premise."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Ben Hania describes moving from observation toward filming preparation and conversation with a cast; she emphasizes exchange more than literal reconstruction.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The distributor identifies professional performers and the real family members in distinct roles.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "The strongest translation to a nonfiction workflow is role transparency, not assuming polished footage establishes what actually occurred.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOTHER-OF-ALL-LIES-PARTICIPANT-MINIATURE",
+    "TEC-NONFICTION-ANIMATION-EVIDENCE-REGISTER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Mark who is speaking, performing or recollecting in the edit decision record. When making excerpts, verify the label still describes the source correctly when viewed without a preceding scene.",
+  "limitations": [
+    "No release scene or exact method of labeling analyzed directly. Does not endorse staging sensitive participant events without a production-specific agreement and safeguards."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
