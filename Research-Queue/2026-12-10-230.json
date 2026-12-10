@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-230",
+  "queue": [
+    {
+      "id": "Q-20261210-230-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-RIGA-IFF-2017-2020-ANNUAL-MODULE-AND-TYPE-CHANGE",
+        "PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST"
+      ],
+      "reason": "Check that a new edition is distinct without obscuring programme information.",
+      "completionEvidence": "Two fictional edition families, old/new role map and cold reader results."
+    }
+  ]
+}

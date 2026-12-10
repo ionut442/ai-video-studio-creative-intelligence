@@ -1,0 +1,96 @@
+{
+  "id": "REF-RIGA-IFF-2017-2020-ANNUAL-MODULE-AND-TYPE-CHANGE",
+  "recordType": "reference",
+  "title": "RIGA IFF 2017–2020: refresh what changes and name what stays useful",
+  "summary": "Associates, Partners et Sons’ case distinguishes logo-derived module work, a later typography reduction and another edition’s collage imagery. The succession suggests testing continuity at the information layer while varying expression by year.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "festival identity",
+    "year-over-year design",
+    "layout hierarchy"
+  ],
+  "knowledge": {
+    "sequence": "The studio says it dismantled logo shapes for a programme family, kept and refined an earlier foundation in 2019, and created a distinct distorted collage treatment in 2020. These are separate editions, not the same project in draft and release.",
+    "scope": "The inspected samples were the studio's named RIGAIFF17_portfolio_2, RIGAIFF19_portfolio_1 and RIGAIFF20_portfolio_1. They are separate campaign images; none supports synchronized motion timing.",
+    "transfer": "Define working programme navigation, brand recognition and public information as stable jobs. Choose the surface treatment that is deliberately edition-specific, and test that it does not cannibalize those jobs."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.et-sons.com/project/riga-iff",
+      "accessed": "2026-12-10",
+      "medium": "firsthand design studio’s multi-edition case",
+      "notes": "Associates, Partners et Sons describes separate identity ideas by year and explicitly notes the 2019 reduction in type volume."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.et-sons.com/wp-content/uploads/2025/01/RIGAIFF17_portfolio_2-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "first-party 2017 portfolio sample",
+      "notes": "One still sampled."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.et-sons.com/wp-content/uploads/2025/02/RIGAIFF19_portfolio_1-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "first-party 2019 portfolio sample",
+      "notes": "One still sampled."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.et-sons.com/wp-content/uploads/2025/02/RIGAIFF20_portfolio_1-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "first-party 2020 portfolio sample",
+      "notes": "One still sampled."
+    },
+    {
+      "id": "S5",
+      "url": "https://rigaiff.lv/en/about-the-festival/",
+      "accessed": "2026-12-10",
+      "medium": "organizer context",
+      "notes": "Identifies the festival; roles and visual treatments are drawn from the studio case for the covered period."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes modules from logo parts, refinement of typographic scale/density, and another year’s imagery treatment as different strategies.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three samples explicitly named for different years were inspected as individual portfolio stills.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating recognition and programme access from visual novelty turns a seasonal redesign into a working handoff.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION",
+    "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up one fictional screening programme in two distinct editions. Preserve stable identification, programme navigation and typography roles but change one visual grammar. Compare what viewers can recognize or find.",
+  "limitations": [
+    "No motion or audio inspected; no claims about later Riga IFF designers or systems."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

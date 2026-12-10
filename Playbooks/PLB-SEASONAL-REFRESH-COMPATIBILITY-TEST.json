@@ -1,0 +1,67 @@
+{
+  "id": "PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST",
+  "recordType": "playbook",
+  "title": "Test a seasonal refresh against the jobs its old graphics already performed",
+  "summary": "Keep the useful information roles stable while testing an annual expressive change. Distinguish event recognition from recognition of the year or theme.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "seasonal branding",
+    "identity migration",
+    "utility QA"
+  ],
+  "knowledge": {
+    "map": [
+      "List generic materials, edition-only imagery, shared text roles and editable programme content.",
+      "Create current/future edition examples with fixed content IDs and readable fallbacks plus the shared institution anchor.",
+      "Mix old and new programme cards in a blind review. Ask event name, edition recognition and where to find date, venue or featured item. Check that unusual crop or reduced-motion paths preserve those responses."
+    ],
+    "handoff": "Keep retired artwork out of current exports without replacing historical examples. Document which identity rules stayed and why exceptions exist."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.et-sons.com/project/riga-iff",
+      "accessed": "2026-12-10",
+      "medium": "firsthand design studio’s multi-edition case",
+      "notes": "Associates, Partners et Sons describes separate identity ideas by year and explicitly notes the 2019 reduction in type volume."
+    },
+    {
+      "id": "S2",
+      "url": "https://rigaiff.lv/en/about-the-festival/",
+      "accessed": "2026-12-10",
+      "medium": "organizer context",
+      "notes": "Identifies the festival; roles and visual treatments are drawn from the studio case for the covered period."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio describes continuity and edition-specific changes in the festival case.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Cross-mixing static and animated utility states lets maintenance teams see where the refresh changed an already working information path.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RIGA-IFF-2017-2020-ANNUAL-MODULE-AND-TYPE-CHANGE",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make two fictional edition palettes and one schedule structure. Test an early title screenshot, final stable frame and static fallback in random order at the same display context.",
+  "limitations": [
+    "Original fixture unrun and no reproduction of any festival artwork or logo."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-230",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-RIGA-IFF-2017-2020-ANNUAL-MODULE-AND-TYPE-CHANGE",
+      "type": "reference",
+      "path": "References/REF-RIGA-IFF-2017-2020-ANNUAL-MODULE-AND-TYPE-CHANGE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-230.json",
+  "schema": "Schemas/record.schema.json"
+}

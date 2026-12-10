@@ -1391,3 +1391,9 @@
 - Added 2 candidates and improved 0. Library total: 488 unique records.
 - Inspected the first-party Estonian anniversary poster and public asset index; created an original ensemble-to-small-format technique and did not access linked drives.
 - [Batch manifest](Manifests/2026-12-10-229.json) · [Local validation queue](Research-Queue/2026-12-10-229.json)
+
+## CI-20261210-230 · 2026-12-10 · RIGA IFF: retain programme utility while refreshing the annual visual grammar
+
+- Added 2 candidates and improved 0. Library total: 490 unique records.
+- Compared three credited production stills across editions, read the studio’s primary case and added a cross-edition compatibility check.
+- [Batch manifest](Manifests/2026-12-10-230.json) · [Local validation queue](Research-Queue/2026-12-10-230.json)
