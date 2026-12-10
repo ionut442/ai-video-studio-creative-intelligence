@@ -1,0 +1,78 @@
+{
+  "id": "PLB-VOICE-FIRST-REWRITE-ANIMATIC-AROUND-A-REACTION",
+  "recordType": "playbook",
+  "title": "Approval-first voice edit: make the setup fit the reaction",
+  "summary": "When an improvisation supplies a compelling reaction, protect it through a rough animatic and test alternative setups before precise lip sync and finishing.",
+  "categories": [
+    "animation",
+    "editing",
+    "sound"
+  ],
+  "dimensions": [
+    "performer approvals",
+    "scratch dialogue",
+    "pose timing",
+    "voice intelligibility"
+  ],
+  "knowledge": {
+    "steps": [
+      "Record consenting adult performers with explicit intended uses, controlled sync, clear context and a documented stop option. Keep source untouched and inspect in a private edit.",
+      "Select only context-safe reactions. Log emotional turn, onset, pauses and what plausible stimulus made it happen. Obtain approval for the selected use and new narrative context.",
+      "Record two new counterpart cues. Make radio-edit comparisons with the same reaction before placing broad body poses for listener and speaker; hold viseme polish until a setup is selected.",
+      "Review audio-only, rough animation and captioned silent versions separately. Compare listeners' account of what caused the response, whether there is an awkward apparent pause, and whether staging accidentally solves a dialogue problem that remains in captions."
+    ],
+    "reject": "Reject exercises that misrepresent the actor, reveal incidental personal information, or need manipulating the speaker's pace so far that the kept impulse goes away. Commission a fresh read when the meaning cannot be honored."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://thefilmstage.com/don-hertzfeldt-talks-world-of-tomorrow-the-state-of-animation-his-next-feature-and-more/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Hertzfeldt explains recording first, logging authentic reactions and rewriting the other half of the dialogue."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/don-hertzfeldt-world-tomorrow-stick-animation",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview and BFI context",
+      "notes": "Cast, production chronology/context and Hertzfeldt on nonlinear writing."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sundance.org/blogs/oscars-preview-hertzfeldts-stick-figures-return-in-world-of-tomorrow-3/",
+      "accessed": "2026-12-10",
+      "medium": "festival programme editorial",
+      "notes": "Corroborates improvisatory source performance and use in animation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The animated reference provides a firsthand precedent for writing one half of a dialogue after collecting the other half.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Evaluate causality at the radio edit and animatic stage to avoid investing in precise mouth timing around an unconvincing setup.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WORLD-OF-TOMORROW-REWRITE-AROUND-VOICE",
+    "TEC-DIALOGUE-POSE-BEFORE-VISEME-CLEANUP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a 10–15 s original vocabulary exercise with one approved reaction plus two recorded counterpart lines. Keep pose assets same and log any deliberate tradeoff between comprehension of the conversation and the feeling of spontaneity.",
+  "limitations": [
+    "Proposed workshop method; no actual performances, private recordings, audio, scripts or holder assets reused.",
+    "No actor or audience validation yet."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

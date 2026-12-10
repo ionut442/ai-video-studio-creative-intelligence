@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-354",
+  "queue": [
+    {
+      "id": "Q-20261210-354-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WORLD-OF-TOMORROW-REWRITE-AROUND-VOICE"
+      ],
+      "reason": "Check direct pause and response timing with a licensed screening; evidence of construction remains limited to testimony.",
+      "completionEvidence": "Log edition, intervals and audible/visible evidence separately from attribution."
+    },
+    {
+      "id": "Q-20261210-354-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-VOICE-FIRST-REWRITE-ANIMATIC-AROUND-A-REACTION"
+      ],
+      "reason": "Build an approved adult voice-first radio edit and animatic A/B.",
+      "completionEvidence": "Include context consent and blind causality notes without sharing private audio publicly."
+    }
+  ]
+}

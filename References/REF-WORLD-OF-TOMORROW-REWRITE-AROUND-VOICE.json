@@ -1,0 +1,85 @@
+{
+  "id": "REF-WORLD-OF-TOMORROW-REWRITE-AROUND-VOICE",
+  "recordType": "reference",
+  "title": "World of Tomorrow: write the other half of the conversation around the reaction",
+  "summary": "Don Hertzfeldt describes beginning with recorded unscripted reactions, then revising the story and the other character's dialogue to make those reactions feel naturally motivated in animation.",
+  "categories": [
+    "animation",
+    "editing",
+    "sound"
+  ],
+  "dimensions": [
+    "voice-first writing",
+    "improvised dialogue",
+    "paired performance",
+    "animatic order"
+  ],
+  "knowledge": {
+    "workflow": "The useful shift is not to make a lifeless read more convincing in animation. Find a meaningful reaction the performer already gave, then rewrite the counterpart and staging to make the reaction plausible within the scene.",
+    "preservation": "Keep the emotional contour and conversational timing of the kept performance. Build cueing language around it at the scratch edit, before spending time in detailed animation or polish.",
+    "perspective": "The director links flat geometry and colour to the child's viewpoint, but camera and any sound timings are not measured here.",
+    "ethics": "This documented reference is not permission or a model for covert recording or for mining any person's voice. The accompanying exercise uses explicitly consenting adult actors and an approved context."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://thefilmstage.com/don-hertzfeldt-talks-world-of-tomorrow-the-state-of-animation-his-next-feature-and-more/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Hertzfeldt explains recording first, logging authentic reactions and rewriting the other half of the dialogue."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/don-hertzfeldt-world-tomorrow-stick-animation",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview and BFI context",
+      "notes": "Cast, production chronology/context and Hertzfeldt on nonlinear writing."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sundance.org/blogs/oscars-preview-hertzfeldts-stick-figures-return-in-world-of-tomorrow-3/",
+      "accessed": "2026-12-10",
+      "medium": "festival programme editorial",
+      "notes": "Corroborates improvisatory source performance and use in animation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hertzfeldt says he recorded Winona Mae first, then revised the story and Julia Pott's part around the reaction recordings.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director links flat, relatively low-texture imagery to the perspective through which viewers are seeing the scene.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try changing setup dialogue before changing an otherwise persuasive reaction.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-VOICE-FIRST-REWRITE-ANIMATIC-AROUND-A-REACTION",
+    "TEC-DIALOGUE-POSE-BEFORE-VISEME-CLEANUP",
+    "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "From an approved, originally commissioned adult performance, keep one authentic curiosity beat, then test two fictional questions that plausibly invite it. Block both as rough poses while keeping the reaction's breath and onset unchanged. Review listener interpretation and actor approval before clean animation.",
+  "limitations": [
+    "Firsthand testimony, official programmer editorial and credits; no direct film, audio takes or animation frame timing examined.",
+    "No recommendation to use private live conversations; no claims about the source participant's contractual arrangements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

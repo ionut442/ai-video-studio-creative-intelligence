@@ -2135,3 +2135,9 @@
 - Added 1 candidate and improved 1. Library total: 632 unique records.
 - An original valid-header FL/FC swap preserves all four probed stream metadata fields; per-channel decoded marker analysis identifies the two wrong lanes.
 - [Batch manifest](Manifests/2026-12-10-353.json) · [Local validation queue](Research-Queue/2026-12-10-353.json)
+
+## CI-20261210-354 · 2026-12-10 · Use an authentic response to rewrite the animated setup
+
+- Added 2 candidates and improved 0. Library total: 634 unique records.
+- Hertzfeldt's firsthand work grounds a reference and an approval-first voice/animatic playbook using consenting adult performers. No media or direct timing published.
+- [Batch manifest](Manifests/2026-12-10-354.json) · [Local validation queue](Research-Queue/2026-12-10-354.json)
