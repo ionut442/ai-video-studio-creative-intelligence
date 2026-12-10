@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-190",
+  "queue": [
+    {
+      "id": "Q-20261210-190-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
+      ],
+      "reason": "Stills only; no authorized excerpt watched.",
+      "completionEvidence": "Confirm image behavior during movement and separate release from promotional stills."
+    },
+    {
+      "id": "Q-20261210-190-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+      ],
+      "reason": "No portrait proof rendered.",
+      "completionEvidence": "Owned lighting A/B with at-delivery expressive detail and independent silhouette comparison."
+    }
+  ]
+}

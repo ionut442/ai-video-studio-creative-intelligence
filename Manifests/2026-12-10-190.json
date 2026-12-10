@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-190",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME",
+      "type": "reference",
+      "path": "References/REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-MONOCHROME-SEPARATION-BEFORE-DESAT.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "queue": "Research-Queue/2026-12-10-190.json",
+  "schema": "Schemas/record.schema.json"
+}

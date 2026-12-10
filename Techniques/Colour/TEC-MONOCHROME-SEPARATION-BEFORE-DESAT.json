@@ -33,7 +33,8 @@
       "When the cut already exists, preserve the approved colour master and branch the grade. Establish a neutral conversion baseline on each scene before giving exceptions isolated controls.",
       "Compare subject–background boundaries and important props in cut order; a prettier standalone still can break the sequence. Review matching outputs at identical format and viewing brightness where possible.",
       "Log the approved recipe by shot grouping and keep a clean fallback. Keep a fictional period look separate from readability fixes."
-    ]
+    ],
+    "portraitProof": "Use consenting subjects and owned locations; compare front, side and edge separation at a constant base tonal mapping. Judge eyes or intended expressive detail, silhouette and clothing in delivery context. Preserve intentional darkness while avoiding loss of required information."
   },
   "sources": [
     {
@@ -70,6 +71,13 @@
       "accessed": "2026-12-10",
       "medium": "official screening page featuring director’s statement",
       "notes": "Bong recalls shot-level contrast and density work with cinematographer Hong on the separate B&W film version."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.sundance.org/blogs/mami-wata-cinematographer-lilis-soares-on-creating-a-new-kind-of-gaze/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Documented emphasis on volume, skin, texture and silhouette; no numeric exposure recipe."
     }
   ],
   "observations": [
@@ -89,6 +97,13 @@
       "sourceIds": [
         "S5"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare face, textured wardrobe and dark background separation as independent visual roles; avoid relying on a generic exposure or contrast target for every subject.",
+      "sourceIds": [
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
@@ -96,7 +111,8 @@
     "REF-ROMA-GRAY-VALUE-DESIGN",
     "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
     "TEC-GRAIN-MASTER-ENCODE-PAIR",
-    "REF-PARASITE-BW-RELEASE-REINTERPRETATION"
+    "REF-PARASITE-BW-RELEASE-REINTERPRETATION",
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Shoot an original scene where a prop nearly merges with wardrobe in grayscale. Compare reblocking/relighting and grading-only approaches using matched outputs.",
@@ -107,5 +123,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

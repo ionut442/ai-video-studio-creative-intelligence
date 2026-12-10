@@ -1,0 +1,94 @@
+{
+  "id": "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME",
+  "recordType": "reference",
+  "title": "Mami Wata: preserve skin texture and volume inside a low-key monochrome frame",
+  "summary": "Lílis Soares frames monochrome as an intentional gaze, emphasizing skin, texture and volume. Two distributor images show different subject/background relationships without revealing capture or grading settings.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "Nigeria"
+  ],
+  "dimensions": [
+    "low-key lighting",
+    "skin and costume separation",
+    "tonal grouping",
+    "subject viewpoint"
+  ],
+  "knowledge": {
+    "contributors": "Distributor credits C. J. Obasi as director, Lílis Soares as cinematographer, Bunmi Demilola Fashina for costumes and Oge Obasi for production.",
+    "locators": "Trigon film page, both visible thumbnails directly below the Women, Myth, Black and white, Sisters and Water labels.",
+    "comparison": "The left gallery image uses light adornment and background texture to frame a readable single face. The right uses spotlit facial and clothing detail amid much darker regions with several figures. Exposure relationships matter more than brightening both frames equally.",
+    "production": "Soares states that she values texture, silhouette and volume and discusses testing light placement and angles, particularly for dark skin in a night setting."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://trigon-film.org/en/films/mami-wata/",
+      "accessed": "2026-12-10",
+      "medium": "distributor credit text and two directly inspected gallery thumbnails",
+      "notes": "Left portrait and right group. No stream sampled."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.sundance.org/blogs/mami-wata-cinematographer-lilis-soares-on-creating-a-new-kind-of-gaze/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Soares describes her visual priorities and representational intent."
+    },
+    {
+      "id": "S3",
+      "url": "https://afrocritik.com/painting-a-new-way-of-seeing-africa-in-conversation-with-the-filmmakers-who-took-mami-wata-global/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer and filmmaker interview",
+      "notes": "Discusses low-key scenes, actor movement, light placement and camera angle choices."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Left image: a close figure with light beads and dotted face markings is distinct from a brighter, softer-textured space behind.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Right image: a group is picked out on the left by bright facial and textile details, with the right side falling largely into black.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Soares makes texture, silhouette and volume central and describes controlling lighting and angle rather than relying on a standard high fill.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A mood can remain dark while expression and subject hierarchy retain local tonal structure.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+    "TEC-NIGHT-LOOK-HIERARCHY-PROOF",
+    "REF-BEFORE-NOW-THEN-FRAMING-A-WOMAN-IN-HER-HOUSE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original respectful portrait test, preserve face and gesture priority through light placement, wardrobe and camera angle, then compare against a global contrast-only version.",
+  "limitations": [
+    "Two discrete web thumbnails, not exact image measurements. No acquisition mode, IRE target, lens setting, specific location, stage lighting intensity, sound or released timing verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

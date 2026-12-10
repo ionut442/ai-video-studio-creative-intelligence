@@ -1151,3 +1151,9 @@
 - Added 2 candidates and improved 0. Library total: 420 unique records.
 - Used the design studio’s firsthand campaign process and official title metadata, then added a preproduction proof and a separate South African discovery source.
 - [Batch manifest](Manifests/2026-12-10-189.json) · [Local validation queue](Research-Queue/2026-12-10-189.json)
+
+## CI-20261210-190 · 2026-12-10 · Mami Wata: design for skin detail and silhouette in low-key monochrome
+
+- Added 1 candidate and improved 1. Library total: 421 unique records.
+- Compared two published pictures and the cinematographer’s firsthand intent; extended the earlier grayscale proof without turning it into an exposure prescription.
+- [Batch manifest](Manifests/2026-12-10-190.json) · [Local validation queue](Research-Queue/2026-12-10-190.json)
