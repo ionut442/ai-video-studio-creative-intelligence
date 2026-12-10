@@ -1,0 +1,88 @@
+{
+  "id": "STY-SEPARATION-BY-FIELD-LIGHT-OR-CONTOUR",
+  "recordType": "style",
+  "title": "Three kinds of foreground separation: quiet field, light edge, or strong contour",
+  "summary": "Three selected Blur Agency samples contrast an institution label, texture-rich product framing and energetic illustrated title. They are alternative emphasis treatments, not one studio formula.",
+  "categories": [
+    "Motion Design",
+    "Colour",
+    "Typography"
+  ],
+  "dimensions": [
+    "foreground separation",
+    "environment affinity",
+    "graphic edge"
+  ],
+  "knowledge": {
+    "quietField": "The Mongolia Economic Forum sample overlays central white wording and partner marks against a low-contrast blue map and field. Subordinate landmarks and patterns do not require equal reading weight.",
+    "lightEdge": "The Biomon portfolio banner nests glossy green/white bottles amid green vegetation. Brighter highlights, label planes and a light/dark distinction at the outline do visual work even where colors are close. Do not copy the packaging or imply product benefits.",
+    "strongContour": "The Kids Art Fest sample needs to hold across multiple bright illustrated fields. A thick warm outer shape around the stacked event name and dark relief at glyph edges separate it from similarly vivid background graphic material.",
+    "transfer": "Select one primary contrast mechanism to match the job, then test against a grayscale proof and a motion or crop stress frame. Not every design needs more saturation, a dark plate or a stroke."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blur.mn/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand Ulaanbaatar agency portfolio",
+      "notes": "Identifies the event projects and the Blender commercial context."
+    },
+    {
+      "id": "S2",
+      "url": "https://blur.mn/projects/mongolia-economic-forum.png",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still directly inspected",
+      "notes": "Quiet blue background with centralized text and marks."
+    },
+    {
+      "id": "S3",
+      "url": "https://blur.mn/projects/biomon.webp",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still directly inspected",
+      "notes": "Product wide visual with vegetation and label planes."
+    },
+    {
+      "id": "S4",
+      "url": "https://blur.mn/projects/kids-art-fest.webp",
+      "accessed": "2026-12-10",
+      "medium": "public portfolio still directly inspected",
+      "notes": "Colorful illustrated stack with exterior outline."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three project stills show different foreground treatments: low-contrast large field, local contrast and light shape against adjacent hues, and strong exterior outline on a bright field.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose a primary contrast job and deliberately test where its supporting edge fails instead of assigning the same global grade or overlay to all cases.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOVING-PLATE-TITLE-CONTRAST",
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+    "PLB-PRODUCT-METAPHOR-PROOF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make three original short loops with the same invented object and label. Vary only the separation mechanism across quiet background, local edge light, and graphic contour. Check side-by-side color and grayscale at the intended size; include highest background complexity in the samples. Choose by recognition and desired tone, not saturation slider or imitation.",
+  "limitations": [
+    "Three independent static portfolio images only; mounted results, actual motion, real-time visual readability, studio tool behavior and client outcomes not independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

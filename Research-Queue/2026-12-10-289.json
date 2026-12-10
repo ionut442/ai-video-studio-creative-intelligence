@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-289",
+  "queue": [
+    {
+      "id": "Q-20261210-289-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "STY-SEPARATION-BY-FIELD-LIGHT-OR-CONTOUR"
+      ],
+      "reason": "Check comparative separation styles on owned scenes under matching conditions.",
+      "completionEvidence": "Original source frames, smallest-size title and object recall by variant, and worst visible motion sample."
+    }
+  ]
+}

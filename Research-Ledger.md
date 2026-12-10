@@ -1745,3 +1745,9 @@
 - Added 0 candidates and improved 1. Library total: 557 unique records.
 - Inspected the W3C image and recorded unusable linked test-body state without inferring which browsers shape correctly.
 - [Batch manifest](Manifests/2026-12-10-288.json) · [Local validation queue](Research-Queue/2026-12-10-288.json)
+
+## CI-20261210-289 · 2026-12-10 · Compare quiet-field, light-edge and contour separation in three studio samples
+
+- Added 1 candidate and improved 0. Library total: 558 unique records.
+- Three directly inspected Ulaanbaatar studio images inform an original comparison. No source artwork or commercial efficacy claim.
+- [Batch manifest](Manifests/2026-12-10-289.json) · [Local validation queue](Research-Queue/2026-12-10-289.json)
