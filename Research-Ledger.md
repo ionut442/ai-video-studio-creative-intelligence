@@ -2111,3 +2111,9 @@
 - Added 2 candidates and improved 0. Library total: 627 unique records.
 - Paired Studio Woork's written ratio and co-branding rules with an original 72-state raster fixture. Non-overlap alone passed even where the partner area was undersized; alternate row counts fixed that in the fixture.
 - [Batch manifest](Manifests/2026-12-10-349.json) · [Local validation queue](Research-Queue/2026-12-10-349.json)
+
+## CI-20261210-350 · 2026-12-10 · Quantize shared cue boundaries once at the exact frame rate
+
+- Added 1 candidate and improved 1. Library total: 628 unique records.
+- Four original FFV1 frame-ID renders measured drift from per-duration rounding, while one separate sub-frame marker demonstrated that a low drift result can still lose an event.
+- [Batch manifest](Manifests/2026-12-10-350.json) · [Local validation queue](Research-Queue/2026-12-10-350.json)

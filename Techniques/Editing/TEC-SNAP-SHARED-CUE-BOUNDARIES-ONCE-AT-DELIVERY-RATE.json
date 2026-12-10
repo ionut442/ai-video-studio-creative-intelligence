@@ -1,0 +1,77 @@
+{
+  "id": "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE",
+  "recordType": "technique",
+  "title": "Snap shared cue boundaries once at the exact delivery rate",
+  "summary": "Independent rounding across repeated short beats caused noticeable timeline drift in four lossless test outputs. Shared absolute boundaries reduced drift but still required protection for a sub-frame cue.",
+  "categories": [
+    "editing",
+    "motion design",
+    "sound"
+  ],
+  "dimensions": [
+    "frame quantization",
+    "timebase conversion",
+    "cue-sheet invariants",
+    "sub-frame cue policy"
+  ],
+  "knowledge": {
+    "model": "Keep authored cue times as rational seconds from a common origin. For a closed sequence of nonnegative cues, round the absolute boundaries to nearest exact output-rate frames; share each boundary as the next cue start and preceding cue end. Evaluate protected intervals before export. Negative preroll and different tie policies require explicit separate tests.",
+    "fixture": "Twenty-five original 70 ms intervals, total 1750 ms. Compare two strategies at each of 24000/1001 and 30000/1001 fps. Use Python Fraction, nearest/ties up for nonnegative values and a unique flat grayscale frame ID per interval. Encode FFV1, decode and compare every pixel/ID; confirm exact stream rational rate with ffprobe.",
+    "measurements": "24000/1001: shared 42 frames, worst boundary error 20.7083 ms, end error +1.75 ms; rounded per-duration 50 frames, end error +335.4167 ms. 30000/1001: shared 52 frames, worst boundary error 16.3333 ms, end error −14.9333 ms; rounded per-duration 50 frames, end error −81.6667 ms. A separate 12 ms interval beginning at 70 ms rounded to [2,2) at both rates.",
+    "decision": "Flag collapsed markers and map to a one-frame minimum only if outcome still permits neighbouring holds; otherwise merge, repurpose as an audio-only cue, or review the layout. Never stretch the audio graphic by accident through repeated frame rounding. Render readback should check frame IDs and output rate, not only manifest totals."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html#fps",
+      "accessed": "2026-12-10",
+      "medium": "official tool documentation",
+      "notes": "Describes rational rates and rounding choices. Fixture authored frames directly, encoded/decoded them and checked r_frame_rate; did not use the fps filter to generate the strategy."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html",
+      "accessed": "2026-12-10",
+      "medium": "official expression reference",
+      "notes": "After Effects timeToFrames treats absolute and duration values differently. The fixture uses an independent nearest rule and does not model After Effects defaults."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Four decoded FFV1 frame-ID variants matched exact input pixels; shared nearest-absolute boundaries limited max error to 20.7083 and 16.3333 ms while independently rounded durations gave end drift +335.4167 and −81.6667 ms. Test rates were verified via ffprobe.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "A separate [70 ms, 82 ms) stress cue rounded to identical boundaries at either rate in the independently computed fixture.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents different rounding for absolute times and durations in timeToFrames, so equivalent conversion cannot be assumed across tools.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For each output rate, record exact fps, rounding mode, shared frame starts, any collapsed events and which cue ranges are protected. Keep score and captions as timestamped originals when appropriate, and render synthetic unique event IDs before accepting engine translation. Run review on real sequences with valid readable holds.",
+  "limitations": [
+    "Original frame IDs only; no playback, real beat durations, NLE interoperability or Studio test.",
+    "Rounding metrics use exact per-frame times from the checked rational frame rate, not extraction of every container packet PTS. Numbers are from this fixture, not recommended editorial cut lengths."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

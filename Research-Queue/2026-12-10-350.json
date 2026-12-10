@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-350",
+  "queue": [
+    {
+      "id": "Q-20261210-350-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE",
+        "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+      ],
+      "reason": "Run a multirate actual cue-sheet translation including negative start, permitted marker collapse, protected text holds, and continuous audio.",
+      "completionEvidence": "Log renderer version, quantizer mode and frame/PTS witness plus direct playback notes."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-350",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST.json",
+      "version": 4,
+      "previousVersion": 3
+    }
+  ],
+  "improved": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+  ],
+  "queue": "Research-Queue/2026-12-10-350.json",
+  "schema": "Schemas/record.schema.json"
+}

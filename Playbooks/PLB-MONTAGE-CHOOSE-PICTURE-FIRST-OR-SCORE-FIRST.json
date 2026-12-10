@@ -91,7 +91,8 @@
       ],
       "note": "Compare with music of equal level in actual production; no sound generated for this fixture."
     },
-    "latePerformanceChoice": "A picture-first workflow may reserve one explicit alternate final gesture for re-evaluation after the composer pass. Confirm separately whether the movement is emotionally right and whether its visual read/frames are sufficient."
+    "latePerformanceChoice": "A picture-first workflow may reserve one explicit alternate final gesture for re-evaluation after the composer pass. Confirm separately whether the movement is emotionally right and whether its visual read/frames are sufficient.",
+    "rationalFramePreflight": "When the cue sheet moves to another delivery rate, quantize absolute nearby cuts once from a common origin, not each duration independently. Keep the seconds-based score map and flag collapsed protected cues; the linked decoded fixture demonstrates both constraints."
   },
   "sources": [
     {
@@ -153,7 +154,8 @@
     "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
     "PLB-ROUGH-CUT-FIRST-RESPONSE",
     "TEC-CHOREOGRAPHY-FIRST-PASS",
-    "REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION"
+    "REF-MONSTER-SCORE-CHANGES-FINAL-PERFORMANCE-SELECTION",
+    "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use 18 seconds of rights-cleared original room or tabletop activity, a separately authored pulse and no borrowed footage. Compare a clear finish to each gesture, the perception of form when muted and the musical room left to bridge acts.",
@@ -164,5 +166,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 3
+  "version": 4
 }
