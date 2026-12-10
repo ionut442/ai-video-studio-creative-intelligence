@@ -1,0 +1,86 @@
+{
+  "id": "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY",
+  "recordType": "reference",
+  "title": "After Yang: pass from a recorded view to a character’s own recollection",
+  "summary": "Kogonada describes using a shared viewpoint, emotional performance variants and different transition types to distinguish experiences of the past without a generic science-fiction overlay.",
+  "categories": [
+    "picture editing",
+    "cinematography",
+    "science fiction"
+  ],
+  "dimensions": [
+    "spatial orientation",
+    "subjective memory",
+    "played record",
+    "nonlinearity"
+  ],
+  "knowledge": {
+    "distinction": [
+      "In the director’s example, Kyra occupies the recording vantage Yang had occupied; his recorded context gives her a spatial route into what she remembers. The continuity is staged as well as edited.",
+      "Performance can mark subjective recollection: Kogonada describes retaining Justin H. Min’s more emotional variant as part of how Kyra remembers him, not as an objective replay.",
+      "Kogonada separately reports choosing dissolves for a series of face-matching images. It is not evidence that every memory uses the same transition."
+    ],
+    "locator": "First official Cannes gallery image credited to A24: man in right profile, reflected at the far left across glass and a dark central window support. No connection to the Kyra scene asserted."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.frame.io/2022/03/16/art-of-the-cut-kogonada-on-after-yang/",
+      "accessed": "2026-12-10",
+      "medium": "first-person director/editor interview",
+      "notes": "Sections on repeated performance and Kyra watching from Yang’s position; face-matching dissolves discussed separately."
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn-media.festival-cannes.com/film_film/0002/67/470c30bdb0d36dc2164cde9cf4f1d89faf236749.pdf",
+      "accessed": "2026-12-10",
+      "medium": "official production notes with cinematographer comments",
+      "notes": "Benjamin Loeb’s discussion of body language, space and medium/wide framing."
+    },
+    {
+      "id": "S3",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xMjE2ODQtc2NhbGVkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTM2MCwiZml0IjoiY292ZXIifX19",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected A24 still on Cannes title gallery",
+      "notes": "Contrast example of one subject and their window reflection; not an observed memory passage."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Reflection repeats the subject in shadow to the left of the central frame line; his live profile on the right is separated by the intervening window frame.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Kogonada attributes a passage into Kyra’s recollection to the viewing position she shares with Yang and describes selecting a performance for her subjective recollection.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A geometry cue can establish why a second viewpoint connects without turning every temporal change into a filter preset.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+    "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Storyboard separate camera ownership for the recording, present watcher and remembered continuation. Use one fixed room feature as the bridge, then test written cut notes before adding any graphic treatment.",
+  "limitations": [
+    "No sequence playback, recorded/pre-lap timing or exact lens for the still measured. The still illustrates reflection and space only; edit claims are attributed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

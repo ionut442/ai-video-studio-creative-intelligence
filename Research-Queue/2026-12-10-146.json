@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-146",
+  "queue": [
+    {
+      "id": "Q-20261210-146-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY"
+      ],
+      "reason": "No authorized memory sequence reviewed.",
+      "completionEvidence": "Version and locators with documented changes of viewing source, not a feature-wide implication."
+    },
+    {
+      "id": "Q-20261210-146-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+      ],
+      "reason": "No scripted source test performed.",
+      "completionEvidence": "Without explanation, viewers can distinguish recording, present observer, and attributed memory at matching spatial anchors."
+    }
+  ]
+}

@@ -887,3 +887,9 @@
 - Added 1 candidates and improved 0. Library total: 355 unique records.
 - Adapted first-person second-unit guidance into a neutral tabletop comparison and distinguished production notes from unverified project footage.
 - [Batch manifest](Manifests/2026-12-10-145.json) · [Local validation queue](Research-Queue/2026-12-10-145.json)
+
+## CI-20261210-146 · 2026-12-10 · After Yang: use a shared vantage without confusing recorded and remembered views
+
+- Added 1 candidates and improved 1. Library total: 356 unique records.
+- Read director/editor and cinematographer accounts, inspected a separate gallery still and broadened the existing in-story source-state fixture.
+- [Batch manifest](Manifests/2026-12-10-146.json) · [Local validation queue](Research-Queue/2026-12-10-146.json)

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-146",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY",
+      "type": "reference",
+      "path": "References/REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+  ],
+  "queue": "Research-Queue/2026-12-10-146.json",
+  "schema": "Schemas/record.schema.json"
+}

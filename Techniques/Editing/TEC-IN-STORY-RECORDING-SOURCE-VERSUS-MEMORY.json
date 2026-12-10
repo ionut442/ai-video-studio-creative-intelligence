@@ -23,7 +23,8 @@
     "test": [
       "Compare a source-anchored cut with the same cut using a texture cue only.",
       "On first viewing, ask who recorded the image, who is watching now, and which details the recording does not establish.",
-      "In nonfiction flag reconstructions or unverified links according to the project’s editorial rules; any simulated recording should not stand as existing evidence."
+      "In nonfiction flag reconstructions or unverified links according to the project’s editorial rules; any simulated recording should not stand as existing evidence.",
+      "Add a version that shares a physical vantage across played record and present viewer while preserving the explicit boundary into subjective content. Ask which new information was recorded and which is inferred or remembered."
     ],
     "failureSignals": [
       "A texture carries the sole source clue, but final compression makes it disappear.",
@@ -45,6 +46,13 @@
       "medium": "indexed director interview",
       "notes": "Discussion of DV/TV and a larger framing point of view.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.frame.io/2022/03/16/art-of-the-cut-kogonada-on-after-yang/",
+      "accessed": "2026-12-10",
+      "medium": "first-person director/editor interview",
+      "notes": "Kogonada describes a viewpoint match into personal recollection, and distinct treatment for another memory sequence."
     }
   ],
   "observations": [
@@ -64,7 +72,8 @@
   "relatedIds": [
     "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW",
     "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
-    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Create an original scripted test with one event seen by a character, its embedded playback, and an imagined continuation. Keep the dialogue fixed and A/B source-state signals at two output sizes. Run a first-viewer attribution check.",
@@ -75,5 +84,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
