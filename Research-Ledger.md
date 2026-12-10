@@ -611,3 +611,9 @@
 - Added 1 candidate and improved 0. Library total: 290 unique records.
 - Used Apple and Adobe documentation to define versioned reference locators and a cue handoff exercise. No real media timing guessed. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-99.json) · [Local validation queue](Research-Queue/2026-12-10-99.json)
+
+## CI-20261210-100 · 2026-12-10 · Multicam sync: verify the head, tail and discontinuities
+
+- Added 1 candidate and improved 0. Library total: 291 unique records.
+- Used Adobe and Apple sync guidance and added a diagnostic exercise distinguishing offsets, drift and discontinuities. No media tested. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-100.json) · [Local validation queue](Research-Queue/2026-12-10-100.json)

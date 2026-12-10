@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-100",
+  "queue": [
+    {
+      "id": "Q-20261210-100-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MULTICAM-SYNC-HEAD-AND-TAIL"
+      ],
+      "reason": "No original double-system recording or waveform test performed.",
+      "completionEvidence": "Head/middle/tail cue evidence and documented outcomes for intentionally distinct sync cases."
+    }
+  ]
+}

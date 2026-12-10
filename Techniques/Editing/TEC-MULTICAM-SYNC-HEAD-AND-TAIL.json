@@ -1,0 +1,73 @@
+{
+  "id": "TEC-MULTICAM-SYNC-HEAD-AND-TAIL",
+  "recordType": "technique",
+  "title": "Verify multicamera sync at both ends before editorial locking",
+  "summary": "A camera group can start in sync and diverge over a long recording. Check shared transients or mouth/action cues at the head and tail before building reactions, cutaways or captions on top of it.",
+  "categories": [
+    "editing",
+    "production sound",
+    "quality control"
+  ],
+  "dimensions": [
+    "multicam",
+    "audio-picture synchronization",
+    "duration drift",
+    "verification"
+  ],
+  "knowledge": {
+    "syncPass": [
+      "Keep a modest scratch track for identification where appropriate and retain the recorder’s preferred master audio independently.",
+      "Log the chosen first alignment evidence: same-take sync marker, trusted source timecode or a specific audio transient. Avoid choosing a repeated song beat or background sound that could match the wrong occurrence.",
+      "Check a meaningful marker late in the same take, and check around camera stops or discontinuities if present.",
+      "For a similar offset at both ends, first investigate alignment error. For a changing offset, inspect drift, timeline rate, sample-rate interpretation or resampling separately. For a step change, look for a dropped or spliced segment."
+    ],
+    "editorialGate": "Switch angles silently and then with master audio. Confirm consciousness of the play scene, relevant impacts and mouth motion. Do not mask an unknown cut point with a visually plausible reaction.",
+    "handoff": "Keep timecode convention, take ID, clock source, approved audio and any adjustment record with the group."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://support.apple.com/en-vn/guide/final-cut-pro/verc1fabc30/mac",
+      "medium": "Apple workflow documentation",
+      "notes": "Documents analyzing markers, timecode, creation date and audio content for synchronization.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/add-audio-effects/basic-audio-editing/synchronize-clips-in-the-timeline-panel.html",
+      "medium": "Adobe workflow documentation",
+      "notes": "Lists timeline synchronization reference options including source timecode and audio track channel.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both NLE guides document different alignment clues rather than requiring waveform alone.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing head, late marker and discontinuities can distinguish a bad common offset from correction that depends on where in the clip one checks.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION",
+    "REF-CONCERT-MULTICAM-JACOBSON",
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original nondamaging test with two cameras and an independent recorder and two identifiable common marks. Create benign test variants with deliberate offset, gradual difference or one inserted edit, then have another editor identify each before cutting.",
+  "limitations": [
+    "No device, drift threshold or NLE sync output tested. The record does not define a universal sync tolerance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
