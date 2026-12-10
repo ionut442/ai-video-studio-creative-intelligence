@@ -1,0 +1,81 @@
+{
+  "id": "TEC-FREEZE-FRAME-AS-EDITORIAL-PUNCTUATION",
+  "recordType": "technique",
+  "title": "Use a held frame to change how the audience reads a moment",
+  "summary": "Choose a freeze for a reason: isolate a decision, leave a question open, or give viewers time to read a label. Compare it with a moving hold and a cut before committing to a visible stop.",
+  "categories": [
+    "editing",
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "frame hold",
+    "narrative punctuation",
+    "reading time",
+    "audio continuity"
+  ],
+  "knowledge": {
+    "selection": [
+      "Frame-step around the turn. Pick the first image making the intended state readable, rather than automatically freezing maximum action or a blink.",
+      "Ask whether the hold invites reflection, supplies reading time, or merely fills duration. Use a moving hold or image cut when a freeze sounds editorially arbitrary.",
+      "Decide whether speech, room tone or music continues separately. A picture stop does not require the ambience to stop; any deliberate rupture should be intentional.",
+      "For a held title background, check final letter placement against the chosen image, then confirm the frame remains exactly the same in proxies, export and other aspect ratios."
+    ],
+    "example": "The BFI programme entry records the final held expression in The 400 Blows. Use it as a prompt to compare narrative suspension with a purely functional explain-and-resume hold; no measured film interval is claimed.",
+    "acceptance": "The chosen pose or expression is recognizable and the hold has an evident job. Another reader can tell what was paused for or why an answer remained open."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/film/8803865c-9135-5c8f-b36f-6e50ffcb4873/the-400-blows",
+      "medium": "BFI film programme text",
+      "notes": "Documents a final freeze-frame and its formal subject; no excerpt played.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/organize-media/file-organization/freeze-a-frame-for-a-portion-of-a-clip-using-time-remapping.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Describes a specific frame hold within a clip, including visual emphasis and text over a pause.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/ie/premiere/desktop/edit-projects/change-clip-speed/freeze-a-video-frame-for-the-duration-of-a-clip.html",
+      "medium": "Adobe Premiere frame-hold documentation",
+      "notes": "Explains holding a frame for the duration of a video clip and choosing source timecode.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "BFI describes a final held frame in The 400 Blows; Adobe documents frame holds for an interval or a whole clip.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A moving hold, a freeze and a clean cut are contrasting punctuation choices even with the same amount of elapsed time.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-CURIOSITY-VERSUS-LOST-ORIENTATION",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original consented reaction and compare a moving hold, a freeze, and a cut to the same later moment. Run one version with continued ambience and one intentional drop; ask viewers what detail or question stayed with them.",
+  "limitations": [
+    "No reference film played and no local hold duration or software behavior tested. In documentary do not transform a fleeting ambiguous expression into misleading evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

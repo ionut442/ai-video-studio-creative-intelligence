@@ -701,3 +701,9 @@
 - Added 1 candidate and improved 0. Library total: 310 unique records.
 - Used first-party camera guidance to propose separate timing and geometry checks. No stage, paid service or capture used.
 - [Batch manifest](Manifests/2026-12-10-114.json) · [Local validation queue](Research-Queue/2026-12-10-114.json)
+
+## CI-20261210-115 · 2026-12-10 · Editorial frame holds: compare punctuation with a moving hold or cut
+
+- Added 1 candidate and improved 0. Library total: 311 unique records.
+- Used BFI’s programme note and Adobe’s frame-hold documentation. Queued local tests of pose choice, sound continuity and reading purpose.
+- [Batch manifest](Manifests/2026-12-10-115.json) · [Local validation queue](Research-Queue/2026-12-10-115.json)

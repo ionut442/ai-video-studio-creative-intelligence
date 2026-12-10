@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-115",
+  "queue": [
+    {
+      "id": "Q-20261210-115-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FREEZE-FRAME-AS-EDITORIAL-PUNCTUATION"
+      ],
+      "reason": "No held-frame comparison completed.",
+      "completionEvidence": "Original clip with same-length alternatives, matching source frame and audience reflection/readability notes."
+    }
+  ]
+}
