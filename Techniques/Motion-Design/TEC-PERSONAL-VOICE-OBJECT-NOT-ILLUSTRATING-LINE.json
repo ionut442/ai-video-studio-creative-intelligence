@@ -1,0 +1,68 @@
+{
+  "id": "TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE",
+  "recordType": "technique",
+  "title": "Storyboard a spoken poem without illustrating every line literally",
+  "summary": "Keep the voice’s meaning intact while an owned object, gesture or setting either grounds a shift, adds counterpoint or gives the listener space.",
+  "categories": [
+    "Motion-Design",
+    "Editing"
+  ],
+  "dimensions": [
+    "spoken word",
+    "storyboard",
+    "voice/image contrast"
+  ],
+  "knowledge": {
+    "map": [
+      "Mark each phrase as concrete observation, emotional interpretation or pause. Choose whether imagery or voice is leading during that interval.",
+      "Retain one recognizable object across a phrase boundary, and vary only one property the listener can track: distance, orientation, shadow or tactile surface.",
+      "Do a voice-only listen and sound-off frame read separately before comparing both together. Keep accessible captions available without moving the object away from established framing."
+    ],
+    "reject": "If a viewer remembers decoration but cannot identify who is speaking or what the image adds, remove an illustrative change before speeding up the piece."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ladima.africa/meet-your-fellow-a-list-woman-in-film-comfort-arthur-ghana/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Comfort Arthur describes the personal origin, intended audience and reasons for working in poetry animation."
+    },
+    {
+      "id": "S2",
+      "url": "https://iffr.com/en/iffr/2018/films/black-barbie",
+      "accessed": "2026-12-10",
+      "medium": "festival film page with public still",
+      "notes": "Confirms narration and screening context; one public programme image sampled."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The reference is described as narrated poetry animation, not as a literal historical document.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable object can carry shot continuity while a spoken phrase changes direction.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BLACK-BARBIE-POETIC-VOICE-AND-OBJECT",
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record a consented, original 20-second poem about an ordinary possession. Compare word-by-word images with three motivated object states across phrases. Ask a reader to paraphrase without being told which version they saw, then verify accessible caption placement.",
+  "limitations": [
+    "Original fixture has not been rendered or tracked. No claim about the original film’s montage construction."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

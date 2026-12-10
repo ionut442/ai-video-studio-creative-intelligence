@@ -1,0 +1,81 @@
+{
+  "id": "REF-BLACK-BARBIE-POETIC-VOICE-AND-OBJECT",
+  "recordType": "reference",
+  "title": "Black Barbie: use a recognizable object to frame a first-person poem",
+  "summary": "Comfort Arthur’s poetry animation pairs a personal voice with a charged familiar object; the object gives a concrete entry to a larger question without making the poet speak for everyone.",
+  "categories": [
+    "Motion-Design",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "poetry animation",
+    "autobiographical voice",
+    "object symbolism"
+  ],
+  "knowledge": {
+    "documented": "Arthur describes writing from her own experience for a younger relative and using it to ask viewers to question an imposed beauty ideal. The festival description confirms that she narrates the film.",
+    "evidenceRange": "One IFFR program image was inspected; it cannot tell where, how often or how the object shifts relative to individual lines.",
+    "transfer": "An object can orient a viewer before more abstract images are introduced. A reviewer should distinguish the speaker’s specific memory, the original animator’s interpretation and any literal depiction."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ladima.africa/meet-your-fellow-a-list-woman-in-film-comfort-arthur-ghana/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Comfort Arthur describes the personal origin, intended audience and reasons for working in poetry animation."
+    },
+    {
+      "id": "S2",
+      "url": "https://iffr.com/en/iffr/2018/films/black-barbie",
+      "accessed": "2026-12-10",
+      "medium": "festival film page with public still",
+      "notes": "Confirms narration and screening context; one public programme image sampled."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.thecomfystudios.com/black-barbie",
+      "accessed": "2026-12-10",
+      "medium": "director portfolio",
+      "notes": "Identifies the film as poetry animation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Arthur describes Black Barbie as a personal poetry animation intended to question beauty ideals.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "IFFR identifies the narrator as Arthur.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating the visual object’s anchoring job from the spoken line’s personal testimony can preserve space for both.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE",
+    "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short original, permissioned poem about an everyday object. Mark where the object orients, contrasts or simply holds. Compare a literal image per spoken line with a version in which the image stays on the object across multiple lines.",
+  "limitations": [
+    "No film or audio heard or played; no claim about shot order, palette sequence or timings.",
+    "Use original images and text; do not reproduce the film’s designs or subject’s experience."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

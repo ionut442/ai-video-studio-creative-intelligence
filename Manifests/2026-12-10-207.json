@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-207",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BLACK-BARBIE-POETIC-VOICE-AND-OBJECT",
+      "type": "reference",
+      "path": "References/REF-BLACK-BARBIE-POETIC-VOICE-AND-OBJECT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-207.json",
+  "schema": "Schemas/record.schema.json"
+}

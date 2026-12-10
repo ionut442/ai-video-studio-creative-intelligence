@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-207",
+  "queue": [
+    {
+      "id": "Q-20261210-207-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BLACK-BARBIE-POETIC-VOICE-AND-OBJECT",
+        "TEC-PERSONAL-VOICE-OBJECT-NOT-ILLUSTRATING-LINE"
+      ],
+      "reason": "Compare literal illustration against a persistent visual anchor.",
+      "completionEvidence": "Matched voice tracks, two motion outputs, caption proof and unprompted viewer responses."
+    }
+  ]
+}

@@ -1253,3 +1253,9 @@
 - Added 1 candidate and improved 1. Library total: 447 unique records.
 - Added a Ghanaian colour reference with two credited stills and strengthened the wardrobe/grade preflight with a cross-carrier continuity check.
 - [Batch manifest](Manifests/2026-12-10-206.json) · [Local validation queue](Research-Queue/2026-12-10-206.json)
+
+## CI-20261210-207 · 2026-12-10 · Black Barbie: give first-person poetry and its visual anchor distinct jobs
+
+- Added 2 candidates and improved 0. Library total: 449 unique records.
+- Consulted the filmmaker interview, portfolio and one public IFFR image; added a permissioned voice/image comparison without playback claims.
+- [Batch manifest](Manifests/2026-12-10-207.json) · [Local validation queue](Research-Queue/2026-12-10-207.json)
