@@ -2243,3 +2243,9 @@
 - Added 1 candidate and improved 1. Library total: 660 unique records.
 - Two decoded original plates prove a real structural hold can disappear from a sample-difference alert at one threshold. Reviewed boundaries explicitly; no recommendation to auto-remove holds.
 - [Batch manifest](Manifests/2026-12-10-371.json) · [Local validation queue](Research-Queue/2026-12-10-371.json)
+
+## CI-20261210-372 · 2026-12-10 · Compare dimensional title spectacle and repeatable bilingual event graphics
+
+- Added 2 candidates and improved 0. Library total: 662 unique records.
+- Four public motion-poster times directly sampled for the 59th edition plus layout/poster art observed; contrasted with the maker-documented typographic system of the 60th. No audio or continuous viewing claim.
+- [Batch manifest](Manifests/2026-12-10-372.json) · [Local validation queue](Research-Queue/2026-12-10-372.json)

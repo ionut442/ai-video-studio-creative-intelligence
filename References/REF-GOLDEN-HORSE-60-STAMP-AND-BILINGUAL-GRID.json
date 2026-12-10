@@ -1,0 +1,75 @@
+{
+  "id": "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
+  "recordType": "reference",
+  "title": "Golden Horse 60: keep a recurrent signature beside flexible bilingual layout",
+  "summary": "Bito reports a seal-inspired logo motion and a distinct bilingual layout system for the broader event family; a directly inspected layout board shows title direction and positions changing within common alignment roles.",
+  "categories": [
+    "motion design",
+    "typography",
+    "identity systems"
+  ],
+  "dimensions": [
+    "bilingual layout",
+    "brand architecture",
+    "signature motion versus utility",
+    "grid roles"
+  ],
+  "knowledge": {
+    "documented": "Bito developed a consistent identity for four program facets, including a seal-inspired open-and-stamp motion described in its case study. Layouts reference vertical Chinese and horizontal English used in classic Chinese film posters, while the festival poster's art is separately credited and licensed to the project from Paul Chiang.",
+    "observed": "The published design grid plate shows two rows of event communication panels in several colors. Some Chinese title blocks run vertically or wrap as short blocks whereas English text alternates between headline and smaller bottom/side labels. Shared grid lines are visible; formats and script roles are not forced into one shape.",
+    "contrast": "Golden Horse 59 uses an individual dimensional transition as spectacle. Golden Horse 60 describes a repeatable motion signature and adaptable typographic behavior. Don't reduce identity continuity to repeating a cut or copying a culturally grounded seal gesture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bito.tv/work/148/The-60th-Golden-Horse-Awards-Branding",
+      "accessed": "2026-12-10",
+      "medium": "maker case study",
+      "notes": "Covers four facets, logo and typography, seal reference and artwork collaboration."
+    },
+    {
+      "id": "S2",
+      "url": "https://cms.bito.tv/storage/works/148/p2wTV6hlramkYkCDC4G8YkZwqnaacAI9IiFnnW9O.png?20230830071946=",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio layout grid",
+      "notes": "Two rows of communication examples with visible gridlines and multiple script/title roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bito describes a separate seal-derived signature motion and a layout vocabulary adapting vertical Chinese and horizontal English.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The layout plate shows multiple colored cards, shared gridlines and different text placements and block directions while maintaining recognizable roles.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable signature can coexist with different scripting, framing and copy needs; keep readable placements role-specific.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+    "REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original bilingual program, place headline, date and action roles independently. Have a native reviewer test punctuation/read order at actual dimensions, then build a short independent signature not required for understanding logistics. Protect list and CTA against real output crops.",
+  "limitations": [
+    "Studio written evidence and one layout plate; seal motion, interaction behavior and timing not played or tested.",
+    "No permission to use brand mark, flags, project artwork, or custom fonts."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

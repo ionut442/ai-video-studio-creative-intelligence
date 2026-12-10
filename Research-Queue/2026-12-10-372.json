@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-372",
+  "queue": [
+    {
+      "id": "Q-20261210-372-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+        "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID"
+      ],
+      "reason": "Check the actual 59 motion poster continuously and an authorized 60 signature example before inferring exact cut ranges and timing.",
+      "completionEvidence": "Log version/timeline, keep composition and sample notes separate from official grid or ceremony claims."
+    },
+    {
+      "id": "Q-20261210-372-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+        "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID"
+      ],
+      "reason": "Compare an original dimensional title with independent reading text and original bilingual event-layout/utility roles.",
+      "completionEvidence": "Include cropped plate, script review, two readable holds and decoded render evidence."
+    }
+  ]
+}

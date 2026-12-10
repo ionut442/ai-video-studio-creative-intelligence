@@ -1,0 +1,125 @@
+{
+  "id": "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+  "recordType": "reference",
+  "title": "Golden Horse 59: let a typographic mark become a scenic surface",
+  "summary": "Bito's 2022 visual uses an ordinal graphic that opens into dimensional lettering; disparate poster states keep the identity recognizable by using recurring orange reading text and set-inspired wear.",
+  "categories": [
+    "motion design",
+    "typography",
+    "art direction"
+  ],
+  "dimensions": [
+    "ordinal mark",
+    "projected silhouette",
+    "surface detail",
+    "format-specific end states"
+  ],
+  "knowledge": {
+    "documented": "Bito and festival describe the transformation from the number 59 into dimensional Golden Horse lettering, with Frank Chen and scenic team contributing set-wear material language. Readable festival copy and the abstract central form have different jobs.",
+    "sampledAsset": "TDC key-visual video, displayed 1688×1080 with browser duration 11.533333 s. Stored timings denote browser's paused currentTime rounded to 0.01 s, not frame-accurate timecode or a motion duration measurement.",
+    "samples": [
+      {
+        "seconds": 0.72,
+        "observation": "Portrait panel inside black lateral margins, flat black fragmented central shape and stable orange edge text."
+      },
+      {
+        "seconds": 2.35,
+        "observation": "Panel has opened wider within the frame; central form shows black volume and ridge lighting. Orange words begin separating from earlier lines; dates remain separately positioned."
+      },
+      {
+        "seconds": 5.12,
+        "observation": "Expanded surface fills the width; wear/lines become prominent. Orange festival line is separately set along the lower edge."
+      },
+      {
+        "seconds": 8.07,
+        "observation": "The central worn surface is prominent again, with part of lower orange wording outside the left frame edge within this state."
+      }
+    ],
+    "transfer": "Use source and destination read poses for graphics, then insert a controlled interval where surface and foreshortening become the story. Protect essential information on a separately shaped reading layer."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bito.tv/work/10/The-59th-Golden-Horse-Awards-Visual-Design",
+      "accessed": "2026-12-10",
+      "medium": "maker case study",
+      "notes": "Bito concept, set-inspired surface rationale and scenic consultant credit."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.goldenhorse.org.tw/news/detail/1747",
+      "accessed": "2026-12-10",
+      "medium": "official organizer announcement",
+      "notes": "Confirms stand-alone directional sculpture idea, printed visual and scenic art collaboration."
+    },
+    {
+      "id": "S3",
+      "url": "https://tdc.org/winner/2022-golden-horse-film-festival-key-visual/",
+      "accessed": "2026-12-10",
+      "medium": "award case and primary video host link",
+      "notes": "Maker-submitted visual description and TDC motion poster."
+    },
+    {
+      "id": "S4",
+      "url": "https://d2z00kf51ll94q.cloudfront.net/archive/2023/media/TDC69_TY009T_0.mp4",
+      "accessed": "2026-12-10",
+      "medium": "public TDC motion poster directly sampled at four pause times",
+      "notes": "0.72, 2.35, 5.12 and 8.07 s browser media times; no uninterrupted playback/audio review."
+    },
+    {
+      "id": "S5",
+      "url": "https://d2z00kf51ll94q.cloudfront.net/archive/2023/media/TDC69_TY009T_1.png",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected TDC wide static poster",
+      "notes": "Strong horizontal material area separated from orange typography."
+    },
+    {
+      "id": "S6",
+      "url": "https://d2z00kf51ll94q.cloudfront.net/archive/2023/media/TDC69_TY009T_2.png",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected TDC tall static poster",
+      "notes": "Flat central shape and orange reading labels."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bito and the festival attribute the dimensional lettering and surface treatment to a transformation with scenic-art collaboration.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Four paused motion-poster states show the compact mark, transitional volume and broadened textured area as documented in the sample log, in addition to two independent poster specimens.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Allow the main shape to become partly illegible in spectacle states if a separate typography layer or held state still communicates essentials.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a brand-neutral glyph-like cross section from two original abstract forms. Sketch two orthogonal intended projections and a mid-angle surface before modeling. Compare under even lighting and then with your own marked surfaces; keep required reading copy independent in the held final layout.",
+  "limitations": [
+    "Classified snapshots at browser times and two published static posters. No audio, uninterrupted timing, exact transition boundaries, frame cadence or source project examined.",
+    "The published motion poster differs from ceremony edits; rights retained by holders."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
