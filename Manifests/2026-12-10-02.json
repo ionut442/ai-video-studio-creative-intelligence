@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-02",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 3,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-FIRE-OF-LOVE",
+      "type": "reference",
+      "path": "References/REF-FIRE-OF-LOVE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SOUND-OF-METAL",
+      "type": "reference",
+      "path": "References/REF-SOUND-OF-METAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ARCHIVE-SOUND-PROVENANCE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-ARCHIVE-SOUND-PROVENANCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SOURCE-ERA-ROOM-BED",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SOURCE-ERA-ROOM-BED.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-POINT-OF-AUDITION",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-POINT-OF-AUDITION.json",
+      "version": 1
+    },
+    {
+      "id": "RES-FFMPEG-SOUND-QA",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-SOUND-QA.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ARCHIVE-SOUND-VERSUS-POV",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ARCHIVE-SOUND-VERSUS-POV.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-02.json",
+  "schema": "Schemas/record.schema.json"
+}

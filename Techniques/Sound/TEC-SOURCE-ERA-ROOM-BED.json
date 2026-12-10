@@ -1,0 +1,71 @@
+{
+  "id": "TEC-SOURCE-ERA-ROOM-BED",
+  "recordType": "technique",
+  "title": "Source-specific ambience under archive dialogue",
+  "summary": "Fill audible edit gaps using adjoining clean air from the same source rather than imposing one wide modern room bed on every clip.",
+  "categories": [
+    "documentary",
+    "audio editing"
+  ],
+  "dimensions": [
+    "dialogue",
+    "ambience",
+    "continuity"
+  ],
+  "knowledge": {
+    "setup": "Adjacent dialogue takes or source-media sections with neutral handles.",
+    "steps": [
+      "Identify clean source-matched tails and no-speech sections; reject recognizable events and rhythmic contaminants.",
+      "Fill hard gaps beneath dialogue on its own lane. Audition fade length for no audible step or pumping. If silence has narrative meaning, keep it.",
+      "Keep scene-specific noise floors separate and remove interference only when needed. If source-matched tone is unavailable, label use of a replacement bed."
+    ],
+    "variant": "Test a shorter bed and a source-only pass at the same loudness.",
+    "qa": "Review on earbuds and small speakers; check consonants and whether the edit distracts. Keep era changes deliberate."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/fire-of-love-documentary-sound/",
+      "medium": "first-person sound editor interview",
+      "notes": "Patrice LeBlanc on archive audio, Foley and constructed effects",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official technical documentation",
+      "notes": "FFmpeg fades, mix lanes, astats, loudnorm and ebur128",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "LeBlanc describes retaining differences across archive sources except where interference obscured important speech. FFmpeg documents distinct trim, fade and mix stages.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Fill audible edit gaps using adjoining clean air from the same source rather than imposing one wide modern room bed on every clip.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOUND-BRIDGE",
+    "REF-FIRE-OF-LOVE",
+    "RES-FFMPEG-SOUND-QA"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Fill audible edit gaps using adjoining clean air from the same source rather than imposing one wide modern room bed on every clip.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,72 @@
+{
+  "id": "TEC-POINT-OF-AUDITION",
+  "recordType": "technique",
+  "title": "Narrative switching of listening perspective",
+  "summary": "Anchor a shift in listening position to a story beat by mixing alternate sound layers from the same picture timing.",
+  "categories": [
+    "narrative editing",
+    "sound design"
+  ],
+  "dimensions": [
+    "sound perspective",
+    "dynamic contrast",
+    "story"
+  ],
+  "knowledge": {
+    "setup": "Rights-cleared room and close detail recordings of the same original scene.",
+    "steps": [
+      "Establish the external space with separately editable bed, action and speech.",
+      "Create a contrasting near/body/material or selective-focus layer. Start with relative levels and proximity before choosing filtering.",
+      "At one narrative cue, crossfade or cut perspective on fixed picture; test the return cue and carry only essential information across the change."
+    ],
+    "parameters": "Experiment with momentary and 0.2–0.5 s handoffs; these are trials, not reference timings.",
+    "avoid": "Unmotivated lowpass tricks, intelligibility loss, or representing a fabricated account of disability.",
+    "qa": "Ask listeners what motivated the switch without explanation and verify the shot still works in mono and at small-speaker level."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lwlies.com/interviews/darius-marder-sound-of-metal",
+      "medium": "first-person director interview",
+      "notes": "Darius Marder on the film's sound language and point of view",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official technical documentation",
+      "notes": "FFmpeg fades, mix lanes, astats, loudnorm and ebur128",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director documents a purposeful sound language; FFmpeg supports separate lane, gain and frequency-filter experiments.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Anchor a shift in listening position to a story beat by mixing alternate sound layers from the same picture timing.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SOUND-OF-METAL",
+    "TEC-RHYTHMIC-CONTRAST",
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Anchor a shift in listening position to a story beat by mixing alternate sound layers from the same picture timing.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -18,3 +18,9 @@
 - First-party written evidence only for this batch. No new audiovisual observations, measured render timings, downloaded media or executed external code.
 - Six local checks queued, including matched-brief A/B comparisons. Continue next with less-represented sound and documentary editing practices; revisit eclectic motion later through shape systems and mixed media.
 - Batch: [manifest](Manifests/2026-12-10-01.json) · [validation queue](Research-Queue/2026-12-10-01.json)
+
+## CI-20261210-02 · 2026-12-10 · Archive sound and point of audition
+
+- Added 7 candidates (2 reference, 3 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 40 unique records.
+- New sound gap coverage: source-provenance Foley, ambience seams, listening perspective and loudness-controlled comparisons. Written crew interviews/technical sources only; no audio verified or demos run.
+- [Batch manifest](Manifests/2026-12-10-02.json) · [Local validation queue](Research-Queue/2026-12-10-02.json)

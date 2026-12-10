@@ -1,0 +1,65 @@
+{
+  "id": "RES-FFMPEG-SOUND-QA",
+  "recordType": "resource",
+  "title": "FFmpeg and EBU: comparable listening tests",
+  "summary": "Measure otherwise identical A/B exports and match perceived level before comparing story clarity or texture; keep delivery normalization separate from creative balances.",
+  "categories": [
+    "audio implementation",
+    "quality control"
+  ],
+  "dimensions": [
+    "loudness",
+    "true peak",
+    "comparison"
+  ],
+  "knowledge": {
+    "material": "FFmpeg ebur128 for logging; loudnorm if needed for a real delivery spec; consult the destination profile before setting a target.",
+    "fixture": "Measure whole test exports, then inspect true peak and spot-check dialogue. Compare the same scene length and A/B blind. Do not treat EBU broadcast −23 LUFS as a generic web target.",
+    "success": "Produce measurement notes with destination, channel layout, duration and applied gain; listen for clipped peaks, pumping and audible seam artifacts."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "official technical documentation",
+      "notes": "FFmpeg fades, mix lanes, astats, loudnorm and ebur128",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/publications/r128/",
+      "medium": "official delivery recommendation",
+      "notes": "Integrated programme loudness, loudness range, true peak",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents EBU R128 measurement and loudness filters; the EBU broadcast recommendation uses programme loudness, loudness range and true peak descriptors.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Measure otherwise identical A/B exports and match perceived level before comparing story clarity or texture; keep delivery normalization separate from creative balances.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOURCE-ERA-ROOM-BED",
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "licensing": "Link and original procedures only; third-party media and software redistribution terms are separate.",
+  "implementation": "Measure otherwise identical A/B exports and match perceived level before comparing story clarity or texture; keep delivery normalization separate from creative balances.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

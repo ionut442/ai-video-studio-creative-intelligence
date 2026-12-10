@@ -1,0 +1,81 @@
+{
+  "id": "PLB-ARCHIVE-SOUND-VERSUS-POV",
+  "recordType": "playbook",
+  "title": "Archive authenticity versus subjective scene sound",
+  "summary": "Choose between an evidence-first archive bed and a subjective listening shift by deciding what the scene must establish: provenance or experience.",
+  "categories": [
+    "documentary",
+    "creative direction",
+    "sound design"
+  ],
+  "dimensions": [
+    "sound provenance",
+    "point of audition",
+    "editorial comparison"
+  ],
+  "knowledge": {
+    "fixture": "Use a cleared 15–25 s original silent shot of a quiet workshop with matching recording handles and a second subjective close layer.",
+    "versions": [
+      "A: source-like air plus one disclosed contact Foley layer",
+      "B: established external bed followed by a deliberate near perspective",
+      "C: source-like bed alone as control"
+    ],
+    "review": "Keep picture and approximate loudness the same. Compare clarity of action, emotional point of view and the risk that an audience interprets reconstruction as recorded proof.",
+    "delivery": "Keep separated stems, rights/source log and documented edit cues."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/fire-of-love-documentary-sound/",
+      "medium": "first-person sound editor interview",
+      "notes": "Patrice LeBlanc on archive audio, Foley and constructed effects",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lwlies.com/interviews/darius-marder-sound-of-metal",
+      "medium": "first-person director interview",
+      "notes": "Darius Marder on the film's sound language and point of view",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://tech.ebu.ch/publications/r128/",
+      "medium": "official delivery recommendation",
+      "notes": "Integrated programme loudness, loudness range, true peak",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The archive documentary interview emphasizes source textures and reconstruction where sync is absent; the narrative film interview emphasizes a purposeful sound language tied to its story.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose between an evidence-first archive bed and a subjective listening shift by deciding what the scene must establish: provenance or experience.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FIRE-OF-LOVE",
+    "REF-SOUND-OF-METAL",
+    "TEC-POINT-OF-AUDITION",
+    "RES-FFMPEG-SOUND-QA"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Choose between an evidence-first archive bed and a subjective listening shift by deciding what the scene must establish: provenance or experience.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,57 @@
+{
+  "id": "REF-FIRE-OF-LOVE",
+  "recordType": "reference",
+  "title": "Fire of Love: constructed sound for archive",
+  "summary": "Preserve the age and character of the archive; distinguish sourced reality, reconstructed presence and expressive sound in the edit.",
+  "categories": [
+    "archive documentary",
+    "sound design"
+  ],
+  "dimensions": [
+    "sound provenance",
+    "texture",
+    "narrative"
+  ],
+  "knowledge": {
+    "study": "Contrast archival speech, Foley presence and stylized sequences as separate layers with different evidentiary roles.",
+    "next": "During authorized playback, annotate the transition from source to reconstruction and record audible evidence separately from interview claims."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/fire-of-love-documentary-sound/",
+      "medium": "first-person sound editor interview",
+      "notes": "Patrice LeBlanc on archive audio, Foley and constructed effects",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "LeBlanc describes retaining differing source-audio qualities, reconstructing close human action through Foley where sync was absent, and giving animations a separate paper-based sound vocabulary.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve the age and character of the archive; distinguish sourced reality, reconstructed presence and expressive sound in the edit.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ARCHIVE-SOUND-PROVENANCE",
+    "TEC-SOURCE-ERA-ROOM-BED",
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Preserve the age and character of the archive; distinguish sourced reality, reconstructed presence and expressive sound in the edit.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-02",
+  "queue": [
+    {
+      "id": "Q-20261210-02-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FIRE-OF-LOVE",
+        "REF-SOUND-OF-METAL"
+      ],
+      "reason": "Verify what is audible without assuming interview details map to any scene.",
+      "completionEvidence": "Authorized playback notes with timecodes and documented-only flags."
+    },
+    {
+      "id": "Q-20261210-02-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ARCHIVE-SOUND-VERSUS-POV",
+        "RES-FFMPEG-SOUND-QA"
+      ],
+      "reason": "Compare perspective and provenance at matched loudness.",
+      "completionEvidence": "Owned control and two mixes, measurement notes, source log and blind review."
+    }
+  ]
+}

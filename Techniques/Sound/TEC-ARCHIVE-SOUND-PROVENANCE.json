@@ -1,0 +1,64 @@
+{
+  "id": "TEC-ARCHIVE-SOUND-PROVENANCE",
+  "recordType": "technique",
+  "title": "Provenance-first archival Foley",
+  "summary": "Design Foley to clarify contact or space without letting reconstructed sound masquerade as the original recording.",
+  "categories": [
+    "documentary",
+    "sound design"
+  ],
+  "dimensions": [
+    "Foley",
+    "authenticity",
+    "editing"
+  ],
+  "knowledge": {
+    "setup": "An archive shot with known provenance, sync availability annotation and a contact cue.",
+    "steps": [
+      "Tag every layer original sync, archive nonsync, recreated Foley or editorial abstraction. Preserve source audio as its own lane.",
+      "Choose one physically plausible cue: a hand turning a knob, one jacket contact, one footfall, or similar. Keep only details visible or narratively warranted.",
+      "Use the distance of the camera/listener as a check on prominence. Review a source-only comparison and record the reconstruction in the production log."
+    ],
+    "variation": "Use an overtly stylized material for animation; introduce it as a consistent sound world, not simulated original evidence.",
+    "avoid": "Making unheard testimony, a misleading causal sound or declarative historical evidence.",
+    "qa": "Blind compare source-only and added version. Collaborators should identify intended action, not infer unsupported facts."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/fire-of-love-documentary-sound/",
+      "medium": "first-person sound editor interview",
+      "notes": "Patrice LeBlanc on archive audio, Foley and constructed effects",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Fire of Love sound editor describes using Foley to bring actions closer when sync sound did not exist and keeping the source character of archive audio.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Design Foley to clarify contact or space without letting reconstructed sound masquerade as the original recording.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FIRE-OF-LOVE",
+    "TEC-SOURCE-ERA-ROOM-BED",
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "licensing": "Public links and independent notes only; production material and audio are not included.",
+  "implementation": "Design Foley to clarify contact or space without letting reconstructed sound masquerade as the original recording.",
+  "limitations": [
+    "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
