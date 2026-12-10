@@ -1229,3 +1229,9 @@
 - Added 2 candidates and improved 0. Library total: 442 unique records.
 - Inspected the first-party guide’s rendered page 8 and added a separate language/picture validation fixture. No rights or font compatibility presumed.
 - [Batch manifest](Manifests/2026-12-10-202.json) · [Local validation queue](Research-Queue/2026-12-10-202.json)
+
+## CI-20261210-203 · 2026-12-10 · ELO TV: test recognition when a logo changes from shape to aperture
+
+- Added 1 candidate and improved 1. Library total: 443 unique records.
+- Inspected three Ghanaian studio stills and strengthened the existing window-versus-badge test with a tagged invariant comparison. Added RDVS to discovery inventory.
+- [Batch manifest](Manifests/2026-12-10-203.json) · [Local validation queue](Research-Queue/2026-12-10-203.json)

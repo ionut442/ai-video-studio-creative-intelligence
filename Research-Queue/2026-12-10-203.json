@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-203",
+  "queue": [
+    {
+      "id": "Q-20261210-203-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE",
+        "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+      ],
+      "reason": "Test logo recognition and scene recognition independently across mode and background.",
+      "completionEvidence": "Three mockup modes with matched backgrounds and unaided recall results."
+    }
+  ]
+}

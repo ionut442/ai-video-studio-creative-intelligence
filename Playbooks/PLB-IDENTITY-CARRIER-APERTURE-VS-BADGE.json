@@ -25,7 +25,8 @@
       "Test with sound off at actual minimum thumbnail size and before/after any cut. Ask viewers to name the owner, subject and first point of focus without prompting.",
       "Make a no-image and a missing-alpha fallback. If the logo only reads when the art happens to be dark or no visual overlay is present, use a solid badge for that placement."
     ],
-    "decision": "Favor a window when it reveals relevant image content without carrying required information. Favor a badge when quick identification and robustness matter most."
+    "decision": "Favor a window when it reveals relevant image content without carrying required information. Favor a badge when quick identification and robustness matter most.",
+    "invariantGate": "When the main carrier is opened into changing footage, test a separately stable token against the same compositions without it. Score owner recognition and subject recognition separately. A production token should have a contrasting fallback on colour collisions; do not make exact hue the only cue."
   },
   "sources": [
     {
@@ -41,6 +42,13 @@
       "accessed": "2026-12-10",
       "medium": "design studio case study",
       "notes": "One symbol used as a lockup gap, image window or independent marker."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.rdvs.studio/elo-tv.html",
+      "medium": "RDVS Studios maker case and still gallery",
+      "notes": "Selected public stills show a recurring separate red TV tag beside different treatments of the main ELO wordmark.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -56,12 +64,20 @@
       "classification": "proposed_interpretation",
       "claim": "Holding the silhouette constant across window and badge tests distinguishes an identity problem from a fill/background problem.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In two of the sampled ELO examples, a separate red tag remains visible beside the mark through solid and portrait-filled treatments; the third sampled live-footage image uses another treatment.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-PARASITE-CRITERION-CODED-APERTURES",
     "REF-THE-SCENE-TRIANGLE-IDENTITY",
-    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION"
+    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION",
+    "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
   "implementation": "Produce original low-effort still boards first. Test animation only if timing adds something the static examples cannot show.",
@@ -72,5 +88,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

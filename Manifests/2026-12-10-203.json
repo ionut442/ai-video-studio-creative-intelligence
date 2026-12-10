@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-203",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE",
+      "type": "reference",
+      "path": "References/REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE"
+  ],
+  "queue": "Research-Queue/2026-12-10-203.json",
+  "schema": "Schemas/record.schema.json"
+}

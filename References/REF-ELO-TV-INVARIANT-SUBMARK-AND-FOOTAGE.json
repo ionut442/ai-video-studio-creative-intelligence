@@ -1,0 +1,88 @@
+{
+  "id": "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE",
+  "recordType": "reference",
+  "title": "ELO TV: a variant lockup can preserve a distinct submark while footage changes",
+  "summary": "RDVS Studios’ ELO TV stills show the wordmark operating as a plain shape, a portrait aperture and a live-image overlay, with a separate tag in some compositions.",
+  "categories": [
+    "Motion-Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "broadcast identity",
+    "footage aperture",
+    "recognition invariants"
+  ],
+  "knowledge": {
+    "sampleA": "In elo-tv-17.jpg, the main wordmark is a white slanted shape on black, with a separate red TV tab on the right.",
+    "sampleB": "In elo-tv-16.jpg, a black-and-white portrait fills the main shapes while the red tab is distinct on black.",
+    "sampleC": "In elo-tv-10.jpg, the stage image fills the background and the light wordmark overlays the performer. Do not assume the separate red tab is invariant over all treatments.",
+    "transfer": "Define a minimum recognition feature per state, not per entire asset family: silhouette, anchored separate token, or independent end hold. Do not require the audience to decode a face fragment and hue at the same moment."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.rdvs.studio/elo-tv.html",
+      "accessed": "2026-12-10",
+      "medium": "first-party studio case study and gallery",
+      "notes": "Documents the broadcast package and described aperture use."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.rdvs.studio/assets/images/elo-tv/elo-tv-17.jpg",
+      "accessed": "2026-12-10",
+      "medium": "studio still",
+      "notes": "Plain white lockup plus red tab on black."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.rdvs.studio/assets/images/elo-tv/elo-tv-16.jpg",
+      "accessed": "2026-12-10",
+      "medium": "studio still",
+      "notes": "Portrait-filled mark with separate tagged colour accent."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.rdvs.studio/assets/images/elo-tv/elo-tv-10.jpg",
+      "accessed": "2026-12-10",
+      "medium": "studio still",
+      "notes": "Stage background with a light wordmark overlay."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The plain and portrait aperture samples both show a red tag separated from the letterforms.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The stage frame treats footage as a full field under the light mark.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A small stable recognition token can maintain identity within one variable lockup mode without being mandatory in every mode.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE",
+    "REF-MNET-MOVIES-IDENT-TYPE-OVER-GENRE-LAYERS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design an original wordmark or four-block placeholder and original pictorial fills. Compare logo recognition and scene identification across a solid mark, cropped aperture and full-field overlay with neutral, similar-hue and monochrome backgrounds.",
+  "limitations": [
+    "Three studio stills inspected; no playback, frame timing, tracking, reach or signal specification inferred.",
+    "Do not rebuild the ELO slant geometry or export any linked frames."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

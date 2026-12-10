@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 40,
+  "total": 41,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1401,6 +1401,44 @@
         "https://banglatypefoundry.com/",
         "https://banglatypefoundry.com/letterform-nomenclature/",
         "https://banglatypefoundry.com/eula/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "rdvs-accra-broadcast-motion",
+      "name": "RDVS Studios Ghana motion and broadcast portfolio",
+      "url": "https://www.rdvs.studio/work.html",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Ghana motion design",
+        "broadcast identity",
+        "VFX",
+        "commercial animation"
+      ],
+      "contentCategories": "Accra-based multidisciplinary studio work and project archive, including ident stills and production descriptions.",
+      "searchAndFilters": "Browse named work and archive entries; no catalog API used.",
+      "productionCredits": "Project pages identify studio scope and named collaborators when available; the ELO entry credits the studio team.",
+      "writtenEvidence": "Reviewed official work, about, archive and ELO case.",
+      "visualEvidence": "Three public ELO stills sampled: solid lockup, portrait aperture and stage overlay.",
+      "audiovisualEvidence": "No video or audio played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio catalog API substantiated through targeted search."
+      },
+      "access": "Public case copy and stills. No service, outreach or account access used.",
+      "licensing": "Studio site indicates rights reserved. No portfolio asset reuse authorization verified; reference links only.",
+      "researchValue": "Find firsthand Ghanaian broadcast and motion references with case-level visual evidence.",
+      "limitations": "Case galleries are selected stills, not shot sequences; detailed individual credits or release specs may be absent.",
+      "evidenceUrls": [
+        "https://www.rdvs.studio/work.html",
+        "https://www.rdvs.studio/about.html",
+        "https://www.rdvs.studio/archive.html",
+        "https://www.rdvs.studio/elo-tv.html"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
