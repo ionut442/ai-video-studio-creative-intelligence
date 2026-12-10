@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-256",
+  "queue": [
+    {
+      "id": "Q-20261210-256-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-KEDI-LOW-CAMERA-AND-WIDE-RESET",
+        "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY"
+      ],
+      "reason": "Use an owned tabletop study for geography and a separate neutral indoor continuity rehearsal.",
+      "completionEvidence": "Actual continuity and orientation judgments, versioned reference frames and remaining differences."
+    }
+  ]
+}

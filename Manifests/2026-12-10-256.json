@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-256",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-KEDI-LOW-CAMERA-AND-WIDE-RESET",
+      "type": "reference",
+      "path": "References/REF-KEDI-LOW-CAMERA-AND-WIDE-RESET.json",
+      "version": 1
+    },
+    {
+      "id": "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+      "type": "reference",
+      "path": "References/REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-256.json",
+  "schema": "Schemas/record.schema.json"
+}

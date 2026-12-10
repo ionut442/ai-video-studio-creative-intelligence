@@ -1547,3 +1547,9 @@
 - Added 1 candidate and improved 1. Library total: 529 unique records.
 - Cross-linked Unicode/ECMA guidance and the existing After Effects instance title resource; host checks queued.
 - [Batch manifest](Manifests/2026-12-10-255.json) · [Local validation queue](Research-Queue/2026-12-10-255.json)
+
+## CI-20261210-256 · 2026-12-10 · Two camera continuity choices: subject-height geography and repeatable motivated interiors
+
+- Added 2 candidates and improved 0. Library total: 531 unique records.
+- Firsthand filmmakers, documented limitations and safe original rehearsals. No playback claimed.
+- [Batch manifest](Manifests/2026-12-10-256.json) · [Local validation queue](Research-Queue/2026-12-10-256.json)

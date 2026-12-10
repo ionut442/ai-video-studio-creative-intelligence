@@ -1,0 +1,82 @@
+{
+  "id": "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+  "recordType": "reference",
+  "title": "Winter Sleep: preserve an interior’s light motivation across days",
+  "summary": "Gökhan Tiryaki describes making interior lighting controllable for scenes filmed over multiple days; Nuri Bilge Ceylan separately describes pursuing a less conspicuous overall style.",
+  "categories": [
+    "Cinematography",
+    "Colour",
+    "References"
+  ],
+  "dimensions": [
+    "light continuity",
+    "naturalistic appearance",
+    "reverse angle matching"
+  ],
+  "knowledge": {
+    "documented": "Tiryaki told the Istanbul Film Festival that many interiors were staged in studio environments so the team could recreate lighting across a multi-day dialogue scene. Ceylan described an understated style, conventional reverse coverage and some sustained dialogue takes.",
+    "transfer": "Naturalistic is a viewer-level result, not a requirement to use uncontrolled natural light. Match the apparent source direction, fill and relative warmth of adjacent faces before attempting to match exact pixel values.",
+    "failure": "A perceptible change across the reverse can suggest a different time of day or emphasis. Excessively enforcing one correction can erase a deliberate contrast between characters."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://film.iksv.org/en/festival-daily/gokhan-tiryaki-the-point-is-to-create-a-visual-universe",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer festival talk",
+      "notes": "Describes controlled interior lighting over multiple days."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/nuri-bilge-ceylan-winter-sleep",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Describes understated style and coverage choices."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/f/winter-sleep/",
+      "accessed": "2026-12-10",
+      "medium": "official festival credit",
+      "notes": "Credits Gökhan Tiryaki as director of photography."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Tiryaki describes creating light rather than relying on natural light in multi-day interiors.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Ceylan describes the preference for a less visible visual style and varied coverage duration.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable source cues can make adjacent angles feel continuous without enforcing one global grade.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a static tabletop scene or consented actors in a safe indoor setup. Record a neutral chip and a reference frame at each angle, and label which visible objects motivate the apparent source. Recreate the setup at a later time and compare alternating cuts judging direction, warmth, background highlights and persistent shadow shape. Separate technical continuity from deliberately unequal face emphasis.",
+  "limitations": [
+    "Written sources only; no film playback, fixture replication, exact colour measurement or local validation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

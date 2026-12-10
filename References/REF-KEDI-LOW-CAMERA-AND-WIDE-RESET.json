@@ -1,0 +1,75 @@
+{
+  "id": "REF-KEDI-LOW-CAMERA-AND-WIDE-RESET",
+  "recordType": "reference",
+  "title": "Kedi: lower the camera for attention and go wide to restore geography",
+  "summary": "Ceyda Torun, Charlie Wuppermann and Alp Korfalı used an unusually low camera vantage for an observational film, but wide city views put the small subject back in its environment.",
+  "categories": [
+    "Cinematography",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "subject height",
+    "geography reset",
+    "selective background detail"
+  ],
+  "knowledge": {
+    "documented": "Torun and Wuppermann describe viewing subjects at their own height and having to work harder to keep focus with soft backgrounds. Torun also discusses wide city compositions in which viewers may initially overlook a cat.",
+    "transfer": "Use subject height to make a local obstacle or texture important, then an independent wide view to show where it sits. A low angle on the subject is not automatically literal point of view.",
+    "ethics": "Study composition using a toy or consented indoor scene. Do not disturb animals, stage interactions or reproduce street, traffic or aerial conditions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.moviemaker.com/kedi-interview-ceyda-torun-charlie-wuppermann/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director and cinematographer interview",
+      "notes": "Discusses low vantage and focus tradeoff."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.eyeforfilm.co.uk/feature/2017-03-27-ceyda-torun-in-conversation-on-kedi-feature-story-by-anne-katrin-titze",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Distinguishes close-to-ground and wider city perspectives; credits the cinematographers."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.kedifilm.com/about/",
+      "accessed": "2026-12-10",
+      "medium": "official film team page",
+      "notes": "Confirms crew roles and low viewpoint context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers describe subjects at ground-relative height plus wider views in which finding the subject is part of the reading.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers describe a focus tradeoff in their approach.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SUBJECT-HEIGHT-WITHOUT-LITERAL-POV",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film an original tabletop miniature moving past one visual obstacle. Compare a moving-height view alone, the same view plus one still wide locator, and a high view alone. Keep direction and movement constant. Ask viewers what drew attention first and where the subject traveled, and identify any difficult focus transitions.",
+  "limitations": [
+    "Firsthand text only; no film or sound played, and no inferred lens, shot length or camera motion in specific scenes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
