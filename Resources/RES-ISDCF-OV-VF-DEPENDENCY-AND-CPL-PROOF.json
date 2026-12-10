@@ -1,0 +1,79 @@
+{
+  "id": "RES-ISDCF-OV-VF-DEPENDENCY-AND-CPL-PROOF",
+  "recordType": "resource",
+  "title": "Digital cinema version files: verify package dependencies before selecting a composition",
+  "summary": "A supplemental cinema package can reference tracks in a specific Original Version. Test the actual selected composition, not whether a folder name or subtitle file looks right.",
+  "categories": [
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "DCP delivery",
+    "version dependencies",
+    "theatrical access"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "An original package and supplemental version can differ in picture, audio, timed text or accessibility; a VF is often not self-contained.",
+      "A composition playlist, the track assets it references and the presentation’s intended language/access settings are distinct verification points.",
+      "Use version and naming conventions without treating a friendly label as proof that the files line up. Coordinate with an authorized exhibition or mastering contact through the project owner."
+    ],
+    "checks": [
+      "Keep a manifest of intended composition ID, dependent version, separately documented language and access tracks, known verification status and date.",
+      "Test a known correct inventory and a deliberately incomplete local copy. Confirm the incomplete package is noticed and fails release, with no attempt to change protections or make an unrelated version stand in."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.isdcf.com/registry/pkgtypes/",
+      "accessed": "2026-12-10",
+      "medium": "official ISDCF package type guide",
+      "notes": "Describes OV and supplemental VF dependency."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.isdcf.com/registry/contentmodifiers/",
+      "accessed": "2026-12-10",
+      "medium": "official ISDCF content modifier guide",
+      "notes": "Explains version relationships and metadata distinctions."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.isdcf.com/registry/general/",
+      "accessed": "2026-12-10",
+      "medium": "official ISDCF general naming advice",
+      "notes": "Distinguishes display titles, content fields and composition examples."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ISDCF explains that a VF commonly relies on tracks from an OV and labels distinct package types.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pairing media inventory with the selected composition catches missing-source and wrong-language mistakes before exhibition.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-VERIFY-LANGUAGE-AND-ACCESSIBILITY-TRACK-ROLES",
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+    "RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With an already authorized verifier and synthetic owned clips, validate one correct composition with supplemental content, then a different version and one incomplete copy. Reopen or preview only with approved access, verify picture and relevant language/access elements and record exact identifiers.",
+  "limitations": [
+    "Guidance read only; no cinema server, software, auditorium, packaged media or accessibility playback tested. Actual delivery requirements are project- and venue-specific."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

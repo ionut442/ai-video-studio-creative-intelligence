@@ -1433,3 +1433,9 @@
 - Added 2 candidates and improved 0. Library total: 500 unique records.
 - Added a documented Latvian audiovisual case and harmless original perception fixture. Written sources only; no images or audio claimed.
 - [Batch manifest](Manifests/2026-12-10-236.json) · [Local validation queue](Research-Queue/2026-12-10-236.json)
+
+## CI-20261210-237 · 2026-12-10 · Digital cinema handoff: verify the exact composition and its source package
+
+- Added 1 candidate and improved 0. Library total: 501 unique records.
+- Added primary ISDCF delivery research on Original Version and Version File dependencies. No external files or actual packages tested.
+- [Batch manifest](Manifests/2026-12-10-237.json) · [Local validation queue](Research-Queue/2026-12-10-237.json)

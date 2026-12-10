@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-237",
+  "queue": [
+    {
+      "id": "Q-20261210-237-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-ISDCF-OV-VF-DEPENDENCY-AND-CPL-PROOF"
+      ],
+      "reason": "Check approved composition selection and dependent inventory.",
+      "completionEvidence": "Owned synthetic package, planned variant/track list and recorded missing-dependency outcome."
+    }
+  ]
+}
