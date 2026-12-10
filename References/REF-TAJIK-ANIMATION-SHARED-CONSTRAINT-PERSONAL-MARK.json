@@ -1,0 +1,93 @@
+{
+  "id": "REF-TAJIK-ANIMATION-SHARED-CONSTRAINT-PERSONAL-MARK",
+  "recordType": "reference",
+  "title": "Tajik collective animation: share a formal rule without standardizing the mark",
+  "summary": "Dante Rustav distinguishes collective films organized by observation or a shared visual exercise, rather than expecting participants to animate in one voice.",
+  "categories": [
+    "Motion Design",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "collective authorship",
+    "formal constraint",
+    "material variance"
+  ],
+  "knowledge": {
+    "documented": "Rustav describes a fixed observational framework for Voices of the Mountains and a common formal exercise for About Home. The latter is described as associating colours and shapes with regional experiences, not as a diagram to treat as geographic data.",
+    "visualComparison": "One Voices still places a fine white framed drawing over a textured clay wall with an opening onto the landscape. Two About Home stills show different hand-marked compositions: one with red contours and green centers and one with repeated orange forms and dark strokes. These observations concern material and composition, not the method of animation or sequence timing.",
+    "transfer": "An original workshop can standardize the panel boundary or duration and leave mark materials and associations open; show credits by contribution and isolate voice consent from artwork reuse."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.zippyframes.com/news/production/collective-animation-practices-in-central-asia",
+      "accessed": "2026-12-10",
+      "medium": "firsthand guest account by workshop filmmaker",
+      "notes": "Describes constraints and embeds the three stills."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.zippyframes.com/images/stories/tajikistan/Voices_of_the_Mountains_Tajikistan.2025_Collective_animated_short_film_still_02.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public film still directly inspected",
+      "notes": "Clay wall and fine white drawing."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.zippyframes.com/media/plg_system_easyspeed/cache/img/13dcf90f1ab1d0ec714e-800.webp",
+      "accessed": "2026-12-10",
+      "medium": "public film still directly inspected",
+      "notes": "About Home red and green marks."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.zippyframes.com/media/plg_system_easyspeed/cache/img/03034b364a74d41dc9ca-800.webp",
+      "accessed": "2026-12-10",
+      "medium": "public film still directly inspected",
+      "notes": "About Home orange repetitions."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The workshops used different constraints by film; the premise was collective authorship rather than a single required drawing method.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One still combines a white drawing and a textured photographic setting; the separately published About Home stills show painted variations on simple forms.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable presentation rule makes a diversity of gestures easier to compare without removing authorship.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TSELINNY-PORTRAIT-SERIES-AND-OPENING-FILM",
+    "STY-POSE-LED-MIXED-MEDIA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Ask three consenting adults to animate one owned paper or pencil texture response to the same neutral prompt. Give contributors the same visible bounds and a clear out-pose but no shared style. Compare a montage with forced matching against one with only the formal rule. Keep author attribution, accessibility and display proof separate.",
+  "limitations": [
+    "Three stills and firsthand text only. No timing, sequence, voice, reconstruction of real events or implied authentic representation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

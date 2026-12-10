@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-275",
+  "queue": [
+    {
+      "id": "Q-20261210-275-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TAJIK-ANIMATION-SHARED-CONSTRAINT-PERSONAL-MARK",
+        "REF-SHOOM-SAG-PRACTICAL-ANCHOR-BY-SHOT"
+      ],
+      "reason": "Independently test shared formal constraints and toy-scale practical contact in original exercises.",
+      "completionEvidence": "Two sets of proofs with specific source labels, acceptance and failure notes."
+    }
+  ]
+}

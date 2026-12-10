@@ -1,0 +1,60 @@
+{
+  "id": "REF-SHOOM-SAG-PRACTICAL-ANCHOR-BY-SHOT",
+  "recordType": "reference",
+  "title": "SAG / This is Uzbekistan: choose a different physical anchor for each effects shot",
+  "summary": "Shoom Production’s case separates full CG, a practical field build, an art-directed room and partial set/greenscreen, rather than applying one method to every shot.",
+  "categories": [
+    "Cinematography",
+    "Motion Design",
+    "References"
+  ],
+  "dimensions": [
+    "hybrid staging",
+    "practical contacts",
+    "shot-specific VFX ownership"
+  ],
+  "knowledge": {
+    "documented": "The submitted case describes a fully digital carpet loom opening, a built board on a real field with digital additions, a designed workshop room and a physical frame combined with wider CG. It credits production designers Marita Kravchenko and Miya Mubinova and lists colour correction by cvet_studio and music by 373loud.",
+    "transfer": "For each shot, identify what has to support a believable contact, shadow or eyeline. Keep those signals physical or strongly referenced. Make extension, backdrop or transition digital when the camera geometry is constrained and reference is captured.",
+    "boundary": "This is a way to choose the anchor, not permission to build tall, load-bearing or complex scenery, and not a claim about the deployed compositing setup."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.jolbors.com/en/awards/awards-central-asia-2025/entry/545/?list_type=longlist",
+      "accessed": "2026-12-10",
+      "medium": "firsthand submitted production case on official archive",
+      "notes": "Distinct production decisions, names and post roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production account reports switching among full CG, built foreground elements and hybrid scene work rather than a uniform pipeline.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating the critical physical contact from the digitally extended boundary makes the proof cheaper and more specific.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT",
+    "REF-BALLARD-COLLATERAL-MIXED-PRACTICALS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original miniature-scale blocks and an owned reference plate. Produce two versions: physical contact and digital environment, then digitally rendered contact with the same framing. Compare first perceptible seam, contact shadow, stability and edit speed. Benchmark one asset before extending the method. Do not copy cultural designs.",
+  "limitations": [
+    "Production account only. No visual or audio timing, materials tests or actual compositing projects opened."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

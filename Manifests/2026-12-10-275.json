@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-275",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-TAJIK-ANIMATION-SHARED-CONSTRAINT-PERSONAL-MARK",
+      "type": "reference",
+      "path": "References/REF-TAJIK-ANIMATION-SHARED-CONSTRAINT-PERSONAL-MARK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SHOOM-SAG-PRACTICAL-ANCHOR-BY-SHOT",
+      "type": "reference",
+      "path": "References/REF-SHOOM-SAG-PRACTICAL-ANCHOR-BY-SHOT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-275.json",
+  "schema": "Schemas/record.schema.json"
+}

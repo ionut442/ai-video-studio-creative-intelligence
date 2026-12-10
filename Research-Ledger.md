@@ -1661,3 +1661,9 @@
 - Added 1 candidate and improved 0. Library total: 544 unique records.
 - Direct case photographs and distinct pre-play image, with an original cross-format rehearsal queued.
 - [Batch manifest](Manifests/2026-12-10-274.json) · [Local validation queue](Research-Queue/2026-12-10-274.json)
+
+## CI-20261210-275 · 2026-12-10 · Two Central Asian production models: collective mark-making and shot-specific VFX anchors
+
+- Added 2 candidates and improved 0. Library total: 546 unique records.
+- Three direct Tajik animation stills and firsthand case notes; technical transfer examples are original and small-scale.
+- [Batch manifest](Manifests/2026-12-10-275.json) · [Local validation queue](Research-Queue/2026-12-10-275.json)
