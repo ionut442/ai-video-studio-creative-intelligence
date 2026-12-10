@@ -1,0 +1,59 @@
+{
+  "id": "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
+  "recordType": "reference",
+  "title": "When They See Us: protect speech and check the stereo translation",
+  "summary": "The re-recording team describes separating voices from other material spatially and checking the reduced playback format.",
+  "categories": [
+    "sound",
+    "finishing"
+  ],
+  "dimensions": [
+    "dialogue intelligibility",
+    "fold-down",
+    "mixing"
+  ],
+  "knowledge": {
+    "mixers": [
+      "Joe DeAngelis",
+      "Chris Carpenter"
+    ],
+    "approach": [
+      "match dialogue between takes",
+      "avoid over-cleaning",
+      "make space for music and effects",
+      "check stereo translation separately"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemontage.org/when-they-hear-us-creating-the-period-specific-soundtrack-for-a-tragedy-of-justice/",
+      "medium": "first-person mixer interview text",
+      "notes": "Joe DeAngelis and Chris Carpenter on dialogue, spatial separation and stereo checks.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "DeAngelis describes protecting dialogue with level, clarity and placement, and monitoring the stereo fold-down separately in a nearfield room.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+    "RES-EBU-SHORT-FORM-LOUDNESS-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Apply the transferable idea even in stereo: listen in the intended delivery format, not only the room in which the full mix sounded clear.",
+  "limitations": [
+    "Written craft account only. No soundtrack or spatial reference auditioned."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

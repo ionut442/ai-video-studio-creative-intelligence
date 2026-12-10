@@ -1,0 +1,70 @@
+{
+  "id": "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
+  "recordType": "resource",
+  "title": "EBU R 128 S1: choose the correct short-form QC scope",
+  "summary": "For compatible broadcast deliveries, check different loudness measures separately; do not assume one whole-program number protects a brief loud moment.",
+  "categories": [
+    "sound",
+    "finishing"
+  ],
+  "dimensions": [
+    "short form",
+    "loudness",
+    "delivery"
+  ],
+  "knowledge": {
+    "scope": "Use the applicable broadcaster or platform delivery sheet first. R 128 S1 is an EBU recommendation for short-form content.",
+    "qcMeasures": [
+      "Programme loudness",
+      "maximum short-term loudness",
+      "maximum true peak"
+    ],
+    "recordWith": [
+      "standard and version",
+      "receiver’s own tolerances",
+      "actual final file and full duration",
+      "meter and channel layout"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/publications/r128s1?categoryFilter=presentations",
+      "medium": "standards-body publication page text",
+      "notes": "R 128 S1 version history and short-form scope.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r128s1.pdf",
+      "medium": "standards-body document text",
+      "notes": "R 128 S1 2020 programme, maximum short-term and true peak measures.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The current EBU publication page identifies version 3.0 of its short-form supplement, whose QC measures include programme loudness, maximum short-term loudness and maximum true peak.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+    "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
+    "RES-FFMPEG-SOUND-QA"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the official publication to select the applicable check and log actual measured outputs; do not use the test as a proxy for understanding speech.",
+  "limitations": [
+    "No delivery specification selected and no loudness measurement run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

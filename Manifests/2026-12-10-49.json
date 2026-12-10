@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-49",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
+      "type": "reference",
+      "path": "References/REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION.json",
+      "version": 1
+    },
+    {
+      "id": "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
+      "type": "resource",
+      "path": "Resources/RES-EBU-SHORT-FORM-LOUDNESS-CHECK.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-49.json",
+  "schema": "Schemas/record.schema.json"
+}

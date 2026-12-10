@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-49",
+  "queue": [
+    {
+      "id": "Q-20261210-49-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION"
+      ],
+      "reason": "Compare authorized format variants without claiming channel intent from stereo alone.",
+      "completionEvidence": "Player format and directly audible evidence if available."
+    },
+    {
+      "id": "Q-20261210-49-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+        "RES-EBU-SHORT-FORM-LOUDNESS-CHECK"
+      ],
+      "reason": "Audition three original mixes and measure the final file under a chosen spec.",
+      "completionEvidence": "Matched listening results and full-length loudness report."
+    }
+  ]
+}
