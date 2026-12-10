@@ -1,0 +1,80 @@
+{
+  "id": "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
+  "recordType": "technique",
+  "title": "Let an observational camera discover a relationship before cutting",
+  "summary": "Keep the starting subject and its surrounding evidence legible, then transfer attention only when a sound, look, or action gives the viewer reason to follow.",
+  "categories": [
+    "documentary",
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "camera attention",
+    "shot motivation",
+    "nonfiction integrity",
+    "spatial continuity"
+  ],
+  "knowledge": {
+    "choices": {
+      "hold": "If two meaningful subjects already share the frame, hold and allow their relationship to register.",
+      "transfer": "If attention genuinely changes, choose a slow pan, modest reframe, or selective shift of focus only when it preserves the underlying situation.",
+      "cutaway": "If the event requires separate coverage, record a contemporaneous and accurately attributable response rather than borrowing a substitute."
+    },
+    "onSet": "Monitor the actual scene sound where safe and practical; an approaching pause or visible action can cue a reframe, but do not deliberately miss a relevant event to force a movement.",
+    "post": "Compare a held version, a motivated in-shot shift and a truthful cutaway. Check if the viewer knows where each element was in relation to the other, whether the cue is felt rather than imposed, and whether a moved clip implies a false contemporaneous reaction."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://openpublishing.psu.edu/wiseman/sites/default/files/0_FullMDF.pdf#page=38",
+      "medium": "indexed cinematographer oral-history transcript, PDF p. 38 / printed p. 36",
+      "notes": "Richard Leiterman describes listening to anticipate developments and choosing between uninterrupted camera movement and possible cutaways.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://filmmakermagazine.com/113027-ben-bernhard-all-that-breathes-sundance-2022/",
+      "medium": "indexed cinematographer interview",
+      "notes": "Bernhard describes long pans and unity of one frame to show coexistence.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bfi.org.uk/london-film-festival/interviews/shaunak-sen-all-that-breathes-documentary-about-trans-species-kinship",
+      "medium": "director interview",
+      "notes": "Sen discusses the interplay of smaller enclosed locations and sky.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Leiterman emphasizes listening to anticipate coverage changes. The All That Breathes cinematographer describes avoiding separation through some uninterrupted framing choices.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One shared shot, a cued camera shift, and a factual reaction cut should be considered distinct editorial options rather than a fixed coverage pattern.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-THAT-BREATHES-SHARED-FRAME",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record an original consented task with a meaningful background element. Retain the same action and production sound in three alternatives; ask fresh viewers where/when the new detail became relevant and whether the edit suggested a relationship that wasn't present.",
+  "limitations": [
+    "No shooting exercise, playback analysis or runtime check performed.",
+    "Safety, consent, and not disturbing real subjects take priority over any coverage move."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

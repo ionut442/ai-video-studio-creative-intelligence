@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-80",
+  "queue": [
+    {
+      "id": "Q-20261210-80-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ALL-THAT-BREATHES-SHARED-FRAME"
+      ],
+      "reason": "A press still does not establish a sequence or focus change.",
+      "completionEvidence": "Verified viewing locators and independent description of relationships before/during/after a shown reframe."
+    },
+    {
+      "id": "Q-20261210-80-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-OBSERVATIONAL-CAMERA-DISCOVERY"
+      ],
+      "reason": "No original consensus screening conducted.",
+      "completionEvidence": "Three consented coverage alternatives plus fresh-viewer answers about the relationship and information cue."
+    }
+  ]
+}

@@ -491,3 +491,9 @@
 - Added 2 candidates and improved 0. Library total: 263 unique records.
 - Inspected four EDP case visuals and used the maker credits and rationale without inferring temporal order. Queued local silhouette and design tests. Next: rotate into practical production craft.
 - [Batch manifest](Manifests/2026-12-10-79.json) · [Local validation queue](Research-Queue/2026-12-10-79.json)
+
+## CI-20261210-80 · 2026-12-10 · Observational camera: anchor relationships and motivate attention shifts
+
+- Added 2 candidates and improved 0. Library total: 265 unique records.
+- Inspected the contextual BFI still and used first-person accounts without claiming documented playback. Queued a truthful coverage comparison. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-80.json) · [Local validation queue](Research-Queue/2026-12-10-80.json)

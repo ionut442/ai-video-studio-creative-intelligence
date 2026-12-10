@@ -1,0 +1,82 @@
+{
+  "id": "REF-ALL-THAT-BREATHES-SHARED-FRAME",
+  "recordType": "reference",
+  "title": "All That Breathes — hold a shared frame for distinct subjects",
+  "summary": "One BFI press still places a person and bird in the same workspace; separately, the makers describe a patient camera and spatial contrasts that support the film's interest in coexistence.",
+  "categories": [
+    "documentary",
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "spatial continuity",
+    "camera movement",
+    "attention",
+    "coexistence"
+  ],
+  "knowledge": {
+    "observed": "BFI lead still immediately before the byline: a person in profile fills the left edge, facing a bird standing on a tabletop at right. Workspace bottles and tools remain visible between and behind them. The bird is not isolated against a plain field.",
+    "makerAccounts": "Shaunak Sen describes contrasting the tight bird-care basement with the expanse of sky in editing. In indexed interviews, cinematographers Ben Bernhard discusses keeping spatial relationships within longer pans and Riju Das discusses slow slider/pan/tilt work and shifts of focus during unstaged actions.",
+    "takeaway": "Where the relationship is the subject, delay isolating each actor until the shared situation is clear."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/london-film-festival/interviews/shaunak-sen-all-that-breathes-documentary-about-trans-species-kinship",
+      "medium": "director interview and directly inspected published still",
+      "notes": "Lead image under update line and above byline; Sen's remarks about tight and expansive spaces in the body.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://filmmakermagazine.com/113027-ben-bernhard-all-that-breathes-sundance-2022/",
+      "medium": "indexed first-person cinematographer interview",
+      "notes": "Bernhard explains preserving shot unity and duration; no visual verification from this source.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://britishcinematographer.co.uk/dp-riju-das-on-creating-a-cinematic-look-for-all-that-breathes-with-zeiss-lenses/",
+      "medium": "indexed first-person cinematographer interview",
+      "notes": "Das describes small camera movements and focus changes alongside the brothers' normal activity.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One published still shows the left profile of a person and a standing bird on opposite sides of a single workbench view.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The makers discuss spatial relationships through camera choices and through contrasting enclosed and open environments in the edit.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A shared frame can support the relationship before a close-up calls attention to either subject alone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
+    "TEC-DOCUMENTARY-RETURN-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "For an original observational exercise, retain one shared establishing view of person, task and environment; compare it with isolated coverage cut together at the same passage length.",
+  "limitations": [
+    "One image only; not identified as a frame of the opening pan. No continuous sequence, sound, timing, gear settings, or specific focus pulls measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
