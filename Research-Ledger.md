@@ -1061,3 +1061,9 @@
 - Added 1 candidate and improved 1. Library total: 399 unique records.
 - Read dated W3C format references and accessibility guidance; added a portability fixture and improved the shot collision workflow.
 - [Batch manifest](Manifests/2026-12-10-174.json) · [Local validation queue](Research-Queue/2026-12-10-174.json)
+
+## CI-20261210-175 · 2026-12-10 · Compositing handoff: verify the named matte, not just beauty alpha
+
+- Added 1 candidate and improved 1. Library total: 400 unique records.
+- Checked the original Cryptomatte spec and renderer documentation; linked it to existing EXR guidance and queued an overlapping-object proof.
+- [Batch manifest](Manifests/2026-12-10-175.json) · [Local validation queue](Research-Queue/2026-12-10-175.json)

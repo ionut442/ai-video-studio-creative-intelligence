@@ -1,0 +1,87 @@
+{
+  "id": "RES-CRYPTOMATTE-ID-COVERAGE-HANDOFF",
+  "recordType": "resource",
+  "title": "Cryptomatte: keep selection IDs and coverage independent of display colour",
+  "summary": "A combined alpha can tell where image content exists without identifying which object owns that coverage. Cryptomatte uses named ID/coverage data and metadata that must remain readable after interchange.",
+  "categories": [
+    "VFX handoff",
+    "compositing",
+    "render passes"
+  ],
+  "dimensions": [
+    "object mattes",
+    "coverage",
+    "channel integrity",
+    "metadata"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "Beauty RGB/alpha describes the composite image. An object or material selection pass describes contributions from named scene entities. Do not select from a colour-managed thumbnail or treat this pass as a beauty alpha.",
+      "The origin specification associates names, hashes, encoded IDs and coverage. Layer metadata is required; a manifest is optional in the spec and may be represented in different ways. A consumer intended to pick objects by name must be tested with the actual metadata it receives.",
+      "The documentation describes ranked contributions rather than unlimited independent transparent layers. Confirm enough levels in a dense composite rather than assuming exact fidelity."
+    ],
+    "proof": "Use original objects: two overlapping solids, a transmissive or transparent foreground where supported, and a moving object with a soft edge. Choose object versus material pass deliberately. Read each intended selection in the destination and inspect a colour-isolated overlay on the original image, including shared edge pixels.",
+    "fallback": "Supply explicitly labeled baked per-object masks from the approved version if the receiving reader cannot interpret Cryptomatte. Note the reduced editability."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/Psyop/Cryptomatte",
+      "accessed": "2026-12-10",
+      "medium": "origin project feature/specification index",
+      "notes": "Scope and named matte workflows; no package downloaded."
+    },
+    {
+      "id": "S2",
+      "url": "https://raw.githubusercontent.com/Psyop/Cryptomatte/master/specification/cryptomatte_specification.pdf#page=1",
+      "accessed": "2026-12-10",
+      "medium": "origin Cryptomatte specification 1.2.0, text excerpt",
+      "notes": "EXR metadata, conversion and ID/coverage relationships."
+    },
+    {
+      "id": "S3",
+      "url": "https://raw.githubusercontent.com/Psyop/Cryptomatte/master/specification/cryptomatte_specification.pdf#page=2",
+      "accessed": "2026-12-10",
+      "medium": "origin Cryptomatte specification 1.2.0, level and metadata text excerpt",
+      "notes": "Ranked levels and distinction between required metadata and optional manifest."
+    },
+    {
+      "id": "S4",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
+      "accessed": "2026-12-10",
+      "medium": "official Blender render pass documentation, version-sensitive",
+      "notes": "Object/material/asset variants and multiple contributions per pixel; local version unspecified."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Psyop distinguishes the encoded matte data and required metadata; the Blender documentation distinguishes multiple-object coverage from a single user-assigned index.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A reliable verification checks both name selection after reopening and the soft coverage at a hard overlap.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-OPENEXR-ALPHA-HANDOFF",
+    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Label beauty alpha and ID passes as different inputs. Preserve encoded channels out of image-colour treatment; pass through the receiving version, re-export, and compare expected named picks and matte edges.",
+  "limitations": [
+    "No software installed or run and no EXR exchanged. No promise of compatibility, bit depth defaults, transparency behaviour or licence for a given fixture."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

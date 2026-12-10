@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-175",
+  "queue": [
+    {
+      "id": "Q-20261210-175-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-CRYPTOMATTE-ID-COVERAGE-HANDOFF",
+        "RES-OPENEXR-ALPHA-HANDOFF"
+      ],
+      "reason": "No EXR export/import or partial-coverage test executed.",
+      "completionEvidence": "Original layered fixture, exact software versions, successful named reads and edge/fallback comparisons."
+    }
+  ]
+}

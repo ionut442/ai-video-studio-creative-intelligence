@@ -21,7 +21,8 @@
       "resolution and frame rate"
     ],
     "pitfall": "Under the OpenEXR convention, zero-alpha pixels can still carry color. Do not implement a blanket zero-fill or unquestioned divide-by-alpha conversion.",
-    "qa": "Use the alpha-only view to check silhouette, and color-over-plate views to assess edge behavior; compare receiving active interpretation to written handoff."
+    "qa": "Use the alpha-only view to check silhouette, and color-over-plate views to assess edge behavior; compare receiving active interpretation to written handoff.",
+    "layerContract": "When handing off a multilayer file, separately list beauty color/alpha and any ID/coverage data, with a fallback if the actual compositor cannot read the selection layer."
   },
   "sources": [
     {
@@ -37,6 +38,13 @@
       "medium": "official After Effects documentation",
       "notes": "Documents straight and matted interpretation and demonstrates edge halos when interpretation is mismatched.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/Psyop/Cryptomatte",
+      "accessed": "2026-12-10",
+      "medium": "origin Cryptomatte project and spec index",
+      "notes": "Object/material ID selection is a separate concern from beauty alpha interpretation."
     }
   ],
   "observations": [
@@ -47,11 +55,19 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Cryptomatte describes named matte coverage for different rendered objects; its data is not the receiving beauty image’s alpha contract.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
-    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "RES-CRYPTOMATTE-ID-COVERAGE-HANDOFF"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "For an original graphic, exchange one known representation only, then verify on two backgrounds in the consuming project. Use alternate interpretation as a diagnosis, not an undocumented workaround.",
@@ -62,5 +78,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
