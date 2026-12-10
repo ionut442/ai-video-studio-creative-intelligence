@@ -24,7 +24,8 @@
     "variants": [
       "Use a reproducible hand-designed material pass as a control.",
       "Test selective stylization of one region using authorized original inputs and controlled settings; leave essential labels separate.",
-      "At matched key poses and transitions check for changes in occlusion, countable objects, contact points, anatomical landmarks or title letters."
+      "At matched key poses and transitions check for changes in occlusion, countable objects, contact points, anatomical landmarks or title letters.",
+      "For changed camera translation, track two or more protected landmarks at different depths and compare an inherited 2D transform to per-depth reprojection. A perfectly aligned center anchor may hide quite different near/far errors."
     ],
     "fallback": "When a treatment alters a structural feature or varies unexpectedly, return to the plain plate or restrict the treatment’s affected mask. A single impressive still cannot certify temporal stability.",
     "acceptance": "The render remains readable at output size and approved action landmarks survive before any preference for novelty is considered."
@@ -65,7 +66,8 @@
     "TEC-LINE-BOIL-KEEP-STRUCTURE-READABLE",
     "TEC-SELECTIVE-POSE-CADENCE",
     "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
-    "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS"
+    "REF-THE-HOUSE-ARCHITECTURAL-ANCHORS-ACROSS-MATERIALS",
+    "TEC-DRAWOVER-REPROJECT-ANCHORS-AFTER-CAMERA-REVISION"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use only an original simple scene, a low-detail baseline and two alternate treatments. Create a matched timeline evidence sheet across a hold and a transition; use no paid services or undeclared third-party visual inputs.",
@@ -76,5 +78,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

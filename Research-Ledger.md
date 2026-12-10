@@ -2189,3 +2189,9 @@
 - Added 2 candidates and improved 1. Library total: 647 unique records.
 - Combined firsthand Clapin and Nexus accounts with four directly inspected stills, updated nondestructive styling workflow, and kept continuity/process timing distinct from promotional image evidence.
 - [Batch manifest](Manifests/2026-12-10-362.json) · [Local validation queue](Research-Queue/2026-12-10-362.json)
+
+## CI-20261210-363 · 2026-12-10 · Measure why one draw-over registration anchor is insufficient
+
+- Added 1 candidate and improved 1. Library total: 648 unique records.
+- Three original decoded marker sequences isolate camera revision parallax: an exact middle match still misses the near and far anchors. Formula-based control verified fixture, not Blender.
+- [Batch manifest](Manifests/2026-12-10-363.json) · [Local validation queue](Research-Queue/2026-12-10-363.json)

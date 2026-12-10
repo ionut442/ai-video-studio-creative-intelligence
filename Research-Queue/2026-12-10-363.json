@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-363",
+  "queue": [
+    {
+      "id": "Q-20261210-363-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DRAWOVER-REPROJECT-ANCHORS-AFTER-CAMERA-REVISION",
+        "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING"
+      ],
+      "reason": "Run a real approved layout/draw-over before and after changed camera translation.",
+      "completionEvidence": "Log multiple depth anchors, occlusion witness, and which artwork needs redraw versus reprojection."
+    }
+  ]
+}

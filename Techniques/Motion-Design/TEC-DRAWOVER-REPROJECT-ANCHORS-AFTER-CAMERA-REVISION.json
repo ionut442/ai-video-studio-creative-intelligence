@@ -1,0 +1,90 @@
+{
+  "id": "TEC-DRAWOVER-REPROJECT-ANCHORS-AFTER-CAMERA-REVISION",
+  "recordType": "technique",
+  "title": "Reproject draw-over anchors by depth after a camera revision",
+  "summary": "In a 63-frame synthetic pinhole projection proof, aligning a flattened drawing to the middle anchor hid 12 px near and 6 px far endpoint errors after a camera revision.",
+  "categories": [
+    "motion design",
+    "animation",
+    "compositing"
+  ],
+  "dimensions": [
+    "camera version",
+    "pinhole projection",
+    "depth registration",
+    "protect interaction"
+  ],
+  "knowledge": {
+    "experiment": "Original mathematical camera: u=120+150(X−C)/Z. Screen 240×96, depths 1.25, 2.5 and 5 normalized units, x positions −0.2/0.1/0.3. Over 21 frames the camera translates by 0.01 units per frame, and the late revised version adds 0.01 more per frame. Nearest rounded points recorded in three different rows and encoded losslessly.",
+    "measurement": "Decoded 21 frames each for revised target, per-depth projected control and old plane shifted by the mid-depth correction. Last revised x positions 48, 102, 117; one translated plane hits 60, 102, 111. Per-depth control is identical by design, proving readback of fixture rather than testing another renderer. Same-view pan/crop can use a common screen transform; revising camera location changes parallax.",
+    "use": "Pin at least two protected marks in different depth ranges, check occlusions, send revised camera + anchor/depth manifests, then decide which art can be projected and which needs manual redraw. Locked late-style drawing is not licensed to change silhouette or contact accidentally."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.opencv.org/4.10.0/d9/d0c/group__calib3d.html",
+      "accessed": "2026-12-10",
+      "medium": "official pinhole model documentation",
+      "notes": "General perspective projection; original simplified test computed straight math with Python Fraction, no OpenCV call."
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.blender.org/UATEST/manual/en/4.5/grease_pencil/modes/draw/stroke_placement.html",
+      "accessed": "2026-12-10",
+      "medium": "official Blender 4.5 manual",
+      "notes": "Distinguishes placement options for new strokes, not proof of existing art retargeting on revisions."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ffmpeg.org/ffmpeg-codecs.html#FFV1",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation",
+      "notes": "Original three decoded sequences preserve exactly the input marker pixels."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cartoonbrew.com/how-to/how-they-did-it-layering-2d-drawings-onto-3d-animation-in-i-lost-my-body-183151.html",
+      "accessed": "2026-12-10",
+      "medium": "firsthand process walkthrough",
+      "notes": "Clapin design motivation for locking camera before draw-over; not measured in fixture."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Three original 21-frame FFV1 sets decoded to exact inputs; translating the center alignment alone left the near anchor 12 px to the right and far anchor 6 px to the left of the revised targets on the last frame.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Blender documents selectable origin, surface and stroke placement, with placement affecting new strokes rather than retrospectively relocating existing ones.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treatment reviews should include multiple depth-separated anchors rather than one apparent match.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-NONDESTRUCTIVE-STYLE-OVER-APPROVED-BLOCKING",
+    "REF-I-LOST-MY-BODY-LOCK-CAMERA-BEFORE-DRAWOVER",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a fictional original card passing behind a desk post. Log camera hash, lens/projection assumptions, dimensions and named occlusion points. Run same-view crop and changed-camera position independently. For a revised camera, validate reprojected or manually redrawn parts on foreground/post and rear/eye line at several poses.",
+  "limitations": [
+    "Original simple perspective projection, not Blender, camera-tracking or optical-lens calibration validation. Marker comparisons omit surfaces, shadows and temporal rendering artifacts.",
+    "Control is mathematically identical by construction; numeric pixel tolerances are from this fixture only."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
