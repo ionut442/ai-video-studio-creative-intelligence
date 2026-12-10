@@ -132,3 +132,9 @@
 - Added 3 candidates and improved 1. Library total: 110 unique records.
 - Adds non-destructive event triage and a labeled test fixture. Official FFmpeg and EBU text inspected; thresholds and detectors not locally executed.
 - [Batch manifest](Manifests/2026-12-10-20.json) · [Local validation queue](Research-Queue/2026-12-10-20.json)
+
+## CI-20261210-21 · 2026-12-10 · Compositing handoff: read the alpha before fixing the edge
+
+- Added 2 candidates and improved 0. Library total: 112 unique records.
+- Adds cross-background diagnosis and an explicit alpha handoff record. Official Adobe and OpenEXR docs inspected; format and app combinations remain untested.
+- [Batch manifest](Manifests/2026-12-10-21.json) · [Local validation queue](Research-Queue/2026-12-10-21.json)

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-21",
+  "queue": [
+    {
+      "id": "Q-20261210-21-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+        "RES-OPENEXR-ALPHA-HANDOFF"
+      ],
+      "reason": "Catch an intentionally misinterpreted edge without altering source graphics.",
+      "completionEvidence": "A short original rgba fixture, interpretation log and three background comparisons."
+    }
+  ]
+}

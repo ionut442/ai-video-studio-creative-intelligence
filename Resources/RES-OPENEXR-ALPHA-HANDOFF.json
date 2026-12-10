@@ -1,0 +1,66 @@
+{
+  "id": "RES-OPENEXR-ALPHA-HANDOFF",
+  "recordType": "resource",
+  "title": "OpenEXR and After Effects: document the alpha contract",
+  "summary": "Record representation, alpha channel and color pipeline separately so a graphics pass does not rely on a receiving app’s guess.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "OpenEXR",
+    "After Effects",
+    "asset interchange"
+  ],
+  "knowledge": {
+    "handoffFields": [
+      "tool/version",
+      "format and alpha channel name",
+      "straight or associated RGB",
+      "matte color where applicable",
+      "working color space",
+      "resolution and frame rate"
+    ],
+    "pitfall": "Under the OpenEXR convention, zero-alpha pixels can still carry color. Do not implement a blanket zero-fill or unquestioned divide-by-alpha conversion.",
+    "qa": "Use the alpha-only view to check silhouette, and color-over-plate views to assess edge behavior; compare receiving active interpretation to written handoff."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://openexr.com/en/latest/TechnicalIntroduction.html",
+      "medium": "OpenEXR technical documentation",
+      "notes": "Specifies premultiplied color by convention and cautions about zero-alpha pixels with nonzero color.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html",
+      "medium": "official After Effects documentation",
+      "notes": "Documents straight and matted interpretation and demonstrates edge halos when interpretation is mismatched.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "OpenEXR documents its convention and zero-alpha edge case; Adobe exposes explicit straight and premultiplied interpretation options.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "For an original graphic, exchange one known representation only, then verify on two backgrounds in the consuming project. Use alternate interpretation as a diagnosis, not an undocumented workaround.",
+  "limitations": [
+    "No export-format recommendation or tested support matrix. No assertion that every EXR producer follows the convention."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

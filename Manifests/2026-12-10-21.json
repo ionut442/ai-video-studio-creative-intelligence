@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-21",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ALPHA-EDGE-BACKGROUND-SWAP.json",
+      "version": 1
+    },
+    {
+      "id": "RES-OPENEXR-ALPHA-HANDOFF",
+      "type": "resource",
+      "path": "Resources/RES-OPENEXR-ALPHA-HANDOFF.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-21.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+  "recordType": "technique",
+  "title": "Diagnose transparency fringes over three backgrounds",
+  "summary": "Isolate alpha interpretation from the design of the edge before choking, blurring, or rebuilding an asset.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "compositing",
+    "handoff",
+    "alpha QA"
+  ],
+  "knowledge": {
+    "comparison": [
+      "Black background",
+      "White background",
+      "Saturated color unlike the artwork"
+    ],
+    "fixtures": [
+      "Soft antialiased logo outline",
+      "One feathered shadow",
+      "Motion-blurred frame of the logo moving"
+    ],
+    "diagnosis": "Start with recorded exporter convention. Compare alternate import interpretations in a disposable comp. If the fringe varies with interpretation, fix handoff metadata before altering artwork."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html",
+      "medium": "official After Effects documentation",
+      "notes": "Documents straight and matted interpretation and demonstrates edge halos when interpretation is mismatched.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://openexr.com/en/latest/TechnicalIntroduction.html",
+      "medium": "OpenEXR technical documentation",
+      "notes": "Specifies premultiplied color by convention and cautions about zero-alpha pixels with nonzero color.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Adobe documents halos from incorrect interpretation; OpenEXR documents a premultiplied convention for its color channels.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "A background swap exposes certain edge contamination that a single friendly plate can hide.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-OPENEXR-ALPHA-HANDOFF",
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Inspect at actual delivery size and at higher magnification, first on original graphics, then on a round-tripped export.",
+  "limitations": [
+    "Background swaps alone do not prove whether resizing, color transforms, encoding or alpha interpretation caused a given fringe. No local assets tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
