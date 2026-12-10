@@ -1,0 +1,73 @@
+{
+  "id": "REF-BROADGATE-KINETIC-B-CONSTRUCTION",
+  "recordType": "reference",
+  "title": "Broadgate: a kinetic B constructed from moving parts",
+  "summary": "An identity tool varies a single extruded letterform without asking the designer to rebuild its geometry for each use.",
+  "categories": [
+    "motion design",
+    "typographic identity"
+  ],
+  "dimensions": [
+    "letterform construction",
+    "isometric projection",
+    "state presets"
+  ],
+  "knowledge": {
+    "makers": "dn&co and Variable; code credited to Nick Nikolov and Marcin Ignac.",
+    "locator": "Process > Phases; compare the upper-row outlines with the lower-row construction drawings.",
+    "distinctUse": "The movement carrier is the identity mark itself, not the words on a grid."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://variable.io/broadgate/",
+      "medium": "maker case-study text",
+      "notes": "Process, tool and credits: construction from extruded parts, isometric projection and presets.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://variable.io/broadgate/img/phases.png",
+      "medium": "directly inspected process image",
+      "notes": "Wide board showing two rows of B constructions, not playback frames.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Variable describes dividing the mark into parts, extruding them and reconnecting translated pieces, with an isometric projection.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The top row shows thin outlined double-lobed forms and selected triangular subdivisions. The far-right lower drawing retains two curved ends but spreads them farther apart diagonally through connected wireframe geometry.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat the diagram as a way to reason about approved recognizable endpoints, not evidence that all intermediary frames read as a letter.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-HEBBIA-MATERIAL-GRID",
+    "TEC-MOTION-PRESET-STATE-BOUNDARIES",
+    "TEC-SHAPE-MORPH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Prototype with an original geometric mark. Compare compact recognizability against maximum extension; reserve the densest geometry for a short bridge and test both approved endpoints at thumbnail size.",
+  "limitations": [
+    "Process board only; timing and interpolation were not observed.",
+    "No right to reuse the brand assets or tool is implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -371,3 +371,9 @@
 - Added 3 candidates and improved 0. Library total: 217 unique records.
 - Distinguished subtractive dramatic mixing from preserving factual speech meaning. Read firsthand practitioner text; no interview or mix playback. Next: broaden motion-maker and finishing coverage.
 - [Batch manifest](Manifests/2026-12-10-59.json) · [Local validation queue](Research-Queue/2026-12-10-59.json)
+
+## CI-20261210-60 · 2026-12-10 · Kinetic marks versus material-grid reading zones
+
+- Added 3 candidates and improved 0. Library total: 220 unique records.
+- Compared one published Broadgate process diagram and one Hebbia Block still, with maker process text; queued playback and an original state-pair test. Next: finishing and underrepresented craft references.
+- [Batch manifest](Manifests/2026-12-10-60.json) · [Local validation queue](Research-Queue/2026-12-10-60.json)

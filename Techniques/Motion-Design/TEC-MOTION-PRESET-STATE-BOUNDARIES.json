@@ -1,0 +1,76 @@
+{
+  "id": "TEC-MOTION-PRESET-STATE-BOUNDARIES",
+  "recordType": "technique",
+  "title": "Separate motion presets into valid states and safe joins",
+  "summary": "Choose which identity property may move, define legal static compositions, then test how all allowed endpoint pairs connect.",
+  "categories": [
+    "motion design",
+    "design systems",
+    "typography"
+  ],
+  "dimensions": [
+    "motion states",
+    "recognition",
+    "template constraints"
+  ],
+  "knowledge": {
+    "variants": [
+      "Mark-carried motion with stable copy",
+      "Layout-carried motion with stable text anchors"
+    ],
+    "parameters": [
+      "readable copy rectangle",
+      "glyph or material deformation range",
+      "entry and exit state",
+      "maximum allowed seam traversal"
+    ],
+    "failureTest": "Beautiful endpoints are insufficient if a legal pair passes through closed counters, seam collisions, or lost anchoring."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://variable.io/broadgate/",
+      "medium": "maker case-study text",
+      "notes": "Process, tool and credits: construction from extruded parts, isometric projection and presets.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://variable.io/hebbia-motion-tool/",
+      "medium": "maker case-study text",
+      "notes": "Editable guides, grid cells and materials, transition presets and export formats.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Broadgate process describes presets for mark variations, while the Hebbia maker describes presets for editable layouts and transitions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat the approved end state and valid transition as separate specifications, with static and tiny derivatives evaluated separately.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BROADGATE-KINETIC-B-CONSTRUCTION",
+    "REF-HEBBIA-MATERIAL-GRID",
+    "TEC-IDENTITY-STATE-GATES"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build three original states per treatment. Validate static posters first; then render each permitted transition in both directions. Change the bridge or forbid unstable pairs when midpoint silhouettes or content fail. Switch only one carrier at a time until failure modes are understood.",
+  "limitations": [
+    "The state-pair test is an original proposed recipe, not a reconstruction of either tool.",
+    "No local rendering or time-coded playback."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

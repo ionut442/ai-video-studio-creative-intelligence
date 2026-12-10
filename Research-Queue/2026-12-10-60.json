@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-60",
+  "queue": [
+    {
+      "id": "Q-20261210-60-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BROADGATE-KINETIC-B-CONSTRUCTION",
+        "REF-HEBBIA-MATERIAL-GRID"
+      ],
+      "reason": "Still evidence does not establish how the original work moves.",
+      "completionEvidence": "Authorized version, exact sample timecodes, and notes on silhouette/read-zone continuity."
+    },
+    {
+      "id": "Q-20261210-60-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOTION-PRESET-STATE-BOUNDARIES"
+      ],
+      "reason": "Valid individual layouts do not establish valid transition pairs.",
+      "completionEvidence": "Bidirectional state matrix with neutral and long copy plus square and 16:9 review."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-60",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BROADGATE-KINETIC-B-CONSTRUCTION",
+      "type": "reference",
+      "path": "References/REF-BROADGATE-KINETIC-B-CONSTRUCTION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-HEBBIA-MATERIAL-GRID",
+      "type": "reference",
+      "path": "References/REF-HEBBIA-MATERIAL-GRID.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOTION-PRESET-STATE-BOUNDARIES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MOTION-PRESET-STATE-BOUNDARIES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-60.json",
+  "schema": "Schemas/record.schema.json"
+}
