@@ -1025,3 +1025,9 @@
 - Added 1 candidate and improved 1. Library total: 389 unique records.
 - Compared two enlarged producer gallery stills and the cinematographer’s firsthand design rationale. Added a preproduction continuity control without inferring an exact grade.
 - [Batch manifest](Manifests/2026-12-10-168.json) · [Local validation queue](Research-Queue/2026-12-10-168.json)
+
+## CI-20261210-169 · 2026-12-10 · The Chambermaid: plan a return visit around missing acoustic perspective
+
+- Added 2 candidates and improved 0. Library total: 391 unique records.
+- Used first-person production evidence and separate official credits, then queued an original room-threshold proof without implying anything was heard.
+- [Batch manifest](Manifests/2026-12-10-169.json) · [Local validation queue](Research-Queue/2026-12-10-169.json)

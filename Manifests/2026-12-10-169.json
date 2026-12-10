@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-169",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-CHAMBERMAID-RETURN-TO-LOCATION-FOR-SOUND",
+      "type": "reference",
+      "path": "References/REF-THE-CHAMBERMAID-RETURN-TO-LOCATION-FOR-SOUND.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ROOM-THRESHOLD-PICKUP-MAP",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-ROOM-THRESHOLD-PICKUP-MAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-169.json",
+  "schema": "Schemas/record.schema.json"
+}

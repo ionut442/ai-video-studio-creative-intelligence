@@ -1,0 +1,61 @@
+{
+  "id": "TEC-ROOM-THRESHOLD-PICKUP-MAP",
+  "recordType": "technique",
+  "title": "Capture a room transition from both sides of the threshold",
+  "summary": "Make a simple acoustic location map so a bed can change when the point of audition changes, rather than whenever the editor changes camera angles.",
+  "categories": [
+    "sound editing",
+    "production planning",
+    "location sound"
+  ],
+  "dimensions": [
+    "acoustic geography",
+    "clean bed",
+    "doorway transition",
+    "recapture provenance"
+  ],
+  "knowledge": {
+    "fixture": "Use an owned or permitted empty room and hall. Record a neutral, innocuous source or existing nonidentifying ambience. No recording of bystanders, private conversations or restricted locations.",
+    "capture": [
+      "Log room side, threshold, corridor side, door state, noise sources, session and pickup versus sync status. For a test use the same recorder settings across positions; do not make a public release with identifiable speech accidentally captured.",
+      "Record a cautious tail after opening or closing and a steady baseline at each location. Keep room and corridor separate on the timeline until a point of audition is chosen."
+    ],
+    "compare": [
+      "A: keep the same bed across camera angles within one room.",
+      "B: cue an ambience transition when the listener actually passes the doorway, using inside and outside perspectives.",
+      "C: change too early on the picture cut to expose the perspective error."
+    ],
+    "pass": "At equal perceived level, an unbriefed listener should distinguish staying inside from crossing out without hearing an unexplained noise jump or losing an important line. If the threshold is not narratively important, prefer the quieter stable version."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ioncinema.com/interviews/ioncinephile-of-the-month/lila-aviles-the-chambermaid",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production sound account",
+      "notes": "Inspiration for return recording; the room map and test are new."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding a bed across an angle change may read more coherently than matching sound to lens position; the fixture tests this instead of assuming it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-CHAMBERMAID-RETURN-TO-LOCATION-FOR-SOUND",
+    "TEC-POINT-OF-AUDITION",
+    "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a reusable cue sheet row for location, side, door state, capture labels and intended listener position. Compare three edits in the existing sound editor with picture and audio-only checks.",
+  "limitations": [
+    "No recordings, sound editing or venue permissions requested. No universal crossfade duration or pickup requirement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

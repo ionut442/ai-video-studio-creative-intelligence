@@ -1,0 +1,70 @@
+{
+  "id": "REF-THE-CHAMBERMAID-RETURN-TO-LOCATION-FOR-SOUND",
+  "recordType": "reference",
+  "title": "The Chambermaid: return for acoustic geography after principal recording",
+  "summary": "Lila Avilés describes filming in an operating hotel and later returning several times to record. The example supports planning rerecordable location layers independently of usable sync dialogue.",
+  "categories": [
+    "film sound",
+    "Mexico",
+    "location recording",
+    "post-production"
+  ],
+  "dimensions": [
+    "location return",
+    "provenance",
+    "perspective"
+  ],
+  "knowledge": {
+    "contributors": "Alpha Violet lists Omar Guzmán as editor and Guido Berenblum as sound designer; Avilés describes the work of organizing an early assembly and later collaboration in Argentina.",
+    "condition": "The director says the operating hotel imposed constraints, including on corridor lighting and recording. She describes detailed sound notes and going back multiple times to record. No track assignment or exact room content is given by the sampled account.",
+    "contrast": "Keep the later recordings labeled as pickups. Their location provenance can be strong without implying they were synchronous with the filmed performance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ioncinema.com/interviews/ioncinephile-of-the-month/lila-aviles-the-chambermaid",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Director directly describes operating-location conditions, early assembly and return sound visits."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.alphaviolet.com/film/the-chambermaid-la-camarista/",
+      "accessed": "2026-12-10",
+      "medium": "official sales agent film and credit listing",
+      "notes": "Separates editorial and sound design attribution."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Avilés describes repeat hotel recording and subsequent collaboration with Berenblum after making an early organized assembly with Guzmán.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Preparing a targeted sound revisit need not wait for picture to be final if the missing sense of place can be described against stable scenes.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE",
+    "TEC-ROOM-THRESHOLD-PICKUP-MAP",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Before leaving a working location, tag banks of clean near, doorway and far recordings separately from sync. Later use a rough cut to request specific gaps and permission for a focused audio revisit.",
+  "limitations": [
+    "No tracks, raw or released, heard. No claim which locations, mics or sonic materials are audible."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

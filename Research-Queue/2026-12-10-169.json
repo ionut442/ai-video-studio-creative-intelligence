@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-169",
+  "queue": [
+    {
+      "id": "Q-20261210-169-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-CHAMBERMAID-RETURN-TO-LOCATION-FOR-SOUND"
+      ],
+      "reason": "No movie or source track inspected.",
+      "completionEvidence": "Lawful scene locator with heard cue; source attribution only if independently documented."
+    },
+    {
+      "id": "Q-20261210-169-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ROOM-THRESHOLD-PICKUP-MAP"
+      ],
+      "reason": "No owned threshold fixture recorded.",
+      "completionEvidence": "Three level-matched variants with fresh-listener location/continuity observations."
+    }
+  ]
+}
