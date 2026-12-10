@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-266",
+  "queue": [
+    {
+      "id": "Q-20261210-266-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+      ],
+      "reason": "Verify actual studio typography and chosen delivery codec after the binary hold fixture passed.",
+      "completionEvidence": "Short original title export, decoded frame/timestamp checks, and independently reviewed display legibility."
+    }
+  ]
+}

@@ -1607,3 +1607,9 @@
 - Added 0 candidates and improved 1. Library total: 536 unique records.
 - Executed three original stereo cases and six left/mono RMS measurements in FFmpeg; no claimed auditory review.
 - [Batch manifest](Manifests/2026-12-10-265.json) · [Local validation queue](Research-Queue/2026-12-10-265.json)
+
+## CI-20261210-266 · 2026-12-10 · Validate half-open hold samples through five actual synthetic video encodes
+
+- Added 0 candidates and improved 1. Library total: 536 unique records.
+- Encoded and decoded an original FFV1 timing fixture in five rates, then inspected every decoded center pixel. No professional media or typography rendered.
+- [Batch manifest](Manifests/2026-12-10-266.json) · [Local validation queue](Research-Queue/2026-12-10-266.json)

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-266",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK",
+      "type": "resource",
+      "path": "Resources/RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-10-266.json",
+  "schema": "Schemas/record.schema.json"
+}

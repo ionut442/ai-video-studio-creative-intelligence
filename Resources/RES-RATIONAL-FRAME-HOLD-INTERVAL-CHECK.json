@@ -65,7 +65,53 @@
         }
       ]
     },
-    "scope": "These counts concern sampled poses and conservative occupied display intervals, not a reading-speed standard, color, motion blur, perceived legibility or render correctness."
+    "scope": "These counts concern sampled poses and conservative occupied display intervals, not a reading-speed standard, color, motion blur, perceived legibility or render correctness.",
+    "renderedFixture": {
+      "scope": "FFmpeg 7.1.6, black 32x32 constant-rate clip near 3 seconds, synth-only; FFV1 in NUT decoded to gray pixels.",
+      "test": "Apply a full-frame white drawbox when gte(t,1.32)*lt(t,2.52). Check center pixel >128 for each decoded frame counting from 0. No typography in the fixture.",
+      "results": [
+        {
+          "rate": "24",
+          "decodedFrames": 72,
+          "first": 32,
+          "lastExclusive": 61,
+          "whiteSamples": 29,
+          "contiguous": true
+        },
+        {
+          "rate": "25",
+          "decodedFrames": 75,
+          "first": 33,
+          "lastExclusive": 63,
+          "whiteSamples": 30,
+          "contiguous": true
+        },
+        {
+          "rate": "30000/1001",
+          "decodedFrames": 90,
+          "first": 40,
+          "lastExclusive": 76,
+          "whiteSamples": 36,
+          "contiguous": true
+        },
+        {
+          "rate": "30",
+          "decodedFrames": 90,
+          "first": 40,
+          "lastExclusive": 76,
+          "whiteSamples": 36,
+          "contiguous": true
+        },
+        {
+          "rate": "24000/1001",
+          "decodedFrames": 72,
+          "first": 32,
+          "lastExclusive": 61,
+          "whiteSamples": 29,
+          "contiguous": true
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -81,6 +127,13 @@
       "accessed": "2026-12-10",
       "medium": "official FFmpeg filter documentation",
       "notes": "Frame conversion uses timestamp rounding and EOF policies; probe delivery rather than assuming an edit cue exactly matches a transcode."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#Timeline-editing",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg documentation",
+      "notes": "Timeline enable uses frame time; original fixture was separately encoded/decoded."
     }
   ],
   "observations": [
@@ -105,6 +158,14 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "All five encoded and decoded original FFV1 test variants matched the predicted first and end-exclusive white sample indices, with no gaps. This checks output sample states, not full display containment, which remains an interval calculation.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
@@ -115,11 +176,11 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "In an owned lower-third test, render actual delivery fps variants and compare the last readable pose and first non-readable pose against the cue sheet. Count displayed frames from exported timestamps when variable-rate or discontinuous timing is possible; use timestamp origin/clip offsets and note the converter policy. Perform readability review at intended display size independently.",
   "limitations": [
-    "Integer fixture executed; no After Effects, Remotion, FFmpeg or video output executed. Fixed origin and constant rate only for the numeric fixture, not a prescribed reading hold."
+    "A synthetic black/white FFmpeg drawbox gate was actually encoded, decoded and measured in five constant-rate variants; no authoring-host animation, production codec, transport conversion, variable frame rate, type rendering or legibility verified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
