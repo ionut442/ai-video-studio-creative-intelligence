@@ -1013,3 +1013,9 @@
 - Added 2 candidates and improved 0. Library total: 387 unique records.
 - Directly compared three public gallery specimens and authored an original animated-type review requiring native verification. No playback.
 - [Batch manifest](Manifests/2026-12-10-166.json) · [Local validation queue](Research-Queue/2026-12-10-166.json)
+
+## CI-20261210-167 · 2026-12-10 · The Wolf House: transfer a gesture between two material classes
+
+- Added 1 candidate and improved 1. Library total: 388 unique records.
+- Used creator accounts and one article image; extended the earlier mutable-material test with a layer handoff rather than duplicating it.
+- [Batch manifest](Manifests/2026-12-10-167.json) · [Local validation queue](Research-Queue/2026-12-10-167.json)

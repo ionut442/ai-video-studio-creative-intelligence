@@ -1,0 +1,78 @@
+{
+  "id": "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF",
+  "recordType": "reference",
+  "title": "The Wolf House: transfer attention between painting and physical volume",
+  "summary": "Cristóbal León describes starting with one anchor image per scene and improvising the construction of the next. Painted and sculptural representations can act independently rather than serving as interchangeable effects.",
+  "categories": [
+    "stop motion",
+    "installation",
+    "Chile",
+    "production methodology"
+  ],
+  "dimensions": [
+    "material handoff",
+    "endpoint boards",
+    "camera autonomy"
+  ],
+  "knowledge": {
+    "contributors": "FID lists Joaquín Cociña and Cristóbal León as directors; the Walker interview credits Claudio Vargas for sound design.",
+    "locator": "Walker Reader article lead image beside headline, inspected in its page crop; not a sequential film frame or a behind-the-scenes record by itself.",
+    "mechanism": "Ask which layer owns the gesture: painted contour, physical object, light or camera. León describes a case in which an illuminated character moves with the light and leaves a volumetric trace behind, emphasizing independence rather than a routine dissolve.",
+    "boundary": "The maker’s account of assembling and destroying images from loose boards describes their process, not a normative rule that all practical animation requires improvisation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.walkerart.org/reader/ten-rules-animating-the-wolf-house-cristobal-leon-and-joaquin-cocina/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker Q&A and directly viewed article lead image",
+      "notes": "León discusses scene boards, material transitions and control of the camera/light. The only inspected image here is the article’s header."
+    },
+    {
+      "id": "S2",
+      "url": "https://fidmarseille.org/en/festivals/festival-29/films/la-casa-lobo",
+      "accessed": "2026-12-10",
+      "medium": "festival programme and primary filmmaker interview",
+      "notes": "Confirms makers and project; participants describe the range of materials and a sustained sculptural process."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In the Walker header, a large frontal face with pale skin, ochre hair and blue eyes is surrounded by dark irregular drawn lines and visible downward streaks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "León describes an image-per-scene board; the specific connecting actions took shape during animation. He distinguishes light and camera from the pictorial and sculptural layers.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Holding direction or another legibility cue can preserve the handoff even if the departing volume does not travel with the image.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS",
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original tabletop concept prove three states with paper marks and one simple object: drawing carries action, object takes it, drawing returns without erasing the trace. Keep a clean reset and check recognition before adding camera motion.",
+  "limitations": [
+    "No sequence watched, timed or heard. The pictured lead does not independently verify the described effect. No claim that a camera setup or tool was replicated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

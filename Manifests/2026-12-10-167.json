@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-167",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF",
+      "type": "reference",
+      "path": "References/REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    {
+      "id": "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-167.json",
+  "schema": "Schemas/record.schema.json"
+}

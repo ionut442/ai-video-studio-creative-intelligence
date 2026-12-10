@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-167",
+  "queue": [
+    {
+      "id": "Q-20261210-167-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+      ],
+      "reason": "Only header still directly inspected.",
+      "completionEvidence": "Authorized film segment where painted, volumetric and light actions can be tagged separately."
+    },
+    {
+      "id": "Q-20261210-167-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+      ],
+      "reason": "No practical fixture recorded.",
+      "completionEvidence": "Matched contour and direction transfers, view at delivery speed and mark state ownership."
+    }
+  ]
+}

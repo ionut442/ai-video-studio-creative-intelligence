@@ -20,7 +20,8 @@
       "Create an A/B comparison using original marks: a straight cut, a dissolve and a material-led transition. Hold the caption, basic timing and arrival shot constant to assess the mechanism rather than a timing difference.",
       "Capture intermediate frames before further modifying the original surface. Maintain a reference to the last accepted endpoint and a backup way to arrive at B. Use any safe, familiar, nonhazardous art materials or digital drawing; no historical hardware needed."
     ],
-    "watchFor": "If viewers lose both where and when they are, recover the persistent movement or introduce a stable new state sooner rather than making more intermediate effects."
+    "watchFor": "If viewers lose both where and when they are, recover the persistent movement or introduce a stable new state sooner rather than making more intermediate effects.",
+    "layerHandoffVariant": "When two material classes coexist, use paired versions: preserve contour across both layers in A; in B transfer only its direction via lighting or a separate shape, letting the original volume remain briefly. Review which layer now carries identity and whether change is read as transformation rather than duplication."
   },
   "sources": [
     {
@@ -36,6 +37,13 @@
       "accessed": "2026-12-10",
       "medium": "official NFB workshop listing",
       "notes": "Direct-animation materials described, not required for this exercise."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.walkerart.org/reader/ten-rules-animating-the-wolf-house-cristobal-leon-and-joaquin-cocina/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker Q&A and article lead image",
+      "notes": "One-image-per-scene boards and distinct pictorial, volumetric, light and camera roles."
     }
   ],
   "observations": [
@@ -50,12 +58,20 @@
       "classification": "proposed_interpretation",
       "claim": "Anchoring a changing material transition to one deliberate perceptual feature can preserve orientation while making a scene change felt.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "León describes improvising between endpoint drawings and allowing pictorial, volumetric and lighting actions to diverge.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-THE-STREET-MUTABLE-MATERIAL-TRANSITIONS",
     "TEC-SHAPE-MORPH",
-    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH"
+    "TEC-PAPER-REPLACEMENT-BACKING-AND-DEPTH",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
   "implementation": "Start with a paper or tablet rehearsal of the three versions before committing to a practical capture. Mark which shape must remain readable.",
@@ -66,5 +82,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
