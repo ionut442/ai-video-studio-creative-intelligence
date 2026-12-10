@@ -641,3 +641,9 @@
 - Added 2 candidates and improved 1. Library total: 296 unique records.
 - Compared two item records, checked the official upload listing, and updated the archival resource. Direct playback did not render and remains queued; no imagery or timing measurements claimed.
 - [Batch manifest](Manifests/2026-12-10-104.json) · [Local validation queue](Research-Queue/2026-12-10-104.json)
+
+## CI-20261210-105 · 2026-12-10 · Localization sound: dialogue-replaceable effects and matched voice perspective
+
+- Added 2 candidates and improved 0. Library total: 298 unique records.
+- Used first-party dubbing references to separate a reusable effects base and voice perspective. Queued original rights-cleared checks, with no asset downloads.
+- [Batch manifest](Manifests/2026-12-10-105.json) · [Local validation queue](Research-Queue/2026-12-10-105.json)

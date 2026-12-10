@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-105",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "PLB-DUBBING-ME-AND-LANGUAGE-OPTIONALS",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DUBBING-ME-AND-LANGUAGE-OPTIONALS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DUB-PERSPECTIVE-MATCH-OV",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-DUB-PERSPECTIVE-MATCH-OV.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-105.json",
+  "schema": "Schemas/record.schema.json"
+}

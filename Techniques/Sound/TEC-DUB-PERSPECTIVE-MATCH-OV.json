@@ -1,0 +1,76 @@
+{
+  "id": "TEC-DUB-PERSPECTIVE-MATCH-OV",
+  "recordType": "technique",
+  "title": "Match dubbed voice perspective to the location and movement",
+  "summary": "Treat a localized voice as part of the acoustic scene unless the brief intentionally calls for an outside narration. Compare distance, off-screen direction and location changes against the original-version mix.",
+  "categories": [
+    "sound design",
+    "mixing",
+    "localization"
+  ],
+  "dimensions": [
+    "perspective",
+    "dubbing",
+    "mouth sync",
+    "offscreen voice"
+  ],
+  "knowledge": {
+    "marks": [
+      "A mouth-visible line peak or release.",
+      "The point where a speaker walks away or crosses a threshold.",
+      "A distinct change from a near voice to an offscreen voice in another room."
+    ],
+    "variants": [
+      "Dry and centered as a baseline for intelligibility.",
+      "Match perspective using track level, placement, EQ and limited room response where warranted.",
+      "Keep a distinctly dry voice only where intentional narration, translation format or accessibility requires it."
+    ],
+    "review": "Compare with music and effects active, then audio-only, and then sync with picture. Check whether the language track still conveys scene geography without sounding like a voice laid on top."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360017944573-Netflix-Mixing-Style-Guide-For-Dubbed-Content",
+      "medium": "Netflix voice-mix style guide",
+      "notes": "Emphasizes location, movement and perspective and distinguishes intentionally narrated sound.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series",
+      "medium": "Netflix dubbing creative guidance",
+      "notes": "Discusses original dialogue stems as perspective references when available.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Netflix’s dubbing guide describes matching location and actor movement instead of simply adding a voice over the existing base.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Mark scene perspective transitions separately from lip-sync anchors so intelligibility and scene placement can be judged independently.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DUBBING-ME-AND-LANGUAGE-OPTIONALS",
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record an original line in two safe stationary setups representing different distances. Compare dry, permanently reverberant and scene-aware treatments, leaving the cut and effects unchanged.",
+  "limitations": [
+    "No local recordings, performance, plugin, translation fidelity or accessibility effects verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

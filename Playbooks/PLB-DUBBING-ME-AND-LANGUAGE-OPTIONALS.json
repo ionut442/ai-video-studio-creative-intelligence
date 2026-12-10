@@ -1,0 +1,84 @@
+{
+  "id": "PLB-DUBBING-ME-AND-LANGUAGE-OPTIONALS",
+  "recordType": "playbook",
+  "title": "Build a dialogue-replaceable base, not just a muted dialogue track",
+  "summary": "A music-and-effects base for dubbing should still contain the story’s physical cues when original spoken language is removed. Mark optional vocal material and keep a reference copy for intended perspective.",
+  "categories": [
+    "sound design",
+    "localization",
+    "handoff"
+  ],
+  "dimensions": [
+    "audio stems",
+    "Foley fill",
+    "optional vocals",
+    "picture version"
+  ],
+  "knowledge": {
+    "assets": [
+      "Original-version full mix identified to the exact picture cut.",
+      "Dialogue-replaceable music-and-effects base with the required non-dialogue cue fill.",
+      "Separate optional tracks or notes for breaths, effort sounds, chants, crowds, intelligible background speech and songs whose treatment needs a language-direction decision.",
+      "Published dialogue reference stem or equivalent only when authorized and available; do not assume a vendor will supply one."
+    ],
+    "qualityGate": [
+      "Mute or remove original-language tracks in a local version of the scene. The body contacts, doors, cloth, room transitions and plot cues should not disappear inadvertently.",
+      "Listen for intelligible base-language words in effects where they are not intended. Track where restoration would require a separate source or faithful reconstruction.",
+      "Align everything to the same picture revision and log missing pieces. An unscripted mix-minus-narration has a different purpose from a full dubbing M&E."
+    ],
+    "scope": "Follow an accepted delivery brief for stem configuration and archival obligations, not the historic settings for an unrelated show."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360002110287-Dubbing-and-Audio-Description-Archival-Asset-Specifications",
+      "medium": "Netflix partner archival documentation",
+      "notes": "Documents a fully filled M&E and separate synchronized localized dialogue in specified workflows.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/4650567368979-Dubbing-Supplementals-Scope-of-Work-V1-0",
+      "medium": "Netflix partner supplementals documentation",
+      "notes": "Describes cases where splits, project interchange files or mix minus narration may be supplied instead.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/10258693072403-Dubbing-Creative-Guidelines-Films-Series",
+      "medium": "Netflix creative documentation",
+      "notes": "Discusses use of optional tracks and original-language reference.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Netflix specifies fully filled M&E and separate localized dialogue in its archival workflow and notes different inputs can apply to supplemental and unscripted work.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check the scene with original dialogue muted to find story effects that escaped into the dialogue track.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DUB-PERSPECTIVE-MATCH-OV",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original short scene with a door, spoken line and crowded bed. Prepare base, voice and optional crowd layers. Compare the aligned M&E alone and two dummy language mixes.",
+  "limitations": [
+    "No actual package or vendor delivery tested; no prescribed contractual formats, file names or loudness claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
