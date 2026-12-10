@@ -839,3 +839,9 @@
 - Added 2 candidates and improved 0. Library total: 342 unique records.
 - Used Richard King’s documented craft choices and a monitoring reference; queued original device translation and authorized listening checks.
 - [Batch manifest](Manifests/2026-12-10-137.json) · [Local validation queue](Research-Queue/2026-12-10-137.json)
+
+## CI-20261210-138 · 2026-12-10 · Banel & Adama: coordinate the environment’s visual and sonic progression
+
+- Added 2 candidates and improved 0. Library total: 344 unique records.
+- Used firsthand director/cinematographer materials and one official still, distinguishing the two inspected promotional posters from film evidence. Queued audio and chronology validation.
+- [Batch manifest](Manifests/2026-12-10-138.json) · [Local validation queue](Research-Queue/2026-12-10-138.json)

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-138",
+  "queue": [
+    {
+      "id": "Q-20261210-138-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BANEL-ADAMA-PALETTE-DRYING"
+      ],
+      "reason": "No authorized film or soundtrack compared across phases.",
+      "completionEvidence": "Versioned notes at three confirmed points, with separate visual and sound claims."
+    },
+    {
+      "id": "Q-20261210-138-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED"
+      ],
+      "reason": "No original scene fixture screened.",
+      "completionEvidence": "Matched overall output, stable identification cue, endpoint differences and blinded review of continuity."
+    }
+  ]
+}

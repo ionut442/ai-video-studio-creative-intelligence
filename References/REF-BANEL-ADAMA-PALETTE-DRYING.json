@@ -1,0 +1,89 @@
+{
+  "id": "REF-BANEL-ADAMA-PALETTE-DRYING",
+  "recordType": "reference",
+  "title": "Banel & Adama: make the surrounding world lose colour and sound together",
+  "summary": "Director Ramata-Toulaye Sy and cinematographer Amine Berrada describe progressive changes in wardrobe, highlight treatment, grade and ambient sound that were planned across the story.",
+  "categories": [
+    "Senegalese cinema",
+    "colour",
+    "cinematography",
+    "sound design"
+  ],
+  "dimensions": [
+    "environmental arc",
+    "colour in costume",
+    "exposure",
+    "ambient withdrawal"
+  ],
+  "knowledge": {
+    "credits": "Ramata-Toulaye Sy (director/screenwriter), Amine Berrada (cinematography), Magali Léonard (color grading), Mariam Diop (wardrobe), Oumar Sall (production design), Vincent Tricon (editing), and Bachar Mar-Khalifé (music), per festival/press credits.",
+    "production": [
+      "Berrada describes a three-part progression from soft pastels to increasingly stark, less saturated, brighter images; he and Léonard prepared different look tests before shooting.",
+      "Sy describes wardrobe fading, and a reduction of natural environment sounds as part of the same dramatic change. This is testimony, not a counted soundtrack inventory.",
+      "A paired-character still is useful for the bright surrounding field and the surviving colour in clothing; it does not place the shot in a confirmed sequence or show that trajectory."
+    ],
+    "locator": "Cannes Images: last BANEL & ADAMA image credited to La Chauve-Souris / Take Shelter; landscape image with two joined shoulders and warm backlight. Poster images in the gallery are not release frames."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/amine-berrada-on-shooting-cannes-hits-hounds-and-banel-and-adama",
+      "accessed": "2026-12-10",
+      "medium": "first-person cinematographer interview",
+      "notes": "Banel & Adama subsection details three phases and collaboration with colourist, costume and set design."
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159785.pdf",
+      "accessed": "2026-12-10",
+      "medium": "official festival press kit with director Q&A",
+      "notes": "Look and sound progression in director interview; listed credits and title language in press material."
+    },
+    {
+      "id": "S3",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzA1XC8xNTczMjItc2NhbGVkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTM2MCwiZml0IjoiY292ZXIifX19",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected festival still",
+      "notes": "Last credited production image in Cannes title gallery; use as an isolated example only."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The still shows two figures against a largely pale warm sky, with warm flare masking parts of the left face/shoulder and visible red, yellow trim and dark teal clothing areas.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Berrada describes a multi-part progression developed with Léonard and production teams; Sy describes a related sonic withdrawal in the press kit.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "The production coordinates environmental changes across departments; it cannot be reproduced by turning down a global saturation slider alone.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED",
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Define visual and sonic phases in an original production, and choose one recognizable anchor that remains unchanged across them so the environment—not continuity failure—reads as the variable.",
+  "limitations": [
+    "One production still and two promotional posters inspected; no frame timeline or soundtrack auditioned. No original look settings, ratios or channel values reconstructed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

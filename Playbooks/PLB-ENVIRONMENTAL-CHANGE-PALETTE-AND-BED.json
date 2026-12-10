@@ -1,0 +1,71 @@
+{
+  "id": "PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED",
+  "recordType": "playbook",
+  "title": "Stage a gradual environmental shift with wardrobe, grade and ambient beds",
+  "summary": "Use explicit story phases so production, colour and sound can move in the same direction without each carrying the entire effect.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "sound design",
+    "preproduction"
+  ],
+  "dimensions": [
+    "palette evolution",
+    "soundscape",
+    "continuity",
+    "reference tests"
+  ],
+  "knowledge": {
+    "board": [
+      "Pick one narrative relationship to hold steady, such as a figure and a familiar object. Record phase A/B/C for environment, wardrobe accent, light/contrast, and ambient presence, with ownership for each change.",
+      "Shoot a repeated short beat and one uneven transition cut. Keep critical facial/prop detail and an audible location anchor across all versions. Do not prescribe a skin target or global saturation change.",
+      "Compare a grade-only version with coordinated wardrobe and bed variations. Review full sequence for perceived change, a shuffled still sheet for accidental discontinuity, and the audio-only order for the intended withdrawal."
+    ],
+    "decision": "Keep adjacent phases subtle enough not to read as a technical discontinuity, but preserve an unmistakable difference between endpoints. If every track hammers the same beat, remove one cue and see if the effect still holds."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/amine-berrada-on-shooting-cannes-hits-hounds-and-banel-and-adama",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer interview",
+      "notes": "Coordination with colorist, wardrobe and environment."
+    },
+    {
+      "id": "S2",
+      "url": "https://cdn.festival-cannes.com/media/uploads/2023/05/159785.pdf",
+      "accessed": "2026-12-10",
+      "medium": "festival press kit interview",
+      "notes": "Director’s linked description of colour loss and changing natural ambience."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both interviews describe a planned progression, not just a uniform finishing choice.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding an identification cue steady while changing independent department variables provides a controlled original test.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BANEL-ADAMA-PALETTE-DRYING",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use two clothing values and two original room/field beds to start, then design the third phase only after confirming the endpoints.",
+  "limitations": [
+    "Unexecuted test; no copied media, stock LUTs or assumption every story needs coordinated fading."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

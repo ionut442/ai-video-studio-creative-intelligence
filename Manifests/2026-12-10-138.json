@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-138",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-BANEL-ADAMA-PALETTE-DRYING",
+      "type": "reference",
+      "path": "References/REF-BANEL-ADAMA-PALETTE-DRYING.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ENVIRONMENTAL-CHANGE-PALETTE-AND-BED.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-138.json",
+  "schema": "Schemas/record.schema.json"
+}
