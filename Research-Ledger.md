@@ -1865,3 +1865,9 @@
 - Added 2 candidates and improved 0. Library total: 579 unique records.
 - Three inspected visual samples and maker testimony ground a new original actor-and-audience cue playbook.
 - [Batch manifest](Manifests/2026-12-10-308.json) · [Local validation queue](Research-Queue/2026-12-10-308.json)
+
+## CI-20261210-309 · 2026-12-10 · Separate a participatory artwork from reusable campaign identity
+
+- Added 1 candidate and improved 0. Library total: 580 unique records.
+- Added a visitor-to-identity case and verified two first-party discovery routes for the next researcher.
+- [Batch manifest](Manifests/2026-12-10-309.json) · [Local validation queue](Research-Queue/2026-12-10-309.json)

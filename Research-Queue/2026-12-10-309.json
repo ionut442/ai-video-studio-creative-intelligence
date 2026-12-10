@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-309",
+  "queue": [
+    {
+      "id": "Q-20261210-309-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-DATA-DREAMSCAPES-PARTICIPATION-TO-IDENTITY"
+      ],
+      "reason": "Text case study only; original procedural proof and access-state handling are proposed.",
+      "completionEvidence": "Use synthetic local inputs only and provide approved, empty, fail-safe and high-density outputs at three delivery ratios."
+    }
+  ]
+}

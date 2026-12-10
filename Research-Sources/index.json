@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 53,
+  "total": 55,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1889,6 +1889,84 @@
         "https://www.nzonscreen.com/nz-on-screen-nzos-ts-cs-feb-2026/",
         "https://www.nzonscreen.com/videos/vai-2019/",
         "https://www.nzonscreen.com/videos/voices-of-the-land-nga-reo-o-te-whenua-2014/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "best-design-awards-dinz",
+      "name": "Best Design Awards by Designers Institute of New Zealand",
+      "url": "https://bestawards.co.nz/about/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "motion design",
+        "animation",
+        "graphic identity",
+        "sound design",
+        "Aotearoa and Pacific design"
+      ],
+      "contentCategories": "Entered work is publicly described with credits, images and some embedded video; individual titles, categories and access vary.",
+      "searchAndFilters": "Browse category and year; previous Moving Image years can include disciplines later moved or renamed. Studio A–Z enables creator-led discovery.",
+      "productionCredits": "Read the project-level roles; corroborate with the client, credited contributor or official programme.",
+      "writtenEvidence": "Public Pasifika and Data Dreamscapes project descriptions and credit fields verified; no playback or asset reproduction.",
+      "visualEvidence": "Gallery links confirmed; no direct image evidence for this inventory entry.",
+      "audiovisualEvidence": "No audiovisual playback used in the verification.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official public content API was verified. Do not infer access permission from the human-facing pages."
+      },
+      "access": "Entered work is publicly described with credits, images and some embedded video; individual titles, categories and access vary.",
+      "licensing": "Rules grant specified reuse permissions to organizers; they do not establish audience redistribution rights. Link to entry, preserve contributors' role credits, and do not republish media.",
+      "researchValue": "Art direction, signage failures and expressive motion from makers; check whether stills/reels show the exact published use case.",
+      "limitations": "Public summaries are not final delivery verification or an asset license. No purchasing or sign-in required for the inspected text.",
+      "evidenceUrls": [
+        "https://bestawards.co.nz/animation/",
+        "https://bestawards.co.nz/moving-image/2023/",
+        "https://bestawards.co.nz/enter/",
+        "https://bestawards.co.nz/graphic/colour-award-graphics/tataki-auckland-unlimited-1/pasifika-festival-rebrand-colour/",
+        "https://bestawards.co.nz/digital/digital-campaigns/landor-australia/data-dreamscapes/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "territory-studio-screen-graphics",
+      "name": "Territory Studio production case studies",
+      "url": "https://territorystudio.com/about-us/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "motion graphics",
+        "fictional interfaces",
+        "on-set playback",
+        "experiential design"
+      ],
+      "contentCategories": "Portfolio case studies and workflow essays are public; some media embeds may have separate terms or access.",
+      "searchAndFilters": "Use public work/stories pages and navigation by Screen Graphics; creator portfolios can supply baseline credit verification.",
+      "productionCredits": "Read the project-level roles; corroborate with the client, credited contributor or official programme.",
+      "writtenEvidence": "The Martian's firsthand breakdown verified; three visuals separately inspected from a credited contributor's portfolio; no release playback verified.",
+      "visualEvidence": "Three previously inspected still images are documented in the Martian reference.",
+      "audiovisualEvidence": "No audiovisual playback used in the verification.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official public content API was verified. Do not infer access permission from the human-facing pages."
+      },
+      "access": "Portfolio case studies and workflow essays are public; some media embeds may have separate terms or access.",
+      "licensing": "The studio's public commercial terms are for client contracts, not a grant to reuse its portfolio samples; check any rights separately.",
+      "researchValue": "Actor-driven state changes, where the film and hero graphic differ, and which work was delivered for live playback versus comp.",
+      "limitations": "Public summaries are not final delivery verification or an asset license. No purchasing or sign-in required for the inspected text.",
+      "evidenceUrls": [
+        "https://territorystudio.com/project/the-martian/",
+        "https://territorystudio.com/sci-fi-interfaces-and-emerging-technology-3/",
+        "https://territorystudio.com/terms/",
+        "https://danielhojlund.com/the-martian/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

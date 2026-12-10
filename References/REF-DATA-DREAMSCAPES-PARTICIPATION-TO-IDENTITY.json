@@ -1,0 +1,85 @@
+{
+  "id": "REF-DATA-DREAMSCAPES-PARTICIPATION-TO-IDENTITY",
+  "recordType": "reference",
+  "title": "Data Dreamscapes: turn participation into an identity without depending on the handoff",
+  "summary": "The entrant separated a visitor-facing experience that renders an individual submission from an exhibition identity that uses a collection of outputs.",
+  "categories": [
+    "motion branding",
+    "participatory installations",
+    "design systems"
+  ],
+  "dimensions": [
+    "curated variation",
+    "audience contribution boundary",
+    "stable overlay versus variable art"
+  ],
+  "knowledge": {
+    "distinction": "The individual interaction and the public campaign have different jobs. A coherent layout needs to survive the delay, opacity, contrast and cropping of unpredictable content; it should also have a valid state when no public art is available.",
+    "scope": "The creator entry describes visitor submissions and campaign application, not the exhibition artists' method or a production clearance policy.",
+    "originalProof": "Use 12 author-generated fictional prompts or no text at all; use local procedural artwork with an unpredictable density/color seed. Keep typography and safe zones invariant. Deliberately test no-result, unsuitable-result and approved-result states.",
+    "rightsBoundary": "A public component should receive only assets approved for that context. Do not retain input text or publish real visitor submissions without specific consent and a review path. This is a recommended production rule, not a claim about the original project."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bestawards.co.nz/digital/digital-campaigns/landor-australia/data-dreamscapes/",
+      "accessed": "2026-12-10",
+      "medium": "entrant project documentation",
+      "notes": "Reports a visitor-input process and resulting exhibition identity; credits Landor Australia and Never Sit Still."
+    },
+    {
+      "id": "S2",
+      "url": "https://bestawards.co.nz/graphic/small-brand-identity/landor-australia/data-dreamscapes-1/",
+      "accessed": "2026-12-10",
+      "medium": "entrant identity documentation",
+      "notes": "Lists signage, motion, social, collateral and related applications."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.mca.com.au/exhibitions/data-dreams/",
+      "accessed": "2026-12-10",
+      "medium": "commissioning institution exhibit page",
+      "notes": "Confirms institution and thematic context; it does not independently confirm the platform implementation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The entrant describes visitors submitting text that became individual imagery, with some resulting imagery shaping a multi-placement exhibition identity.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The host's exhibition programme positions AI as an artistic material and a subject of inquiry; it is broader than the design campaign.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve a separate gallery approval boundary and an invariant layout so variable imagery never becomes essential to event recognition.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PASIFIKA-FESTIVAL-UMBRELLA-AND-STAGE-PALETTES",
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a title-safe proof for three aspect ratios using only locally generated geometric art. Evaluate each seed for title readability and identify the minimum valid campaign still when no artwork is loaded or approved.",
+  "limitations": [
+    "Written project description only; no motion playback, system implementation, visitor metrics, participant consent flow or audio verified.",
+    "Do not import, publish, or request personal dream data or artist materials for the exercise."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
