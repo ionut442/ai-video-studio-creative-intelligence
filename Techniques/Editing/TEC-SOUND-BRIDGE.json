@@ -1,0 +1,82 @@
+{
+  "id": "TEC-SOUND-BRIDGE",
+  "recordType": "technique",
+  "title": "Sound bridge (J/L edit)",
+  "summary": "Let the next sound cue a place or let the current sound carry context over a change in picture.",
+  "categories": [
+    "editing",
+    "sound",
+    "documentary",
+    "travel"
+  ],
+  "dimensions": [
+    "sound continuity",
+    "narrative"
+  ],
+  "knowledge": {
+    "purpose": "Let the next sound cue a place or let the current sound carry context over a change in picture.",
+    "requiredInputs": "Separate tracks, real audio handles and isolated room tone where possible.",
+    "steps": [
+      "Fix the picture cut and place incoming or trailing audio on a separate lane.",
+      "Bring earlier audio up or extend the outgoing sound and smooth clicks without moving sync speech.",
+      "In FFmpeg, explicitly position trimmed lanes using asetpts and adelay, then fade and mix. Reconcile length if using overlap."
+    ],
+    "parameters": [
+      "Audition 0.2–0.8 s offset; short fades sufficient to remove clicks; use the ear for transitions."
+    ],
+    "variants": [
+      "Ambience bed, incoming cue, outgoing dialogue over reactions."
+    ],
+    "avoidWhen": "Cases where the offset wrongly implies a speaker, location or event relationship.",
+    "commonMistakes": "Shifted mouth sync, swallowed consonants, audible click, compounded room-tone bumps.",
+    "qualityChecks": [
+      "Compare simultaneous, J and L cuts at the same picture timing and comparable levels.",
+      "Check small speakers, speech clarity and sync."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html",
+      "medium": "tool documentation",
+      "notes": "J and L split-edits",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "technical documentation",
+      "notes": "atrim, asetpts, adelay, afade and amix",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Premiere documents offsetting audio from video using J and L cuts.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-JAPAN-NEONS-SAKURAS",
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Fix the picture cut and place incoming or trailing audio on a separate lane. Bring earlier audio up or extend the outgoing sound and smooth clicks without moving sync speech. In FFmpeg, explicitly position trimmed lanes using asetpts and adelay, then fade and mix. Reconcile length if using overlap.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

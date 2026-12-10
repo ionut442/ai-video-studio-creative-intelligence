@@ -1,0 +1,73 @@
+{
+  "id": "REF-WEBFLOW-ECOMMERCE",
+  "recordType": "reference",
+  "title": "Ordinary Folk: Webflow Ecommerce",
+  "summary": "Use dimensional imagery to convey the benefit, then return to a product view with clear controls and one useful user action.",
+  "categories": [
+    "software launch",
+    "technology product motion"
+  ],
+  "dimensions": [
+    "interface",
+    "composition",
+    "art direction",
+    "motion"
+  ],
+  "knowledge": {
+    "productionFocus": "Ordinary Folk documents a combination of 2D and 3D imagery, with the actual Webflow UI intended as the focal point.",
+    "codexAnalysis": "Map concept-to-interface transitions, control legibility, feature-benefit pairings and narration alignment using authorized playback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ordinaryfolk.co/project/webflow-ecommerce",
+      "medium": "studio case study",
+      "notes": "Creative intent, credits and publisher-stated 1:12 duration",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://framerate.tv/embed/0XptQzSk?autoplay=1",
+      "medium": "sampled playback frames",
+      "notes": "First-party project embed; browser player snapshots at approximate displayed timestamps",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Ordinary Folk documents a combination of 2D and 3D imagery, with the actual Webflow UI intended as the focal point.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use dimensional imagery to convey the benefit, then return to a product view with clear controls and one useful user action.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "At player display 0:05 layered interface-like windows surround a large warm circular motif; at 0:09 dimensional blocks form a product-grid-like arrangement with small cart symbols; at 0:56 an angled editor view has visible left and right UI panels framing the same colourful geometric content. These are sampled frames, not exact cut boundaries.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPOSITION-TRANSFORM",
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Link and independently written notes only; no redistribution rights verified for film, frames, music or graphics.",
+  "implementation": "Use dimensional imagery to convey the benefit, then return to a product view with clear controls and one useful user action.",
+  "limitations": [
+    "A few visual snapshots only; no audio, edit-rate measurements, precise frame timing or continuous review. Related techniques are investigation leads."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

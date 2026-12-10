@@ -1,0 +1,82 @@
+{
+  "id": "TEC-TYPE-MASK-REVEAL",
+  "recordType": "technique",
+  "title": "Typographic mask reveal",
+  "summary": "Reveal type from a designed edge without warping letterforms.",
+  "categories": [
+    "motion design",
+    "typography",
+    "broadcast"
+  ],
+  "dimensions": [
+    "typography",
+    "staging"
+  ],
+  "knowledge": {
+    "purpose": "Reveal type from a designed edge without warping letterforms.",
+    "requiredInputs": "Licensed font, final text and layout, clipping bounds measured after font load.",
+    "steps": [
+      "Place complete line text inside a fixed overflow-hidden wrapper.",
+      "Move the inner text from line height plus descent allowance to designed baseline using clamped frame progress.",
+      "Add a hold based on copy length and inspect both extremes."
+    ],
+    "parameters": [
+      "Start at 8–14 frames and 1–3 frames between lines at 30 fps."
+    ],
+    "variants": [
+      "Horizontal edge, fixed lower-third edge, reversed exit."
+    ],
+    "avoidWhen": "Urgent captions and dense copy with no reading margin.",
+    "commonMistakes": "Clipping descenders or accents, animating separate letters that should shape together, no readable hold.",
+    "qualityChecks": [
+      "Check first visible frame and steady state at small-screen size.",
+      "Verify full punctuation, descenders and text shaping."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-overflow/#valdef-overflow-hidden",
+      "medium": "web standard",
+      "notes": "Clipping behaviour",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/interpolate",
+      "medium": "tool documentation",
+      "notes": "Frame-based interpolation",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "CSS defines overflow clipping; Remotion supports deterministic interpolation.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-STAGGER-CHOREOGRAPHY",
+    "REF-DIA-SMLXL",
+    "RES-REMOTION-MARKUP"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Place complete line text inside a fixed overflow-hidden wrapper. Move the inner text from line height plus descent allowance to designed baseline using clamped frame progress. Add a hold based on copy length and inspect both extremes.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

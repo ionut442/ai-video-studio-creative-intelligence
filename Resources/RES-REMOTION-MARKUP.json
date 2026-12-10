@@ -1,0 +1,73 @@
+{
+  "id": "RES-REMOTION-MARKUP",
+  "recordType": "resource",
+  "title": "Remotion Markup: frame-driven reusable scenes",
+  "summary": "In the installed Remotion stack, parametrize a title or card's viewport, duration, crop and stagger using local frame and FPS. Use original assets and a fixed read window.",
+  "categories": [
+    "motion design",
+    "typography",
+    "software"
+  ],
+  "dimensions": [
+    "frame timing",
+    "composition"
+  ],
+  "knowledge": {
+    "verifiedMaterial": "The skill documents local frame timing relative to Sequence, video configuration, and visual verification of editable clip timing.",
+    "localTest": "Render at 24 and 30 fps and compare real-time cue alignment, final crop and text legibility."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-markup/SKILL.md",
+      "medium": "written skill",
+      "notes": "Frame, sequence and visual verification guidance",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/remotion-dev/skills",
+      "medium": "repository metadata",
+      "notes": "Availability and package context",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.remotion.dev/license",
+      "medium": "vendor terms",
+      "notes": "Separate runtime eligibility",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The skill documents local frame timing relative to Sequence, video configuration, and visual verification of editable clip timing.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "In the installed Remotion stack, parametrize a title or card's viewport, duration, crop and stagger using local frame and FPS. Use original assets and a fixed read window.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TYPE-MASK-REVEAL",
+    "TEC-SHAPE-MORPH",
+    "RES-MOTION-CANVAS-FLOW"
+  ],
+  "licensing": "Link only; no standalone skills license verified. Check runtime eligibility and media and font licensing separately.",
+  "implementation": "In the installed Remotion stack, parametrize a title or card's viewport, duration, crop and stagger using local frame and FPS. Use original assets and a fixed read window.",
+  "limitations": [
+    "No runtime or license eligibility test performed; verify installed package API and terms."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

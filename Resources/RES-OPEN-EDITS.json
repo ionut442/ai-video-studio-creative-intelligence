@@ -1,0 +1,72 @@
+{
+  "id": "RES-OPEN-EDITS",
+  "recordType": "resource",
+  "title": "Open Edits: word-anchored app-store promo",
+  "summary": "Implement only the word-anchor idea in the existing timeline format. Resolve named VO words to clip in/out frames, then render a three-beat promo with original assets and manually correct uncertain alignment.",
+  "categories": [
+    "software promo",
+    "editing"
+  ],
+  "dimensions": [
+    "timeline",
+    "voice synchronisation"
+  ],
+  "knowledge": {
+    "verifiedMaterial": "The example uses word timings to organize cards, screens and captions. The supplied renderer wraps another script and uses cv2, NumPy and Pillow.",
+    "localTest": "Render a three-beat owned narration fixture; compare target cue frames and authored transcript against output."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/kevinbadi/open-edits",
+      "medium": "project README",
+      "notes": "Examples and edit lifecycle",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://raw.githubusercontent.com/kevinbadi/open-edits/main/examples/jev-app-store/render.py",
+      "medium": "source code",
+      "notes": "Example render script read, not run",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://raw.githubusercontent.com/kevinbadi/open-edits/main/LICENSE",
+      "medium": "license text",
+      "notes": "MIT",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The example uses word timings to organize cards, screens and captions. The supplied renderer wraps another script and uses cv2, NumPy and Pillow.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Implement only the word-anchor idea in the existing timeline format. Resolve named VO words to clip in/out frames, then render a three-beat promo with original assets and manually correct uncertain alignment.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-RHYTHMIC-CONTRAST",
+    "REF-WEBFLOW-ECOMMERCE"
+  ],
+  "licensing": "MIT for covered source with notice; example media and fonts are separate and not licensed by the code license.",
+  "implementation": "Implement only the word-anchor idea in the existing timeline format. Resolve named VO words to clip in/out frames, then render a three-beat promo with original assets and manually correct uncertain alignment.",
+  "limitations": [
+    "Never run fetched code as part of research; renderer executes a secondary script.",
+    "Example offsets are asset-specific, not reusable timing rules."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

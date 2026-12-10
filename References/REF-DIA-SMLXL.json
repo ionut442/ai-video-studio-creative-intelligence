@@ -1,0 +1,59 @@
+{
+  "id": "REF-DIA-SMLXL",
+  "recordType": "reference",
+  "title": "DIA Studio: smlXL motion identity",
+  "summary": "Prototype a type system with stable anchors and parameterized character scale and phase while keeping the name legible.",
+  "categories": [
+    "kinetic typography",
+    "motion identity"
+  ],
+  "dimensions": [
+    "typography",
+    "motion",
+    "identity system"
+  ],
+  "knowledge": {
+    "productionFocus": "DIA describes five characters and a motion-first tool using image, video and live inputs to express scale, exponential growth and momentum across outputs.",
+    "codexAnalysis": "Identify invariant glyph relationships, test readability over variants and compare print stills to the motion system. Do not assume original curves, type or source code."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://dia.tv/project/smlxl/",
+      "medium": "studio case study",
+      "notes": "Design rationale and tool inputs",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "DIA describes five characters and a motion-first tool using image, video and live inputs to express scale, exponential growth and momentum across outputs.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Prototype a type system with stable anchors and parameterized character scale and phase while keeping the name legible.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-STAGGER-CHOREOGRAPHY",
+    "TEC-TYPE-MASK-REVEAL",
+    "TEC-ANTICIPATION-OVERSHOOT"
+  ],
+  "licensing": "Link and independently written notes only; no redistribution rights verified for film, frames, music or graphics.",
+  "implementation": "Prototype a type system with stable anchors and parameterized character scale and phase while keeping the name legible.",
+  "limitations": [
+    "Publisher text and metadata only; no video frames, audio, edit timings or technical settings verified. Related techniques are investigation leads, not confirmed use."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "PILOT-001",
+  "queue": [
+    {
+      "id": "Q-PILOT-01",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-WEBFLOW-ECOMMERCE"
+      ],
+      "reason": "Turn sampled frames into a useful software promo blueprint.",
+      "completionEvidence": "Authorized playback: annotated concept/UI handoffs, sampled legibility and VO alignment. Separate publisher intent and observed timestamps."
+    },
+    {
+      "id": "Q-PILOT-02",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-TOMORROWLAND-2025"
+      ],
+      "reason": "Validate festival escalation without relying on press-copy descriptions.",
+      "completionEvidence": "Time-based shot, structure and audible cue log from authorized playback; document any access gaps."
+    },
+    {
+      "id": "Q-PILOT-03",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-JAPAN-NEONS-SAKURAS"
+      ],
+      "reason": "Contrast environmental storytelling with the festival example.",
+      "completionEvidence": "Authorized manual playback only absent further permission. Annotate motif changes, colour evidence and verified audio transitions."
+    },
+    {
+      "id": "Q-PILOT-04",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-NIKE-AIR-MAX"
+      ],
+      "reason": "Identify where visual metaphor turns into unmistakable product proof.",
+      "completionEvidence": "Authorized playback: annotate first clear product proof, hero hold and its relationship to the visual motif."
+    },
+    {
+      "id": "Q-PILOT-05",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_review",
+      "recordIds": [
+        "REF-DIA-SMLXL"
+      ],
+      "reason": "Test motion-system claims against published output.",
+      "completionEvidence": "Authorized playback and published static variants: identify glyph invariants and approximate transition structure, not guessed software settings."
+    },
+    {
+      "id": "Q-PILOT-06",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-TYPE-MASK-REVEAL",
+        "TEC-STAGGER-CHOREOGRAPHY",
+        "TEC-COMPOSITION-TRANSFORM",
+        "RES-REMOTION-MARKUP",
+        "RES-MOTION-CANVAS-FLOW",
+        "RES-LOTTIE-CHOREOGRAPHY"
+      ],
+      "reason": "Expose timing or legibility differences in existing motion tools without adding an app.",
+      "completionEvidence": "Same original three-card brief, one Remotion and one Motion Canvas render at 24 and 30 fps, with end frames and mobile legibility notes."
+    },
+    {
+      "id": "Q-PILOT-07",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-SHAPE-MORPH",
+        "TEC-ANTICIPATION-OVERSHOOT"
+      ],
+      "reason": "Validate contour alignment and expressive motion independently.",
+      "completionEvidence": "Owned-vector intermediate contact sheet, endpoint match and timed comparison with simple wipe/no-overshoot alternatives."
+    },
+    {
+      "id": "Q-PILOT-08",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-MONTAGE-ESCALATION",
+        "TEC-RHYTHMIC-CONTRAST",
+        "TEC-MOVEMENT-MATCH"
+      ],
+      "reason": "Distinguish editing choices on a controlled fixture.",
+      "completionEvidence": "Same footage passes: flat, escalation, burst–hold–burst, and a matched/unmatched transition. Compare orientation, payoff and motion correspondence."
+    },
+    {
+      "id": "Q-PILOT-09",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "executable_demo",
+      "recordIds": [
+        "TEC-MOTIVATED-SPEED-RAMP",
+        "TEC-SOUND-BRIDGE"
+      ],
+      "reason": "Check cue integrity through time remapping and split edits.",
+      "completionEvidence": "Owned source with known cue, native sampling vs interpolation render, matching conform, and J/L/hard-cut versions at same picture timing."
+    },
+    {
+      "id": "Q-PILOT-10",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "resource_review",
+      "recordIds": [
+        "RES-DIFFUSION-SKILLS"
+      ],
+      "reason": "Establish what current installed analyzer can report without exposing private sources.",
+      "completionEvidence": "Verify installed version and data path on Windows, use owned slate clip and check timing against FFprobe/editor."
+    },
+    {
+      "id": "Q-PILOT-11",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "implementation_improvement",
+      "recordIds": [
+        "RES-OPEN-EDITS",
+        "REF-WEBFLOW-ECOMMERCE"
+      ],
+      "reason": "Evaluate word anchors in the timeline without adopting an external compositor.",
+      "completionEvidence": "Declarative cue list and three-beat original promo; timing and readability QA. Inspect linked code only; do not execute it."
+    },
+    {
+      "id": "Q-PILOT-12",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "schema_validation",
+      "recordIds": [
+        "REF-WEBFLOW-ECOMMERCE",
+        "TEC-RHYTHMIC-CONTRAST",
+        "RES-MOTION-CANVAS-FLOW"
+      ],
+      "reason": "Prevent the provisional exchange from becoming a parallel production schema.",
+      "completionEvidence": "Propose type/dimension mapping for all 20 records, dry-run deduplication using the local schema, and report conflicts without overwriting local records."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "REF-TOMORROWLAND-2025",
+  "recordType": "reference",
+  "title": "Tomorrowland Belgium 2025 Official Aftermovie",
+  "summary": "Give spectacle a narrative spine: organize crowd, performer, detail and scale coverage around a turn, not just a highlight list.",
+  "categories": [
+    "event highlights",
+    "festival aftermovie"
+  ],
+  "dimensions": [
+    "narrative",
+    "rhythm",
+    "sound"
+  ],
+  "knowledge": {
+    "productionFocus": "The organizer frames the film around recovery, the rebuilt mainstage and community, and names multiple score tracks.",
+    "codexAnalysis": "Log narrative resets, shot scale, rolling duration and beat offsets against story beats; compare escalation and contrast without inferring tempo from credits."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://press.belgium.tomorrowland.com/relive-the-magic-of-tomorrowland-belgium-2025-with-the-official-aftermovie",
+      "medium": "organizer press release",
+      "notes": "Film synopsis and score credits",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=ryIz5jiT6Pc",
+      "medium": "player link",
+      "notes": "Official linked player; not played",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The organizer frames the film around recovery, the rebuilt mainstage and community, and names multiple score tracks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Give spectacle a narrative spine: organize crowd, performer, detail and scale coverage around a turn, not just a highlight list.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-MONTAGE-ESCALATION",
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Link and independently written notes only; no redistribution rights verified for film, frames, music or graphics.",
+  "implementation": "Give spectacle a narrative spine: organize crowd, performer, detail and scale coverage around a turn, not just a highlight list.",
+  "limitations": [
+    "Publisher text and metadata only; no video frames, audio, edit timings or technical settings verified. Related techniques are investigation leads, not confirmed use."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

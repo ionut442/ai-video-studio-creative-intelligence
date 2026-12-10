@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "PILOT-001",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 5,
+    "technique": 10,
+    "resource": 5
+  },
+  "records": [
+    {
+      "id": "REF-TOMORROWLAND-2025",
+      "type": "reference",
+      "path": "References/REF-TOMORROWLAND-2025.json",
+      "version": 1
+    },
+    {
+      "id": "REF-JAPAN-NEONS-SAKURAS",
+      "type": "reference",
+      "path": "References/REF-JAPAN-NEONS-SAKURAS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NIKE-AIR-MAX",
+      "type": "reference",
+      "path": "References/REF-NIKE-AIR-MAX.json",
+      "version": 1
+    },
+    {
+      "id": "REF-DIA-SMLXL",
+      "type": "reference",
+      "path": "References/REF-DIA-SMLXL.json",
+      "version": 1
+    },
+    {
+      "id": "REF-WEBFLOW-ECOMMERCE",
+      "type": "reference",
+      "path": "References/REF-WEBFLOW-ECOMMERCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOVEMENT-MATCH",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MOVEMENT-MATCH.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MONTAGE-ESCALATION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MONTAGE-ESCALATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOTIVATED-SPEED-RAMP",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MOTIVATED-SPEED-RAMP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SOUND-BRIDGE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SOUND-BRIDGE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-RHYTHMIC-CONTRAST",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-RHYTHMIC-CONTRAST.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TYPE-MASK-REVEAL",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TYPE-MASK-REVEAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-STAGGER-CHOREOGRAPHY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-STAGGER-CHOREOGRAPHY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-COMPOSITION-TRANSFORM",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-COMPOSITION-TRANSFORM.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SHAPE-MORPH",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SHAPE-MORPH.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANTICIPATION-OVERSHOOT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANTICIPATION-OVERSHOOT.json",
+      "version": 1
+    },
+    {
+      "id": "RES-OPEN-EDITS",
+      "type": "resource",
+      "path": "Resources/RES-OPEN-EDITS.json",
+      "version": 1
+    },
+    {
+      "id": "RES-DIFFUSION-SKILLS",
+      "type": "resource",
+      "path": "Resources/RES-DIFFUSION-SKILLS.json",
+      "version": 1
+    },
+    {
+      "id": "RES-REMOTION-MARKUP",
+      "type": "resource",
+      "path": "Resources/RES-REMOTION-MARKUP.json",
+      "version": 1
+    },
+    {
+      "id": "RES-LOTTIE-CHOREOGRAPHY",
+      "type": "resource",
+      "path": "Resources/RES-LOTTIE-CHOREOGRAPHY.json",
+      "version": 1
+    },
+    {
+      "id": "RES-MOTION-CANVAS-FLOW",
+      "type": "resource",
+      "path": "Resources/RES-MOTION-CANVAS-FLOW.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/pilot.json",
+  "schema": "Schemas/record.schema.json"
+}

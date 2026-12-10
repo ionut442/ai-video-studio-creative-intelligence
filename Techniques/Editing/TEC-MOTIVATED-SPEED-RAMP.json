@@ -1,0 +1,89 @@
+{
+  "id": "TEC-MOTIVATED-SPEED-RAMP",
+  "recordType": "technique",
+  "title": "Motivated speed ramp",
+  "summary": "Compress low-value travel inside a shot while preserving the action viewers need to read.",
+  "categories": [
+    "editing",
+    "sports",
+    "product"
+  ],
+  "dimensions": [
+    "time manipulation",
+    "cadence",
+    "continuity"
+  ],
+  "knowledge": {
+    "purpose": "Compress low-value travel inside a shot while preserving the action viewers need to read.",
+    "requiredInputs": "Original-rate footage, source and output beat markers, independent ambience or SFX if warranted.",
+    "steps": [
+      "Mark the meaningful event before retiming; preserve normal speed around it.",
+      "Use an existing editor’s rate curve if available; for a rough FFmpeg prototype normalize sections with setpts=(PTS-STARTPTS)/rate and join. A stepped test is not an eased ramp.",
+      "Lock cue/sync points again after proxy-to-original conform."
+    ],
+    "parameters": [
+      "Test 1.5–2× across low-value travel or 0.5× from 60 fps to 30 fps where source cadence supports it."
+    ],
+    "variants": [
+      "Constant-speed cut, slower section on a high-frame-rate source, or skip the ramp if cadence suffers."
+    ],
+    "avoidWhen": "Sync dialogue or scenes where modified speed would mislead.",
+    "commonMistakes": "Optical flow tears, duplicated frames, softened fast edges, cue drift.",
+    "qualityChecks": [
+      "Frame-step the ramp and action; compare native sampling and interpolation.",
+      "Check alignment and cadence on the final conform."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/change-clip-speed-and-duration-using-time-remapping.html",
+      "medium": "tool documentation",
+      "notes": "Eased speed change",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/apply-time-interpolation-methods-to-adjust-clip-speed.html",
+      "medium": "tool documentation",
+      "notes": "Sampling, blending and optical flow",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "medium": "technical documentation",
+      "notes": "trim, setpts and concat",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Premiere documents eased variable speed and different interpolation trade-offs; FFmpeg documents timestamp filters.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Mark the meaningful event before retiming; preserve normal speed around it. Use an existing editor’s rate curve if available; for a rough FFmpeg prototype normalize sections with setpts=(PTS-STARTPTS)/rate and join. A stepped test is not an eased ramp. Lock cue/sync points again after proxy-to-original conform.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

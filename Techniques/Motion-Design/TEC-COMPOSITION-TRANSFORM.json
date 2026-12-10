@@ -1,0 +1,84 @@
+{
+  "id": "TEC-COMPOSITION-TRANSFORM",
+  "recordType": "technique",
+  "title": "Anchor-led composition transformation",
+  "summary": "Keep one recognizable hero registered across two layouts, so the viewer does not have to find it again.",
+  "categories": [
+    "motion design",
+    "software",
+    "product"
+  ],
+  "dimensions": [
+    "layout",
+    "spatial continuity",
+    "hierarchy"
+  ],
+  "knowledge": {
+    "purpose": "Keep one recognizable hero registered across two layouts, so the viewer does not have to find it again.",
+    "requiredInputs": "Start/end layouts with shared content and designed absolute bounds.",
+    "steps": [
+      "Keep one persistent hero layer; interpolate position and container dimensions on shared progress.",
+      "Clip or refit contents without stretching text; crossfade secondary content locally.",
+      "Choose a path that avoids creating a competing focal point."
+    ],
+    "parameters": [
+      "Trial 12–22 frames at 30 fps; tune anchor, path, scale and overlap."
+    ],
+    "variants": [
+      "Anchored push-in or card-to-full-frame."
+    ],
+    "avoidWhen": "No meaningful shared object, or when an intentional discontinuity is clearer.",
+    "commonMistakes": "Pops at boundary frames, distorting type, two visual priorities.",
+    "qualityChecks": [
+      "Check exact start/end registration and typography aspect ratio.",
+      "At 1× ask whether the same item remains trackable."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://m1.material.io/motion/transforming-material.html#rectangular-transformation",
+      "medium": "design guidance",
+      "notes": "Resizing surrounding bounds while treating content separately",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/transforms",
+      "medium": "tool documentation",
+      "notes": "Transform utilities",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Material documents transformation principles for keeping content readable during layout changes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-NIKE-AIR-MAX",
+    "REF-WEBFLOW-ECOMMERCE",
+    "TEC-SHAPE-MORPH",
+    "TEC-STAGGER-CHOREOGRAPHY"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Keep one persistent hero layer; interpolate position and container dimensions on shared progress. Clip or refit contents without stretching text; crossfade secondary content locally. Choose a path that avoids creating a competing focal point.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

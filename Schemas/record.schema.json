@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Creative Intelligence Exchange Record",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(REF|TEC|RES|STY|PLB|CRE)-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+    },
+    "recordType": {
+      "enum": [
+        "reference",
+        "technique",
+        "resource",
+        "style",
+        "playbook",
+        "creator"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "knowledge": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^S[1-9][0-9]*$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date"
+          },
+          "medium": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "accessed",
+          "medium",
+          "notes"
+        ]
+      },
+      "minItems": 1
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "classification": {
+            "enum": [
+              "directly_measured",
+              "directly_visually_observed",
+              "directly_audibly_observed",
+              "credibly_documented",
+              "inferred",
+              "proposed_interpretation",
+              "unknown_or_unverified"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[1-9][0-9]*$"
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "classification",
+          "claim",
+          "sourceIds"
+        ]
+      },
+      "minItems": 1
+    },
+    "relatedIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(REF|TEC|RES|STY|PLB|CRE)-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "licensing": {
+      "type": "string",
+      "minLength": 1
+    },
+    "implementation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "researchStatus": {
+      "const": "candidate"
+    },
+    "validationStatus": {
+      "const": "awaiting_local_validation"
+    },
+    "created": {
+      "type": "string",
+      "format": "date"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "id",
+    "recordType",
+    "title",
+    "summary",
+    "categories",
+    "dimensions",
+    "knowledge",
+    "sources",
+    "observations",
+    "relatedIds",
+    "licensing",
+    "implementation",
+    "limitations",
+    "researchStatus",
+    "validationStatus",
+    "created",
+    "updated",
+    "version"
+  ]
+}

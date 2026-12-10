@@ -1,0 +1,65 @@
+{
+  "id": "REF-NIKE-AIR-MAX",
+  "recordType": "reference",
+  "title": "Nike Air Max: Go Lighter, Go Longer",
+  "summary": "Turn one benefit into a visual rule, then connect the metaphor to an unmistakable product proof shot.",
+  "categories": [
+    "premium product advertising"
+  ],
+  "dimensions": [
+    "art direction",
+    "composition",
+    "motion",
+    "narrative"
+  ],
+  "knowledge": {
+    "productionFocus": "ManvsMachine describes using air, negative space and metaphors inspired by everyday running to communicate light support and comfort.",
+    "codexAnalysis": "Annotate metaphor-to-product junctions, screen-position correspondences and eventual hero shot; distinguish functional motion from decoration."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mvsm.com/project/air-max",
+      "medium": "studio case study",
+      "notes": "Concept rationale",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/192130017",
+      "medium": "player metadata",
+      "notes": "Creator video listing; no playback",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ManvsMachine describes using air, negative space and metaphors inspired by everyday running to communicate light support and comfort.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Turn one benefit into a visual rule, then connect the metaphor to an unmistakable product proof shot.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPOSITION-TRANSFORM",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Link and independently written notes only; no redistribution rights verified for film, frames, music or graphics.",
+  "implementation": "Turn one benefit into a visual rule, then connect the metaphor to an unmistakable product proof shot.",
+  "limitations": [
+    "Publisher text and metadata only; no video frames, audio, edit timings or technical settings verified. Related techniques are investigation leads, not confirmed use."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

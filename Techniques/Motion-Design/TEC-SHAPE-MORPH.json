@@ -1,0 +1,82 @@
+{
+  "id": "TEC-SHAPE-MORPH",
+  "recordType": "technique",
+  "title": "Silhouette-aware shape morph",
+  "summary": "Show a semantic connection by preserving key contour landmarks while the silhouette evolves.",
+  "categories": [
+    "motion design",
+    "identity",
+    "product"
+  ],
+  "dimensions": [
+    "shape",
+    "continuity",
+    "motion"
+  ],
+  "knowledge": {
+    "purpose": "Show a semantic connection by preserving key contour landmarks while the silhouette evolves.",
+    "requiredInputs": "Original or licensed vector paths and a shared viewBox.",
+    "steps": [
+      "Register center, landmarks, winding and starting point for each contour; align subpath structure.",
+      "Use matched ordered absolute cubic commands and interpolate coordinates; optionally use installed Remotion helper if compatible (multi-key helper documented from 4.0.529).",
+      "Inspect midpoints, adding designed intermediate shapes or separate hole layers as needed."
+    ],
+    "parameters": [
+      "Start at 10–18 frames at 30 fps; inspect 0/25/50/75/100%."
+    ],
+    "variants": [
+      "Use a shape wipe or staged reveal when topology is incompatible."
+    ],
+    "avoidWhen": "Unapproved changes to a logo or wildly dissimilar intricate shapes.",
+    "commonMistakes": "Foldovers, transient disappearing holes, drift or endpoints that don't match source geometry.",
+    "qualityChecks": [
+      "Check silhouettes at intermediate points and compare exact endpoints.",
+      "Review 1× for a meaningful transformation rather than visual noise."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/SVG2/paths.html#DProperty",
+      "medium": "vector standard",
+      "notes": "Comparable SVG command structure",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/paths/interpolate-paths",
+      "medium": "tool documentation",
+      "notes": "Helper requirements and version availability",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "SVG specifies compatibility for path interpolation; Remotion documents its separate helper and normalized subpath constraints.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPOSITION-TRANSFORM",
+    "RES-REMOTION-MARKUP"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Register center, landmarks, winding and starting point for each contour; align subpath structure. Use matched ordered absolute cubic commands and interpolate coordinates; optionally use installed Remotion helper if compatible (multi-key helper documented from 4.0.529). Inspect midpoints, adding designed intermediate shapes or separate hole layers as needed.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

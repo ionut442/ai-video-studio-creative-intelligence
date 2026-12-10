@@ -1,0 +1,59 @@
+{
+  "id": "REF-JAPAN-NEONS-SAKURAS",
+  "recordType": "reference",
+  "title": "Japan: Neons & Sakuras",
+  "summary": "Build the journey around two recurring sets of visual motifs and use texture or shot scale to bridge them instead of relying on chronology.",
+  "categories": [
+    "cinematic travel",
+    "atmospheric storytelling"
+  ],
+  "dimensions": [
+    "production design",
+    "colour",
+    "sound",
+    "narrative"
+  ],
+  "knowledge": {
+    "productionFocus": "Oliver Astrologo describes a contrast between Tokyo neon and Wakayama temples and nature, credits an original Max LL score, and reports Resolve with custom LUTs.",
+    "codexAnalysis": "Annotate location and visual motifs; test whether ambience or score bridges each shift. Separate location lighting and production design from inferred grade."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/316255289",
+      "medium": "creator description",
+      "notes": "Story locations, music credit, colour workflow and usage restriction",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Oliver Astrologo describes a contrast between Tokyo neon and Wakayama temples and nature, credits an original Max LL score, and reports Resolve with custom LUTs.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Build the journey around two recurring sets of visual motifs and use texture or shot scale to bridge them instead of relying on chronology.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOUND-BRIDGE",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Creator prohibits third-party downloading and distribution of footage and sound. Use public player for permitted manual review; do not ingest or redistribute without permission.",
+  "implementation": "Build the journey around two recurring sets of visual motifs and use texture or shot scale to bridge them instead of relying on chronology.",
+  "limitations": [
+    "Publisher text and metadata only; no video frames, audio, edit timings or technical settings verified. Related techniques are investigation leads, not confirmed use."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

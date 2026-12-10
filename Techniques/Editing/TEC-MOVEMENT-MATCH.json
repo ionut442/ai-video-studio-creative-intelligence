@@ -1,0 +1,74 @@
+{
+  "id": "TEC-MOVEMENT-MATCH",
+  "recordType": "technique",
+  "title": "Movement match cut",
+  "summary": "Carry the viewer's tracked movement through a cut to compress time or connect two actions.",
+  "categories": [
+    "editing",
+    "travel",
+    "product"
+  ],
+  "dimensions": [
+    "continuity",
+    "composition"
+  ],
+  "knowledge": {
+    "purpose": "Carry the viewer's tracked movement through a cut to compress time or connect two actions.",
+    "requiredInputs": "Two takes with clean handles, a visible phase of action, and compatible screen direction.",
+    "steps": [
+      "Mark a physical phase in both takes, such as hand contact with a handle.",
+      "Match the tracked subject's position and direction; cut during action and slip the incoming clip to audition overlap.",
+      "Keep this a hard cut before evaluating whether additional transition work is necessary."
+    ],
+    "parameters": [
+      "Cut position: audition incoming ±1–3 frames.",
+      "Review screen vector, motion magnitude and subject position."
+    ],
+    "variants": [
+      "Bridge distinct actions with the same gesture; if continuity cannot hold, make the direction change a deliberate contrast cut."
+    ],
+    "avoidWhen": "Do not imply false causality or omit action a viewer must learn.",
+    "commonMistakes": "Repeated contact, doubled beats, stray jumps in position; using a wipe to mask a poor join.",
+    "qualityChecks": [
+      "Watch muted at 1×, then frame-step the cut.",
+      "Confirm the gaze lands on the intended subject without recoil."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.adobe.com/uk/creativecloud/video/discover/match-cut.html",
+      "medium": "publisher guide",
+      "notes": "Matching motion across shots",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes motion matches as a way to connect separate shots.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-JAPAN-NEONS-SAKURAS",
+    "REF-NIKE-AIR-MAX"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Mark a physical phase in both takes, such as hand contact with a handle. Match the tracked subject's position and direction; cut during action and slip the incoming clip to audition overlap. Keep this a hard cut before evaluating whether additional transition work is necessary.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

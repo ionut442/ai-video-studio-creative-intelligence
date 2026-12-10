@@ -1,0 +1,82 @@
+{
+  "id": "TEC-ANTICIPATION-OVERSHOOT",
+  "recordType": "technique",
+  "title": "Anticipation and overshoot",
+  "summary": "Cue the viewer before the main change and suggest momentum with a small overshoot and deliberate settle.",
+  "categories": [
+    "motion design",
+    "animation",
+    "typography"
+  ],
+  "dimensions": [
+    "timing",
+    "spacing",
+    "personality"
+  ],
+  "knowledge": {
+    "purpose": "Cue the viewer before the main change and suggest momentum with a small overshoot and deliberate settle.",
+    "requiredInputs": "A clear spatial action, endpoint clearance and a final readable hold.",
+    "steps": [
+      "Separate prep, travel, overshoot and settle in a clamped piecewise progress curve.",
+      "Begin with small movements; tune prep and overshoot separately.",
+      "A spring can replace travel/settle for expressive motion; verify the rendered settle and keep opacity independently bounded."
+    ],
+    "parameters": [
+      "Trial frames 0/3/11/17 at 30 fps; normalized positions 0/−0.06/1.04/1."
+    ],
+    "variants": [
+      "Prep only, overshoot only, or spring motion after a separately written prep."
+    ],
+    "avoidWhen": "Precise UI behavior or quickly read text where bouncing undermines clarity.",
+    "commonMistakes": "Distracting reversals, motion collisions, clipping springs too early or bouncing opacity.",
+    "qualityChecks": [
+      "Compare to a no-overshoot baseline at normal speed; check the intended action reads sooner.",
+      "Verify a clean settle with no edge or adjacent element collisions."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cs.utexas.edu/~fussell/courses/cs384g-fall2011/projects/animator/lasseter.pdf",
+      "medium": "primary animation paper",
+      "notes": "Lasseter SIGGRAPH discussion of anticipation",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/spring",
+      "medium": "tool documentation",
+      "notes": "Configurable frame-based spring",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lasseter describes preparatory movement; Remotion documents configurable spring behavior.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-STAGGER-CHOREOGRAPHY",
+    "REF-DIA-SMLXL"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Separate prep, travel, overshoot and settle in a clamped piecewise progress curve. Begin with small movements; tune prep and overshoot separately. A spring can replace travel/settle for expressive motion; verify the rendered settle and keep opacity independently bounded.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

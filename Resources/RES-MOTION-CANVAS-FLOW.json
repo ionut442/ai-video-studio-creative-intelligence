@@ -1,0 +1,72 @@
+{
+  "id": "RES-MOTION-CANVAS-FLOW",
+  "recordType": "resource",
+  "title": "Motion Canvas: flow and timeline markers",
+  "summary": "Make a three-card fixture; animate opacity and position in parallel per card, stagger starts with sequence, and align the sequence using a named waitUntil marker.",
+  "categories": [
+    "motion design",
+    "software",
+    "typography"
+  ],
+  "dimensions": [
+    "motion timing",
+    "orchestration"
+  ],
+  "knowledge": {
+    "verifiedMaterial": "Motion Canvas documents generator-based all and sequence flows plus named time-event synchronization.",
+    "localTest": "Render the same fixture at 24 and 30 fps and verify marker time, start order and steady end state."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://motioncanvas.io/docs/flow/",
+      "medium": "official documentation",
+      "notes": "Generators, sequencing and parallel motion",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://motioncanvas.io/docs/time-events/",
+      "medium": "official documentation",
+      "notes": "Named time events",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://raw.githubusercontent.com/motion-canvas/motion-canvas/main/LICENSE",
+      "medium": "license text",
+      "notes": "MIT",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Motion Canvas documents generator-based all and sequence flows plus named time-event synchronization.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Make a three-card fixture; animate opacity and position in parallel per card, stagger starts with sequence, and align the sequence using a named waitUntil marker.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-STAGGER-CHOREOGRAPHY",
+    "RES-REMOTION-MARKUP"
+  ],
+  "licensing": "MIT for covered project materials; separately clear author fonts and assets.",
+  "implementation": "Make a three-card fixture; animate opacity and position in parallel per card, stagger starts with sequence, and align the sequence using a named waitUntil marker.",
+  "limitations": [
+    "Verified as documentation only; not an audio analyzer or footage conform system."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

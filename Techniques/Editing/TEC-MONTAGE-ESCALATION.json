@@ -1,0 +1,75 @@
+{
+  "id": "TEC-MONTAGE-ESCALATION",
+  "recordType": "technique",
+  "title": "Montage escalation",
+  "summary": "Build towards one perceptible payoff by intensifying motivated dimensions in sequence.",
+  "categories": [
+    "editing",
+    "events",
+    "documentary"
+  ],
+  "dimensions": [
+    "pacing",
+    "narrative",
+    "sound"
+  ],
+  "knowledge": {
+    "purpose": "Build towards one perceptible payoff by intensifying motivated dimensions in sequence.",
+    "requiredInputs": "Enough orienting and reaction coverage plus one distinct image, action or sound to reserve for the climax.",
+    "steps": [
+      "Lay out orientation, rising activity, climax and recovery.",
+      "Tighten durations as action intensifies, or alternate threads more densely while the soundtrack builds.",
+      "Leave a readable hold on the payoff and reintroduce a geography or character cue."
+    ],
+    "parameters": [
+      "Trial: 2 s orientation / ~1 s build / optional 0.5 s burst / ≥2 s payoff.",
+      "Choose by clarity, not quotas."
+    ],
+    "variants": [
+      "Cross-cut two stories, or escalate with sound while picture density stays constant."
+    ],
+    "avoidWhen": "Tutorial steps or testimony that needs natural time.",
+    "commonMistakes": "Fast from the outset, peak leaked early, or dense imagery burying the payoff.",
+    "qualityChecks": [
+      "Mute and identify what changed; listen separately for a clear turn.",
+      "Compare rolling shot durations and audience recall with a flat alternate."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.adobe.com/en/publish/2025/01/24/sundance-2025-erik-vogt-nilsen-on-bringing-plainclothes-to-life-with-premiere-pro-productions-and-frame-io",
+      "medium": "first-person editor interview",
+      "notes": "Pivotal montage and intersecting timelines",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The editor of Plainclothes describes a fast montage linking timelines and intertwined emotions; not evidence for any particular pacing curve.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOMORROWLAND-2025",
+    "TEC-RHYTHMIC-CONTRAST"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Lay out orientation, rising activity, climax and recovery. Tighten durations as action intensifies, or alternate threads more densely while the soundtrack builds. Leave a readable hold on the payoff and reintroduce a geography or character cue.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,83 @@
+{
+  "id": "TEC-RHYTHMIC-CONTRAST",
+  "recordType": "technique",
+  "title": "Rhythmic contrast",
+  "summary": "Alternate density and release to reset attention; unlike escalation, the overall trend need not rise.",
+  "categories": [
+    "editing",
+    "events",
+    "documentary"
+  ],
+  "dimensions": [
+    "rhythm",
+    "attention",
+    "sound"
+  ],
+  "knowledge": {
+    "purpose": "Alternate density and release to reset attention; unlike escalation, the overall trend need not rise.",
+    "requiredInputs": "Same footage selects for two passes and a bed that tolerates intentional energy changes.",
+    "steps": [
+      "Mark the story or comprehension reason for each hold.",
+      "Audition a continuous pass against burst–hold–burst using identical selects; remove sound layers for one pivot.",
+      "Use motivated off-beat edits; store marker purpose alongside tempo in the timeline."
+    ],
+    "parameters": [
+      "Compare median shot durations per section and keep comparison loudness similar."
+    ],
+    "variants": [
+      "Hold picture while sound grows, or hold ambience while picture cuts accelerate."
+    ],
+    "avoidWhen": "Do not sacrifice instructional readability or introduce arbitrary interruptions.",
+    "commonMistakes": "Every-beat cutting, pauses with no payoff, changing picture and sound density at every moment.",
+    "qualityChecks": [
+      "Review muted and sound-only.",
+      "Ask viewers what the hold let them notice; if nothing, shorten or refocus."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.avid.com/es/resource-center/film-editing-the-importance-of-rhythm-and-pace",
+      "medium": "editor discussion",
+      "notes": "Reaction holds and differences in pace",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.adobe.com/en/publish/2024/01/18/how-sofi-marshall-used-adobe-premiere-pro-bring-a24s-i-saw-the-tv-glow-dream-like-feel-life",
+      "medium": "editor interview",
+      "notes": "Testing shot holds for tension",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Professional editors describe juxtaposing high pace and longer holds, and testing when a hold sustains tension.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The execution recipe and parameter ranges are pilot experiments, not extracted settings or validated results.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOMORROWLAND-2025",
+    "REF-WEBFLOW-ECOMMERCE",
+    "TEC-MONTAGE-ESCALATION"
+  ],
+  "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
+  "implementation": "Mark the story or comprehension reason for each hold. Audition a continuous pass against burst–hold–burst using identical selects; remove sound layers for one pivot. Use motivated off-beat edits; store marker purpose alongside tempo in the timeline.",
+  "limitations": [
+    "Written sources only for this technique; no runtime or render validation; ranges are starting points. Links to production references are hypotheses unless supported in the reference record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

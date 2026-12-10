@@ -1,0 +1,71 @@
+{
+  "id": "RES-DIFFUSION-SKILLS",
+  "recordType": "resource",
+  "title": "Diffusion Studio: Watch and Editor skills",
+  "summary": "On an authorized local clip, use the installed Watch workflow for event candidates, then check actual timestamps against the editor and FFprobe. Verify analysis data handling before using private clips.",
+  "categories": [
+    "editing",
+    "footage analysis"
+  ],
+  "dimensions": [
+    "reference analysis",
+    "timecodes"
+  ],
+  "knowledge": {
+    "verifiedMaterial": "Both skills point to version-specific local documentation. The Windows path is under the Diffusion Studio app version and its resources/docs folder.",
+    "localTest": "Run on owned footage with a known event slate, verify the time basis and report offsets."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://raw.githubusercontent.com/diffusionstudio/skills/main/skills/watch/SKILL.md",
+      "medium": "written skill",
+      "notes": "Watch entry point",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://raw.githubusercontent.com/diffusionstudio/skills/main/skills/editor/SKILL.md",
+      "medium": "written skill",
+      "notes": "Editor entry point",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://raw.githubusercontent.com/diffusionstudio/skills/main/LICENSE",
+      "medium": "license text",
+      "notes": "MIT",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both skills point to version-specific local documentation. The Windows path is under the Diffusion Studio app version and its resources/docs folder.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "On an authorized local clip, use the installed Watch workflow for event candidates, then check actual timestamps against the editor and FFprobe. Verify analysis data handling before using private clips.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOVEMENT-MATCH",
+    "TEC-MOTIVATED-SPEED-RAMP"
+  ],
+  "licensing": "MIT for covered skill text, not a desktop-app or media license.",
+  "implementation": "On an authorized local clip, use the installed Watch workflow for event candidates, then check actual timestamps against the editor and FFprobe. Verify analysis data handling before using private clips.",
+  "limitations": [
+    "No local execution, installed feature verification or privacy verification performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

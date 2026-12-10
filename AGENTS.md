@@ -1,0 +1,8 @@
+# Creative research workflow
+1. Read README, Research-Ledger and the active manifest before starting. Search existing records before assigning an ID. A source or record change merits a version increment; preserve original IDs and evidence history.
+2. Prefer makers, organizers, official documentation and licensed examples. Research diverse creators and production approaches. Independent analysis is welcome; label it as inference or proposed interpretation, never as measurement.
+3. Record the exact source URL, access date, medium actually inspected and evidence for each substantial claim. Metadata is not video playback; stills do not establish timing. Unknowns belong in the queue. Timestamp only material actually inspected at the stated offset; note the recording/version.
+4. Assess purpose, setup, parameters, variants, risks and visual/audio acceptance criteria before suggesting an implementation. Prefer the current stack. Verify actual tool behavior locally before calling a recipe validated.
+5. Publish public links and original research only. Do not include private production material, credentials, restricted media or unlicensed code. Do not download restricted media, bypass access controls, run code from research sources or use Envato without an approved workflow.
+6. Validate record shape, unique IDs, relationships, queue and manifest paths; update the ledger. Codex maps candidate records into the existing authoritative library after review. Don't replace validated knowledge with weaker evidence.
+7. The pilot does not authorize a recurring schedule. Subsequent batches are subject to the owner's approval.
