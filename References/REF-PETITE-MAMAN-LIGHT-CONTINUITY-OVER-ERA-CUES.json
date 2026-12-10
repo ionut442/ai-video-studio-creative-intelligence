@@ -1,0 +1,86 @@
+{
+  "id": "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+  "recordType": "reference",
+  "title": "Petite Maman: maintain light continuity when the story crosses eras",
+  "summary": "Céline Sciamma and Claire Mathon describe choosing details shared across decades and deriving studio-interior continuity from exterior filming rather than visually flagging every story-time boundary.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "production design"
+  ],
+  "dimensions": [
+    "light as continuity",
+    "temporal ambiguity",
+    "set and location pairing"
+  ],
+  "knowledge": {
+    "distinction": "If the story needs viewers to feel coexistence before recognizing a time distinction, maintain direction, softness or daylight relationship and let selective design details signal the boundary.",
+    "workflow": "The director says exterior material was shot first and then used to guide studio interior work. Mathon describes the autumn exterior intervention, stage interior palettes and collaboration with colourist Jérôme Bigueur on viewing across colour conditions.",
+    "handoff": "Keep one page per cross-space handoff: intended time inference, paired source stills, which branch supplies the light anchor, compatible textiles/props, and one contrast deliberately not exaggerated.",
+    "test": "Match shots from an original window-facing and stage-facing tabletop, then make an intentionally obvious era-split grade. Ask where/when the cut feels like another world; check whether the intended subtle clue is still available."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinematography.world/qa-with-dp-claire-mathon-afc-about-the-spellbinding-petite-maman/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Mathon describes the understated temporal conceit, custom stage interiors, deliberately dressed exterior palette and on-set ACES viewing with Bigueur."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.avclub.com/celine-sciamma-petite-maman-interview-writer-director-1848812996",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Sciamma describes cross-decade details and filming exteriors before carefully extending their light into the studio."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.berlinale.de/en/2021/programme/202111238.html",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Verifies production and cinematography attribution."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Sciamma describes seeking common objects across decades, treating light as continuity, and letting exterior work guide the studio interior light.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Mathon describes autumn through physical art direction choices as well as color, and says Bigueur supported ACES viewing to help evaluate mixed temperatures.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a named continuity anchor for a temporal ambiguity, rather than automatically changing grade at the editorial boundary.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS",
+    "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "RES-ACES-AMF-PLATE-VIEW-RECIPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Photograph two original shots of the same harmless craft task and one distinctive, non-branded prop variation. Hold white balance, shadow softness, window orientation and exposure intent where appropriate. Annotate what you changed and compare a stylized hard split before choosing the gentler treatment.",
+  "limitations": [
+    "Firsthand testimony only; no specific shot match, lighting ratio, framework version, LUT, waveform or playback measured.",
+    "The exercise is for original subjects or objects, not a reconstruction of the film's scenes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

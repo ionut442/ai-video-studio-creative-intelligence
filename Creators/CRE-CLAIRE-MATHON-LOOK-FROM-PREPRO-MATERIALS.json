@@ -1,0 +1,94 @@
+{
+  "id": "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS",
+  "recordType": "creator",
+  "title": "Claire Mathon: build the look from the materials, not just the grade",
+  "summary": "A role-specific cinematography profile grounded in two firsthand case accounts: carry light coherence across environments, and protect the colour or surface detail most likely to disappear.",
+  "categories": [
+    "creator profile",
+    "cinematography",
+    "colour"
+  ],
+  "dimensions": [
+    "look collaboration",
+    "texture and palette tests",
+    "scene-specific continuity"
+  ],
+  "knowledge": {
+    "cases": [
+      {
+        "id": "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+        "decision": "Treat outdoor light as a reference for studio continuity while production design carries much of the palette."
+      },
+      {
+        "id": "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+        "decision": "Test joint camera, texture and color choices against costume and set; do not let the warm wood ambition erase the needed green."
+      }
+    ],
+    "comparison": "In one case naturalistic continuity permits time ambiguity. In the other, strong palette ambition needs an explicit protected counter-colour. These are choices for separate briefs, not universal signatures.",
+    "handoffFields": [
+      "scene intent",
+      "nonnegotiable material/complexion detail",
+      "lighting continuity reference",
+      "colourist/viewing transform context",
+      "known compromise to re-check in final grade"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinematography.world/qa-with-dp-claire-mathon-afc-about-the-spellbinding-petite-maman/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Provides the credited work and production account for Petite Maman."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cinematography.world/claire-mathon-afc-saint-omer/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Provides the credited work and palette/highlight account for Saint Omer."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.berlinale.de/en/2021/programme/202111238.html",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Independently confirms Petite Maman roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mathon describes working with director, decorator/wardrobe and colour collaborators on the cases; tests and viewing helped make scene-specific distinctions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Record both the intended dominant look and the element the first test is most likely to harm before settling on production and post decisions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+    "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Bring a pair of safe original test shots to a look meeting. Review on a common view path, with ungraded capture nearby. Keep a note of protected material, skin detail and context before a show look is signed off.",
+  "limitations": [
+    "Selected professional case methods only; no account of a private process, broad comprehensive filmography, or direct collaboration.",
+    "No general gear recommendation or inferred numerical camera/palette settings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

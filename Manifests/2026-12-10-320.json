@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-320",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "creator": 1
+  },
+  "records": [
+    {
+      "id": "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+      "type": "reference",
+      "path": "References/REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS",
+      "type": "creator",
+      "path": "Creators/CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-320.json",
+  "schema": "Schemas/record.schema.json"
+}

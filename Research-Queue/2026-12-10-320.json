@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-320",
+  "queue": [
+    {
+      "id": "Q-20261210-320-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+        "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS"
+      ],
+      "reason": "Preproduction choices documented; no original matched scene or local host test performed.",
+      "completionEvidence": "Wide and portrait two-environment proofs with a list of anchor versus changing features, then a short unprimed scene-continuity review."
+    }
+  ]
+}

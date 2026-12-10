@@ -1931,3 +1931,9 @@
 - Added 0 candidates and improved 1. Library total: 590 unique records.
 - Encoded two original scenario graphics and measured every pair after decode to verify that motion does not introduce unintended combinations.
 - [Batch manifest](Manifests/2026-12-10-319.json) · [Local validation queue](Research-Queue/2026-12-10-319.json)
+
+## CI-20261210-320 · 2026-12-10 · Use light continuity rather than grading every era apart
+
+- Added 2 candidates and improved 0. Library total: 592 unique records.
+- Added a sourced Petite Maman case and a Claire Mathon profile with two distinct, practical preproduction decisions.
+- [Batch manifest](Manifests/2026-12-10-320.json) · [Local validation queue](Research-Queue/2026-12-10-320.json)
