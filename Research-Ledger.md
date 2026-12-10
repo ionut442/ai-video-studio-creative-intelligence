@@ -1409,3 +1409,9 @@
 - Added 2 candidates and improved 0. Library total: 493 unique records.
 - Added W3C/Adobe implementation research and an original diagnostic comparison for a creative pipeline. No software or source assets executed.
 - [Batch manifest](Manifests/2026-12-10-232.json) · [Local validation queue](Research-Queue/2026-12-10-232.json)
+
+## CI-20261210-233 · 2026-12-10 · Extended audio description: test actual cue completion and playback resume
+
+- Added 1 candidate and improved 1. Library total: 494 unique records.
+- Added a standards-based access resource and extended-description branch to the existing editorial playbook. No specific player support or compliance is claimed.
+- [Batch manifest](Manifests/2026-12-10-233.json) · [Local validation queue](Research-Queue/2026-12-10-233.json)

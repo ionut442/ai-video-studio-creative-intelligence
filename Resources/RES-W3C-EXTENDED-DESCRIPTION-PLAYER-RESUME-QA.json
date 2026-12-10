@@ -1,0 +1,78 @@
+{
+  "id": "RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA",
+  "recordType": "resource",
+  "title": "Extended audio description: verify actual speech, pause and resume in the delivery player",
+  "summary": "A declared description track is not proof the audience hears a complete cue. When essential visual information cannot fit, compare a verified separate described version against any supported interactive pause/resume route.",
+  "categories": [
+    "Sound",
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "audio description",
+    "playback compatibility",
+    "delivery QA"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "Standard description adds necessary narration in suitable existing space; extended description pauses the media for an otherwise impossible cue. Keep these delivery choices and corresponding timings separate.",
+      "A descriptions track may require more than file packaging. W3C’s H96 notes speech can truncate if a cue is too short and documents limited native support as of its review; test the current target player instead of assuming behavior.",
+      "Keep default and described labels discoverable and verify that the next original word and audio picture sync survive after the extended description."
+    ],
+    "decision": "If interactive support cannot be proven, use an appropriate intentionally produced alternative route for the applicable requirements and verify it directly. Do not mask foreground speech just to fit the default cut."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G8",
+      "accessed": "2026-12-10",
+      "medium": "official W3C implementation technique",
+      "notes": "Specifies extended description and the separate movie alternative."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H96",
+      "accessed": "2026-12-10",
+      "medium": "official W3C advisory HTML technique",
+      "notes": "Warns about cue length, synthesized speech and uneven support."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/extended-audio-description-prerecorded.html",
+      "accessed": "2026-12-10",
+      "medium": "official W3C understanding document",
+      "notes": "Clarifies the applicability of the extended-description criterion."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C distinguishes extended pauses from ordinary insertion and warns that timed voice can truncate.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Seek, resume and track selection checks can reveal truncation and timeline mistakes missed by a proof in the authoring app.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DESCRIPTION-AND-SOUND-SPACE",
+    "TEC-VERIFY-LANGUAGE-AND-ACCESSIBILITY-TRACK-ROLES",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short owned screen demo with one essential visual action during continuous dialogue. Test an alternate described render and any supported extended track with real device/player selection, seeking immediately before and after the cue, completing the cue, and resuming in sync. Include blind/low-vision review for actual delivery.",
+  "limitations": [
+    "Written standards and fixture design only. No browser, device, narration or conformance check run, and specific platform support is not presumed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

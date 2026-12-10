@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-233",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA",
+      "type": "resource",
+      "path": "Resources/RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DESCRIPTION-AND-SOUND-SPACE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DESCRIPTION-AND-SOUND-SPACE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-DESCRIPTION-AND-SOUND-SPACE"
+  ],
+  "queue": "Research-Queue/2026-12-10-233.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-233",
+  "queue": [
+    {
+      "id": "Q-20261210-233-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA",
+        "PLB-DESCRIPTION-AND-SOUND-SPACE"
+      ],
+      "reason": "Prove description discoverability, complete narration and clean resume.",
+      "completionEvidence": "Owned standard and extended variants, target-player observations and qualified user feedback."
+    }
+  ]
+}

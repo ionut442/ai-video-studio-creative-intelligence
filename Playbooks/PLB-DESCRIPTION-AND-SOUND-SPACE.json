@@ -26,7 +26,8 @@
     "variants": [
       "Standard narration: slot description into a verified pause without speaking over necessary dialogue or effects.",
       "Editorial revision: leave breathing room in an original cut where essential information lacks a listening slot.",
-      "Alternate enhanced soundtrack: separately labeled; assess comprehension with intended viewers and don't treat it as automatically equivalent."
+      "Alternate enhanced soundtrack: separately labeled; assess comprehension with intended viewers and don't treat it as automatically equivalent.",
+      "Extended description where required information cannot fit foreground-audio gaps: test a labeled second version or supported player pause/resume behavior with the actual speech delivered. Never mark a track usable based only on package metadata."
     ],
     "acceptance": [
       "A listener can follow identity, action and reveal timing without seeing the screen.",
@@ -55,6 +56,13 @@
       "medium": "standards-body explanatory text",
       "notes": "Defines audio description as providing relevant visual details unavailable through the original soundtrack; standard placement uses pauses in speech.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G8",
+      "medium": "W3C extended description technique",
+      "notes": "Describes temporary audio/video pauses and a separate version when required descriptions cannot fit the original intervals.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -72,12 +80,20 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C documents extended description as a different choice when the original gaps cannot carry essential visual information.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-NOTES-ON-BLINDNESS-ALT-SOUNDTRACK",
     "REF-RADIANCE-DESCRIBER-CONSULTATION",
-    "TEC-CAPTION-SOUND-STORY-CUE"
+    "TEC-CAPTION-SOUND-STORY-CUE",
+    "RES-W3C-EXTENDED-DESCRIPTION-PLAYER-RESUME-QA"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Make a short original scene where a silent action changes the meaning. Compare an early spotting version and a clean master, and check the described delivery in the final player.",
@@ -88,5 +104,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
