@@ -66,3 +66,9 @@
 - Added 5 candidates (2 reference, 2 technique, 1 playbook); improved 0 existing records. Library total: 72 unique records.
 - Adds two sports coverage references, screen direction and full-action proof methods, and a short event-film test. Written primary accounts only; no specific cut order, replay length or camera movement measured.
 - [Batch manifest](Manifests/2026-12-10-09.json) · [Local validation queue](Research-Queue/2026-12-10-09.json)
+
+## CI-20261210-10 · 2026-12-10 · Captions: editorial emphasis without losing access
+
+- Added 3 candidates (1 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 75 unique records.
+- Adds caption-track integrity, restrained kinetic typography and dual deliverable QA. Web accessibility guidance and tool docs are verified as written sources; no rendering or conformance claim.
+- [Batch manifest](Manifests/2026-12-10-10.json) · [Local validation queue](Research-Queue/2026-12-10-10.json)

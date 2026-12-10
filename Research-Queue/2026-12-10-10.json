@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-10",
+  "queue": [
+    {
+      "id": "Q-20261210-10-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-CAPTION-TWO-DELIVERABLES",
+        "RES-REMOTION-CAPTION-SIDECAR",
+        "TEC-CAPTION-SEMANTIC-GROUPING"
+      ],
+      "reason": "Test both output paths against the same corrected cue list.",
+      "completionEvidence": "Two playable original renders plus cue sidecar; muted, mobile and timing checks with a non-speech cue and speaker change."
+    }
+  ]
+}

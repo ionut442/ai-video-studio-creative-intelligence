@@ -1,0 +1,82 @@
+{
+  "id": "PLB-CAPTION-TWO-DELIVERABLES",
+  "recordType": "playbook",
+  "title": "Caption QA: social emphasis and selectable access",
+  "summary": "Separate a short-form typographic layer from the actual captions deliverable; check both against the same corrected transcript.",
+  "categories": [
+    "captions",
+    "editorial QA",
+    "production methodology"
+  ],
+  "dimensions": [
+    "text hierarchy",
+    "sound information",
+    "format"
+  ],
+  "knowledge": {
+    "outputs": [
+      "Clean master with selectable caption sidecar where supported.",
+      "Styled version with sparse highlights and a stable phrase baseline where desired."
+    ],
+    "verification": [
+      "Review transcript against the real final recording; check speaker changes, meaningful sound and exact cue timing.",
+      "Test at actual aspect ratios and destination UI overlays; avoid competing duplicate captions.",
+      "Render and verify final captions after edits; test selectable-file timing in the destination player."
+    ],
+    "limits": "Do not represent decorative text as complete captions or claim accessibility conformance from an export alone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "medium": "official accessibility guidance",
+      "notes": "Synchronized transcription including meaningful non-speech audio",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/captions/exporting",
+      "medium": "official tool documentation",
+      "notes": "Manually collected SRT export and tooling limits",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.remotion.dev/docs/captions/create-tiktok-style-captions",
+      "medium": "official tool documentation",
+      "notes": "Grouping word-timed subtitles into visual pages",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C distinguishes synchronized captions conveying meaningful audio; Remotion documents display grouping separately from export.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate a short-form typographic layer from the actual captions deliverable; check both against the same corrected transcript.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CAPTION-SEMANTIC-GROUPING",
+    "RES-REMOTION-CAPTION-SIDECAR",
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Separate a short-form typographic layer from the actual captions deliverable; check both against the same corrected transcript.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

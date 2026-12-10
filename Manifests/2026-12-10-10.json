@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-10",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CAPTION-SEMANTIC-GROUPING",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CAPTION-SEMANTIC-GROUPING.json",
+      "version": 1
+    },
+    {
+      "id": "RES-REMOTION-CAPTION-SIDECAR",
+      "type": "resource",
+      "path": "Resources/RES-REMOTION-CAPTION-SIDECAR.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CAPTION-TWO-DELIVERABLES",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CAPTION-TWO-DELIVERABLES.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-10.json",
+  "schema": "Schemas/record.schema.json"
+}
