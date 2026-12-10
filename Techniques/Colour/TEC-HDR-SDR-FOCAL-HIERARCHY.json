@@ -1,0 +1,73 @@
+{
+  "id": "TEC-HDR-SDR-FOCAL-HIERARCHY",
+  "recordType": "technique",
+  "title": "Review HDR and SDR versions for the same focal hierarchy",
+  "summary": "Grade to the actual delivery plan, then review what attracts attention, what remains legible and how adjacent cuts feel in each viewing target. Do not equate exact pixel matching with a shared creative intent.",
+  "categories": [
+    "colour",
+    "postproduction",
+    "quality control"
+  ],
+  "dimensions": [
+    "HDR",
+    "SDR",
+    "tone mapping",
+    "shot adjacency"
+  ],
+  "knowledge": {
+    "shotChecks": [
+      "Pick the intended point of attention per shot and one secondary highlight with potential to rival it.",
+      "Compare both displays using the correct transform and viewing target. Review in context and check dark-to-bright cuts as well as isolated shots.",
+      "Identify warnings: reflection seems self-lit, a sky matte boundary appears, dark source detail disappears, subtitles or UI highlights distract.",
+      "If the required output supports shot-level trims, adapt the offending zone while preserving the approved master. Keep trim state separate from original intent and log the affected shot."
+    ],
+    "displayCheck": "Use scopes alongside a suitable characterized monitoring setup; do not infer viewer experience from an unverified display or a tone-mapped screenshot.",
+    "acceptance": "The intended cue remains clear in both deliveries; differences may be visible but should not reverse the scene's priorities."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.televisual.com/news/how-to-grade-in-hdr_bid-1010/",
+      "medium": "firsthand colourist interview",
+      "notes": "Asa Shoul describes changed visibility and distraction risk in HDR.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://professional.dolby.com/content-creation/dolby-vision-for-content-creators",
+      "medium": "Dolby professional mastering documentation",
+      "notes": "Documents HDR master, automatic shot analysis and adjustable artistic trims to a lesser target for its workflow.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Dolby documents a mapping and shot-level trim workflow; the Oasis colourist provides examples of creative issues a wider display range can expose.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use focal hierarchy and the ease of following adjacent shots as quality gates before accepting a delivery trim.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-OASIS-HDR-HIGHLIGHT-INTENT",
+    "REF-LION-MIXED-SOURCE-GRADE",
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original interior and exterior clips with a deliberate bright-to-dark cut. Compare automatic mapping with a locally authored variant and record first-look tests, caption readability and any key edges or reflection changes, under confirmed viewing conditions.",
+  "limitations": [
+    "No licensed tools acquired or local grade verified. Delivery specs and display profiles depend on the accepted project and outlet; no fixed luminance values prescribed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

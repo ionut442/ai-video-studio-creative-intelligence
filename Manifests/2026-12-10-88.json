@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-88",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-OASIS-HDR-HIGHLIGHT-INTENT",
+      "type": "reference",
+      "path": "References/REF-OASIS-HDR-HIGHLIGHT-INTENT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-HDR-SDR-FOCAL-HIERARCHY",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-HDR-SDR-FOCAL-HIERARCHY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-88.json",
+  "schema": "Schemas/record.schema.json"
+}

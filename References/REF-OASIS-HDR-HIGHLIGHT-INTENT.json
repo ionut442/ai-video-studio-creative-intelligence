@@ -1,0 +1,59 @@
+{
+  "id": "REF-OASIS-HDR-HIGHLIGHT-INTENT",
+  "recordType": "reference",
+  "title": "Oasis — HDR reveals distractions as well as useful detail",
+  "summary": "Colourist Asa Shoul describes a grade that required rechecking sky composite boundaries, previously inconspicuous lights and the relative brightness of an actor and background practicals.",
+  "categories": [
+    "colour",
+    "postproduction",
+    "film reference"
+  ],
+  "dimensions": [
+    "HDR",
+    "highlight hierarchy",
+    "sky composite",
+    "trim review"
+  ],
+  "knowledge": {
+    "change": "In his account, the greater visibility of some lights and composite edges required creative attention rather than just accepting additional detail.",
+    "editorialRisk": "A brighter window or reflective surface can take attention from a performance. A reflection may read as if it emits light when pushed.",
+    "contrast": "Keep both the intended gain, such as a nuanced sunrise, and the failure case, such as an inward-looking character losing priority to a practical."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.televisual.com/news/how-to-grade-in-hdr_bid-1010/",
+      "medium": "firsthand colourist interview within trade article",
+      "notes": "Oasis section: Asa Shoul names key edges, background lights and the relative prominence of highlights.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Shoul reports seeing lamps and lights not visible in the SDR grade and needing to refine composited sky edges.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check what becomes newly noticeable when moving into the wider display range; visibility is not inherently a benefit.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-HDR-SDR-FOCAL-HIERARCHY",
+    "REF-LION-MIXED-SOURCE-GRADE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Grade an original interior with a bright window and an actor. Compare actor-first and window-first variants and ask where viewers looked first, in intended HDR and SDR monitoring.",
+  "limitations": [
+    "Primary interview only; no HDR footage, scope values or deliverables inspected. The HDR/SDR setup in this historical article is not a current platform spec."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

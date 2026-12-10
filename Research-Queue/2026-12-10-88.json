@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-88",
+  "queue": [
+    {
+      "id": "Q-20261210-88-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-OASIS-HDR-HIGHLIGHT-INTENT"
+      ],
+      "reason": "Maker testimony is not a measured HDR/SDR comparison.",
+      "completionEvidence": "Authorized delivery variants with identified display conditions, version, exact cue and description."
+    },
+    {
+      "id": "Q-20261210-88-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-HDR-SDR-FOCAL-HIERARCHY"
+      ],
+      "reason": "No output comparison completed on verified monitoring.",
+      "completionEvidence": "Original shots, correctly signaled outputs and reviewer notes on hierarchy, cut brightness and overlay readability."
+    }
+  ]
+}
