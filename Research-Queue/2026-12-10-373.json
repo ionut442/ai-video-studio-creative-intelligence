@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-373",
+  "queue": [
+    {
+      "id": "Q-20261210-373-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHECK-SHARED-ROWS-BEFORE-DUAL-PROJECTION-TYPE",
+        "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME"
+      ],
+      "reason": "Render target-engine dual projection from rights-cleared original symbols, including mirrored angle and mid-phase action.",
+      "completionEvidence": "Show actual shaded readback, labeled poses and smallest intended view."
+    }
+  ]
+}

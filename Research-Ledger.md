@@ -2249,3 +2249,9 @@
 - Added 2 candidates and improved 0. Library total: 662 unique records.
 - Four public motion-poster times directly sampled for the 59th edition plus layout/poster art observed; contrasted with the maker-documented typographic system of the 60th. No audio or continuous viewing claim.
 - [Batch manifest](Manifests/2026-12-10-372.json) · [Local validation queue](Research-Queue/2026-12-10-372.json)
+
+## CI-20261210-373 · 2026-12-10 · Test two-view silhouette feasibility before adding texture
+
+- Added 1 candidate and improved 1. Library total: 663 unique records.
+- Original orthographic voxel and PNG proof distinguished compatible height support from a plausible baseline shift that deletes parts of both views. The method is independent of the referenced Golden Horse poster.
+- [Batch manifest](Manifests/2026-12-10-373.json) · [Local validation queue](Research-Queue/2026-12-10-373.json)

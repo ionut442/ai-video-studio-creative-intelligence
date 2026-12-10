@@ -35,7 +35,8 @@
         "observation": "The central worn surface is prominent again, with part of lower orange wording outside the left frame edge within this state."
       }
     ],
-    "transfer": "Use source and destination read poses for graphics, then insert a controlled interval where surface and foreshortening become the story. Protect essential information on a separately shaped reading layer."
+    "transfer": "Use source and destination read poses for graphics, then insert a controlled interval where surface and foreshortening become the story. Protect essential information on a separately shaped reading layer.",
+    "independentBenchTest": "The linked original two-mask experiment tests one abstract way of deriving two directional silhouettes. It is not evidence that Bito used this algorithm, orthographic rendering or the bench shape geometry."
   },
   "sources": [
     {
@@ -109,7 +110,8 @@
   "relatedIds": [
     "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
     "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
-    "TEC-TITLE-MATERIAL-FROM-STORY"
+    "TEC-TITLE-MATERIAL-FROM-STORY",
+    "TEC-CHECK-SHARED-ROWS-BEFORE-DUAL-PROJECTION-TYPE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Create a brand-neutral glyph-like cross section from two original abstract forms. Sketch two orthogonal intended projections and a mid-angle surface before modeling. Compare under even lighting and then with your own marked surfaces; keep required reading copy independent in the held final layout.",
@@ -121,5 +123,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

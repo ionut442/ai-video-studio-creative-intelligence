@@ -1,0 +1,77 @@
+{
+  "id": "TEC-CHECK-SHARED-ROWS-BEFORE-DUAL-PROJECTION-TYPE",
+  "recordType": "technique",
+  "title": "Test shared rows before shaping an object with two readable silhouettes",
+  "summary": "A two-direction original raster/voxel test gives exact silhouettes only when intended front and side views have compatible occupied rows. Repositioning one mark caused substantial loss without changing its own pixel count.",
+  "categories": [
+    "motion design",
+    "typography",
+    "3D preflight"
+  ],
+  "dimensions": [
+    "orthographic silhouettes",
+    "compatible row support",
+    "turntable staging",
+    "negative controls"
+  ],
+  "knowledge": {
+    "model": "For two orthographic masks A[y,x] and B[y,z] sharing vertical y, choose logical voxel occupancy V[y,x,z]=A[y,x] AND B[y,z]. Project by OR along z for front and along x for side. When one given row is blank in one view, V is blank there and cannot produce ink in the other view. Assumes fixed scale, ideal camera axes, binary opacity and unrestricted construction; no guarantee geometry is connected or visually credible.",
+    "fixture": "56×56 masks of original simple F- and L-like silhouettes. Both positive masks occupy y=8…41 and contain 484/336 pixels. Verify endpoint masks and one projected 45° intermediate in PNG readback. Negative repeats with the L-like mask translated six rows down; both authored mask areas remain identical to the positive case.",
+    "measured": "Matched rows yield 3828 occupied voxels, zero endpoint pixel differences, and 548 lit pixels in the independently projected halfway mask. Shifted negative has 12 row-support mismatches, 1788 voxels, 186 front and 168 side desired pixels lost; 296 halfway pixels. Midpoint count is a diagnostic only.",
+    "decision": "Check compatible vertical support and scale before beveling or texturing. Preserve a clear reading label independent of the spinning object. If a necessary row cannot align, choose a composition with separate elements, animated cover, changes in projection, or abandon the shared object rather than hide missing glyphs."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.blender.org/manual/en/3.3/render/cameras.html",
+      "accessed": "2026-12-10",
+      "medium": "official orthographic camera documentation",
+      "notes": "Parallel projection behavior; Blender wasn't used in the test."
+    },
+    {
+      "id": "S2",
+      "url": "https://bito.tv/work/10/The-59th-Golden-Horse-Awards-Visual-Design",
+      "accessed": "2026-12-10",
+      "medium": "maker case study",
+      "notes": "Creative motivation for exploring two readable states; not evidence of this workflow."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+      "accessed": "2026-12-10",
+      "medium": "official raster I/O documentation",
+      "notes": "Original axes and mask areas calculated independently with NumPy and verified by PNG readback."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded masks reproduced both authored endpoints exactly for compatible rows; offsetting one mask by six rows changed projected endpoint coverage by 186 and 168 pixels despite unchanged source mask areas.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use plain front/side cameras and reversible typography guards before choosing texture, mid-angle composition and live motion timings.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up two original marks at target scale; overlay endpoints, compare angle 45, and decide whether true volume or a timed graphic handoff best protects the marks. In Blender or current renderer test mirrored read direction, backface and resolution. A recognition test by native readers is mandatory if actual letterforms carry meaning.",
+  "limitations": [
+    "Original numerical mask projection only; no native wordmarks, Blender render, lighting, manufacturability, full audiovisual review or physical viewing angles tested.",
+    "Voxel/raster model does not reconstruct the reference project or establish its camera method."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

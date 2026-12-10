@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-373",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CHECK-SHARED-ROWS-BEFORE-DUAL-PROJECTION-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CHECK-SHARED-ROWS-BEFORE-DUAL-PROJECTION-TYPE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+      "type": "reference",
+      "path": "References/REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME"
+  ],
+  "queue": "Research-Queue/2026-12-10-373.json",
+  "schema": "Schemas/record.schema.json"
+}
