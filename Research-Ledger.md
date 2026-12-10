@@ -1697,3 +1697,9 @@
 - Added 0 candidates and improved 1. Library total: 549 unique records.
 - Three original synthetic conditions measured; no playback, loudness preference or audibility claim.
 - [Batch manifest](Manifests/2026-12-10-280.json) · [Local validation queue](Research-Queue/2026-12-10-280.json)
+
+## CI-20261210-281 · 2026-12-10 · Qash storyboard craft: separate camera direction, stage geography and polish
+
+- Added 1 candidate and improved 0. Library total: 550 unique records.
+- Firsthand artist account and workshop profile; original harmless crew handoff exercise.
+- [Batch manifest](Manifests/2026-12-10-281.json) · [Local validation queue](Research-Queue/2026-12-10-281.json)

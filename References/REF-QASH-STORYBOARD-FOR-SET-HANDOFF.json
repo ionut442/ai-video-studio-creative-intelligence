@@ -1,0 +1,68 @@
+{
+  "id": "REF-QASH-STORYBOARD-FOR-SET-HANDOFF",
+  "recordType": "reference",
+  "title": "Qash storyboard artist: communicate camera intent without comic exaggeration",
+  "summary": "Alibek Kozhageldiyev distinguishes the worked-up comic panel from a practical film board: positions, surroundings, and whether or how the camera moves make the next person’s task clear.",
+  "categories": [
+    "Cinematography",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "previsualization",
+    "hand-off",
+    "floor plan to frame"
+  ],
+  "knowledge": {
+    "documented": "Kozhageldiyev says the board is a shared crew memo and that he discarded some comic-book exaggerations when moving to film boards. He favors stating who is where, what is behind them and moving or not moving the camera. Go Viral lists him as storyboard artist and names Qas among his credits.",
+    "transfer": "Use floor plans for spatial constraints and separate story panels for an audience-visible change. Keep the first pass sparse enough that camera, edit and design can flag contradictions. Add detailed texture only when it affects the shot decision.",
+    "pitfall": "A beautifully rendered board can conceal unclear lens direction or whether a reveal depends on camera, performer or background motion."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://en.qazmonitor.com/people/1459/behind-the-scenes-interview-with-storyboard-artist-for-qash-and-yenliks-mv?amp=1",
+      "accessed": "2026-12-10",
+      "medium": "firsthand storyboard artist interview",
+      "notes": "Defines staff communication, position, background and motion information."
+    },
+    {
+      "id": "S2",
+      "url": "https://goviral.kz/en/member/alibek-kozhageldiev",
+      "accessed": "2026-12-10",
+      "medium": "public workshop collaborator profile",
+      "notes": "Confirms storyboarding role and Qas association."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The storyboard artist distinguishes practical cinematic blocking information from embellishment appropriate to comics.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Panel and floor-plan jobs should be reviewed independently before detail makes changes expensive.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-BLOCKING-PERSPECTIVE-AB",
+    "TEC-REHEARSE-BLOCKING-IN-LAYERS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Using objects on an owned tabletop, sketch starting pose, reveal and hold with a direction arrow on a top-down sketch. Give the handoff to a collaborator without narration. Ask them to predict which element moves, what is first visible and whether the two views imply the same geography. Revise unclear boards instead of over-rendering them.",
+  "limitations": [
+    "Written account and credited profile, no original boards, footage, timing or topic reenactment."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-281",
+  "queue": [
+    {
+      "id": "Q-20261210-281-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-QASH-STORYBOARD-FOR-SET-HANDOFF"
+      ],
+      "reason": "Check whether another operator understands a minimal board and companion plan.",
+      "completionEvidence": "Unprompted reconstruction of movement, camera and reveal with one correction if needed."
+    }
+  ]
+}
