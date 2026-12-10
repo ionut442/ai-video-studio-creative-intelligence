@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 44,
+  "total": 45,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1552,6 +1552,43 @@
         "https://graphika2025.webflow.io/about",
         "https://cookie.studio/job/graphika-manila/",
         "https://statedesign.tv/work/graphika-manila/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "film-foundation-world-cinema-restoration",
+      "name": "The Film Foundation World Cinema Project catalogue",
+      "url": "https://www.film-foundation.org/world-cinema",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "international film restoration",
+        "colour reference",
+        "archival production credits",
+        "print and sound elements"
+      ],
+      "contentCategories": "Public restoration notes, institutional collaborators, production credits, version history and material descriptions.",
+      "searchAndFilters": "Browse by title, country or director and across results pages; no API verified.",
+      "productionCredits": "Read the specific dated restoration entry and distinguish original crew, lab, archives and restoration partners.",
+      "writtenEvidence": "Reviewed Maynila and Insiang notes plus the site's Terms of Use.",
+      "visualEvidence": "No film or restoration images sampled for this entry.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official catalogue API substantiated through targeted search."
+      },
+      "access": "Public project metadata only; no screening access, file delivery or archival request used.",
+      "licensing": "Terms state limited uses for site material; do not reproduce the materials, and do not infer rights in underlying films. Original analysis and bibliographic links only.",
+      "researchValue": "Find examples with specific distinctions between surviving elements, grading references, repairs and substitution.",
+      "limitations": "Restoration notes describe project procedure, not a way to acquire media or independently verify version parity.",
+      "evidenceUrls": [
+        "https://www.film-foundation.org/world-cinema?page=5&sortBy=country&sortOrder=1",
+        "https://www.film-foundation.org/world-cinema?page=4&sortBy=director&sortOrder=1",
+        "https://www.film-foundation.org/terms-of-use",
+        "https://ilcinemaritrovato.it/en/film/insiang/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

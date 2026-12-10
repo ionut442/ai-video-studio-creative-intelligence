@@ -1,0 +1,82 @@
+{
+  "id": "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+  "recordType": "reference",
+  "title": "Two Brocka restorations: a print can guide colour or supply replacement frames",
+  "summary": "Restoration partners document distinct print roles in Manila in the Claws of Light and Insiang. Label the role before drawing conclusions about a display image or grade.",
+  "categories": [
+    "Colour",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "film restoration",
+    "archive provenance",
+    "reference grading"
+  ],
+  "knowledge": {
+    "manila": "Original negatives supplied the restoration’s main source; the catalog reports colour decay and cinematographer Mike De Leon working with an approved positive print as a grading reference.",
+    "insiang": "The catalog reports that a positive print at BFI supplied two substitutions where the available negative elements were too damaged. That is a replacement role, not just a guide.",
+    "soundBoundary": "The project separately describes hard-to-remove optical recording issues in Insiang; a picture source substitution is not evidence that the audio was also replaced."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.film-foundation.org/world-cinema?page=5&sortBy=country&sortOrder=1",
+      "accessed": "2026-12-10",
+      "medium": "World Cinema Project first-party catalogue",
+      "notes": "Identifies the Insiang replacement-print role and Maynila restoration entry."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.film-foundation.org/world-cinema?page=4&sortBy=director&sortOrder=1",
+      "accessed": "2026-12-10",
+      "medium": "World Cinema Project first-party restoration note",
+      "notes": "Maynila’s color decay and Mike De Leon’s reference-print supervision."
+    },
+    {
+      "id": "S3",
+      "url": "https://ilcinemaritrovato.it/en/film/insiang/",
+      "accessed": "2026-12-10",
+      "medium": "restoration festival/lab partner film page",
+      "notes": "Records institutional restoration credit and describes element handling."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Maynila restoration used a positive print as a reference during restoration grading.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Insiang restoration used a 35 mm positive print for a small number of documented picture substitutions.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Matching similar-looking grain or color doesn't replace logging which elements supplied actual frames.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+    "PLB-ARCHIVE-RIGHTS-STATUS-AND-EDIT-FALLBACK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original generated or owned footage, not motion picture scans. Make an artificial damaged interval, a reference export and a separate replacement picture version. Keep every replacement frame and grading reference explicitly identified.",
+  "limitations": [
+    "Written project descriptions only; no footage, sound, original film elements or before/after comparison inspected. No unlicensed material used."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-225",
+  "queue": [
+    {
+      "id": "Q-20261210-225-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+        "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG"
+      ],
+      "reason": "Track what supplies a frame versus what guides grading.",
+      "completionEvidence": "Owned fixture, frame-level map and independently identified color reference."
+    }
+  ]
+}

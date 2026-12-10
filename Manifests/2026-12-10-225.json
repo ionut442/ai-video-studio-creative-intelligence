@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-225",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+      "type": "reference",
+      "path": "References/REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+      "type": "playbook",
+      "path": "Playbooks/PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-225.json",
+  "schema": "Schemas/record.schema.json"
+}

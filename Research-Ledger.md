@@ -1361,3 +1361,9 @@
 - Added 2 candidates and improved 0. Library total: 479 unique records.
 - Read two Filipino filmmaker interviews and indexed festival credits. Added an original performance-anchored sound comparison without playback claims.
 - [Batch manifest](Manifests/2026-12-10-224.json) · [Local validation queue](Research-Queue/2026-12-10-224.json)
+
+## CI-20261210-225 · 2026-12-10 · Brocka restoration: separate a grading reference from replacement picture
+
+- Added 2 candidates and improved 0. Library total: 481 unique records.
+- Compared two production restoration accounts and verified a new specialist catalogue, with written evidence only and no reproduction of archive material.
+- [Batch manifest](Manifests/2026-12-10-225.json) · [Local validation queue](Research-Queue/2026-12-10-225.json)

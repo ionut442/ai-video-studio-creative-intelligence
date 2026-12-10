@@ -1,0 +1,77 @@
+{
+  "id": "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+  "recordType": "playbook",
+  "title": "Log whether each restoration element was a frame source, reference or repair aid",
+  "summary": "An archive project can draw from multiple holdings and tools; keep a frame-level or interval-level source map separate from subjective judgements about how closely they match.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "restoration",
+    "picture/sound provenance",
+    "review QA"
+  ],
+  "knowledge": {
+    "map": [
+      "Declare original capture/scan, viewing reference, substitute image, repair-only input, and independent audio source as distinct roles.",
+      "Log first and last used frame in the agreed timebase, acquisition/version, file identity, scope of source permission, edit reason and reviewer.",
+      "Build a review proof for the frames around the transition and compare under one display rendering without pretending different sources share identical texture."
+    ],
+    "gate": "Do not remove a temporal or narrative discontinuity only because a cosmetic tool can interpolate it. Keep an untreated reference and label any synthetic repair separately.",
+    "review": "Review picture substitution without music or added texture first; review sound separately to verify sync/identity and that a visual repair did not justify a source swap."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.film-foundation.org/world-cinema?page=5&sortBy=country&sortOrder=1",
+      "accessed": "2026-12-10",
+      "medium": "World Cinema Project first-party catalogue",
+      "notes": "Identifies the Insiang replacement-print role and Maynila restoration entry."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.film-foundation.org/world-cinema?page=4&sortBy=director&sortOrder=1",
+      "accessed": "2026-12-10",
+      "medium": "World Cinema Project first-party restoration note",
+      "notes": "Maynila’s color decay and Mike De Leon’s reference-print supervision."
+    },
+    {
+      "id": "S3",
+      "url": "https://ilcinemaritrovato.it/en/film/insiang/",
+      "accessed": "2026-12-10",
+      "medium": "restoration festival/lab partner film page",
+      "notes": "Records institutional restoration credit and describes element handling."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The documented restorations use positive prints for materially different jobs.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An interval-level source map preserves restoration intent even when the final grade masks an obvious boundary.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+    "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a harmless synthetic two-source example. Replace a visibly broken interval with a legitimate matched export and save a separate color reference; verify exact frame IDs and that source authorship survives cutdown.",
+  "limitations": [
+    "Exercise not run and not advice to alter historical source artefacts. Do not copy film images or recordings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
