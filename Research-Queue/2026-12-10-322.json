@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-322",
+  "queue": [
+    {
+      "id": "Q-20261210-322-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
+        "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+      ],
+      "reason": "Source-grounded style synthesis only.",
+      "completionEvidence": "Render same-framing props-before-and-after with a held light relationship and optional explicit time cue; ask unprimed viewers separately about action, emotion and order."
+    }
+  ]
+}

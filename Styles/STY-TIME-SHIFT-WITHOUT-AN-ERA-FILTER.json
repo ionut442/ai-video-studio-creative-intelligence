@@ -1,0 +1,100 @@
+{
+  "id": "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
+  "recordType": "style",
+  "title": "Time shift without an era filter",
+  "summary": "Allow past and present to share the same visual world while changing one relationship the viewer can read: access, prop state, gesture or viewpoint.",
+  "categories": [
+    "creative style",
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "temporal inference",
+    "emotional continuity",
+    "stable spatial or light anchor"
+  ],
+  "knowledge": {
+    "invariants": [
+      "Carry one stable feature across the threshold: light direction or softness, second subject's position, or one exact vantage.",
+      "Modify a narratively meaningful feature rather than tinting every image in one branch.",
+      "Make a later clarity cue available where comprehension matters; avoid leaving critical factual time ambiguous."
+    ],
+    "parameterChoices": [
+      {
+        "mode": "spatial address",
+        "stable": "viewpoint",
+        "change": "which person occupies it or what that viewpoint now knows"
+      },
+      {
+        "mode": "shared light",
+        "stable": "light relationship",
+        "change": "one distinctive prop or gesture"
+      },
+      {
+        "mode": "performance recollection",
+        "stable": "recognizable exchanged action",
+        "change": "emphasis or one response chosen to mark subjectivity"
+      }
+    ],
+    "decision": "If a viewer cannot tell either what changed or whose experience they entered, strengthen the chosen seam with one visible beat or caption and retest. Grade splits are an optional fallback, not proof of clarity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.avclub.com/celine-sciamma-petite-maman-interview-writer-director-1848812996",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Sciamma describes shared objects across eras and light as continuity."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cinematography.world/qa-with-dp-claire-mathon-afc-about-the-spellbinding-petite-maman/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Mathon discusses common era and production design."
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.frame.io/2022/03/16/art-of-the-cut-kogonada-on-after-yang/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director/editor interview",
+      "notes": "Kogonada distinguishes memory viewpoint continuity, performance variant, and other visual transitions."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "One case maintains shared spatial and temporal materials; the other describes returning to a recorded spatial perspective and varying the remembered performance.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable visual syntax can support intentional time ambiguity without making character stakes ambiguous; measure the two readings separately.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+    "REF-AFTER-YANG-SHARED-VIEWPOINT-MEMORY",
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a neutral short in which a desk arrangement is seen before and after a concert ticket is used. Change one item and repeat the same light and camera position; compare reversal order, a visual-era filter and a one-line time cue. Ask viewers what changed and separately which moment came first.",
+  "limitations": [
+    "Original style taxonomy and hypothetical edit; neither cited film was directly played for this record.",
+    "Do not use implicit era cues alone for instructional, documentary or forensic chronology."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

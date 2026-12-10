@@ -23,7 +23,8 @@
     ],
     "decision": "Choose capture for changes requiring real directionality, reflections or shadow geometry; select grading for approved tonal relationships that do not require inferred geometry. Keep both roles in the production note.",
     "qa": "Compare under same output; preserve important skin and product detail; prevent double transforms and document unknown reference causes.",
-    "multiSceneControl": "For a second preproduction proof, keep a location-derived neutral anchor across three story cards and vary a single costume accent, shadow relationship or colour range on each pass. Screen random cards before screening story order; if shared place no longer reads, use less drift before attempting a technical grade fix."
+    "multiSceneControl": "For a second preproduction proof, keep a location-derived neutral anchor across three story cards and vary a single costume accent, shadow relationship or colour range on each pass. Screen random cards before screening story order; if shared place no longer reads, use less drift before attempting a technical grade fix.",
+    "timeShiftControl": "For adjacent environments, name the continuity feature that travels between them. Specify separately the time-and-place clue (if any) that changes. Test one matched-light version before using different grades for each branch. The goal can be stable emotional continuity even when exact chronology is not immediately disclosed."
   },
   "sources": [
     {
@@ -60,6 +61,13 @@
       "accessed": "2026-12-10",
       "medium": "cinematographer-authored case article",
       "notes": "Location-based chromatic structure across acts and restrained separation for dream imagery."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.avclub.com/celine-sciamma-petite-maman-interview-writer-director-1848812996",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Sciamma describes filming exteriors first as a light reference for studio work and seeking continuity across times."
     }
   ],
   "observations": [
@@ -92,7 +100,9 @@
     "TEC-LOOK-CAUSE-LEDGER",
     "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
     "RES-ACES-RGC-REVIEW",
-    "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE"
+    "REF-BIRDS-OF-PASSAGE-LOCATION-PALETTE-AND-ACT-RANGE",
+    "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
+    "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
   "implementation": "Use a single controlled scene to compare choices made during lighting/capture, technical transform changes, and intentional grading.",
@@ -103,5 +113,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 2
+  "version": 3
 }

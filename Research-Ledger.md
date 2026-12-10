@@ -1943,3 +1943,9 @@
 - Added 0 candidates and improved 1. Library total: 592 unique records.
 - Added three directly inspected stills while distinguishing documented continuity from unverified inter-shot exposure or timing.
 - [Batch manifest](Manifests/2026-12-10-321.json) · [Local validation queue](Research-Queue/2026-12-10-321.json)
+
+## CI-20261210-322 · 2026-12-10 · Turn subtle time changes into a reusable style choice
+
+- Added 1 candidate and improved 1. Library total: 593 unique records.
+- Linked two differentiated director workflows to a production comparison that separates orientation, emotion and chronology.
+- [Batch manifest](Manifests/2026-12-10-322.json) · [Local validation queue](Research-Queue/2026-12-10-322.json)

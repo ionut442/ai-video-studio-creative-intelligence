@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-322",
+  "updated": "2026-12-10",
+  "counts": {
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER",
+      "type": "style",
+      "path": "Styles/STY-TIME-SHIFT-WITHOUT-AN-ERA-FILTER.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CINEMATOGRAPHY-LOOK-PREPRO.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+  ],
+  "queue": "Research-Queue/2026-12-10-322.json",
+  "schema": "Schemas/record.schema.json"
+}
