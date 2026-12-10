@@ -785,3 +785,9 @@
 - Added 0 candidates and improved 2. Library total: 329 unique records.
 - Improved two linked records: documented the direction of leads and carries, and clarified how sound-perspective examples can inform without implying an unobserved timing.
 - [Batch manifest](Manifests/2026-12-10-128.json) · [Local validation queue](Research-Queue/2026-12-10-128.json)
+
+## CI-20261210-129 · 2026-12-10 · Archive geometry: separate pixel shape, active image and delivery padding
+
+- Added 1 candidate and improved 0. Library total: 330 unique records.
+- Used Adobe and destination guidance to define visual and metadata checks before reframing. No asset or player configuration changed.
+- [Batch manifest](Manifests/2026-12-10-129.json) · [Local validation queue](Research-Queue/2026-12-10-129.json)

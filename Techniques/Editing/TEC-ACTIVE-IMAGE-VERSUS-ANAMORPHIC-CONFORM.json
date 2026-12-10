@@ -1,0 +1,85 @@
+{
+  "id": "TEC-ACTIVE-IMAGE-VERSUS-ANAMORPHIC-CONFORM",
+  "recordType": "technique",
+  "title": "Diagnose stretched archival footage before you crop its frame",
+  "summary": "Pixel shape, displayed framing and baked-in black border are separate. Verify all three before reframing an archive transfer or making a square-pixel delivery derivative.",
+  "categories": [
+    "editing",
+    "archive workflow",
+    "quality control"
+  ],
+  "dimensions": [
+    "sample aspect ratio",
+    "displayed framing",
+    "active image",
+    "story composition"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "Storage frame is the encoded raster's width and height.",
+      "Pixel or sample aspect ratio specifies how those samples display. A non-square source may appear squashed under square-pixel interpretation.",
+      "Visible picture bounds can be smaller than the encoded raster because of intentional or surplus padding. This is separate from changing pixel shape."
+    ],
+    "workflow": [
+      "Inspect original metadata and a recognized geometric element in context such as a genuinely round form or a known typeface. Avoid diagnosing from an assumed shape alone.",
+      "Compare source interpretation on a duplicate before sizing. If correction is warranted, retain archival original and make a separately identified derivative.",
+      "Confirm the brief for intentional matting or ratio changes. If apparent surplus borders differ by shot, inspect before using any automatic crop and note approved transitions.",
+      "Review the result in intended player and on screen, then confirm title and caption safe areas. A correctly shaped image can still be cropped incorrectly."
+    ],
+    "acceptance": "The transfer preserves the intended proportions and meaningful image area; no unplanned double padding or crop is introduced and the source representation can be recovered."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/intro-to-editing/pixel-aspect-ratio.html",
+      "medium": "Adobe pixel aspect ratio guide",
+      "notes": "Explains why square and non-square video pixels produce different displayed shapes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/34770783673363-Asymmetric-Crop-Detected",
+      "medium": "Netflix partner troubleshooting note",
+      "notes": "Separates active picture detection from the output raster, with manual visual review context.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://support.google.com/youtube/answer/6375112?hl=en-87",
+      "medium": "YouTube creator format guidance",
+      "notes": "Describes avoiding fixed padding in its delivery context, not a universal rule that removes intentional framing.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes pixel proportions; platform guidance distinguishes active picture or packaging from player presentation.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check geometry first and public delivery behavior last, with the original preserved and the intentional crop documented.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM",
+    "TEC-CROP-BUDGET-BY-STORY-BEAT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original circle and typography slate. Create known non-square and padded variants only in a local controlled exercise, then diagnose and recover expected display shape without changing the archival reference.",
+  "limitations": [
+    "No actual transfer, player or automated crop tested. Do not prescribe aspect ratio or masking without the accepted delivery brief and source evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

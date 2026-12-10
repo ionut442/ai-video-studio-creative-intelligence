@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-129",
+  "queue": [
+    {
+      "id": "Q-20261210-129-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ACTIVE-IMAGE-VERSUS-ANAMORPHIC-CONFORM"
+      ],
+      "reason": "No original shape fixture or player review run.",
+      "completionEvidence": "Known-ratio original fixtures with displayed proportions and intended padding independently checked."
+    }
+  ]
+}
