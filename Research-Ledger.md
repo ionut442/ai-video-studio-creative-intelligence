@@ -1529,3 +1529,9 @@
 - Added 2 candidates and improved 0. Library total: 525 unique records.
 - Firsthand interviews and organizer sources, with distinct original proof criteria. No playback or media committed.
 - [Batch manifest](Manifests/2026-12-10-252.json) · [Local validation queue](Research-Queue/2026-12-10-252.json)
+
+## CI-20261210-253 · 2026-12-10 · Istanbul Design Biennial: split programme labels from the viewer’s next action
+
+- Added 1 candidate and improved 0. Library total: 526 unique records.
+- Verified programme text and added one credited festival archive source. No playback claimed.
+- [Batch manifest](Manifests/2026-12-10-253.json) · [Local validation queue](Research-Queue/2026-12-10-253.json)

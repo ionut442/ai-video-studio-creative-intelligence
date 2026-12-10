@@ -1,0 +1,83 @@
+{
+  "id": "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
+  "recordType": "reference",
+  "title": "Istanbul Design Biennial: let programme axes and delivery surfaces do different jobs",
+  "summary": "The fifth biennial site separates what a project is from the perspective it takes and the orientation it uses, while retaining direct routes to watching and activations.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "information architecture",
+    "programme identity",
+    "channel guidance"
+  ],
+  "knowledge": {
+    "documented": "The public English programme exposes three filter families for Section, Perspective and Orientation. The site also offers separate paths to the channel and activations. İKSV credits Studio Maria João Macedo for the graphic identity, and its activity report explains the evolving hybrid programme.",
+    "transfer": "An event teaser can advertise the whole event, but a short standalone listing should lead with entry type, then show enough context to tell a screening from an in-person event.",
+    "model": "Treat event mode, curated collection and theme as distinct fields. Make space for an archived state rather than treating finished content and in-person content as identical."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://empathyrevisited.iksv.org/en/programme",
+      "accessed": "2026-12-10",
+      "medium": "official programme",
+      "notes": "Public filter names, language access and top-level routes."
+    },
+    {
+      "id": "S2",
+      "url": "https://empathyrevisited.iksv.org/en/about",
+      "accessed": "2026-12-10",
+      "medium": "official credits",
+      "notes": "Graphic identity credited to Studio Maria João Macedo."
+    },
+    {
+      "id": "S3",
+      "url": "https://tasarimbienali.iksv.org/i/content/17883_2_5-idb-activity-report.pdf",
+      "accessed": "2026-12-10",
+      "medium": "official activity report",
+      "notes": "Explains distributed formats and the evolving programme."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The programme page separates Section, Perspective and Orientation, while channel and activations are separate routes.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The organizers describe a hybrid, evolving event format rather than one fixed path through a venue.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Short event motion can share the identity without displaying every programme classification at once.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MUXIC-IDENTITY-AND-EVENT-HIERARCHY",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up three brand-neutral listings using the same identity: watch now, visit a site, and browse the archive. Keep visual treatment stable, swap the destination words and optional theme. At the smallest placement and with sound off, ask viewers what the next action is and whether it is available now. Validate that neither colour alone nor a logo supplies the distinction.",
+  "limitations": [
+    "Inspection covered published programme and report text, not interactive behavior, motion, playback or type rendering. No claim that official motion followed this proposed system."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

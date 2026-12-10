@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 48,
+  "total": 49,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1701,6 +1701,44 @@
         "https://romaniandesignweek.ro/bio/vana-animation-studio",
         "https://projects.romaniandesignweek.ro/",
         "https://www.romaniandesignweek.ro/sites/default/files/Termeni_si_conditii.pdf#page=1"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "iksv-film-and-design-festival-archives",
+      "name": "İKSV Istanbul Film Festival and Design Biennial archives",
+      "url": "https://www.iksv.org/en",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Turkish and international cinema",
+        "editorial craft",
+        "design programming",
+        "festival identity"
+      ],
+      "contentCategories": "Public film catalogues, design edition pages, and festival-hosted craft talks and firsthand recollections.",
+      "searchAndFilters": "Browse by edition and use language and programme filters where exposed; no official API verified.",
+      "productionCredits": "Use film and design credits when listed and do not infer roles from general contributors.",
+      "writtenEvidence": "Reviewed official film e-catalogues, festival-hosted Ergürsel recollection, design edition archive and programme metadata.",
+      "visualEvidence": "No project visual verified for this new inventory entry.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official programme or catalogue API verified."
+      },
+      "access": "Public informational pages inspected, no purchases or restricted accounts accessed.",
+      "licensing": "No blanket asset reuse license verified. Use links and original analysis; catalogue reproduction notices can be document-specific.",
+      "researchValue": "Find credited techniques and examples beyond dominant Anglophone archives; pair local context, official programme and direct maker accounts.",
+      "limitations": "Some archive pages depend on interactive rendering, names may differ by language and images do not establish timing.",
+      "evidenceUrls": [
+        "https://film.iksv.org/en/archives/e-catalogues",
+        "https://film.iksv.org/en/news/discovering-the-film-within-a-film-about-ayhan-ergursel",
+        "https://tasarimbienali.iksv.org/en/archive/biennial-archive",
+        "https://empathyrevisited.iksv.org/en/programme"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

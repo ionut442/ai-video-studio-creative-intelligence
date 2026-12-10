@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-253",
+  "queue": [
+    {
+      "id": "Q-20261210-253-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES"
+      ],
+      "reason": "Check whether one design carries three understandable viewer actions.",
+      "completionEvidence": "Three silent prototypes plus small-screen and no-colour role confusion check."
+    }
+  ]
+}
