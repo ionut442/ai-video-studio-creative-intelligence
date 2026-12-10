@@ -1889,3 +1889,9 @@
 - Added 2 candidates and improved 0. Library total: 582 unique records.
 - One directly inspected still per film plus firsthand testimony separates counter-colour protection from intentional physical occlusion.
 - [Batch manifest](Manifests/2026-12-10-312.json) · [Local validation queue](Research-Queue/2026-12-10-312.json)
+
+## CI-20261210-313 · 2026-12-10 · Separate designed silence and imagined voice from documentary testimony
+
+- Added 1 candidate and improved 1. Library total: 583 unique records.
+- Added a Dahomey case grounded in Diop's firsthand testimony and a provenance checkpoint for hybrid editorial handoffs.
+- [Batch manifest](Manifests/2026-12-10-313.json) · [Local validation queue](Research-Queue/2026-12-10-313.json)

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-313",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE",
+      "type": "reference",
+      "path": "References/REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ARCHIVE-SOUND-VERSUS-POV",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ARCHIVE-SOUND-VERSUS-POV.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+  ],
+  "queue": "Research-Queue/2026-12-10-313.json",
+  "schema": "Schemas/record.schema.json"
+}

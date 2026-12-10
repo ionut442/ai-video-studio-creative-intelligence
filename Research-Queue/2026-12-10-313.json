@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-313",
+  "queue": [
+    {
+      "id": "Q-20261210-313-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE",
+        "PLB-ARCHIVE-SOUND-VERSUS-POV"
+      ],
+      "reason": "Source text only, no cue slate or review cut made.",
+      "completionEvidence": "Exercise with an invented neutral object, three track registers, an isolated and annotated cutdown, and review of whether participants can distinguish speaking authority."
+    },
+    {
+      "id": "Q-20261210-313-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE"
+      ],
+      "reason": "No audition or waveform evidence.",
+      "completionEvidence": "If authorized excerpt exists, log one documented sound/voice boundary and description without estimating hidden production parameters."
+    }
+  ]
+}

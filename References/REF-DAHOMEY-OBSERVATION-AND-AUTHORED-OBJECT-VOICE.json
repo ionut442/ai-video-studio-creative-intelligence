@@ -1,0 +1,94 @@
+{
+  "id": "REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE",
+  "recordType": "reference",
+  "title": "Dahomey: researched observation, designed silence, and authored voice are different registers",
+  "summary": "Mati Diop distinguishes reconstructed silence, newly authored voiced passages and a facilitated live discussion. The movie can move among them without those recordings serving as the same kind of testimony.",
+  "categories": [
+    "documentary editing",
+    "sound design",
+    "narration"
+  ],
+  "dimensions": [
+    "provenance by register",
+    "written voice after edit",
+    "designed silence"
+  ],
+  "knowledge": {
+    "workflow": "The director says the object voice sections already had distinct editorial roles before Makenzy Orcel wrote into the footage. The written passages were adapted to the cut, translated, recorded using varied voices and given a designed texture.",
+    "documentaryBoundary": "Live participant opinion is its own register even when the filmmaker arranged and covered the discussion. Recreated silence is different from silence in the production recording. Keep these contexts intact across editing and subtitling.",
+    "localProof": "Use an original invented object with a neutral imagined narrator. Keep media IDs for observed action, recorded sound, designed silence/proximity and performer narration. Try a version with and without a short contextual speaker indication and test if the source remains understood on mute or after a cutdown."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://dahomey.lefilm.co/more/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview on film site",
+      "notes": "Diop talks through silence reconstruction, the timed writing handoff, recording and mix texture, and the university discussion."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmsdulosange.com/wp-content/uploads/sites/2/2024/02/Press-kit-DAHOMEY-english.pdf#page=10",
+      "accessed": "2026-12-10",
+      "medium": "distributor press kit, English director interview",
+      "notes": "Firsthand testimony for audible silence and imagined voice; credit and language context."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.idfa.nl/en/film/6937125c-9c63-4d1c-878f-42e72b1d3c2a/dahomey/",
+      "accessed": "2026-12-10",
+      "medium": "official festival program",
+      "notes": "Verifies broad hybrid framing and sound credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The director says she and Nicolas Becker and Cyril Holtz recreated the artifacts' silence in editing and mixing before turning to their imagined internal voice.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Diop says the editing positions for the voiced scenes were established before Orcel wrote; she adapted the text to the film's rhythm and describes a translated, recorded, designed voice texture built from varied performers.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Diop separately describes convening a discussion to let participants speak from different firsthand positions, with coverage for speech and listening.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve the line between archival or observed voices, authored object narration, and reconstructed ambience in the editorial ledger and review exports.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-ARCHIVE-SOUND-VERSUS-POV",
+    "TEC-ARCHIVE-SOUND-PROVENANCE",
+    "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original nonhistorical film about moving a sculpture you made, mark each sound cue as documented production, recreated environment, authored subjective voice or music. Preserve provenance in cue sheet, credits, edit notes and accessible captions where it affects comprehension. Do not impersonate a historical speaker.",
+  "limitations": [
+    "Written firsthand evidence, no listening, timestamps, spectral values, exact voice chain or delivery verified.",
+    "Do not extract voices, reenact cultural practices or present historical or cultural interpretations as facts without the appropriate community context."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
