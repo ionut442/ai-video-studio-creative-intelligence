@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-376",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-TYPESET-VERTICAL-HAN-INSTEAD-OF-ROTATING-A-TITLE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TYPESET-VERTICAL-HAN-INSTEAD-OF-ROTATING-A-TITLE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
+      "type": "reference",
+      "path": "References/REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID"
+  ],
+  "queue": "Research-Queue/2026-12-10-376.json",
+  "schema": "Schemas/record.schema.json"
+}

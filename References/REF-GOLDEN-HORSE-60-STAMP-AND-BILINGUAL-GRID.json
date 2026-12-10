@@ -17,7 +17,8 @@
   "knowledge": {
     "documented": "Bito developed a consistent identity for four program facets, including a seal-inspired open-and-stamp motion described in its case study. Layouts reference vertical Chinese and horizontal English used in classic Chinese film posters, while the festival poster's art is separately credited and licensed to the project from Paul Chiang.",
     "observed": "The published design grid plate shows two rows of event communication panels in several colors. Some Chinese title blocks run vertically or wrap as short blocks whereas English text alternates between headline and smaller bottom/side labels. Shared grid lines are visible; formats and script roles are not forced into one shape.",
-    "contrast": "Golden Horse 59 uses an individual dimensional transition as spectacle. Golden Horse 60 describes a repeatable motion signature and adaptable typographic behavior. Don't reduce identity continuity to repeating a cut or copying a culturally grounded seal gesture."
+    "contrast": "Golden Horse 59 uses an individual dimensional transition as spectacle. Golden Horse 60 describes a repeatable motion signature and adaptable typographic behavior. Don't reduce identity continuity to repeating a cut or copying a culturally grounded seal gesture.",
+    "independentVerticalTest": "The linked original Noto CJK masks distinguish a true top-to-bottom run from simply rotating a horizontal render. This engine test is not a reconstruction of Bito's typography."
   },
   "sources": [
     {
@@ -59,7 +60,8 @@
   "relatedIds": [
     "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
     "REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES",
-    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-TYPESET-VERTICAL-HAN-INSTEAD-OF-ROTATING-A-TITLE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "For an original bilingual program, place headline, date and action roles independently. Have a native reviewer test punctuation/read order at actual dimensions, then build a short independent signature not required for understanding logistics. Protect list and CTA against real output crops.",
@@ -71,5 +73,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

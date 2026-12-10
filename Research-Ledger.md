@@ -2267,3 +2267,9 @@
 - Added 2 candidates and improved 0. Library total: 666 unique records.
 - Compared newer and older primary perception studies and converted their scoped distinctions into an original editorial review technique. No new audience experiment or historical playback claimed.
 - [Batch manifest](Manifests/2026-12-10-375.json) · [Local validation queue](Research-Queue/2026-12-10-375.json)
+
+## CI-20261210-376 · 2026-12-10 · Compare upright vertical type with a rotated horizontal raster
+
+- Added 1 candidate and improved 1. Library total: 667 unique records.
+- Noto Sans and Serif CJK TC original masks retain tested Han orientation and change punctuation/metrics under real top-to-bottom shaping. CSS and production rendering remain separately queued.
+- [Batch manifest](Manifests/2026-12-10-376.json) · [Local validation queue](Research-Queue/2026-12-10-376.json)

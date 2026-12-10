@@ -1,0 +1,90 @@
+{
+  "id": "TEC-TYPESET-VERTICAL-HAN-INSTEAD-OF-ROTATING-A-TITLE",
+  "recordType": "technique",
+  "title": "Typeset a vertical Han title rather than rotating a horizontal text layer",
+  "summary": "In two Noto CJK Traditional Chinese faces, top-to-bottom layout kept a test ideograph upright and produced a distinct fullwidth bracket form. Rotating a horizontal raster matched neither behavior.",
+  "categories": [
+    "kinetic typography",
+    "localization",
+    "render validation"
+  ],
+  "dimensions": [
+    "vertical layout",
+    "upright ideographs",
+    "punctuation substitution",
+    "mixed script orientation"
+  ],
+  "knowledge": {
+    "distinguish": "The baseline direction, order of vertical columns, and orientation of individual glyph units are separate decisions. Unicode defines defaults and CSS mixed vs upright styles; vertical typesetting should be performed by an engine supporting the desired conventions, not a 90° group transform.",
+    "fixture": "Pillow 13 RAQM, Noto Sans and Noto Serif CJK TC Regular (collection index 3), 48 px, language zh-Hant. Normalize each ink bbox; compare ltr, direct ttb and ltr raster rotated 90° clockwise. Test 馬, fullwidth open paren （, Latin A, and the original mixed string 電影節（A12）.",
+    "results": "Both vertical 馬 masks matched upright horizontal glyph bytes exactly, but not rotated. Vertical paren differed from both: Sans vertical 46×14 vs rotated 46×13, Serif 46×15 vs 45×14. Mixed-string vertical/rotated bboxes were 46×348 vs 46×286 for Sans and 46×352 vs 46×291 for Serif. Standalone ttb A stayed upright in this RAQM witness; this is not CSS mixed orientation.",
+    "production": "Author a deliberate vertical Japanese/Traditional Chinese run that chooses whether a short number group stays together and what language-specific punctuation orientation it needs. Keep side labels and horizontal English separately typeset if that's the approved design. Preserve semantic order in editable copy and accessible descriptions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://unicode.org/reports/tr50/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode vertical orientation annex",
+      "notes": "Default character-orientation property does not imply the only permitted typographic representation."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/css-writing-modes/",
+      "accessed": "2026-12-10",
+      "medium": "W3C CSS Writing Modes",
+      "notes": "Differentiates vertical axis and mixed/upright/sideways orientation and supports combined glyph groups in some cases."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-10",
+      "medium": "official rasterizer documentation",
+      "notes": "Direct ttb/ltr RAQM test ran with own sample masks."
+    },
+    {
+      "id": "S4",
+      "url": "https://bito.tv/work/148/The-60th-Golden-Horse-Awards-Branding",
+      "accessed": "2026-12-10",
+      "medium": "designer case study",
+      "notes": "Bito documents vertical Chinese and horizontal English layout relationship, not this font implementation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Unicode and CSS distinguish upright ideographs, transformed punctuation and orientation choices in vertical runs.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Both directly typeset vertical Han masks preserved original upright glyph bytes; transformed bracket and mixed-run boxes did not match a blanket rotation in either font.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Design vertical and horizontal text roles independently; use genuine composition for writing, transforms only for deliberate decorative turns.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
+    "TEC-SUBPIXEL-NAME-MOTION-VERSUS-HELD-EDGE-COVERAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prepare native-reviewed long and short versions with punctuation and a number/Latin acronym. Inspect intact vertical angles and guide layout in target software with font fallback, copyability and right-to-left sequence of columns. Treat robust bounds and actual linguistic legibility as separate acceptance checks.",
+  "limitations": [
+    "Two CJK TC face masks and one engine only; no actual native-reader results, CSS/browser fidelity test, multi-column flow, font license guarantee or commercial campaign usage.",
+    "One orientation witness does not imply all Han glyphs are pixel-identical under these modes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
