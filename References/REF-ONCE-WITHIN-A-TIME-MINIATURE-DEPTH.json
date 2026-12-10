@@ -1,0 +1,80 @@
+{
+  "id": "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH",
+  "recordType": "reference",
+  "title": "Once Within a Time: reference focus to the eventual actor position",
+  "summary": "Practical miniature elements and live action were combined, but the eventual human position could inform focus on a physical model.",
+  "categories": [
+    "cinematography",
+    "experimental film",
+    "visual effects"
+  ],
+  "dimensions": [
+    "miniature compositing",
+    "scale cues",
+    "focus reference"
+  ],
+  "knowledge": {
+    "makers": "Godfrey Reggio, co-director/editor Jon Kane, cinematographer Trish Govoni.",
+    "control": "The ASC indexed interview describes stand-ins at the intended human positions in miniature setups."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/article/trish-govoni-godfrey-reggio-once-within-a-time/",
+      "medium": "indexed extract from cinematographer interview",
+      "notes": "Indexed text describes miniature plates and stand-in dolls used as focus references; full article did not open here.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.motionpictures.org/2023/11/steven-soderbergh-and-co-director-editor-jon-kane-on-godfrey-reggios-ravishing-new-film-once-within-a-time/",
+      "medium": "co-director panel account and quotes",
+      "notes": "Jon Kane describes soundstage miniatures and layered digital work.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.motionpictures.org/wp-content/uploads/2023/11/OWAT_STILL_0380-standard-scale-2_00x-1024x576.jpg",
+      "medium": "directly inspected published still",
+      "notes": "Oscilloscope Laboratories image reproduced by the Motion Picture Association.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Govoni describes miniature focus references; Kane independently describes physical miniatures and layer-specific finishing.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The published still groups wolf-like figures around a phone-shaped central upright. A bright circular face occupies its screen, and a dark star field surrounds it.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The phone is familiar at one scale, but its relative height rewrites that expectation. The image does not prove which of its layers was shot as a miniature.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BARBIE-TOY-SCALE-CUES",
+    "TEC-SCALE-ANCHOR-BEFORE-FOCUS",
+    "REF-VISITORS-RECIPROCAL-GAZE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a scaled stand-in to establish the future insert position, and document separately which object tells viewers how large the scene is imagined to be. Verify dynamic focus during local tests.",
+  "limitations": [
+    "One still and practitioner text; no scene playback, settings or construction for this specific shot verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

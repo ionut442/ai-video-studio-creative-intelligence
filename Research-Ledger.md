@@ -431,3 +431,9 @@
 - Added 2 candidates and improved 0. Library total: 241 unique records.
 - Used firsthand screening practices to separate independent reader symptoms from fixes and curiosity from lost orientation. No screening conducted. Next: rotate into more visual reference comparisons.
 - [Batch manifest](Manifests/2026-12-10-69.json) · [Local validation queue](Research-Queue/2026-12-10-69.json)
+
+## CI-20261210-70 · 2026-12-10 · Miniature scale: set proportions, focus and familiar anchors
+
+- Added 3 candidates and improved 0. Library total: 244 unique records.
+- Compared two stills with primary cinematographer, creator and set-designer accounts. Separated stylized perceived scale from joining physical miniature and live-action layers. Next: rotate craft references and production flows.
+- [Batch manifest](Manifests/2026-12-10-70.json) · [Local validation queue](Research-Queue/2026-12-10-70.json)

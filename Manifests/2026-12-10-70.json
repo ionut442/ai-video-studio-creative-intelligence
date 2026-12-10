@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-70",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BARBIE-TOY-SCALE-CUES",
+      "type": "reference",
+      "path": "References/REF-BARBIE-TOY-SCALE-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH",
+      "type": "reference",
+      "path": "References/REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SCALE-ANCHOR-BEFORE-FOCUS",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-SCALE-ANCHOR-BEFORE-FOCUS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-70.json",
+  "schema": "Schemas/record.schema.json"
+}

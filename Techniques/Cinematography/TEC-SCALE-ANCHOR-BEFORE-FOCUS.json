@@ -1,0 +1,91 @@
+{
+  "id": "TEC-SCALE-ANCHOR-BEFORE-FOCUS",
+  "recordType": "technique",
+  "title": "Choose a scale anchor before using focus to sell a miniature",
+  "summary": "Decide what familiar object establishes scale, then design focus and depth around the intended interpretation rather than starting with a tilt-shift look.",
+  "categories": [
+    "cinematography",
+    "production design"
+  ],
+  "dimensions": [
+    "miniature scale",
+    "visual anchors",
+    "focus placement"
+  ],
+  "knowledge": {
+    "twoIntentions": [
+      "Make a human-sized set read as toy-like through repeat proportions and staged planes",
+      "Make differently scaled elements inhabit one frame using a planned focus and contact reference"
+    ],
+    "variables": [
+      "recognizable scale cue",
+      "camera height relative to the reference",
+      "focus target",
+      "background distance",
+      "overlap and light contact"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/2024-academy-award-winners-rely-on-arri-equipment-and-services-/6-out-of-10-best-picture-nominations-trusted-arri-equipment-365052",
+      "medium": "cinematographer quotation hosted by camera maker",
+      "notes": "Prieto discusses dimensions, depth and the intentional almost-miniature sensation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.architecturaldigest.com/story/inside-the-barbie-dreamhouse-a-fuchsia-fantasy-inspired-by-palm-springs",
+      "medium": "director and set-department interview text",
+      "notes": "Gerwig, Greenwood and Spencer discuss the design, proportions and painted landscape.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/trish-govoni-godfrey-reggio-once-within-a-time/",
+      "medium": "indexed extract from cinematographer interview",
+      "notes": "Indexed text describes miniature plates and stand-in dolls used as focus references; full article did not open here.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.motionpictures.org/2023/11/steven-soderbergh-and-co-director-editor-jon-kane-on-godfrey-reggios-ravishing-new-film-once-within-a-time/",
+      "medium": "co-director panel account and quotes",
+      "notes": "Jon Kane describes soundstage miniatures and layered digital work.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two productions document different roles for depth: an almost-toy impression versus matching differently sourced practical layers.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "If viewers cannot say what size the space seems to be, test a plain shape-size relationship before adding a stylistic blur.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BARBIE-TOY-SCALE-CUES",
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH",
+    "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Make two original tabletop mockups or virtual equivalents and change only one scale cue. Keep framing stable and separately compare focus at the subject and the far layer. Add camera motion only after testing the static reading; check foreground occlusion and reflections.",
+  "limitations": [
+    "Aesthetic example, not a lens prescription; do not generalize aperture or sensor size without matched framing and distance.",
+    "No local fixture rendered."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

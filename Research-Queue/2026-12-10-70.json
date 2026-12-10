@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-70",
+  "queue": [
+    {
+      "id": "Q-20261210-70-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BARBIE-TOY-SCALE-CUES",
+        "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH"
+      ],
+      "reason": "Selected stills do not establish camera motion or shot construction.",
+      "completionEvidence": "Authorized shot locators, scale evidence and separate annotation of any camera movement."
+    },
+    {
+      "id": "Q-20261210-70-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SCALE-ANCHOR-BEFORE-FOCUS"
+      ],
+      "reason": "Scale and focus can become confounded.",
+      "completionEvidence": "Matched scale-cue and focus tests with an unprompted readback and overlap check."
+    }
+  ]
+}

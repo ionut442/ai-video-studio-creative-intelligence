@@ -1,0 +1,79 @@
+{
+  "id": "REF-BARBIE-TOY-SCALE-CUES",
+  "recordType": "reference",
+  "title": "Barbie: enforce toy-scale cues in a human-sized set",
+  "summary": "Production design, framing and depth steer a live-action space toward the sensation of a toy environment.",
+  "categories": [
+    "cinematography",
+    "production design"
+  ],
+  "dimensions": [
+    "perceived scale",
+    "painted backdrops",
+    "depth"
+  ],
+  "knowledge": {
+    "makers": "Greta Gerwig, Rodrigo Prieto, Sarah Greenwood and Katie Spencer.",
+    "distinction": "Embracing artificial scale cues is the objective; not making a physical miniature pass as a real street."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/2024-academy-award-winners-rely-on-arri-equipment-and-services-/6-out-of-10-best-picture-nominations-trusted-arri-equipment-365052",
+      "medium": "cinematographer quotation hosted by camera maker",
+      "notes": "Prieto discusses dimensions, depth and the intentional almost-miniature sensation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.architecturaldigest.com/story/inside-the-barbie-dreamhouse-a-fuchsia-fantasy-inspired-by-palm-springs",
+      "medium": "director and set-department interview text",
+      "notes": "Gerwig, Greenwood and Spencer discuss the design, proportions and painted landscape.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://media.architecturaldigest.com/photos/646517091d0eb6ccc5e92c90/master/w_1600%2Cc_limit/AD0623_BARBIE_2%2520copy.jpg",
+      "medium": "directly inspected set photograph",
+      "notes": "Arch Digest Barbie Way cul-de-sac, credited to Jaap Buitendijk/Warner Bros.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers discussed nonstandard room proportions and a painted landscape; Prieto describes aiming for a space that feels partly like a miniature.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The photograph shows open-front pink houses on green plots around a circular cul-de-sac, repeating lampposts, and a contrasting painted-looking mountain horizon. There is no actor scale reference in this image.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Legible repeated elements and the exposed room boxes can signal toy space even without an obvious blur band.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH",
+    "TEC-SCALE-ANCHOR-BEFORE-FOCUS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Start with a recognizable object in a recognizable room but change one size relationship or remove one architectural convention. Re-shoot the same composition without those signals before deciding whether focus needs to exaggerate the effect.",
+  "limitations": [
+    "One production photograph, not a measured frame of the feature.",
+    "Do not infer aperture, production lens setting or motion from the still."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
