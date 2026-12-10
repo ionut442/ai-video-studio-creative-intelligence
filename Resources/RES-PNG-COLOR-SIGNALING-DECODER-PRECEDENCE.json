@@ -1,0 +1,75 @@
+{
+  "id": "RES-PNG-COLOR-SIGNALING-DECODER-PRECEDENCE",
+  "recordType": "resource",
+  "title": "PNG graphics: record actual pixel encoding and the decoder’s selected colour marker",
+  "summary": "Identical file extensions cannot prove identical colour interpretation. Document intended pixel encoding, embedded signalling and target decoder behavior separately from transparency.",
+  "categories": [
+    "Colour",
+    "Resources"
+  ],
+  "dimensions": [
+    "PNG delivery",
+    "colour tagging",
+    "interchange validation"
+  ],
+  "knowledge": {
+    "paths": [
+      "The PNG Recommendation describes cICP, ICC, explicit sRGB and legacy gamma/primaries signalling, with preference based on chunks understood by the decoder. Do not rely on every application recognizing the newer path.",
+      "Record destination requirements for display graphics and avoid contradictory signalling rather than attaching multiple tags as insurance.",
+      "For transparent fills isolate an opaque sample and semi-transparent copies. Diagnose opaque colour shifts before touching alpha interpretation. Numeric mattes or data layers need a separately documented no-conversion policy."
+    ],
+    "diagnosis": "If the opaque color changes while edge shape remains stable, investigate conversion first; an edge-only difference calls for checking alpha handling and composite working space as well as color."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/2025/REC-png-3-20250624/",
+      "accessed": "2026-12-10",
+      "medium": "W3C PNG third-edition Recommendation",
+      "notes": "Defines color chunks, decoder precedence and alpha channel semantics."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-management/color-management.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe After Effects documentation",
+      "notes": "Describes embedded or assigned input profiles, conversion and Preserve RGB for numeric control data."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "PNG3 defines decoder-aware precedence across multiple color signalling paths and separate representation for alpha.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes assigning an input profile from preserving channel numbers for non-display use.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two distinct opaque/soft-edge fixtures make it easier to isolate signal decoding from a transparency problem.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL",
+    "RES-OPENEXR-ALPHA-HANDOFF",
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an existing authorized workflow, export owned swatches with known profiles and a reference comparator. Inspect declared metadata, sample RGB under the intended decoder, and independently compare soft edges on two backgrounds.",
+  "limitations": [
+    "No encoders, versions or decoder combinations tested. Do not assume cICP support or a default mismatch solely from file extension."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

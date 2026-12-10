@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-232",
+  "queue": [
+    {
+      "id": "Q-20261210-232-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-PNG-COLOR-SIGNALING-DECODER-PRECEDENCE",
+        "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL"
+      ],
+      "reason": "Identify whether the first error is visible in opaque color or only at composited edges.",
+      "completionEvidence": "Original known-profile fixtures and independent decode, composite and export comparisons."
+    }
+  ]
+}

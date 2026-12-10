@@ -1,0 +1,67 @@
+{
+  "id": "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL",
+  "recordType": "playbook",
+  "title": "Separate a transparent title’s colour mismatch from an alpha-edge mismatch",
+  "summary": "Compare opaque and semi-transparent copies of the same original graphic in the intended pipeline, then isolate edge/compositing behavior without hiding a profile mismatch.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "graphics QC",
+    "alpha",
+    "colour matching"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Owned neutral ramp, saturated brand-like swatch, opaque glyph, soft-edged copy and numeric matte documented separately.",
+      "Dark, light and image backgrounds using a fixed working space/pipeline. Store original samples and a correctly rendered reference.",
+      "A control with different intended encoding should be generated intentionally and clearly marked. Do not give a deliberately mismarked control to production as if valid."
+    ],
+    "acceptance": "Identify whether the difference begins in file interpretation, blending space, working/display transform or mishandled edge. Correct upstream cause and check both preview and exported frames."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/2025/REC-png-3-20250624/",
+      "accessed": "2026-12-10",
+      "medium": "W3C PNG third-edition Recommendation",
+      "notes": "Defines color chunks, decoder precedence and alpha channel semantics."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-management/color-management.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe After Effects documentation",
+      "notes": "Describes embedded or assigned input profiles, conversion and Preserve RGB for numeric control data."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The spec separates alpha from the signalling used to interpret RGB.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing opaque and semitransparent regions can prevent the wrong setting from hiding a deeper mismatch.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-PNG-COLOR-SIGNALING-DECODER-PRECEDENCE",
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "RES-TRANSPARENT-MOTION-MASTER-VERSUS-PLAYBACK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short original template, record chosen working and output settings, and compare the same pixel types after reimport and final export. Capture results on owned assets with no publishing dependency.",
+  "limitations": [
+    "Designed fixture only; no tool installation, actual swatch measurement or compliance conclusion."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

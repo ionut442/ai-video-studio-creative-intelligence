@@ -1403,3 +1403,9 @@
 - Added 1 candidate and improved 1. Library total: 491 unique records.
 - Reviewed an Estonian producer, director and one distributor still; upgraded ending-cue testing and added the public filmography discovery source.
 - [Batch manifest](Manifests/2026-12-10-231.json) · [Local validation queue](Research-Queue/2026-12-10-231.json)
+
+## CI-20261210-232 · 2026-12-10 · PNG overlays: isolate decoder colour interpretation from transparent edges
+
+- Added 2 candidates and improved 0. Library total: 493 unique records.
+- Added W3C/Adobe implementation research and an original diagnostic comparison for a creative pipeline. No software or source assets executed.
+- [Batch manifest](Manifests/2026-12-10-232.json) · [Local validation queue](Research-Queue/2026-12-10-232.json)
