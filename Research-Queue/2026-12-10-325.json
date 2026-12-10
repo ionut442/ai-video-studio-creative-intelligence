@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-325",
+  "queue": [
+    {
+      "id": "Q-20261210-325-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE"
+      ],
+      "reason": "An original three-variant pose test is proposed, not run.",
+      "completionEvidence": "Compare protected bookend exposures, recognition and surface character with all-practical, selective bridge and smoothed variants."
+    }
+  ]
+}

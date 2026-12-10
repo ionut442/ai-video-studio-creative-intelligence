@@ -1961,3 +1961,9 @@
 - Added 0 candidates and improved 1. Library total: 595 unique records.
 - Verified actual frame incidence in a two-lane original movement fixture linked to the landmark-rhythm reference.
 - [Batch manifest](Manifests/2026-12-10-324.json) · [Local validation queue](Research-Queue/2026-12-10-324.json)
+
+## CI-20261210-325 · 2026-12-10 · Preserve authored practical poses in mixed-media turnover
+
+- Added 1 candidate and improved 0. Library total: 596 unique records.
+- Added a primary-source collaboration case and a bounded pose-to-composite handoff recipe.
+- [Batch manifest](Manifests/2026-12-10-325.json) · [Local validation queue](Research-Queue/2026-12-10-325.json)

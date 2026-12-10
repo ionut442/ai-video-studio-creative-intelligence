@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-325",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE",
+      "type": "reference",
+      "path": "References/REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-325.json",
+  "schema": "Schemas/record.schema.json"
+}

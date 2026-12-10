@@ -1,0 +1,75 @@
+{
+  "id": "REF-IDLES-MODEL-VILLAGE-PAPER-POSE-TO-DIGITAL-BRIDGE",
+  "recordType": "reference",
+  "title": "Model Village: send practical poses, then decide what post should connect",
+  "summary": "Michel Gondry captured paper cutout motion and handed it off to Olivier Gondry. They describe combining discrete practical frames with digital morph and warp treatment, not replacing practical art with a generic digital surface.",
+  "categories": [
+    "music video",
+    "mixed-media animation",
+    "remote handoff"
+  ],
+  "dimensions": [
+    "practical capture as anchor",
+    "digital interpolation boundaries",
+    "handoff clarity"
+  ],
+  "knowledge": {
+    "distinction": "A handoff can protect where the animator made an authored decision while freeing the compositor to solve only the missing connective tissue.",
+    "suggestedTurnover": [
+      "Clean held image and alpha or clean plate for each critical pose",
+      "Fixed crop anchor and identifiable registration point outside narrative artwork",
+      "List of transitions allowed to warp and exact frames that must remain literal",
+      "Annotated reference exports showing what may drift, what is intended to feel stepped, and duration of the hold"
+    ],
+    "countertest": "Compare all-step and selectively blended versions on an original silhouette. Reject a bridge that erases the visible action, obscures the first or last recognizable pose, or homogenizes paper texture into digital noise."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wepresent.wetransfer.com/stories/idles-gondry-model-village",
+      "accessed": "2026-12-10",
+      "medium": "commissioner-hosted firsthand creative interview",
+      "notes": "Direct participants describe practical paper animation, overhead capture and Olivier's complementary digital morphing, warping and effects; a making-of is linked but not viewed."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.walkerart.org/reader/ten-rules-animating-the-wolf-house-cristobal-leon-and-joaquin-cocina/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand comparison source",
+      "notes": "A different project describes anchoring a scene with an image and using material changes in the following process."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Michel describes building and moving paper elements under a camera and sending work to Olivier, whose intervention incorporated digital in-between effects.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Carve the timeline into protected practical holds and deliberately authored hybrid spans rather than applying a uniform cleanup or smoothing stack.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+    "STY-POSE-LED-MIXED-MEDIA",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Photograph an original geometric paper tile in two clearly readable positions using fixed overhead framing. Save unmodified pose frames and a separate transition track. Compare the authored hold, a two-frame digital bridge, and an intentionally over-smoothed comparison.",
+  "limitations": [
+    "Firsthand testimony only; no confirmed frame counts, playback, screen artwork analysis, timecode, or exact software inferred.",
+    "No film shots, music, art or paper characters incorporated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
