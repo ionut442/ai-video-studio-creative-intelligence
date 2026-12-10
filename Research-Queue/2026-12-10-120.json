@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-120",
+  "queue": [
+    {
+      "id": "Q-20261210-120-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-END-CARD-READS-WITHOUT-PLATFORM-OVERLAY"
+      ],
+      "reason": "No original outro or player preview tested.",
+      "completionEvidence": "Non-clickable master and representative overlay states with readable hierarchy at intended crop."
+    }
+  ]
+}

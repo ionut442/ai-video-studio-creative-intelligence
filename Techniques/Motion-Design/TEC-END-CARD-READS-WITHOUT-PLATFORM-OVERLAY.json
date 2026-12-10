@@ -1,0 +1,73 @@
+{
+  "id": "TEC-END-CARD-READS-WITHOUT-PLATFORM-OVERLAY",
+  "recordType": "technique",
+  "title": "Design the closing card to work with and without a player overlay",
+  "summary": "A fixed end card is part of the picture. A clickable end screen is controlled by the delivery platform. Give the final graphic a clear reading job independently, then reserve space for optional interface elements.",
+  "categories": [
+    "motion design",
+    "editing",
+    "delivery strategy"
+  ],
+  "dimensions": [
+    "end card",
+    "call to action",
+    "platform overlay",
+    "text hierarchy"
+  ],
+  "knowledge": {
+    "sequence": [
+      "Define the primary next action and which parts must be visible or audible even when an interactive overlay is absent.",
+      "Protect the last readable logo, name or next-step phrase. Avoid drawing a fake interactive control into the picture unless clearly illustrative.",
+      "Reserve negative space for expected player controls and cards; compare default screen, custom overlay and no-overlay playback.",
+      "Build a calmer hold after the motion resolves. Review with captions, small screen and muted playback; do not rely on voiceover alone.",
+      "Store interactive elements separately from the master and verify in the specific destination only after authorized publication or a permitted preview."
+    ],
+    "acceptance": "A first-time viewer identifies the intended next step without expecting the exported design itself to be clickable. Optional playback elements do not obscure important copy or faces."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://support.google.com/youtube/answer/6388789?hl=en",
+      "medium": "YouTube creator help",
+      "notes": "Documents optional end-screen features, placement, preview and platform constraints. No extensions to other services implied.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.thinkwithgoogle.com/_qs/documents/8472/ABCD_Complete_V7b_HR_1.pdf#page=8",
+      "medium": "Google creative guidance",
+      "notes": "Encourages use of clear prompts in audio and visual channel. No conversion efficacy claimed for a particular card.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "YouTube documents end-screen interactive elements as a separate editable player feature; Google’s creative guidance describes visual and audible action prompts.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An exported card should remain meaningful with no optional player layer, and available onscreen UI should complement rather than duplicate it.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+    "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use an original mock outro, draw a simulated player-overlay occupancy guide on a duplicate, and compare the two states at planned crop and playback size. Do not upload or change any channel configuration for this test.",
+  "limitations": [
+    "No platform upload, placement test, accessibility conformance or response rates measured. Recheck real platform requirements at delivery."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

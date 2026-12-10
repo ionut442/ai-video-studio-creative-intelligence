@@ -731,3 +731,9 @@
 - Added 1 candidate and improved 1. Library total: 317 unique records.
 - Used two composer interviews and a university archive to ground musical treatment and its provenance. Improved the existing reprise record without claiming audio inspection.
 - [Batch manifest](Manifests/2026-12-10-119.json) · [Local validation queue](Research-Queue/2026-12-10-119.json)
+
+## CI-20261210-120 · 2026-12-10 · Closing graphics: make the video legible with or without a player end screen
+
+- Added 1 candidate and improved 0. Library total: 318 unique records.
+- Used current first-party platform help and general creative guidance; queued a closing-card layout comparison without publishing media.
+- [Batch manifest](Manifests/2026-12-10-120.json) · [Local validation queue](Research-Queue/2026-12-10-120.json)
