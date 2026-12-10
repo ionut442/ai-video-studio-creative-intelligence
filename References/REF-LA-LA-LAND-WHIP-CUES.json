@@ -1,0 +1,68 @@
+{
+  "id": "REF-LA-LA-LAND-WHIP-CUES",
+  "recordType": "reference",
+  "title": "La La Land: a moving gaze versus an editorial join",
+  "summary": "Two sequences show different jobs for the whip: moving attention within a scene or connecting separate coverage.",
+  "categories": [
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "camera choreography",
+    "continuity"
+  ],
+  "knowledge": {
+    "cinematographer": "Linus Sandgren",
+    "cameraOperator": "Ari Robbins",
+    "editor": "Tom Cross",
+    "comparison": [
+      "Jazz: rehearsed landings with contrasting performer and audience lighting.",
+      "Freeway opener: some transitions placed on whipped camera movement."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/linus-sandgren-fsf/",
+      "medium": "cinematographer Q&A text",
+      "notes": "Questions 8 and 9: practice, pan and tilt, and contrasting lighting.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cceditors.ca/2021/03/episode-044-in-conversation-with-tom-cross-ace/",
+      "medium": "editor interview transcript",
+      "notes": "Cross on the staged freeway opener’s editorial joins; distinct sequence from the jazz scene.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Sandgren says the jazz move combined pan and tilt, and operator Ari Robbins rehearsed stopping in time with the music.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Cross describes whip transitions and additional composites within the separate freeway opener.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-WHIP-POSE-BLUR-JOIN"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Storyboard both landing compositions before deciding if the blur represents a physical move or conceals a join.",
+  "limitations": [
+    "Written sources only; not a frame-level cut map and no film timestamps verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

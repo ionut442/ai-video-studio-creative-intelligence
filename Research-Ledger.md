@@ -215,3 +215,9 @@
 - Added 1 candidates and improved 1. Library total: 146 unique records.
 - Adds an ACES AMF handoff resource and strengthens the existing transform-separation technique. No round trip run.
 - [Batch manifest](Manifests/2026-12-10-33.json) · [Local validation queue](Research-Queue/2026-12-10-33.json)
+
+## CI-20261210-34 · 2026-12-10 · Whip pans: redirects, joins and practical blur choices
+
+- Added 3 candidates and improved 0. Library total: 149 unique records.
+- Compares two documented uses and adds an edge-safe finishing test. Source text only; local render and playback queued.
+- [Batch manifest](Manifests/2026-12-10-34.json) · [Local validation queue](Research-Queue/2026-12-10-34.json)

@@ -1,0 +1,77 @@
+{
+  "id": "TEC-WHIP-POSE-BLUR-JOIN",
+  "recordType": "technique",
+  "title": "Whip transition: build the move before adding the smear",
+  "summary": "Choose whether a whip redirects attention or connects two sources. Preserve screen direction and a readable landing independently of the blur treatment.",
+  "categories": [
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "continuity",
+    "transition",
+    "screen direction"
+  ],
+  "knowledge": {
+    "decision": [
+      "Use a practical pan when actual viewpoint change and parallax are needed.",
+      "For existing coverage, keyframe the departure and arrival before adding directional blur; use sufficient edge overscan.",
+      "If switching sources, cut near strongest directional movement and screen test for sudden reversal, brightness flash and a missing landing."
+    ],
+    "acceptance": [
+      "Reviewer identifies destination before next action.",
+      "Left/right orientation is not inadvertently reversed.",
+      "No exposed canvas, stretched edge or ghost crossing the seam.",
+      "A straight cut remains the fallback when blur is the only reason a join appears to work."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/linus-sandgren-fsf/",
+      "medium": "cinematographer Q&A text",
+      "notes": "Questions 8 and 9: practice, pan and tilt, and contrasting lighting.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cceditors.ca/2021/03/episode-044-in-conversation-with-tom-cross-ace/",
+      "medium": "editor interview transcript",
+      "notes": "Cross on the staged freeway opener’s editorial joins; distinct sequence from the jazz scene.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html#pixel-motion-blur",
+      "medium": "vendor documentation text",
+      "notes": "Pixel Motion Blur section, shutter and vector controls.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Blur obscures detail but cannot create appropriate viewpoint change by itself. Compare a practical move and a simulated move at equal duration and landing time.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LA-LA-LAND-WHIP-CUES",
+    "RES-AE-PIXEL-MOTION-BLUR-ISOLATION",
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Shoot a simple tabletop handoff with two endpoints, plus clean coverage. Compare a practical pan, a synthetic directional move and a hard cut. Disable vector processing across the cut and inspect each side in isolation.",
+  "limitations": [
+    "Original variants are proposed; no footage captured or rendered in this session."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

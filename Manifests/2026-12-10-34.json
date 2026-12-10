@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-34",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-LA-LA-LAND-WHIP-CUES",
+      "type": "reference",
+      "path": "References/REF-LA-LA-LAND-WHIP-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WHIP-POSE-BLUR-JOIN",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-WHIP-POSE-BLUR-JOIN.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AE-PIXEL-MOTION-BLUR-ISOLATION",
+      "type": "resource",
+      "path": "Resources/RES-AE-PIXEL-MOTION-BLUR-ISOLATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-34.json",
+  "schema": "Schemas/record.schema.json"
+}

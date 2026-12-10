@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-34",
+  "queue": [
+    {
+      "id": "Q-20261210-34-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LA-LA-LAND-WHIP-CUES"
+      ],
+      "reason": "Compare move versus editorial join in the authorized edition.",
+      "completionEvidence": "Exact version and observed start/landing and join where discernible."
+    },
+    {
+      "id": "Q-20261210-34-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-WHIP-POSE-BLUR-JOIN",
+        "RES-AE-PIXEL-MOTION-BLUR-ISOLATION"
+      ],
+      "reason": "Compare three original transitions at matched duration.",
+      "completionEvidence": "Final-resolution frame strips, playback notes, and edge/landing checks."
+    }
+  ]
+}
