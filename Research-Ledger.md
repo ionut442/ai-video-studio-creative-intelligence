@@ -173,3 +173,9 @@
 - Added 3 candidates and improved 0. Library total: 127 unique records.
 - Contrasts an explicitly unselected analog pitch with a released print-and-scan title workflow. Adds a small original registration test. Written maker accounts only.
 - [Batch manifest](Manifests/2026-12-10-26.json) · [Local validation queue](Research-Queue/2026-12-10-26.json)
+
+## CI-20261210-27 · 2026-12-10 · Dance editing: picture-first versus reciprocal score
+
+- Added 3 candidates and improved 0. Library total: 130 unique records.
+- Adds two filmmaker-led references and a controlled method for testing performance timing against music. Written evidence only; movement and audio comparisons queued.
+- [Batch manifest](Manifests/2026-12-10-27.json) · [Local validation queue](Research-Queue/2026-12-10-27.json)

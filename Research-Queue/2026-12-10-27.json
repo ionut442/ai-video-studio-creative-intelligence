@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-27",
+  "queue": [
+    {
+      "id": "Q-20261210-27-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DANCEN-PICTURE-FIRST",
+        "REF-CIRCLE-RECIPROCAL-MUSIC-EDIT"
+      ],
+      "reason": "Log actual alignment only where authorized playback is observed.",
+      "completionEvidence": "Edition, offsets and separate sound/picture notes."
+    },
+    {
+      "id": "Q-20261210-27-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHOREOGRAPHY-FIRST-PASS"
+      ],
+      "reason": "Compare two editorial workflows without changing the core movement.",
+      "completionEvidence": "Two original cuts, cue maps and muted/sound feedback."
+    }
+  ]
+}

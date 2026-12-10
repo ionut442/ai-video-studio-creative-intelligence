@@ -1,0 +1,56 @@
+{
+  "id": "REF-CIRCLE-RECIPROCAL-MUSIC-EDIT",
+  "recordType": "reference",
+  "title": "Circle: let the cut and music trade constraints",
+  "summary": "A documented alternative to locking either picture or music before a movement edit can develop.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "dance film",
+    "collaboration",
+    "sound and editing"
+  ],
+  "knowledge": {
+    "contributors": [
+      "Phillip Kaminiak: filmmaker",
+      "QiaoQiao Zhang: choreographer",
+      "Sander Houtkruijer: editor",
+      "Raven Bush: composer"
+    ],
+    "transfer": "Exchange a short section and one essential performance anchor; try revising a phrase length rather than compressing that gesture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/2022/11/09/phillip-kaminiak-circle/",
+      "medium": "first-person maker interview",
+      "notes": "Kaminiak names the editor and composer and explains reciprocal review.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kaminiak reports that the edit and music repeatedly influenced each other rather than one being completed first.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-DANCEN-PICTURE-FIRST",
+    "TEC-CHOREOGRAPHY-FIRST-PASS",
+    "REF-RENAUD-HALLEE-PLUS"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Create a scratch score under one phrase, then revise the component that can move without sacrificing the strongest action.",
+  "limitations": [
+    "No directly verified chronology of final cuts, accents, or listening experience."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,53 @@
+{
+  "id": "REF-DANCEN-PICTURE-FIRST",
+  "recordType": "reference",
+  "title": "Dancen: let bodies set the first rhythm",
+  "summary": "A filmmaker’s account of finding structure in movement before choosing music.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "dance film",
+    "editorial rhythm",
+    "performance"
+  ],
+  "knowledge": {
+    "contributors": [
+      "Corina Andrian: director",
+      "Cătălin Rugină: cinematographer"
+    ],
+    "test": "Map changes in group density and movement before aligning accent cuts."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/2022/12/12/corina-andrian-dancen/",
+      "medium": "first-person maker interview",
+      "notes": "Andrian describes a first cut before selecting music, followed by selective alignment.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Andrian describes making the first edit before selecting music, then moving selected shots to match beats. Accumulation guides the story.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CIRCLE-RECIPROCAL-MUSIC-EDIT",
+    "TEC-CHOREOGRAPHY-FIRST-PASS"
+  ],
+  "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
+  "implementation": "Record a benign, original performance with an entry, change and resolution. Assemble without music, then align only chosen accents.",
+  "limitations": [
+    "First-person written evidence only. No shot, track, or timing inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
