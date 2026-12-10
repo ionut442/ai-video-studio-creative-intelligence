@@ -1631,3 +1631,9 @@
 - Added 1 candidate and improved 0. Library total: 539 unique records.
 - Firsthand director context and credited production staff; muted original exercise queued without claiming source shot or audio evidence.
 - [Batch manifest](Manifests/2026-12-10-269.json) · [Local validation queue](Research-Queue/2026-12-10-269.json)
+
+## CI-20261210-270 · 2026-12-10 · Measure Kazakh Cyrillic script identity before motion typography fit
+
+- Added 1 candidate and improved 0. Library total: 540 unique records.
+- Unicode charts, firsthand design context and nine original uppercase checks; no font binary or output image was tested.
+- [Batch manifest](Manifests/2026-12-10-270.json) · [Local validation queue](Research-Queue/2026-12-10-270.json)

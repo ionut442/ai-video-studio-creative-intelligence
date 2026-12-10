@@ -1,0 +1,155 @@
+{
+  "id": "RES-KAZAKH-CYRILLIC-GRAPHICS-CODEPOINT-AND-FONT-CHECK",
+  "recordType": "resource",
+  "title": "Kazakh Cyrillic in motion graphics: check real letters before font fit",
+  "summary": "Use a Kazakh Cyrillic fixture and verify script identity, coverage and shaping separately instead of assuming a generic Cyrillic label will preserve the copy.",
+  "categories": [
+    "Typography",
+    "Motion Design",
+    "Resources"
+  ],
+  "dimensions": [
+    "Cyrillic localization",
+    "glyph coverage",
+    "template testing"
+  ],
+  "knowledge": {
+    "sample": "A compact non-linguistic stress row contains ә ғ қ ң ө ү ұ һ і and the matching uppercase letters. Use real, fluent-approved phrases only for final editorial work.",
+    "measured": {
+      "pairs": [
+        [
+          "ә",
+          "Ә",
+          "4D8",
+          true
+        ],
+        [
+          "ғ",
+          "Ғ",
+          "492",
+          true
+        ],
+        [
+          "қ",
+          "Қ",
+          "49A",
+          true
+        ],
+        [
+          "ң",
+          "Ң",
+          "4A2",
+          true
+        ],
+        [
+          "ө",
+          "Ө",
+          "4E8",
+          true
+        ],
+        [
+          "ү",
+          "Ү",
+          "4AE",
+          true
+        ],
+        [
+          "ұ",
+          "Ұ",
+          "4B0",
+          true
+        ],
+        [
+          "һ",
+          "Һ",
+          "4BA",
+          true
+        ],
+        [
+          "і",
+          "І",
+          "406",
+          true
+        ]
+      ],
+      "a": [
+        [
+          "І",
+          "406",
+          true
+        ],
+        [
+          "I",
+          "49",
+          false
+        ],
+        [
+          "і",
+          "456",
+          true
+        ],
+        [
+          "i",
+          "69",
+          false
+        ]
+      ]
+    },
+    "nearLookalike": "Kazakh Cyrillic І / і are U+0406/U+0456; Latin I / i are U+0049/U+0069. Apparent resemblance is not permission to substitute. Some approved brand copy intentionally mixes scripts, so flag anomalies for review rather than rewriting the field.",
+    "caseStudy": "Almaty designer Anadlüg Rassauat’s portfolio describes work on a Cyrillic extension of Jura and explicitly names Kazakh among the supported languages. That account is not proof of which downloadable version, subset or actual output carries the design."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unicode.org/cldr/cldr-aux/charts/30/keyboards/layouts/kk.html",
+      "accessed": "2026-12-10",
+      "medium": "official Unicode CLDR historical keyboard chart",
+      "notes": "Documents the nine distinct characters and uppercase examples; not a modern orthography mandate."
+    },
+    {
+      "id": "S2",
+      "url": "https://anadlug.com/typography",
+      "accessed": "2026-12-10",
+      "medium": "firsthand designer portfolio",
+      "notes": "Describes the Jura extension goal and Kazakh support."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.cyreal.org/fonts/jura/",
+      "accessed": "2026-12-10",
+      "medium": "foundry project information",
+      "notes": "Jura background; do not infer availability in a particular distribution."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "All nine uppercase outputs were Cyrillic in one Intl-capable ECMAScript test; visually similar Latin I and i remained separate non-Cyrillic code points.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Rassauat describes extending a family with attention to language-specific accuracy and structural consistency.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-TURKISH-LOCALE-CASING-FOR-TITLE-TEMPLATES",
+    "RES-ROMANIAN-COMMA-BELOW-TITLE-AND-CAPTION-QA",
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In chosen subtitle and title engines compare the stress row and fluent-approved real copy with the exact installed/embedded fonts, document any fallback, and check first fully readable and settled frames. Verify extracted text where supported. Do not copy historical keyboard defaults into production or assume script-wide coverage solves spacing.",
+  "limitations": [
+    "Original text transformations checked in one runtime, no font binary, glyph shape, export or current regional orthography policy verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

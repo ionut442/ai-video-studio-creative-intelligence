@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-270",
+  "queue": [
+    {
+      "id": "Q-20261210-270-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-KAZAKH-CYRILLIC-GRAPHICS-CODEPOINT-AND-FONT-CHECK"
+      ],
+      "reason": "Check glyph coverage and fit in the actual titling, encoding and subtitle paths.",
+      "completionEvidence": "Target font/version and approved text, source code points, first and settled rendered frames, plus documented fallback if any."
+    }
+  ]
+}
