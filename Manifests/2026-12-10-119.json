@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-119",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-MOONLIGHT-ALTERED-THEME-AND-ORIGINAL-RECORDING",
+      "type": "reference",
+      "path": "References/REF-MOONLIGHT-ALTERED-THEME-AND-ORIGINAL-RECORDING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOTIF-REPRISE-INVARIANT",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-MOTIF-REPRISE-INVARIANT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MOTIF-REPRISE-INVARIANT"
+  ],
+  "queue": "Research-Queue/2026-12-10-119.json",
+  "schema": "Schemas/record.schema.json"
+}

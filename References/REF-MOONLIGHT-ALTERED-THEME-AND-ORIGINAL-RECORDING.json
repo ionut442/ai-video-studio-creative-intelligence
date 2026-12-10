@@ -1,0 +1,75 @@
+{
+  "id": "REF-MOONLIGHT-ALTERED-THEME-AND-ORIGINAL-RECORDING",
+  "recordType": "reference",
+  "title": "Moonlight — transform a recorded theme rather than replacing it",
+  "summary": "Nicholas Britell describes applying slowed and reworked treatment to recordings of his own score, in conversation with Barry Jenkins’s love of chopped-and-screwed music. This permits later texture to differ while the theme remains structurally related.",
+  "categories": [
+    "music",
+    "sound design",
+    "editorial reference"
+  ],
+  "dimensions": [
+    "recurring motif",
+    "tempo and register",
+    "recording treatment",
+    "cultural provenance"
+  ],
+  "knowledge": {
+    "makerAccount": "Britell describes writing and recording his own music, then reworking earlier thematic material into altered texture for later picture contexts. He identifies Little's theme in an altered presentation and describes layering a version with itself in a separate interview.",
+    "influence": "The University of Houston exhibit traces chopped-and-screwed practice to DJ Screw and Houston hip hop. Do not equate any ordinary slowdown or a single effect with that broader practice.",
+    "transfer": "Start with an original motif, retain a recognizable relationship, and test whether altered register or pacing changes emotional character without becoming a distracting format stunt."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.blackfilm.com/read/exclusive-composer-nicholas-britell-creating-music-moonlight/",
+      "medium": "firsthand composer interview",
+      "notes": "Britell names Jenkins’s interest in chopped-and-screwed music and identifies altered Little theme in a scene.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awardsdaily.com/2016/12/30/interview-nicholas-britell-composing-beautiful-moonlight-score/",
+      "medium": "firsthand composer interview",
+      "notes": "Britell describes reworking original recorded music and a layered, slowed presentation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://exhibits.lib.uh.edu/s/exhibits/page/dj-screw",
+      "medium": "university special-collections exhibit",
+      "notes": "Documents DJ Screw’s role in the origins of the Houston practice.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Britell says earlier thematic recordings were altered, and the university exhibit supplies cultural provenance independent of his film treatment.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An identifiable interval, rhythm or attack can let later texture feel remembered instead of introducing a disconnected new cue.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MOTIF-REPRISE-INVARIANT",
+    "REF-MOONLIGHT-REFLECTIVE-SKIN-PREPRO-TESTS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Compose and record an original three-note or rhythmic phrase. Compare it unaltered and at different delivery treatments, keeping rhythm, register, layer and picture placement distinguishable.",
+  "limitations": [
+    "No tracks auditioned or original musical settings verified. No authorization to reuse soundtrack samples or underlying works."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

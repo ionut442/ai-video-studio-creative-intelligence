@@ -28,7 +28,8 @@
       "So much changes that the return sounds unrelated.",
       "Motif is overused and loses its function.",
       "Return competes with a word the audience must hear."
-    ]
+    ],
+    "secondReference": "Moonlight offers a different scale of reprise: Britell describes altering original thematic recordings in later picture contexts. Compare retention of a recognizable motif with modification of texture or time; do not assume there is always just one modified property."
   },
   "sources": [
     {
@@ -37,6 +38,13 @@
       "medium": "first-person composer interview",
       "notes": "Britell describes relational themes and a variation connecting the start and end of season two.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.blackfilm.com/read/exclusive-composer-nicholas-britell-creating-music-moonlight/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer interview",
+      "notes": "Britell describes recasting earlier thematic material in an altered recording."
     }
   ],
   "observations": [
@@ -56,7 +64,8 @@
   "relatedIds": [
     "REF-SUCCESSION-RELATIONAL-REPRISE",
     "TEC-RHYTHMIC-CONTRAST",
-    "TEC-LOCATION-TIMBRE-TO-SCORE"
+    "TEC-LOCATION-TIMBRE-TO-SCORE",
+    "REF-MOONLIGHT-ALTERED-THEME-AND-ORIGINAL-RECORDING"
   ],
   "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
   "implementation": "Compare no cue, exact reprise and changed reprise under identical picture, dialogue and comparable perceived level. Ask whether the ending recalled the opening and what felt different.",
@@ -67,5 +76,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

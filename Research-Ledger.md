@@ -725,3 +725,9 @@
 - Added 2 candidates and improved 0. Library total: 316 unique records.
 - Used firsthand DP and colourist accounts and separated design intent from unobserved grades. Queued a consented representative look test.
 - [Batch manifest](Manifests/2026-12-10-118.json) · [Local validation queue](Research-Queue/2026-12-10-118.json)
+
+## CI-20261210-119 · 2026-12-10 · Moonlight score: original recordings as material for altered reprises
+
+- Added 1 candidate and improved 1. Library total: 317 unique records.
+- Used two composer interviews and a university archive to ground musical treatment and its provenance. Improved the existing reprise record without claiming audio inspection.
+- [Batch manifest](Manifests/2026-12-10-119.json) · [Local validation queue](Research-Queue/2026-12-10-119.json)

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-119",
+  "queue": [
+    {
+      "id": "Q-20261210-119-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MOONLIGHT-ALTERED-THEME-AND-ORIGINAL-RECORDING"
+      ],
+      "reason": "No authorized film or album cue was auditioned.",
+      "completionEvidence": "Exact release and locators with documented observed similarities and separate historical attribution."
+    },
+    {
+      "id": "Q-20261210-119-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOTIF-REPRISE-INVARIANT"
+      ],
+      "reason": "No original matched-level reprise test run.",
+      "completionEvidence": "Original motif forms with audience recognition and masking results."
+    }
+  ]
+}
