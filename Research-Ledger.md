@@ -1613,3 +1613,9 @@
 - Added 0 candidates and improved 1. Library total: 536 unique records.
 - Encoded and decoded an original FFV1 timing fixture in five rates, then inspected every decoded center pixel. No professional media or typography rendered.
 - [Batch manifest](Manifests/2026-12-10-266.json) · [Local validation queue](Research-Queue/2026-12-10-266.json)
+
+## CI-20261210-267 · 2026-12-10 · Separate poster, opening playback and late-join type acceptance
+
+- Added 1 candidate and improved 0. Library total: 537 unique records.
+- Cites the HTML poster contract and a sampled broadcast-title example; no claim that a host follows one universal thumbnail policy.
+- [Batch manifest](Manifests/2026-12-10-267.json) · [Local validation queue](Research-Queue/2026-12-10-267.json)

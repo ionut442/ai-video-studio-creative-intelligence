@@ -1,0 +1,90 @@
+{
+  "id": "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES",
+  "recordType": "technique",
+  "title": "Audit the pre-play poster, opening playback and late-join read separately",
+  "summary": "A recognisable thumbnail is not proof of opening legibility. Give each viewing state a separate job and verify the corresponding actual asset or playback frame.",
+  "categories": [
+    "Motion Design",
+    "Editing",
+    "Typography"
+  ],
+  "dimensions": [
+    "poster frame",
+    "autoplay opening",
+    "late join",
+    "silent comprehension"
+  ],
+  "knowledge": {
+    "states": [
+      {
+        "state": "pre-play poster",
+        "job": "Identify the asset and suggest its tone when the player is still."
+      },
+      {
+        "state": "opening playback",
+        "job": "Confirm the expected subject or give a deliberate short visual setup; no dependency on a poster that may no longer be present."
+      },
+      {
+        "state": "late join",
+        "job": "Re-establish what is happening from a visible held label or scheduled repeat, not by reconstructing an earlier motion."
+      }
+    ],
+    "observedContrast": "The cooking-title portfolio example starts with an early orange texture sample after a fully labeled poster; a later sampled video pose carries the full lockup. This works as an evidence example, not a critique of the sequence or a requirement that every first frame contain a title.",
+    "distribution": "Where a platform creates its own thumbnail, inspect that actual selection. Maintain separate approved stills, a readable motion hold and a fallback for reduced motion. Do not equate timecode labels, chosen poster and first presentable decoded frame."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://html.spec.whatwg.org/multipage/media.html#attr-video-poster",
+      "accessed": "2026-12-10",
+      "medium": "WHATWG HTML standard",
+      "notes": "Defines a separately supplied poster image for the video element."
+    },
+    {
+      "id": "S2",
+      "url": "https://kadirozbek.com/en/projects/istanbul-now-on-air-master-control-graphics/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand portfolio and directly sampled player",
+      "notes": "Cooking-title pre-play poster and early/late visual states inspected separately."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "HTML defines a distinct poster resource; it is not proof that the same pixels appear in early playback.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One public cooking-title example displayed a completed type lockup on the pre-play poster, no readable title in an early playing sample and a full lockup around 6.39 seconds.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A distribution checklist should verify which state the audience is offered rather than using a poster approval as a proxy for timing.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For one original short, save actual poster, opening, first fully legible frame, and one expected late-entry frame at each target aspect ratio. Compare paused/muted viewing and the channel's normal player with interface overlays enabled; note exact view context and time brackets. If an immediate read is required, put the minimum useful label into the video rather than relying on a host's poster.",
+  "limitations": [
+    "Reference states sampled visually, not continuously or with audio. Actual cross-platform poster handling and low-motion output remain to be tested for any given project."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

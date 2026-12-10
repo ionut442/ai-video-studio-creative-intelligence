@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-267",
+  "queue": [
+    {
+      "id": "Q-20261210-267-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES"
+      ],
+      "reason": "Verify the three distinct reading states on an original asset in the intended player.",
+      "completionEvidence": "Poster capture, playback cue frames and muted name/next-action comprehension results."
+    }
+  ]
+}
