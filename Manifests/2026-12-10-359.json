@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-359",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING",
+      "type": "reference",
+      "path": "References/REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME",
+      "type": "reference",
+      "path": "References/REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-359.json",
+  "schema": "Schemas/record.schema.json"
+}

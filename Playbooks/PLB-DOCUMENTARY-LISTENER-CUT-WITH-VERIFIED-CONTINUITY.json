@@ -1,0 +1,80 @@
+{
+  "id": "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY",
+  "recordType": "playbook",
+  "title": "Keep speaker attribution truthful when holding on a documentary listener",
+  "summary": "Compare speaker, same-moment listener and clearly contextual picture without inventing a response or dropping essential access cues.",
+  "categories": [
+    "documentary editing",
+    "sound",
+    "accessibility"
+  ],
+  "dimensions": [
+    "reaction integrity",
+    "continuous dialogue",
+    "caption attribution",
+    "provenance"
+  ],
+  "knowledge": {
+    "sequence": [
+      "Log utterance source, permissions, time and the visible listener's evidence. Use synchronization or a justified time relationship, not performance similarity.",
+      "Compare one continuous listening cut with speaker A-roll and a clearly contextual alternative. Do not draw a line of cause and effect from a reaction from another moment without clearly signaling the construction.",
+      "Read only the captions and compare the understood speaker and essential meaning. Where needed use explicit speaker labels and characterize important off-screen effects without implying an unverified origin.",
+      "Review the original edit with participants/source owner where appropriate and retain transcript and session links in the private project record."
+    ],
+    "acceptance": "Blind reviewers identify speaker and sequence correctly under normal and muted variants; any uncertainty is intentional rather than created by hidden reuse or omitted captions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmcomment.com/article/shadow-of-a-doubt-lucrecia-martel-interviewed/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Martel explains camera as a curious physical participant, sometimes responding to sound off screen."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Martel discusses holding on the listener, sound from the community and skepticism toward music instructing emotion."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.labiennale.org/en/cinema/2025/out-competition/nuestra-tierra",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme and credits",
+      "notes": "Confirms community voices, photos and courtroom sources; sound credits Guido Berenblum, Manuel De Andrés and Emmanuel Croset."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Martel discusses off-screen listening in fiction and nonfiction, including an explicit interest in the visible listener.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For nonfiction, an emotional reaction pose cannot replace temporal and source evidence.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING",
+    "REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME",
+    "TEC-VERIFY-SPEAKER-IDENTITY-AND-OVERLAP-IN-CAPTION-CONVERSION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Try three approved alternate cuts of a consenting conversation. Make a negative control by labeling a disconnected cut as a test-only prompt; do not release it. Record blind speaker/reaction attribution, captions, and exact reference clocks before settling on a cut.",
+  "limitations": [
+    "Original methodology, not a reconstruction, proof about the reference's release cuts, or an instruction to acquire nonpublic material.",
+    "No listener study or Studio render performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

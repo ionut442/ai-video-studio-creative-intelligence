@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-359",
+  "queue": [
+    {
+      "id": "Q-20261210-359-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING",
+        "REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME"
+      ],
+      "reason": "Inspect authorized editions for one sound-led look and one listener-held shot.",
+      "completionEvidence": "Log actual timing separately from the director's general process and protect any private sources."
+    },
+    {
+      "id": "Q-20261210-359-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY"
+      ],
+      "reason": "Compare approved original speaker/listener/contextual edits and exact caption attribution.",
+      "completionEvidence": "Supply cue timeline, rights notes and blind attribution results."
+    }
+  ]
+}

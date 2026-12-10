@@ -2165,3 +2165,9 @@
 - Added 1 candidate and improved 1. Library total: 639 unique records.
 - Ava Berkofsky's portfolio and firsthand coverage, including two directly inspected stills, underpin a comparative color reference and an improved reflectance technique. No exact exposure or setup attributed to the stills.
 - [Batch manifest](Manifests/2026-12-10-358.json) · [Local validation queue](Research-Queue/2026-12-10-358.json)
+
+## CI-20261210-359 · 2026-12-10 · Compare a camera that follows sound with a cut that holds on the listener
+
+- Added 3 candidates and improved 0. Library total: 642 unique records.
+- Contrasted Martel's firsthand fiction and documentary accounts and added a continuity-first listener-cut playbook. No litigation details, reference media or direct playback claimed.
+- [Batch manifest](Manifests/2026-12-10-359.json) · [Local validation queue](Research-Queue/2026-12-10-359.json)

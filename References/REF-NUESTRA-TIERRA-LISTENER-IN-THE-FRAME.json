@@ -1,0 +1,74 @@
+{
+  "id": "REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME",
+  "recordType": "reference",
+  "title": "Nuestra Tierra: holding the listener changes where attention goes",
+  "summary": "In discussing the Argentine documentary, Martel describes the listener as a useful visible subject while a voice remains outside the image, and distinguishes community sound from score conventionality.",
+  "categories": [
+    "documentary editing",
+    "sound",
+    "creative references"
+  ],
+  "dimensions": [
+    "listener framing",
+    "source continuity",
+    "community material",
+    "nonfiction attribution"
+  ],
+  "knowledge": {
+    "documented": "Martel describes staying comfortable with an unseen speaker, preferring to observe the listener in some cases, and drawing ambient sounds or music from volunteered community media. The Venice festival confirms the source categories and credits three sound contributors.",
+    "transfer": "An original documentary edit can retain the speaking voice and intended attribution while observing the listener, but verify that the listener's visible moment is genuinely contemporaneous if the edit would imply response.",
+    "constraint": "Do not treat all community personal material as publishable or extractable. Establish rights and context for each use. Do not copy any privately supplied device data in a provisional adaptation; request only already authorized excerpts and keep non-public assets out of the research exchange."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Martel discusses holding on the listener, sound from the community and skepticism toward music instructing emotion."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.labiennale.org/en/cinema/2025/out-competition/nuestra-tierra",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme and credits",
+      "notes": "Confirms community voices, photos and courtroom sources; sound credits Guido Berenblum, Manuel De Andrés and Emmanuel Croset."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Martel states she often prefers framing the listener, and describes community-provided everyday sounds in a discussion of this film.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Venice credits Guido Berenblum, Manuel De Andrés and Emmanuel Croset for sound and identifies community voices, stills and courtroom footage.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Verify source continuity and attribution before an edit lets a reaction imply causality.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Produce a low-risk consented nonfiction exercise with a meeting about an invented community garden. Keep the approved spoken material unchanged and try synchronous A-roll, verified listener angle, and contextual cutaway; ask reviewers who spoke, who responded and what evidence their conclusions used.",
+  "limitations": [
+    "Firsthand interview and official festival synopsis only; no documentary footage, legal documents, private source material, matched lip/voice times or subtitle performance assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

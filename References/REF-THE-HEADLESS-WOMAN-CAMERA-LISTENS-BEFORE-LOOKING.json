@@ -1,0 +1,74 @@
+{
+  "id": "REF-THE-HEADLESS-WOMAN-CAMERA-LISTENS-BEFORE-LOOKING",
+  "recordType": "reference",
+  "title": "The Headless Woman: let the camera notice sound before revealing anything",
+  "summary": "Lucrecia Martel describes a camera behaving like a curious person, sometimes interrupting its current attention after a cue arrives from outside the frame.",
+  "categories": [
+    "editing",
+    "sound",
+    "cinematography"
+  ],
+  "dimensions": [
+    "off-screen attention",
+    "camera motivation",
+    "uncertainty",
+    "sensory layering"
+  ],
+  "knowledge": {
+    "distinguish": "The camera's movement can register that someone hears a cue without guaranteeing what made it. The proposed editorial variable is whether to reveal the source, retain uncertainty or follow another visual subject.",
+    "accessibilityBoundary": "Martel describes some small dialogues not translated in a release context. This is not a recommendation to omit essential cues or speech. Localized subtitles, full closed captions, and a sound-led directorial choice are separate deliverables and should be assessed independently.",
+    "pair": "Compare Nuestra Tierra, where the voice can remain off camera while framing a listener. In fiction, an uncertain source can be intentional grammar; a nonfiction cut should not invent a causal link."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmcomment.com/article/shadow-of-a-doubt-lucrecia-martel-interviewed/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Martel explains camera as a curious physical participant, sometimes responding to sound off screen."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/2008/press-conference-the-headless-woman-by-lucrecia-martel/",
+      "accessed": "2026-12-10",
+      "medium": "official press remarks",
+      "notes": "Filmmaker on layered sensation and selected lines not translated in a presentation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Martel describes a camera with its own curiosity that may follow off-screen sound.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director explicitly discusses layered sensation and a choice not to translate some short dialogues in the Cannes account.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try withholding the source without withholding the audience's access to essential story information.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-NUESTRA-TIERRA-LISTENER-IN-THE-FRAME",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY",
+    "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original quiet interior, keep the same approved sound and compare a camera that holds, a camera that turns after the cue, and a cut to the source. Ask blind viewers whether they recognize presence, infer source or await resolution; check that a caption can signal cue activity without falsely naming a source.",
+  "limitations": [
+    "Firsthand testimony only; no authorized film playback, scene timings, sound cue classification for particular moments or caption grade checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
