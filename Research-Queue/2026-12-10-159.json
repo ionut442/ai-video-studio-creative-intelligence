@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-159",
+  "queue": [
+    {
+      "id": "Q-20261210-159-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LAWRENCE-COATES-LIGHT-RHYME",
+        "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+      ],
+      "reason": "No matched reference clips or original comparison rendered.",
+      "completionEvidence": "Same source and destination held constant while comparing direct, dissolved and independently trimmed versions."
+    }
+  ]
+}

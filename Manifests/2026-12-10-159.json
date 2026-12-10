@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-159",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-LAWRENCE-COATES-LIGHT-RHYME",
+      "type": "reference",
+      "path": "References/REF-LAWRENCE-COATES-LIGHT-RHYME.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-GRAPHIC-MATCH-ANCHOR-AB.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-LAWRENCE-COATES-LIGHT-RHYME",
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+  ],
+  "queue": "Research-Queue/2026-12-10-159.json",
+  "schema": "Schemas/record.schema.json"
+}

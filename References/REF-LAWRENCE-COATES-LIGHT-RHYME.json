@@ -13,7 +13,9 @@
   ],
   "knowledge": {
     "editor": "Anne V. Coates",
-    "transfer": "For an original piece, link a readable small light source to a large bright arrival in a new setting, and let the new scale be the point."
+    "transfer": "For an original piece, link a readable small light source to a large bright arrival in a new setting, and let the new scale be the point.",
+    "process": "Separate the originally intended dissolve, the temporary join the filmmakers saw and the decision about the outgoing shot. The opportunity came from seeing the unadorned cut before the effect was applied; the notes do not establish which treatment should win for another story.",
+    "exercise": "Cut the same owned pair three ways: direct splice, short dissolve, and direct splice with a deliberately earlier outgoing endpoint. Keep both pictures and the destination fixed. Do not copy the amount Coates recalls removing."
   },
   "sources": [
     {
@@ -22,6 +24,13 @@
       "medium": "film institute craft profile",
       "notes": "Attributes the match-to-sun edit in Lawrence of Arabia to editor Anne V. Coates.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://cinemontage.org/anne-coates-quotes/",
+      "accessed": "2026-12-10",
+      "medium": "editors guild transcription of Anne V. Coates at an Academy craft event",
+      "notes": "Lawrence of Arabia passage: planned dissolve, temporary direct splice, screening and fine trim as recalled by editor."
     }
   ],
   "observations": [
@@ -36,11 +45,19 @@
       "classification": "proposed_interpretation",
       "claim": "A localized bright element is an alternative anchor to a fully matching outline.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Coates reports that the requested dissolve was marked for later work, so screening the provisional direct splice made the alternative apparent before the team refined it.",
+      "sourceIds": [
+        "S2"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-GRAPHIC-MATCH-ANCHOR-AB",
-    "REF-2001-TRAJECTORY-RHYME"
+    "REF-2001-TRAJECTORY-RHYME",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
   ],
   "licensing": "Original analysis and research links only. No source materials licensed or included.",
   "implementation": "Compare an original practical light and an architectural opening against a neutral hard cut. Keep the destination recognizable.",
@@ -51,5 +68,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

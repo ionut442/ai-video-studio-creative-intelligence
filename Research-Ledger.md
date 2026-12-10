@@ -965,3 +965,9 @@
 - Added 1 candidates and improved 1. Library total: 375 unique records.
 - Used official version-sensitive renderer documentation and extended the editable-vs-render handoff with a concrete missing-font check. No local stack touched.
 - [Batch manifest](Manifests/2026-12-10-158.json) · [Local validation queue](Research-Queue/2026-12-10-158.json)
+
+## CI-20261210-159 · 2026-12-10 · Match-cut reference: preserve the unprocessed comparison before applying effects
+
+- Added 0 candidates and improved 2. Library total: 375 unique records.
+- Added Anne V. Coates’s firsthand craft account and a direct-cut control to the existing linked records. No reference playback or measurements claimed.
+- [Batch manifest](Manifests/2026-12-10-159.json) · [Local validation queue](Research-Queue/2026-12-10-159.json)

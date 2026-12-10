@@ -22,7 +22,8 @@
       "Enforcing exact scale when a scale jump is the idea",
       "Using same-action continuity as proof of an inter-scene visual rhyme",
       "Fixing unclear destination meaning by making the transition longer"
-    ]
+    ],
+    "testPreEffect": "Before applying the directed transition in a draft, preview an unprocessed join as a reversible comparison. After choosing, tune the outgoing and incoming shot separately at normal playback speed. Do not infer optimum duration from the compositional stills."
   },
   "sources": [
     {
@@ -52,6 +53,13 @@
       "medium": "public technique index",
       "notes": "Discovery leads only, not verified crew credits or inspected playback.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://cinemontage.org/anne-coates-quotes/",
+      "accessed": "2026-12-10",
+      "medium": "first-person Anne V. Coates account published by the editors guild",
+      "notes": "Temporarily seeing a direct splice showed an alternative to the planned dissolve."
     }
   ],
   "observations": [
@@ -80,7 +88,8 @@
   "relatedIds": [
     "REF-LAWRENCE-COATES-LIGHT-RHYME",
     "REF-2001-TRAJECTORY-RHYME",
-    "TEC-MOVEMENT-MATCH"
+    "TEC-MOVEMENT-MATCH",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
   ],
   "licensing": "Original analysis and research links only. No source materials licensed or included.",
   "implementation": "Make three original outgoing/incoming pairs with a shape, brightness, or motion anchor, plus an unrelated cut control. Ask what feels linked and what changed.",
@@ -91,5 +100,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
