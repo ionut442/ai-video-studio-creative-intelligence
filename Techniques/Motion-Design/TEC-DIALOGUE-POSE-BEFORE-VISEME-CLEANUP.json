@@ -1,0 +1,85 @@
+{
+  "id": "TEC-DIALOGUE-POSE-BEFORE-VISEME-CLEANUP",
+  "recordType": "technique",
+  "title": "Block dialogue intent before cleaning up individual mouth shapes",
+  "summary": "Choose the body/head beat and the significant jaw accents before spending time on every detected mouth shape. An alignment pass can organize choices, but it does not supply the performance.",
+  "categories": [
+    "animation",
+    "motion design",
+    "dialogue"
+  ],
+  "dimensions": [
+    "character acting",
+    "pose",
+    "lip sync",
+    "viseme mapping"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Read the line at its delivered speed and mark one intention shift plus the stressed words.",
+      "Block head, torso and jaw first, keeping the visible action legible at the actual shot scale.",
+      "Add the key closures and releases, then refine cheeks, lips or eyes that change the meaning.",
+      "Compare generated mouth-shape timing as a starting point if useful, preserving the original audio and declared character mouth set.",
+      "At speed, repair useful shapes that are too brief to read and remove incidental changes that become chatter."
+    ],
+    "targets": [
+      "A short closure or anticipation reads clearly without the mouth appearing to buzz.",
+      "The widest accent is where the character's line stresses it, not automatically on every vowel.",
+      "The pose and gaze communicate intention with the mouth layer temporarily disabled.",
+      "If audio is replaced or time-stretched, recheck anchors before inheriting the lip-sync track."
+    ],
+    "variant": "Use selective stylization at small scale; tighter facial coverage may justify more nuance. Do not copy fixed hold offsets between frame rates or languages."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.animationmentor.com/blog/some-tips-for-animating-dialogue/",
+      "medium": "first-person professional animator tutorial",
+      "notes": "Jay Jackson recommends staging the body, matching rehearsal speed to the performance, and progressing from key poses and jaw to detailed lips.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.toonboom.com/help/harmony-25/advanced/sound/about-lip-sync.html",
+      "medium": "official Toon Boom Harmony documentation",
+      "notes": "Automatic lip synchronization maps detected sounds to existing mouth drawings rather than creating artwork.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/ro/adobe-character-animator/desktop/behaviors/learn-more-about-behaviors/body-directly-controlled.html",
+      "medium": "Adobe Character Animator documentation",
+      "notes": "Documents generating and editing visemes from audio; a transcript can contribute to analysis.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jackson describes whole-body staging, a jaw pass and refinement based on readable emphases; Toon Boom documents that its automatic mode inserts mapped drawings rather than making them.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use automatic alignment as a scratch pass while treating the body and jaw rhythm as the story-level test.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DIALOGUE-DURATION-WITHOUT-LOST-BEAT",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Record one short consented original performance. Make detection-only, manually blocked and refined versions at two shot sizes. Blind-test intelligibility and perceived stress, and record distraction, chatter or delayed closure without claiming a universal frame offset.",
+  "limitations": [
+    "No animated or audibly reviewed example in this entry; no software version behavior verified locally."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-85",
+  "queue": [
+    {
+      "id": "Q-20261210-85-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DIALOGUE-POSE-BEFORE-VISEME-CLEANUP"
+      ],
+      "reason": "No animation test was executed.",
+      "completionEvidence": "Three versions of one original dialogue shot with two sizes and independent perception checks."
+    }
+  ]
+}

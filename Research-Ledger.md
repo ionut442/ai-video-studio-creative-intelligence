@@ -521,3 +521,9 @@
 - Added 1 candidate and improved 0. Library total: 269 unique records.
 - Used official Adobe and FFmpeg documentation. Queued moving-edge and sync checks with known-cadence fixtures. No historic asset altered. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-84.json) · [Local validation queue](Research-Queue/2026-12-10-84.json)
+
+## CI-20261210-85 · 2026-12-10 · Character performance: block the dialogue beat before lip-sync cleanup
+
+- Added 1 candidate and improved 0. Library total: 270 unique records.
+- Compared firsthand animator instruction with official viseme tools; queued original shot-scale comparisons. No audio or render tested. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-85.json) · [Local validation queue](Research-Queue/2026-12-10-85.json)
