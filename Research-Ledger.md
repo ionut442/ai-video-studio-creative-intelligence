@@ -102,3 +102,9 @@
 - Added 3 candidates and improved 0. Library total: 94 unique records.
 - Adds a production reference, a perspective control, and a two-distance scout. Theoretical and first-person evidence only; no film playback or physical camera test.
 - [Batch manifest](Manifests/2026-12-10-15.json) · [Local validation queue](Research-Queue/2026-12-10-15.json)
+
+## CI-20261210-16 · 2026-12-10 · Colour separation before secondary grading
+
+- Added 3 candidates and improved 1. Library total: 97 unique records.
+- Adds a two-world palette case, an on-set-first separation technique, and a Resolve shared-hue test. Creator and vendor text verified; playback and grading remain unrun.
+- [Batch manifest](Manifests/2026-12-10-16.json) · [Local validation queue](Research-Queue/2026-12-10-16.json)

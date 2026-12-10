@@ -1,0 +1,50 @@
+{
+  "id": "REF-BARBIE-WORLD-PALETTE",
+  "recordType": "reference",
+  "title": "Barbie: use different visual rules for different worlds",
+  "summary": "Study a coordinated approach to set color and look transforms rather than applying a global pink grade.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "color",
+    "production design",
+    "world building"
+  ],
+  "knowledge": {
+    "transfer": "Establish what is different in the set, the illumination and the creative transform. Preserve at least one shared color relationship to link both worlds.",
+    "question": "Which palette decisions still read under a neutral viewing transform?"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.thewrap.com/barbie-cinematography-rodrigo-prieto-interview/",
+      "medium": "first-person cinematographer interview",
+      "notes": "Prieto describes set palette and distinct LUTs for Barbie Land and the real world.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Prieto identifies set colors as a distinct consideration and describes separate look-up tables for Barbie Land and the real world.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "TEC-LOOK-CAUSE-LEDGER"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "For an original story with two locations, compare a costume/set-only test with both creative transforms on the same deliverable display.",
+  "limitations": [
+    "No viewing or LUT inspection; the film’s transforms and palette values cannot be inferred from the interview."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

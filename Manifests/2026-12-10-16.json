@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-16",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-BARBIE-WORLD-PALETTE",
+      "type": "reference",
+      "path": "References/REF-BARBIE-WORLD-PALETTE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-SUBJECT-BACKGROUND-PALETTE-LADDER.json",
+      "version": 1
+    },
+    {
+      "id": "RES-RESOLVE-HUE-OVERLAP-QA",
+      "type": "resource",
+      "path": "Resources/RES-RESOLVE-HUE-OVERLAP-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOOK-CAUSE-LEDGER",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-LOOK-CAUSE-LEDGER.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-LOOK-CAUSE-LEDGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-16.json",
+  "schema": "Schemas/record.schema.json"
+}

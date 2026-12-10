@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-16",
+  "queue": [
+    {
+      "id": "Q-20261210-16-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BARBIE-WORLD-PALETTE"
+      ],
+      "reason": "Compare two authorized frames without attributing cause to the LUT.",
+      "completionEvidence": "Version and observed visual differences, separated from documented production decisions."
+    },
+    {
+      "id": "Q-20261210-16-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+        "RES-RESOLVE-HUE-OVERLAP-QA"
+      ],
+      "reason": "Test foreground legibility and collateral changes with source patches.",
+      "completionEvidence": "Matched before/after stills, moving playback and a shared-hue edge check."
+    }
+  ]
+}

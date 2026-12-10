@@ -1,0 +1,55 @@
+{
+  "id": "RES-RESOLVE-HUE-OVERLAP-QA",
+  "recordType": "resource",
+  "title": "Resolve hue curves: scope the selectivity before using them",
+  "summary": "Test whether a color range picks up unwanted wardrobe, signage or an edge that moves across the frame.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "DaVinci Resolve",
+    "selective color",
+    "quality control"
+  ],
+  "knowledge": {
+    "fixture": "An original subject and nearby prop that partially share one hue plus a frame where they no longer overlap.",
+    "checks": [
+      "Toggle isolated correction and see which unrelated materials move.",
+      "Watch transitions across lighting and motion, not just a selected still.",
+      "If selecting by hue is insufficient, prefer staging or use a justified spatial isolation after reviewing edges."
+    ],
+    "review": "Compare under the same output transform and write down intended vs incidental changes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf",
+      "medium": "official Resolve 20 colorist guide, lesson 3",
+      "notes": "Documents hue selection, adjustable range anchors, change-type curves and isolated corrections.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The guide explains Hue vs Hue and Hue vs Sat select hue ranges, and shows using range anchors to control selection breadth.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "RES-ACES-RGC-REVIEW"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Use a disposable test grade with unaffected reference patches. Widen or narrow range only after checking the full shot at normal speed.",
+  "limitations": [
+    "No project execution, gamut verdict, or prescribed skin-tone reference."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

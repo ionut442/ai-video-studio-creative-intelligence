@@ -1,0 +1,73 @@
+{
+  "id": "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+  "recordType": "technique",
+  "title": "Separate the subject before sharpening the grade",
+  "summary": "Try changes to attention hierarchy in the set and lighting before relying on a narrow color correction.",
+  "categories": [
+    "Colour"
+  ],
+  "dimensions": [
+    "color separation",
+    "lighting",
+    "production design"
+  ],
+  "knowledge": {
+    "order": [
+      "Check whether subject and background overlap in brightness using a grayscale preview as a diagnostic, not as an aesthetic requirement.",
+      "Try an alternate wardrobe/background swatch or reduce colored spill from a nearby surface before increasing global saturation.",
+      "After the creative look, use a restrained correction only if the comparison shows a remaining problem."
+    ],
+    "failureModes": [
+      "Key isolates skin and brand-colored prop together.",
+      "Averaged readings conceal a fleeting color problem during a turn.",
+      "A local fix undermines deliberate motif continuity."
+    ],
+    "qa": "Check handheld movement, extremes of exposure and actual phone playback without equating visibility to a single color reading."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.thewrap.com/barbie-cinematography-rodrigo-prieto-interview/",
+      "medium": "first-person cinematographer interview",
+      "notes": "Prieto describes set palette and distinct LUTs for Barbie Land and the real world.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf",
+      "medium": "official Resolve 20 colorist guide, lesson 3",
+      "notes": "Documents hue selection, adjustable range anchors, change-type curves and isolated corrections.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Prieto distinguishes the palette in front of the camera from look transforms; the Resolve guide documents narrowly adjustable hue operations.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "Physical separation before grading may reduce how much secondary correction is needed.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BARBIE-WORLD-PALETTE",
+    "RES-RESOLVE-HUE-OVERLAP-QA",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+  ],
+  "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
+  "implementation": "Shoot two color swatches and a foreground object under unchanged camera settings; test a neutral transform, chosen look, and subtle secondary on the same actual destination.",
+  "limitations": [
+    "Methods are shot-dependent. No universal skin hue or numerical contrast threshold."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
