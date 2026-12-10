@@ -407,3 +407,9 @@
 - Added 1 candidate and improved 2. Library total: 231 unique records.
 - Corrected the Sound of Metal reference using Marder's firsthand account and revised the linked point-of-audition technique. Added a comparison exercise without claiming firsthand playback. Next: rotate across visual and editorial subjects.
 - [Batch manifest](Manifests/2026-12-10-65.json) · [Local validation queue](Research-Queue/2026-12-10-65.json)
+
+## CI-20261210-66 · 2026-12-10 · Music endings and anchored retiming
+
+- Added 2 candidates and improved 0. Library total: 233 unique records.
+- Used firsthand public-radio scoring notes and Adobe's documented edit behavior. Separated end-of-cue purpose from target duration; no mixes were made. Next: rotate sequence design and visual references.
+- [Batch manifest](Manifests/2026-12-10-66.json) · [Local validation queue](Research-Queue/2026-12-10-66.json)

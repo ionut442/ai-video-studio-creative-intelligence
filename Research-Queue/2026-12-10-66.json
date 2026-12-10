@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-66",
+  "queue": [
+    {
+      "id": "Q-20261210-66-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+        "RES-PREMIERE-REMIX-ANCHOR-REVIEW"
+      ],
+      "reason": "Perceived closure, exact picture alignment and song meaning need independent checks.",
+      "completionEvidence": "Three manual ending versions, one declared auto-remix variant, annotated joins and end-tail observations on export."
+    }
+  ]
+}

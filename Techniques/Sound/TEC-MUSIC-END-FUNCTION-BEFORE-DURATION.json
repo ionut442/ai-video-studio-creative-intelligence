@@ -1,0 +1,73 @@
+{
+  "id": "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+  "recordType": "technique",
+  "title": "Choose what the music ending does before fitting the duration",
+  "summary": "End a cue as punctuation, reflection, or deliberate withdrawal, and pick the tail and joins accordingly.",
+  "categories": [
+    "music editing",
+    "sound design"
+  ],
+  "dimensions": [
+    "phrase resolution",
+    "outro",
+    "speech rhythm"
+  ],
+  "knowledge": {
+    "treatments": [
+      "A resolute ending lets an arranged or recorded tail finish after the central beat",
+      "A short music-only continuation leaves room to absorb the line",
+      "A deliberate withdrawal brings speech or a meaningful sound forward before the visual ending"
+    ],
+    "failureModes": [
+      "A complete-looking duration cuts the decay or changes the song's emotional resolution",
+      "An accidental lyric juxtaposition introduces a semantic claim",
+      "A newly prominent ending signals a joke or a climax that the picture does not want"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://transom.org/2015/using-music-jonathan-menjivar-for-this-american-life/",
+      "medium": "practitioner's production notes",
+      "notes": "Music exits, fade or breakdown alternatives, and allowing a phrase after speech. Audio samples not played.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-tool-considerations-in-premiere.html",
+      "medium": "Adobe documentation text",
+      "notes": "Documents preserved clip ends, numerical target caveats, unsupervised lyrical meaning and visible edit review.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Menjivar describes pulling music away before emphasis and making space for music alone after speech; Adobe's automated remix description does not analyze literal lyric meaning.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Protect a cue's selected ending function at the brief stage, not just its start time and target length.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-PREMIERE-REMIX-ANCHOR-REVIEW",
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Mark the picture lock, dialogue landing and remaining tail budget. Compare a sourced ending, a retained phrase and a hand-shaped fade on the same rough cut at comparable level. Hear both isolated joins and the encoded full mix; confirm license allows the use and edit.",
+  "limitations": [
+    "No track edited or listened to.",
+    "Do not treat example radio durations as universal video parameters."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

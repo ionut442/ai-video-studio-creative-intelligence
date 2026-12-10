@@ -1,0 +1,68 @@
+{
+  "id": "RES-PREMIERE-REMIX-ANCHOR-REVIEW",
+  "recordType": "resource",
+  "title": "Premiere Remix: pin the story anchor and audit the joins",
+  "summary": "Treat Remix as a candidate arrangement, not a frame-accurate or meaning-aware music editor.",
+  "categories": [
+    "Premiere",
+    "music editing",
+    "implementation"
+  ],
+  "dimensions": [
+    "music retiming",
+    "anchor lock",
+    "lyric continuity"
+  ],
+  "knowledge": {
+    "documented": "Remix keeps boundaries of the input clip and alters the middle; exact target duration varies.",
+    "anchor": "If a specific phrase change must align with picture, use the split workflow and align that anchor manually.",
+    "comparison": "Check automatic edits in the music solo first and then under dialogue for musical and semantic continuity."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-tool-considerations-in-premiere.html",
+      "medium": "Adobe documentation text",
+      "notes": "Documents preserved clip ends, numerical target caveats, unsupervised lyrical meaning and visible edit review.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html",
+      "medium": "Adobe documentation text",
+      "notes": "Explains joining separate retimed segments around an exact story anchor.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents indicative rather than guaranteed target-duration accuracy, ignores lyric meaning, and shows edited joins with zigzag indicators.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A useful accept/reject sheet records target versus actual ending, preserved story anchors, lyric review, decay and audible discontinuities.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MUSIC-END-FUNCTION-BEFORE-DURATION",
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a cleared instrumental and vocal test, duplicate the rough cut, pin one musical event, check every generated splice and the full tail, then export and reread the sequence duration.",
+  "limitations": [
+    "No Premiere session opened or documentation behavior verified locally.",
+    "Tool cannot provide rights to edit licensed music."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
