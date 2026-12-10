@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-215",
+  "queue": [
+    {
+      "id": "Q-20261210-215-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-GACH-LATINX-HERITAGE-FLAT-ASSET-TO-VOLUME",
+        "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS"
+      ],
+      "reason": "Check occlusion and line-style continuity between the insert and flat artwork.",
+      "completionEvidence": "Owned pose sheets, paired motion clips and reviewed entry/exit frames."
+    }
+  ]
+}

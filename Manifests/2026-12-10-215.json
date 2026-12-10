@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-215",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-GACH-LATINX-HERITAGE-FLAT-ASSET-TO-VOLUME",
+      "type": "reference",
+      "path": "References/REF-GACH-LATINX-HERITAGE-FLAT-ASSET-TO-VOLUME.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-215.json",
+  "schema": "Schemas/record.schema.json"
+}

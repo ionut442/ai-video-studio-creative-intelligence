@@ -1,0 +1,60 @@
+{
+  "id": "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS",
+  "recordType": "technique",
+  "title": "Use a separate depth pass when a flat character insert must turn in space",
+  "summary": "Keep the starting artwork’s line vocabulary but redraw the poses that change silhouette or occlusion. Clean up after judging the depth movement, not before.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "pose design",
+    "vector cleanup",
+    "occlusion continuity"
+  ],
+  "knowledge": {
+    "steps": [
+      "Record invariant marks: line weight relationships, face spacing and anchor contact. Save a static target styleframe next to the motion board.",
+      "Block three original poses around the turn. Track near, middle and far shapes with temporary colour IDs; note each occlusion handoff.",
+      "Compare flat-transform and locally redrawn variants at the same duration. Clean only the variant that reads at speed, then remove rough depth IDs and check end-frame style."
+    ],
+    "acceptance": "The character remains the same person/object, occlusion stays coherent, and the cut back to surrounding flat graphics doesn't look like a different campaign."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bygach.com/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand animator portfolio, section Latinx Heritage Month",
+      "notes": "Andrés Gach describes a scoped animation role, depth/color staging, rough poses and cleanup to match a flat surrounding spot."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The animator describes color-coded depth planes, a rough pose phase and later cleanup to match the surrounding graphic style.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Blocking a single occlusion handoff first can prevent expensive full redraws that don't change what a viewer reads.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GACH-LATINX-HERITAGE-FLAT-ASSET-TO-VOLUME",
+    "TEC-ROUGH-POSE-CHANGES-THE-BEAT",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a simple original puppet silhouette. Compare a flat relocation and a redrawn pose turn using identical audio, timing and edit points around the same surrounding graphics; capture a first/mid/last-contact sheet.",
+  "limitations": [
+    "Original fixture has not been run, and neither a vectorization tool nor a particular grade is implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

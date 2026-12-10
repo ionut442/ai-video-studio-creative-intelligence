@@ -1,0 +1,58 @@
+{
+  "id": "REF-GACH-LATINX-HERITAGE-FLAT-ASSET-TO-VOLUME",
+  "recordType": "reference",
+  "title": "Gach’s Latinx Heritage Month insert: add depth without changing the campaign’s drawing language",
+  "summary": "Andrés Gach describes adapting flat supplied character art for a deeper movement beat, separating rough depth planes and returning the insert to the approved surrounding line style.",
+  "categories": [
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "character animation",
+    "mixed-technique handoff",
+    "flat-to-volume"
+  ],
+  "knowledge": {
+    "scope": "The animator credits himself as a 2D animator via agency, for a specific character section within a broader WarnerMedia campaign. Do not assign the other sections or overall direction to him.",
+    "process": "His account distinguishes foreground, middle and background using working colour cues. Volumetric changes and key poses were worked in rough animation before cleanup and vectorizing to fit surrounding art.",
+    "transfer": "Draw pose endpoints and an occlusion map before choosing one flat move or a redrawn turn. Keep a plain-motion alternative for shapes that do not need a change of viewing angle."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bygach.com/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand animator portfolio, section Latinx Heritage Month",
+      "notes": "Andrés Gach describes a scoped animation role, depth/color staging, rough poses and cleanup to match a flat surrounding spot."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Gach says the supplied flat art did not support the cross-depth motion as delivered; after rough poses and separated depth roles, cleanup and vectorizing restored the established line style.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Working depth-color labels can be useful production scaffolding while completely absent in the final graphic.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS",
+    "STY-POSE-LED-MIXED-MEDIA",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Take owned flat art and stage a single character turn between two existing static poses. Identify the layer that must change from flat asset and the layers that can move with ordinary transforms. Render the first and last frame beside neighboring approved graphics to check line style.",
+  "limitations": [
+    "Written project description only; no spot, clip, audio, analytics or measured camera path inspected. No reuse of campaign artwork."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

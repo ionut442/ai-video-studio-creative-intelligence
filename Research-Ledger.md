@@ -1301,3 +1301,9 @@
 - Added 2 candidates and improved 0. Library total: 461 unique records.
 - Added Peruvian motion-typography research and a documented Cavalry variant handoff; written/metadata evidence only, no software use or media playback.
 - [Batch manifest](Manifests/2026-12-10-214.json) · [Local validation queue](Research-Queue/2026-12-10-214.json)
+
+## CI-20261210-215 · 2026-12-10 · Gach: give a flat character depth before returning to the graphic style
+
+- Added 2 candidates and improved 0. Library total: 463 unique records.
+- Added a scoped animator case and an original occlusion/pose fixture. Text evidence only; no external artwork or playback used.
+- [Batch manifest](Manifests/2026-12-10-215.json) · [Local validation queue](Research-Queue/2026-12-10-215.json)
