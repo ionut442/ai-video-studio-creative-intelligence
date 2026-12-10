@@ -20,7 +20,8 @@
       "Keep intentional variable moments on an agreed cue such as an operator or musical landmark. Automate only internal transitions with timing known in the chosen asset; distinguish start-delay chaining from finishing the prior cue.",
       "At rehearsal keep a coherent neutral hold, then exercise delayed start, skipped chapter and restart from a known cue. Check performers remain readable and tones do not interfere with in-room safety and access instructions."
     ],
-    "comparison": "Test single fixed movie, operator-triggered changes and a hybrid. Favor a fixed sequence only if the performance really shares the same timing and recovery has been rehearsed."
+    "comparison": "Test single fixed movie, operator-triggered changes and a hybrid. Favor a fixed sequence only if the performance really shares the same timing and recovery has been rehearsed.",
+    "liveLoopMatrix": "For a bank of loops, rehearse a change at the beginning, middle and near-seam of the outgoing clip. Sort variants by information load and safe handoff, not only by color. Give the operator a calm, readable hold that preserves the title if a cue is early, late or dropped."
   },
   "sources": [
     {
@@ -36,6 +37,13 @@
       "accessed": "2026-12-10",
       "medium": "show control software’s official cue sequence documentation",
       "notes": "Defines differences between starting via a delay and following completion; example only, no installation required."
+    },
+    {
+      "id": "S3",
+      "url": "https://tdc.org/winner/live-visuals-don-g/",
+      "medium": "TDC entry text credited to S&Co",
+      "notes": "Documents designed stage loops and live editing for Don G.",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -50,11 +58,19 @@
       "classification": "proposed_interpretation",
       "claim": "Manually timed set-level shifts and separately bounded internal animation offers an original testable balance between cohesion and performance flexibility.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A loop that can switch cleanly into another state at non-matching phases is a different design problem from a standalone seamless repeat.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-WNK-GMF-STAGE-PALETTE-AT-SET-SCALE",
-    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+    "REF-DON-G-LIVE-OPERATOR-TYPOGRAPHIC-LOOPS"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
   "implementation": "Rehearse with three original stills or clips in any available player. Record when a meaningful cue starts and what was visible before the operator advanced, without requiring new software.",
@@ -65,5 +81,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-226",
+  "queue": [
+    {
+      "id": "Q-20261210-226-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-DON-G-LIVE-OPERATOR-TYPOGRAPHIC-LOOPS",
+        "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+      ],
+      "reason": "Verify arbitrary phase handoffs, stable holds and readable safer variants.",
+      "completionEvidence": "Original operator cue sheet, three switch points and venue-scale review mockups."
+    }
+  ]
+}

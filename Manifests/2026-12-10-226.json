@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-226",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-DON-G-LIVE-OPERATOR-TYPOGRAPHIC-LOOPS",
+      "type": "reference",
+      "path": "References/REF-DON-G-LIVE-OPERATOR-TYPOGRAPHIC-LOOPS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES",
+      "type": "playbook",
+      "path": "Playbooks/PLB-STAGE-MOTION-FLEXIBLE-SET-CUES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES"
+  ],
+  "queue": "Research-Queue/2026-12-10-226.json",
+  "schema": "Schemas/record.schema.json"
+}

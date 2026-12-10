@@ -1367,3 +1367,9 @@
 - Added 2 candidates and improved 0. Library total: 481 unique records.
 - Compared two production restoration accounts and verified a new specialist catalogue, with written evidence only and no reproduction of archive material.
 - [Batch manifest](Manifests/2026-12-10-225.json) · [Local validation queue](Research-Queue/2026-12-10-225.json)
+
+## CI-20261210-226 · 2026-12-10 · Don G: make live type loops switchable at more than one seam
+
+- Added 1 candidate and improved 1. Library total: 482 unique records.
+- Added Colombian live motion research and an operator switching test to the existing stage playbook. Added the public TDC cases to discovery without using paid archive access.
+- [Batch manifest](Manifests/2026-12-10-226.json) · [Local validation queue](Research-Queue/2026-12-10-226.json)

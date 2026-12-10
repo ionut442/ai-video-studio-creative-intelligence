@@ -1,0 +1,67 @@
+{
+  "id": "REF-DON-G-LIVE-OPERATOR-TYPOGRAPHIC-LOOPS",
+  "recordType": "reference",
+  "title": "Don G’s live visuals: design typographic loops for a person selecting them",
+  "summary": "Bogotá studio S&Co describes both producing loops and live editing them for a festival set. The loop family therefore needs to be considered as performance material, not just stand-alone animations.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "live stage graphics",
+    "loop cues",
+    "type hierarchy"
+  ],
+  "knowledge": {
+    "documented": "The entrant account describes a collaboration with Don G, translating branding/typographic design skills into visual loops and live edits during the set. The award project record names Juliana Rojas as motion designer and Oliver Siegenthaler as art director.",
+    "transfer": "Design a lively cleared texture role, one clearly readable type role and a deliberate neutral state. Verify handoffs from varied phases so the operator does not have to wait for the ideal seam.",
+    "distinction": "A stage project and submitting studio’s archive are not an open media source; the underlying performance, screen settings and approval process are not established by this page."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tdc.org/winner/live-visuals-don-g/",
+      "accessed": "2026-12-10",
+      "medium": "TDC organizer project record with credited entrant account",
+      "notes": "Documents live control scope."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/tdcawards/-award/53628/live-visuals-don-g/",
+      "accessed": "2026-12-10",
+      "medium": "organizer award case credits",
+      "notes": "Identifies roles and competition record."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "S&Co says its scope included visual loop production and live editing during the set.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A stable neutral state and tested arbitrary entry/exit points can lower the operator's burden without adding a fixed tempo.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-STAGE-MOTION-FLEXIBLE-SET-CUES",
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original calm, informational and texture loops with no flashing. In any existing player rehearse short and extended holds, a hard stop, and entry from three phases. Review physical viewing distance and the silent reader’s ability to identify the displayed information.",
+  "limitations": [
+    "Written sources only; archive GIFs did not resolve; no movement, audio, project playback, exact technical cue path or venue compliance established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

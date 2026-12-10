@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 45,
+  "total": 46,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1589,6 +1589,43 @@
         "https://www.film-foundation.org/world-cinema?page=4&sortBy=director&sortOrder=1",
         "https://www.film-foundation.org/terms-of-use",
         "https://ilcinemaritrovato.it/en/film/insiang/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "tdc-public-motion-award-credits",
+      "name": "Type Directors Club public motion and typography award cases",
+      "url": "https://tdc.org/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "kinetic type",
+        "typography",
+        "event motion",
+        "graphic design credits"
+      ],
+      "contentCategories": "Public winner case summaries with named studios and people; distinguish from complete commercial archive services.",
+      "searchAndFilters": "Browse public award records by entry, year and category. No API verified.",
+      "productionCredits": "Use project detail credit fields alongside entrant descriptions; awards do not validate interoperability or venue metrics.",
+      "writtenEvidence": "Reviewed Don G descriptions, credits, category and publicly listed archive access options.",
+      "visualEvidence": "No project GIFs inspected; tool did not resolve sampled gallery requests.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented public awards catalogue API substantiated through targeted search."
+      },
+      "access": "Public project and category pages only; a separately listed archive product was not used.",
+      "licensing": "No public permission verified to distribute winning marks, stills, source files or performance media. Public links and original analysis only.",
+      "researchValue": "Find curated multilingual type and credited kinetic design projects, then follow studio leads.",
+      "limitations": "Case galleries can omit actual setup, performer materials and readable footage; verify all claims independently.",
+      "evidenceUrls": [
+        "https://tdc.org/winner/live-visuals-don-g/",
+        "https://www.oneclub.org/awards/tdcawards/-award/53628/live-visuals-don-g/",
+        "https://www.oneclub.org/awards/tdcawards/-archive/awards/2024/all/32/Motion/Brand%2BIdentity%2BSystem",
+        "https://www.oneclub.org/store/-archive-access"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"
