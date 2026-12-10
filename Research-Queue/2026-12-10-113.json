@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-113",
+  "queue": [
+    {
+      "id": "Q-20261210-113-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MURINA-BLOCKING-AND-PLACE"
+      ],
+      "reason": "The festival still cannot verify recurrence, shot movement or sequence timing.",
+      "completionEvidence": "Authorized locators and independent description of place and movement, not equipment from inference."
+    }
+  ]
+}

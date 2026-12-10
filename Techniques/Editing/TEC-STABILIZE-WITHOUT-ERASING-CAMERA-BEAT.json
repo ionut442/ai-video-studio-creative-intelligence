@@ -27,7 +27,8 @@
       "Use a different edit point, alternate take or reshoot if any stabilization loses the moment or warps a key subject.",
       "If scaling only is allowed, ensure required captions, gestures and safe margins survive the crop without moving the edit’s priority."
     ],
-    "acceptance": "The chosen render reads as the same camera intention, with less distracting motion and no attention-grabbing edge or shape distortion."
+    "acceptance": "The chosen render reads as the same camera intention, with less distracting motion and no attention-grabbing edge or shape distortion.",
+    "referenceContrast": "The Murina record is a maker/visual composition reference, not a claim that the film used stabilization. Check whether cropping changes bodily hierarchy before adopting a smoother version."
   },
   "sources": [
     {
@@ -62,7 +63,8 @@
   "relatedIds": [
     "TEC-CROP-BUDGET-BY-STORY-BEAT",
     "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
-    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+    "REF-MURINA-BLOCKING-AND-PLACE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Film an original modest handheld walk past a fixed vertical and a near object. Compare untreated, moderate stabilized and strong warp versions with the same timing, inspect actual delivery crop and record whether a reveal was slowed or lost.",
@@ -73,5 +75,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

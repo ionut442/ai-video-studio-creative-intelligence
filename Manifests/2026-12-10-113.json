@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-113",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-MURINA-BLOCKING-AND-PLACE",
+      "type": "reference",
+      "path": "References/REF-MURINA-BLOCKING-AND-PLACE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT"
+  ],
+  "queue": "Research-Queue/2026-12-10-113.json",
+  "schema": "Schemas/record.schema.json"
+}

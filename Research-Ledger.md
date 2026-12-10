@@ -689,3 +689,9 @@
 - Added 1 candidate and improved 0. Library total: 308 unique records.
 - Used Adobe’s documented stabilization and framing distinctions, plus a maker context for embodied camera movement. Queued local tests.
 - [Batch manifest](Manifests/2026-12-10-112.json) · [Local validation queue](Research-Queue/2026-12-10-112.json)
+
+## CI-20261210-113 · 2026-12-10 · Murina: location, rehearsal and asymmetrical attention
+
+- Added 1 candidate and improved 1. Library total: 309 unique records.
+- Inspected the official festival image, checked filmmaker testimony, and linked it to a deliberate-crop review without inferring actual effects or movement.
+- [Batch manifest](Manifests/2026-12-10-113.json) · [Local validation queue](Research-Queue/2026-12-10-113.json)
