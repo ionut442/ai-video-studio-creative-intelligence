@@ -1,0 +1,81 @@
+{
+  "id": "REF-THE-STATION-SHADE-THAT-BELONGS-IN-SET",
+  "recordType": "reference",
+  "title": "The Station: coordinate visible shade and daylight continuity in the design",
+  "summary": "Amine Berrada recounts working with gaffer Hosni Al Baqa and the set team to make shade feel native to the station while preserving daylight accents. Set colours and a tested look supported another part of the brief.",
+  "categories": [
+    "Yemeni cinema",
+    "cinematography",
+    "production design",
+    "colour"
+  ],
+  "dimensions": [
+    "daylight continuity",
+    "motivated shade",
+    "surface palette",
+    "story geography"
+  ],
+  "knowledge": {
+    "credits": "Sara Ishaq (director, co-writer with Nadia Eliewat), Amine Berrada (DP), Nasser Zoubi (production design) as credited in producer and cinematographer materials; gaffer Hosni Al Baqa and colorist Elie Akoka named by Berrada.",
+    "documentedChoices": [
+      "The station’s story is compressed into one day, making changing sunlight a continuity issue. Berrada describes built-in shade justified by what the characters would do, while keeping patches of sun to carry the place’s aridity.",
+      "Berrada describes making ochre and green parts of the set’s visual identity, and preparing a look with Akoka to preserve separation from skin rather than leaving separation to a global correction later.",
+      "He credits Yemeni painter Hakim Al Akel as a visual reference introduced by Ishaq. The design rationale is specific to the characters and the location, not a generic regional look."
+    ],
+    "contrast": "On Hounds Berrada describes clearing floor space and selecting where faces emerge from darkness. Here shade and contrast are organized to retain a believable exterior environment across coverage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.afcinema.com/Amine-Berrada-AFC-talks-to-us-about-the-aesthetic-and-technical-choices-for-The-Station-directed-by-Sara-Ishaq.html",
+      "accessed": "2026-12-10",
+      "medium": "search-indexed primary cinematographer interview",
+      "notes": "Specific report of one-day story, integrated shade, retained sun patches and collaboration on wall colors and grading. Direct article lookup did not load."
+    },
+    {
+      "id": "S2",
+      "url": "https://tafilms.net/the-slate/the-station",
+      "accessed": "2026-12-10",
+      "medium": "official coproducer title and credited team",
+      "notes": "Verifies production and creative roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.semainedelacritique.com/en/edition/2026/movie/al-mahattah-the-station",
+      "accessed": "2026-12-10",
+      "medium": "official festival title page",
+      "notes": "Confirms title and Cannes programme context; no trailer or still analyzed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Berrada describes using shade that had an in-world purpose and managing palette jointly with the art and color teams.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "An exterior handoff can protect continuity without erasing the direct-light visual signals that establish the place.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+    "REF-HOUNDS-LIGHT-FOR-UNMARKED-BLOCKING",
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Observe which daylight cues the edit actually requires (direction, story time, location or silhouette). Test existing shaded space at two points before scheduling coverage or commissioning scenic changes.",
+  "limitations": [
+    "Written sources only; distributor stills were not observed in the available browser. No light rig, exact solar angle, physical arrangement or grade measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

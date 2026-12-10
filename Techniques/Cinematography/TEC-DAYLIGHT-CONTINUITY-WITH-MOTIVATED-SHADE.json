@@ -1,0 +1,70 @@
+{
+  "id": "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+  "recordType": "technique",
+  "title": "Preserve a daylight anchor across coverage without making every shot look flat",
+  "summary": "For one exterior scene, keep a plausible source direction or repeated shade boundary while deliberately preserving a bright accent as scene information.",
+  "categories": [
+    "cinematography",
+    "production planning",
+    "continuity"
+  ],
+  "dimensions": [
+    "daylight",
+    "motivated light",
+    "shot adjacency",
+    "background separation"
+  ],
+  "knowledge": {
+    "test": [
+      "Scout an existing safe shaded area; choose one activity and a recognizable shadow or warm reflected area outside the talent’s path.",
+      "Capture original views with the same intent at different naturally available light states. Note direction of face light, distinctive background patches, wardrobe/skin separation and which neighboring shot needs each cue. Do not equate exact angles with the only form of continuity.",
+      "Review three short cuts: only shade, retaining one consistent accent, and a deliberately conflicting accent. Grade lightly to make comparisons fair; distinguish a geography glitch from stylistic contrast. If a desired shade treatment requires rigging, leave it to competent venue/production crew; this test does not require installing anything."
+    ],
+    "acceptance": "The cut credibly inhabits one scene and time, while enough detail remains to establish exterior brightness."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.afcinema.com/Amine-Berrada-AFC-talks-to-us-about-the-aesthetic-and-technical-choices-for-The-Station-directed-by-Sara-Ishaq.html",
+      "accessed": "2026-12-10",
+      "medium": "cinematographer interview, indexed firsthand text",
+      "notes": "Discusses built-in shade and keeping patches of light while preserving an overall scene sense."
+    },
+    {
+      "id": "S2",
+      "url": "https://tafilms.net/the-slate/the-station",
+      "accessed": "2026-12-10",
+      "medium": "coproducer project page",
+      "notes": "Confirms practitioner role and project provenance."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production account distinguishes locally controlled shade from removing all direct-sun cues.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched three-way cut can separate helpful environmental contrast from real direction or continuity errors.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-STATION-SHADE-THAT-BELONGS-IN-SET",
+    "RES-FALSE-COLOUR-MONITOR-SIGNAL-PROOF",
+    "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Start with a fixed existing shaded spot and no extra equipment; compare adjacent shots in cut order before setting a full shot list.",
+  "limitations": [
+    "No fixture recorded or rendered. No construction, environmental design, weather advice, or claim about production gear."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

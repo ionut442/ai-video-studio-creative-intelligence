@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-157",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-STATION-SHADE-THAT-BELONGS-IN-SET",
+      "type": "reference",
+      "path": "References/REF-THE-STATION-SHADE-THAT-BELONGS-IN-SET.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-157.json",
+  "schema": "Schemas/record.schema.json"
+}

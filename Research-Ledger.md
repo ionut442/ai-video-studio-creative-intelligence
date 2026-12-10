@@ -953,3 +953,9 @@
 - Added 2 candidates and improved 0. Library total: 372 unique records.
 - Used Murch’s first-person accounts and queued a harmless original replay comparison; explicitly separated fiction from nonfiction provenance.
 - [Batch manifest](Manifests/2026-12-10-156.json) · [Local validation queue](Research-Queue/2026-12-10-156.json)
+
+## CI-20261210-157 · 2026-12-10 · Daylight continuity: preserve motivated shade and selected accents
+
+- Added 2 candidates and improved 0. Library total: 374 unique records.
+- Used a credited cinematographer account and production sources; documented the fixture without claiming image inspection, exact settings or real equipment tests.
+- [Batch manifest](Manifests/2026-12-10-157.json) · [Local validation queue](Research-Queue/2026-12-10-157.json)

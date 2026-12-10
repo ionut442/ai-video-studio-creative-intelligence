@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-157",
+  "queue": [
+    {
+      "id": "Q-20261210-157-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-STATION-SHADE-THAT-BELONGS-IN-SET"
+      ],
+      "reason": "No authorized film or still inspected locally.",
+      "completionEvidence": "Title version and clear locators for shade/hard-light placement; do not infer equipment from appearance."
+    },
+    {
+      "id": "Q-20261210-157-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE"
+      ],
+      "reason": "No original daylight comparison cut.",
+      "completionEvidence": "Matched close and wide cuts across known light states, with first-watch read on place/time and explanatory notes."
+    }
+  ]
+}
