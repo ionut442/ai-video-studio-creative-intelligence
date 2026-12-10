@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-166",
+  "queue": [
+    {
+      "id": "Q-20261210-166-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS"
+      ],
+      "reason": "Stills are separately captioned specimens only.",
+      "completionEvidence": "Authorized video or release stills with exact locators; distinguish studio concept boards from film frames."
+    },
+    {
+      "id": "Q-20261210-166-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES"
+      ],
+      "reason": "No original text proof or local render.",
+      "completionEvidence": "Original wide and tall proofs with native-reader verification and plain fallback."
+    }
+  ]
+}

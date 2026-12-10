@@ -1007,3 +1007,9 @@
 - Added 1 candidate and improved 1. Library total: 385 unique records.
 - Verified distinct contributor roles and the artistic director’s account. Extended the utility treatment with a late-change proof; no motion claims.
 - [Batch manifest](Manifests/2026-12-10-165.json) · [Local validation queue](Research-Queue/2026-12-10-165.json)
+
+## CI-20261210-166 · 2026-12-10 · We Are Vietnamese: compare palette, place and accented lettering
+
+- Added 2 candidates and improved 0. Library total: 387 unique records.
+- Directly compared three public gallery specimens and authored an original animated-type review requiring native verification. No playback.
+- [Batch manifest](Manifests/2026-12-10-166.json) · [Local validation queue](Research-Queue/2026-12-10-166.json)

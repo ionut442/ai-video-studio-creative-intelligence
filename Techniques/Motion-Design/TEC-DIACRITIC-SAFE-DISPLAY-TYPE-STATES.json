@@ -1,0 +1,65 @@
+{
+  "id": "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+  "recordType": "technique",
+  "title": "Stress-test accented display lettering before making it move",
+  "summary": "For title cards with layered, tilted or custom-shaped lettering, treat each written character and its marks as a single readability commitment. Keep a clean typeset equivalent when the lettering is intentionally illustrative.",
+  "categories": [
+    "kinetic typography",
+    "localization",
+    "graphics QA"
+  ],
+  "dimensions": [
+    "diacritics",
+    "safe area",
+    "layer collisions",
+    "readable fallbacks"
+  ],
+  "knowledge": {
+    "prep": "Use approved copy in the intended language. Keep a native-edited source string and generate a static proof of the longest and most densely marked words. In a separate artwork copy, assign marks to the same parent and coherent timing as their letters.",
+    "checks": [
+      "Inspect the static read, first and last fully readable frames, maximum skew and highest extrusion at final delivery size. Look for roofs or outlines covering marks, strokes intersecting the line above and marks clipping at top or side.",
+      "Compare the composed export against the approved source line character by character, including language-specific marks. Have a fluent reviewer read it without the source before final comparison.",
+      "Provide a plain title or closed-caption equivalent when the illustrated silhouette intentionally distorts words. For an essential call to action, default to the plain treatment if native review is unavailable."
+    ],
+    "variant": "Compare full-word silhouette deformation with motion confined to the backdrop or extrusion. Preserve the same font size, center and copy so the test isolates the effect.",
+    "acceptance": "Two outputs for wide and tall placements, independently legible essential copy, no missing mark through the read interval and no overlay collision."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.redcatmotion.com/our-work/we-are-vietnamese",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio type specimen and credits",
+      "notes": "Specimen motivates the original stress test; it does not document the studio’s workflow."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "inferred",
+      "claim": "Changing word art from tall relief to enclosing silhouette changes the amount of clearance around marks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Native review should be required for a read-dependent line even when visual comparison passes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use the current typography editor; keep plain copy editable, work in a separate effects group, and export a visual diff sheet between static reference and three time samples.",
+  "limitations": [
+    "Original proposed QA, not an observed studio method; no accented text rendered or native-reader test run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

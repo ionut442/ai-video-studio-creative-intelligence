@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-166",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS",
+      "type": "reference",
+      "path": "References/REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-166.json",
+  "schema": "Schemas/record.schema.json"
+}

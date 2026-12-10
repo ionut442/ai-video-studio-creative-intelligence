@@ -1,0 +1,75 @@
+{
+  "id": "REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS",
+  "recordType": "reference",
+  "title": "We Are Vietnamese: shared colour roles, distinct places and bespoke letterforms",
+  "summary": "Red Cat Motion’s published illustration boards make geographical contrast legible without rebuilding the visual language for each location. Typography ranges from display words to lettering drawn inside a graphic silhouette.",
+  "categories": [
+    "music animation",
+    "illustration",
+    "Vietnamese typography",
+    "Vietnam"
+  ],
+  "dimensions": [
+    "colour continuity",
+    "letterform treatment",
+    "place cues",
+    "diacritics"
+  ],
+  "knowledge": {
+    "contributors": "Red Cat Motion credits director Leo Dinh, art directors Nguyễn Thúy Bắc and Nguyen Chi, animation lead Minh Phạm, and composer An Nguyễn Trọng Trường.",
+    "locators": [
+      "Case → Different cities in Vietnam (two adjacent city images).",
+      "Case → Typography Treatment (white specimen sheet).",
+      "Case → Landscape Design (wide yellow and red terrain)."
+    ],
+    "comparison": "City art contrast is carried by architecture and framing within a related yellow, warm red and teal family. The landscape specimen reduces the cool area altogether. In the type sheet, strong hierarchy and saturated warm colours can hold across very different lettering densities.",
+    "boundary": "The art boards are not a release-frame sequence. No building or person’s identity is inferred from appearance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.redcatmotion.com/our-work/we-are-vietnamese",
+      "accessed": "2026-12-10",
+      "medium": "firsthand production case text and three directly inspected public gallery specimens",
+      "notes": "Sampled the three gallery panels by exact captions; no embedded player used."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The city board places a low red tiled complex and teal foreground on the left beside a tall, mixed-height skyline and river on the right, with a bright yellow sky across both halves.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The typography board shows heavy three-dimensional accented words beside a lettering-filled flame and a simpler orange two-line mark. The landscape board instead uses receding red terrain, a winding warm path and a large yellow sky.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio characterizes the work as a personal music animation about ancestors and younger generations, with music made by a team member.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES",
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original visual story about places, choose a color function shared across shots, then vary skyline silhouette and foreground anchors. Typeset a readable separate treatment before making illustrated phrases.",
+  "limitations": [
+    "Three single illustrations; no adjacency in release, motion, music, font family, locations or intended pronunciation verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
