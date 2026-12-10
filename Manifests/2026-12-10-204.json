@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-204",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-PAA-JOE-TITLE-CHUNKS-IN-OPENING-EDIT",
+      "type": "reference",
+      "path": "References/REF-PAA-JOE-TITLE-CHUNKS-IN-OPENING-EDIT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TITLE-MATERIAL-FROM-STORY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TITLE-MATERIAL-FROM-STORY.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "queue": "Research-Queue/2026-12-10-204.json",
+  "schema": "Schemas/record.schema.json"
+}

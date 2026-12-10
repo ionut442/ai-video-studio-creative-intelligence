@@ -1235,3 +1235,9 @@
 - Added 1 candidate and improved 1. Library total: 443 unique records.
 - Inspected three Ghanaian studio stills and strengthened the existing window-versus-badge test with a tagged invariant comparison. Added RDVS to discovery inventory.
 - [Batch manifest](Manifests/2026-12-10-203.json) · [Local validation queue](Research-Queue/2026-12-10-203.json)
+
+## CI-20261210-204 · 2026-12-10 · Paa Joe & The Lion: test hand-built title chapters in the opening edit
+
+- Added 1 candidate and improved 1. Library total: 444 unique records.
+- Reviewed the title designer’s process account, three public process boards and production credits. Added in-context acceptance to the existing title material technique.
+- [Batch manifest](Manifests/2026-12-10-204.json) · [Local validation queue](Research-Queue/2026-12-10-204.json)

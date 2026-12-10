@@ -1,0 +1,80 @@
+{
+  "id": "REF-PAA-JOE-TITLE-CHUNKS-IN-OPENING-EDIT",
+  "recordType": "reference",
+  "title": "Paa Joe & The Lion: design material-led credits to intercut with documentary footage",
+  "summary": "Mark Pyper used the subject’s making process to choose practical texture elements, but redesigned the title rhythm after seeing how a sliding-panel study interrupted the opening cut.",
+  "categories": [
+    "Motion-Design",
+    "Editing"
+  ],
+  "dimensions": [
+    "documentary titles",
+    "material transitions",
+    "intercut edit"
+  ],
+  "knowledge": {
+    "development": "The title designer says an illustrative idea felt tonally wrong and sliding panels became intrusive when alternated with the driving footage. An idea that reads in a reel can still fail in the first sequence.",
+    "resolved": "Pyper describes individual card chunks with natural breakpoints and a continuing visual language. He used craft textures and filmed paint, paper and sawdust, building some cards larger than frame where a move needed space.",
+    "editorialControl": "Treat the break before and after each credit as designed entry and exit, independent of the graphic’s visual continuity. Preserve still, handle and clean-hold alternatives for timing changes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.markpyper.com/paa-joe-the-lion-film-titles",
+      "accessed": "2026-12-10",
+      "medium": "firsthand title designer case study",
+      "notes": "Development, temporary edit test, storyboard and practical production account. Public sketch, paint and sawdust boards were sampled, not played."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmsandfestivals.britishcouncil.org/index.php/projects/paa-joe-and-the-lion",
+      "accessed": "2026-12-10",
+      "medium": "British Council film catalogue",
+      "notes": "Corroborates Mark Pyper’s VFX/title credit and Benjamin Wigley’s film credits."
+    },
+    {
+      "id": "S3",
+      "url": "https://artdocs.co.uk/work/paa-joe-and-the-lion",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker’s production company project page",
+      "notes": "Confirms relevant filmmaker roles and Paa Joe/Jacob documentary context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Pyper reports that the projected sliding-panel treatment felt jarring with cuts back to the driving image, prompting separate title chunks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Pyper reports capturing practical material elements and producing some cards oversized for motion.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A readable isolated title must also retain entry and exit intelligibility when embedded between live shots.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-MATERIAL-FROM-STORY",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film an original nonhazardous craft process and a simple live-action sequence. Use one owned material action for a title, then cut three fragments into the opening. Compare the same credit copy as an uninterrupted block. Inspect entry and exit trims, name recall and apparent motion interruption.",
+  "limitations": [
+    "Production boards sampled; no final video or audio played. The creator, not this study, reports how the actual edit behaved.",
+    "Original fixture not rendered; do not copy the subject’s cultural objects, title art or film stills."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

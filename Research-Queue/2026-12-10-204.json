@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-204",
+  "queue": [
+    {
+      "id": "Q-20261210-204-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PAA-JOE-TITLE-CHUNKS-IN-OPENING-EDIT",
+        "TEC-TITLE-MATERIAL-FROM-STORY"
+      ],
+      "reason": "Compare credit recall and continuity in block and intercut versions.",
+      "completionEvidence": "Same-copy block and intercut exports, trim handles and blind note on film/title cut rhythm."
+    }
+  ]
+}
