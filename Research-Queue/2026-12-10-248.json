@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-248",
+  "queue": [
+    {
+      "id": "Q-20261210-248-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WHITE-MARE-CYCLIC-PALETTE-RESTORATION-BOUNDARY",
+        "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES"
+      ],
+      "reason": "Check phase order and relative contrast across matched safe variants.",
+      "completionEvidence": "Original phase chart, alternate contexts, reduced-motion comparison and reviewer readout."
+    }
+  ]
+}

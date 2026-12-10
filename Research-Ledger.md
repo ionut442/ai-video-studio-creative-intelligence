@@ -1499,3 +1499,9 @@
 - Added 2 candidates and improved 0. Library total: 518 unique records.
 - Read the filmmakers’ and producer’s primary accounts; added an original performance/geometry proof without media inspection.
 - [Batch manifest](Manifests/2026-12-10-247.json) · [Local validation queue](Research-Queue/2026-12-10-247.json)
+
+## CI-20261210-248 · 2026-12-10 · Son of the White Mare: prove a hue cycle without copying a palette
+
+- Added 1 candidate and improved 1. Library total: 519 unique records.
+- Read filmmaker and restoration interviews and updated the color-script tool with a succession/alternate-context check. No media or colors measured.
+- [Batch manifest](Manifests/2026-12-10-248.json) · [Local validation queue](Research-Queue/2026-12-10-248.json)

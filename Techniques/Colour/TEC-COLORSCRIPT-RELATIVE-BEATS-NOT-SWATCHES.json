@@ -22,7 +22,8 @@
       "Review at thumbnail size before building rendering detail. Tag production variables such as set colour, motivated light, or post adjustment separately to avoid hiding choices in a global grade."
     ],
     "handoff": "Give lighting or the colourist the thumbnail, intention, protected details and what may vary, rather than asking them to match a single painted pixel.",
-    "acceptance": "The board indicates where attention should shift, and the strongest contrast changes have a narrative cause."
+    "acceptance": "The board indicates where attention should shift, and the strongest contrast changes have a narrative cause.",
+    "cycleAlternative": "For story beats that recur, draw a sequence that returns to the first role after contrast changes. Try a related muted variant for a second context. Verify that the recurring order, not a particular hue or quick flash, is what readers recover."
   },
   "sources": [
     {
@@ -37,6 +38,13 @@
       "url": "https://www.disneyanimation.com/process/lighting/",
       "medium": "Walt Disney Animation production process",
       "notes": "Describes visual-development color keys as guidance to lighting artists.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://mubi.com/nl/notebook/posts/eternal-cycles-hungarian-animator-marcell-jankovics-on-son-of-the-white-mare",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Jankovics describes cyclic palette roles and a differently weighted parallel world.",
       "accessed": "2026-12-10"
     }
   ],
@@ -53,12 +61,20 @@
       "classification": "proposed_interpretation",
       "claim": "The board should prescribe relative visual priorities, not just standalone target hues.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Jankovics describes designing a cyclical palette with a darker interpretation of the same organizing logic.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-TOY-STORY-2-COLORSCRIPT-PASTEL-PANELS",
     "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
-    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER"
+    "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
+    "REF-WHITE-MARE-CYCLIC-PALETTE-RESTORATION-BOUNDARY"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Draw three tiny original setups around a scene transition. Ask a second reader where their eye goes, what changed and whether both locations still read.",
@@ -69,5 +85,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,81 @@
+{
+  "id": "REF-WHITE-MARE-CYCLIC-PALETTE-RESTORATION-BOUNDARY",
+  "recordType": "reference",
+  "title": "Son of the White Mare: preserve a cyclic color logic when its surfaces change",
+  "summary": "Hungarian filmmaker Marcell Jankovics describes arranging hues by recurring phases and using a less intense alternate palette. The restoration interview separately explains how the approved grade was determined.",
+  "categories": [
+    "Colour",
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "color script",
+    "cyclic identity",
+    "restoration version"
+  ],
+  "knowledge": {
+    "documented": "Jankovics identifies a recurring color order associated with time-of-day roles and describes a related darker treatment for another setting. This is a story-specific scheme, not a universal symbol key.",
+    "version": "The restoration interview identifies the director’s involvement in grading and explains why source negatives, picture cleanup and viewing references are not interchangeable. The film institute corroborates the restoration partnership.",
+    "transfer": "Design a repeated relationship rather than cloning the historical colors. Compare recognition of phases in a neutral alternate scheme and note what must be kept during conversion."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/nl/notebook/posts/eternal-cycles-hungarian-animator-marcell-jankovics-on-son-of-the-white-mare",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Explains cyclic colour roles and two related settings."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.cartoonbrew.com/classic/son-of-the-white-mare-the-journey-of-the-cult-classics-4k-restoration-interview-195577.html",
+      "accessed": "2026-12-10",
+      "medium": "firsthand restoration collaborator interview",
+      "notes": "Explains source/grade reference roles and director involvement."
+    },
+    {
+      "id": "S3",
+      "url": "https://nfi.hu/en/national-film-institute/news/marcell-jankovics-1941-2021-1.html",
+      "accessed": "2026-12-10",
+      "medium": "Hungarian National Film Institute restoration credit",
+      "notes": "Confirms dated restoration partnership."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes a recurring color scheme and a darker variant intended for another setting.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Restoration collaborators distinguish scanned source and grade/reference decisions.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A color cycle may be checked as an ordered relationship before individual color values are adjusted.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES",
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw four original phase cards with two tonal settings. Test the order in quiet holds and a static strip, including a non-color shape cue; use gently changing transitions and no rapid flashes.",
+  "limitations": [
+    "Written sources only; no film or sound played, no measured colors, and no use of original palettes or assets."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

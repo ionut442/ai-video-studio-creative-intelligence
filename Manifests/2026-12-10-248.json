@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-248",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-WHITE-MARE-CYCLIC-PALETTE-RESTORATION-BOUNDARY",
+      "type": "reference",
+      "path": "References/REF-WHITE-MARE-CYCLIC-PALETTE-RESTORATION-BOUNDARY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-COLORSCRIPT-RELATIVE-BEATS-NOT-SWATCHES"
+  ],
+  "queue": "Research-Queue/2026-12-10-248.json",
+  "schema": "Schemas/record.schema.json"
+}
