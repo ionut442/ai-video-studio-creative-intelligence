@@ -1,0 +1,75 @@
+{
+  "id": "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+  "recordType": "technique",
+  "title": "Give recognition and reading independent motion poses",
+  "summary": "An identity mark or stage image can recognize at small size while names, instructions or attribution require a controlled reading pose designed for the actual framing.",
+  "categories": [
+    "motion design",
+    "typography",
+    "event production"
+  ],
+  "dimensions": [
+    "reading pose",
+    "recognition pose",
+    "capture cropping",
+    "name integrity"
+  ],
+  "knowledge": {
+    "roles": "Use a mark-led transformation for recognition and a separate composed pose where required names are complete, readable and stable. A frame need not deliver both. Do not equate recognizable logo, visible tiny type and readable performer name.",
+    "review": "Review original graphic crop, confirmed venue view and planned stream/broadcast frame independently. Include a volunteer presenter marker and longest-name card to catch subject occlusion. A backstage photo indicates a view exists, not what the audience saw."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/217863901",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio and visible cover",
+      "notes": "Direct observation of cover, plus documentary evidence of names/type/line/X."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.riso.tv/work/unite-22",
+      "accessed": "2026-12-10",
+      "medium": "credited lead case study and linked still",
+      "notes": "Direct observation of square reproduction with cropped large text and separately documented toolkit work."
+    },
+    {
+      "id": "S3",
+      "url": "https://unity.com/blog/news/unite-2022-keynote",
+      "accessed": "2026-12-10",
+      "medium": "organizer recap with backstage still",
+      "notes": "Direct observation of separate stage art with foreground monitoring equipment."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One green-X cover visibly favors the mark over the small type; a square reproduction of a stage caption crops text at its sides.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly testing one recognition pose and one full reading pose catches a failure that verifying a single share crop will miss.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+    "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Block two seven-second originals with different name widths. Render a mark-heavy state and a later static read state. Test phone crop and a reference camera mock with the same speaker silhouette; log exact approved title, reads and occlusion per destination. Separate display/record treatment if a shared layout would always crop reading content.",
+  "limitations": [
+    "Observed reference stills only; no reconstruction, professional name reuse, familiarity test or timeline scrutiny.",
+    "Design test not yet performed; seven seconds is a proposed fixture, not an actual or recommended universal duration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

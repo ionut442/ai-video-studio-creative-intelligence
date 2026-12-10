@@ -33,6 +33,20 @@
       "accessed": "2026-12-10",
       "medium": "organizer recap",
       "notes": "Confirms keynote as published event with product and creator segments."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.riso.tv/work/unite-22.webp",
+      "accessed": "2026-12-10",
+      "medium": "directly viewed maker square crop",
+      "notes": "RISO case-study hero image; single square photograph."
+    },
+    {
+      "id": "S4",
+      "url": "https://cdn.sanity.io/images/fuvbjjlp/production/a705667a2e852508a831bd3c680de2fae911d7f5-1020x574.png?auto=format&fit=crop&h=2161&q=75&w=3840",
+      "accessed": "2026-12-10",
+      "medium": "directly viewed organizer backstage still",
+      "notes": "Unity recap identifies the stage art with the Blacktop Hoops segment; image is visibly backstage, not a broadcast frame."
     }
   ],
   "observations": [
@@ -54,22 +68,32 @@
       "classification": "proposed_interpretation",
       "claim": "Freeze entry/exit semantics, fallback and replaceable text as separate acceptance checks before scaling the toolkit across contributors.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The square RISO still includes large, spaced uppercase type behind a presenter; cropped edges cut several words in this specific reproduction. The organizer backstage still is a different image, with brightly colored game art extending across a screen and visible monitors and crew in foreground.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
     "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
-    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Version an original two-template kit across two fictional speakers, use actual stage specs if approved, and test replaceable names, graphic asset relinks and a static fallback. Rehearse late start, shortened hold and next segment conditions rather than assuming all timings are in the render.",
   "limitations": [
     "Studio and organizer text checked. No stage playback, externally sourced image inspection, operator cues, software transfer fidelity or renderer claim verified.",
-    "Original kit proposed for local testing, not supplied by RISO."
+    "Original kit proposed for local testing, not supplied by RISO.",
+    "Version 2 inspected two published images of separate states, one cropped photo and one from backstage; neither proves a broadcast cut, output safe area, transition duration, playback cue or physical stage sightline."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

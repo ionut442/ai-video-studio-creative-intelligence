@@ -2147,3 +2147,9 @@
 - Added 2 candidates and improved 0. Library total: 636 unique records.
 - Mexico's Dejando Huella and the Unite motion package contrast speaker names as expressive material with template roles as operational contracts. Evidence is credit and maker documentation; no playback claimed.
 - [Batch manifest](Manifests/2026-12-10-355.json) · [Local validation queue](Research-Queue/2026-12-10-355.json)
+
+## CI-20261210-356 · 2026-12-10 · Separate a recognition pose from a reliably readable pose
+
+- Added 1 candidate and improved 2. Library total: 637 unique records.
+- Directly inspected three public images: Don Porfirio's cover, RISO's square stage photo and Unity's backstage still. Revised both references and added a testable pose technique without inferring sequence, broadcast framing or audio.
+- [Batch manifest](Manifests/2026-12-10-356.json) · [Local validation queue](Research-Queue/2026-12-10-356.json)

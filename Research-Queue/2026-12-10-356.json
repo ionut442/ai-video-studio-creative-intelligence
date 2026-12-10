@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-356",
+  "queue": [
+    {
+      "id": "Q-20261210-356-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+        "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS"
+      ],
+      "reason": "Confirm actual name/read frames and stage graphics from authorized footage, not inferred from covers.",
+      "completionEvidence": "Provide frames with edition and observed timings; keep camera and publication-crop evidence distinct."
+    },
+    {
+      "id": "Q-20261210-356-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE"
+      ],
+      "reason": "Check independently readable held names and recognizable marks through approved destination crops.",
+      "completionEvidence": "Provide original stills or clips, viewport/camera constraints and read test log."
+    }
+  ]
+}

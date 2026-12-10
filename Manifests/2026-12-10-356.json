@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-356",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+      "type": "reference",
+      "path": "References/REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS",
+      "type": "reference",
+      "path": "References/REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-DHXX-NAMES-HAVE-PRIORITY-IN-FESTIVAL-TITLES",
+    "REF-UNITE22-MOTION-TOOLKIT-BEFORE-KEYNOTE-SEGMENTS"
+  ],
+  "queue": "Research-Queue/2026-12-10-356.json",
+  "schema": "Schemas/record.schema.json"
+}
