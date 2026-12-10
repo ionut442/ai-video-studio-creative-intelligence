@@ -1,0 +1,65 @@
+{
+  "id": "REF-AVATAR-WATER-MASS-UNDER-SCORE",
+  "recordType": "reference",
+  "title": "Avatar: The Way of Water — pressure and scale without competing with score",
+  "summary": "Sound designer and mixer Christopher Boyes describes using the water bed to convey a medium without creating unwanted rhythm, while treating individual movements above water more specifically.",
+  "categories": [
+    "sound design",
+    "mixing",
+    "film references"
+  ],
+  "dimensions": [
+    "water sound",
+    "score separation",
+    "foley",
+    "listening perspective"
+  ],
+  "knowledge": {
+    "attribution": "Christopher Boyes gives the water-specific account in a joint interview with Gwendolyn Yates Whittle.",
+    "soundLayers": {
+      "medium": "Supportive bed to convey pressure and mass; not continually active or independently rhythmic when score takes priority.",
+      "surface": "More specific laps and movements above the waterline.",
+      "performed": "Boyes says he selected water sounds from effects editorial and from Foley."
+    },
+    "practicalTakeaway": "Separate water's underlying physical impression from contact and feedback; scene priority decides how exposed each is."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mande.net/btl/awards/avatar-2-sound-gwendolyn-yates-whittle-chris-boyes-interview/",
+      "medium": "firsthand sound-team interview",
+      "notes": "See the water and Foley answers in the second half of the interview, around its discussion of difficult sounds and process.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Boyes says the water under the score needed to imply the surrounding medium without introducing rhythm that would alter the music's effect.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Above-water waves received specific treatment, and the team drew water from both effects and Foley.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the interview as a spotting question: does the shot need an environment, a cue for touch, or a switch in listening perspective? Give each role its own fader.",
+  "limitations": [
+    "No film scene or sound excerpt was auditioned. No frequency, dynamic value, timecode, or asserted production stem layout."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

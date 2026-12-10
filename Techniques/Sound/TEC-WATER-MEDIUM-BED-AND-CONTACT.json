@@ -1,0 +1,81 @@
+{
+  "id": "TEC-WATER-MEDIUM-BED-AND-CONTACT",
+  "recordType": "technique",
+  "title": "Split the waterline into medium, contact and musical priority",
+  "summary": "Keep submerged character perspective intelligible by controlling broad environmental pressure independently of brief contact details. Score and narration can then keep their rhythm while the sound still locates the listener.",
+  "categories": [
+    "sound design",
+    "editing",
+    "mixing"
+  ],
+  "dimensions": [
+    "listening perspective",
+    "water contact",
+    "masking",
+    "sound bridge"
+  ],
+  "knowledge": {
+    "layers": {
+      "bed": "A slow or nonperiodic environment with level and tonal change for the new medium.",
+      "contact": "Short, picture-tied sounds for entry, surface break, equipment or hands. Keep key physical cause recognizable.",
+      "priority": "Score/voice stays independent; automate only the masking region or event window rather than dimming every contributor."
+    },
+    "variants": [
+      "Plain edit with no medium change.",
+      "Use a distinct bed transition and preserve one legible contact cue.",
+      "Add surface detail or rhythm only when water is a foreground action."
+    ],
+    "review": [
+      "Listener marks where the medium changes without seeing track names.",
+      "One recognizable contact survives mono phone playback.",
+      "In the score-led variant the water does not create an unintended rhythmic accent.",
+      "An underwater sound is not assigned to a shot only because the camera is wet: identify the intended listener."
+    ],
+    "startPoint": "Separate picture edit from sound-led entry and compare; do not assume the transition must start on the picture cut."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mande.net/btl/awards/avatar-2-sound-gwendolyn-yates-whittle-chris-boyes-interview/",
+      "medium": "firsthand sound-team interview",
+      "notes": "Water pressure, specific surface sounds and music balance.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://chocolatetribe.co.za/kizazi-moto-generation-fire/",
+      "medium": "participating animation studio account",
+      "notes": "Separately supports planning water contact and camera/subject blocking early, not the sound treatment.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The sound team describes a distinction between the supportive medium and the specifics of surface movements.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Align one recognizable contact with the character or camera beat; add an independent shift in environmental texture without a new competing rhythmic loop.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SURF-SANGOMA-WATER-BLOCKING",
+    "REF-AVATAR-WATER-MASS-UNDER-SCORE",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Cut an original or cleared above/below exercise with bed, contact, and score on three independent tracks. Level-match the variants and conduct a blind entry-point and cue-identity test on stereo and phone.",
+  "limitations": [
+    "Settings depend on score, recorder and playback. No fixed filter targets or local listening tests used."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

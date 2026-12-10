@@ -1,0 +1,59 @@
+{
+  "id": "REF-SURF-SANGOMA-WATER-BLOCKING",
+  "recordType": "reference",
+  "title": "Surf Sangoma — block the wave with the camera and character",
+  "summary": "Chocolate Tribe describes handling camera, characters and water together during early production, with stylized wave motion that animators could direct rather than simply accept from a simulation.",
+  "categories": [
+    "animation",
+    "cinematography",
+    "visual effects"
+  ],
+  "dimensions": [
+    "blocking",
+    "scale",
+    "water motion",
+    "shot continuity"
+  ],
+  "knowledge": {
+    "scope": "The studio describes its remit from early development through the initial stages of production. It is not credited here as the sole producer or final-effects vendor.",
+    "approach": "Move from storyboards and animatics to a blocked camera, character performances and wave motion. Art direction can govern the wave's acting beat, not just its surface look.",
+    "test": "Mark wave approach, moment of maximum silhouette, subject contact, and release using a plain shape pass. Permit surface detail only when the beats and read survive the cut."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://chocolatetribe.co.za/kizazi-moto-generation-fire/",
+      "medium": "participating studio production account",
+      "notes": "Chocolate Tribe describes scope, directors, 3D blocking, and animator-directed water development.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Early production included water animation and 3D blocking; the studio developed artist-controllable waves to act as a dramatic force.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding a simple crest/contact/release proxy alongside performance reduces the risk that last-minute water detail dictates the shot's dramatic rhythm.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-KIZAZI-MOTO-TITLE-FAMILY",
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Storyboard three original surf shots using simple proxy surfaces and a movable subject marker; make two water timings with the same camera and choose based on legibility of contact and change of direction.",
+  "limitations": [
+    "No footage or waveform evaluated. The source does not publish rig internals or specify the precise final look of a given frame."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

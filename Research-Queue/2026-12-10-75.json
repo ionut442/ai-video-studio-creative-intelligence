@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-75",
+  "queue": [
+    {
+      "id": "Q-20261210-75-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SURF-SANGOMA-WATER-BLOCKING",
+        "REF-AVATAR-WATER-MASS-UNDER-SCORE"
+      ],
+      "reason": "Maker accounts do not provide verified moment-by-moment references.",
+      "completionEvidence": "Authorized clip, exact locators and separate description of visually and audibly observed facts."
+    },
+    {
+      "id": "Q-20261210-75-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-WATER-MEDIUM-BED-AND-CONTACT"
+      ],
+      "reason": "No level-matched or small-device tests were performed.",
+      "completionEvidence": "Three original comparable mix variants with listener-marked crossing, contact cue and score masking notes."
+    }
+  ]
+}

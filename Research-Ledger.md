@@ -461,3 +461,9 @@
 - Added 2 candidates and improved 0. Library total: 254 unique records.
 - Compared two published crew excerpts with ARRI's distinction between white balance and tint. Queued a controlled coverage exercise. Next: explore sound or effects transitions.
 - [Batch manifest](Manifests/2026-12-10-74.json) · [Local validation queue](Research-Queue/2026-12-10-74.json)
+
+## CI-20261210-75 · 2026-12-10 · Water as dramatic medium: animation blocking and the sound beneath score
+
+- Added 3 candidates and improved 0. Library total: 257 unique records.
+- Used firsthand animation and sound accounts, with no attributed playback observations. Queued a proxy-blocking exercise and a controlled listening comparison. Next: rotate into other production practices.
+- [Batch manifest](Manifests/2026-12-10-75.json) · [Local validation queue](Research-Queue/2026-12-10-75.json)
