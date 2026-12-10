@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-25",
+  "queue": [
+    {
+      "id": "Q-20261210-25-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-YOUTUBE-SONIC-GESTURE",
+        "REF-IBM-SONIC-KIT"
+      ],
+      "reason": "Compare public full/short samples if available and distinguish listening from written context.",
+      "completionEvidence": "Versioned notes on heard features and inspected visual samples only."
+    },
+    {
+      "id": "Q-20261210-25-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SONIC-LOCKUP-INVARIANTS"
+      ],
+      "reason": "Separate recognition and speech intelligibility for original variants.",
+      "completionEvidence": "Original cue versions, cue sheet, muted and spoken-audio comparisons."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "REF-YOUTUBE-SONIC-GESTURE",
+  "recordType": "reference",
+  "title": "YouTube: structure a sonic signature as a short journey",
+  "summary": "A sound-led identity example in which a beginning, motion and resolution can inform a visual lockup.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "sonic identity",
+    "motion direction",
+    "branding"
+  ],
+  "knowledge": {
+    "roles": [
+      "Antfood: original music and sound design",
+      "BUCK: animation/production"
+    ],
+    "transfer": "Write functions such as invitation, reveal and resolve independently from the sounds that perform them. Retain a family resemblance in a shorter use."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.antfood.com/work/youtube-sonic-brand",
+      "medium": "sound design studio case study",
+      "notes": "Documents an audio signature, related Shorts variation, and BUCK animation credit.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Antfood describes a compact sonic narrative, later adapted for Shorts; it credits BUCK for the animation work.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-IBM-SONIC-KIT",
+    "TEC-SONIC-LOCKUP-INVARIANTS"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Plan an original logo animation in which not every audio gesture requires a synchronized visual accent.",
+  "limitations": [
+    "No audio, delivery levels, logo animation or audience recognition independently verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-25",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-YOUTUBE-SONIC-GESTURE",
+      "type": "reference",
+      "path": "References/REF-YOUTUBE-SONIC-GESTURE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-IBM-SONIC-KIT",
+      "type": "reference",
+      "path": "References/REF-IBM-SONIC-KIT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SONIC-LOCKUP-INVARIANTS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SONIC-LOCKUP-INVARIANTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-25.json",
+  "schema": "Schemas/record.schema.json"
+}

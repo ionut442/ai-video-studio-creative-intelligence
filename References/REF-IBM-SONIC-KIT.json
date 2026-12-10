@@ -1,0 +1,54 @@
+{
+  "id": "REF-IBM-SONIC-KIT",
+  "recordType": "reference",
+  "title": "IBM: turn the mnemonic into a usable variation kit",
+  "summary": "Study a brand sound system whose underlying idea can travel into both short and long forms.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "sonic identity",
+    "music system",
+    "audio production"
+  ],
+  "knowledge": {
+    "roles": [
+      "Antfood: sonic identity",
+      "IBM Blue Studio: collaboration"
+    ],
+    "transfer": "Establish a recognizable core and define what arrangement, dynamics and duration can change between placements."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.antfood.com/work/ibm-sonic-brand",
+      "medium": "sound design studio case study",
+      "notes": "Documents the mnemonic, short form, musical toolkit and design relationship to IBM’s visual identity.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Antfood documents a sonic mnemonic and shorter form, and describes expanding the defined sonic personality into a branded music library.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-YOUTUBE-SONIC-GESTURE",
+    "TEC-SONIC-LOCKUP-INVARIANTS",
+    "TEC-MOTIF-REPRISE-INVARIANT"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "After designing an original cue, make a truncated placement, a quiet version and a background-music adaptation. Keep source and rights records for each stem.",
+  "limitations": [
+    "Case-study text only. No extracted melody, measured acceleration, audio audition or comparative recognition test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -161,3 +161,9 @@
 - Added 3 candidates and improved 0. Library total: 121 unique records.
 - Compares a documented optical cover and a planning/finishing workflow. Adds a practical static/partial matte test. Written evidence only.
 - [Batch manifest](Manifests/2026-12-10-24.json) · [Local validation queue](Research-Queue/2026-12-10-24.json)
+
+## CI-20261210-25 · 2026-12-10 · Sonic identity: keep a gesture recognizable across placements
+
+- Added 3 candidates and improved 0. Library total: 124 unique records.
+- Credits specialist sound and motion roles and compares a short narrative with a reusable music system. Written studio cases only; direct listening and export tests queued.
+- [Batch manifest](Manifests/2026-12-10-25.json) · [Local validation queue](Research-Queue/2026-12-10-25.json)

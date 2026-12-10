@@ -1,0 +1,80 @@
+{
+  "id": "TEC-SONIC-LOCKUP-INVARIANTS",
+  "recordType": "technique",
+  "title": "Keep one recognizable invariant across sonic logo variants",
+  "summary": "Decide which gesture survives a short placement and test whether the motion still communicates when muted.",
+  "categories": [
+    "Sound"
+  ],
+  "dimensions": [
+    "sound design",
+    "motion design",
+    "brand QA"
+  ],
+  "knowledge": {
+    "layers": [
+      "Recognition cue",
+      "Optional textural pickup",
+      "Resolve or tail",
+      "Separate usable stems"
+    ],
+    "variants": [
+      "Full open with space to breathe",
+      "Short placement retaining the invariant",
+      "Muted motion lockup",
+      "Quiet variant against dialogue"
+    ],
+    "qa": [
+      "Match subjective level before listening comparisons.",
+      "Use the same original cue at two lengths; avoid making the shorter one only faster.",
+      "Check musical recognition blind and visual readability muted; reject placements that mask speech."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.antfood.com/work/youtube-sonic-brand",
+      "medium": "sound design studio case study",
+      "notes": "Documents an audio signature, related Shorts variation, and BUCK animation credit.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.antfood.com/work/ibm-sonic-brand",
+      "medium": "sound design studio case study",
+      "notes": "Documents the mnemonic, short form, musical toolkit and design relationship to IBM’s visual identity.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two studio accounts document flexible identity families rather than using one unmodified audio export for every touchpoint.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test identity recognizability and placement usability as independent outcomes.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-YOUTUBE-SONIC-GESTURE",
+    "REF-IBM-SONIC-KIT",
+    "TEC-MOTIF-REPRISE-INVARIANT",
+    "TEC-CUE-TABLE-VERSUS-ENVELOPE"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Build a cleared original motif, storyboard one visual anchor and publish a cue sheet listing required and optional events for each variant.",
+  "limitations": [
+    "No claimed recognition threshold or fixed cue length. Original fixtures and commercial source playback remain untested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
