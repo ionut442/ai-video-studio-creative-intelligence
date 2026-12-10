@@ -1,0 +1,66 @@
+{
+  "id": "RES-AOM-GRAIN-SYNTHESIS-DELIVERY-GATE",
+  "recordType": "resource",
+  "title": "AOMedia film grain synthesis: explicitly verify decoder support",
+  "summary": "Synthesis metadata can describe grain reconstructed at decode rather than baking every random sample into the stored picture.",
+  "categories": [
+    "colour",
+    "finishing"
+  ],
+  "dimensions": [
+    "compression",
+    "decoder",
+    "QC"
+  ],
+  "knowledge": {
+    "distinction": [
+      "AV1 has in-bitstream grain synthesis tools.",
+      "AFGS1 is a separate specification with compatible signaling requirements and support-dependent reconstruction.",
+      "A file playing successfully does not establish that the receiver applied the model."
+    ],
+    "validation": [
+      "Check selected encoder configuration.",
+      "Compare output with grain enabled and disabled using a supported player path.",
+      "Use a baked-in variant or a simpler look when the real target cannot be established."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://aomedia.org/specifications/afgs1/",
+      "medium": "specification maintainer explanatory text",
+      "notes": "Decoder-side synthesis is conditional on support.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://aomedia.org/docs/AV1_ToolDescription_v11-clean.pdf#page=36",
+      "medium": "first-party technical paper text",
+      "notes": "AV1 in-bitstream film grain model and decoder synthesis.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "AOMedia describes an AV1 synthesis process and a standalone AFGS1 design in which supported devices add grain from transmitted model information.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the documents to scope compatibility tests rather than assuming ordinary video playback proves the film grain model ran.",
+  "limitations": [
+    "No device, encoder or streaming platform support tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

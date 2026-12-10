@@ -1,0 +1,51 @@
+{
+  "id": "REF-THE-PENGUIN-GRAIN-MATCH",
+  "recordType": "reference",
+  "title": "The Penguin: rebuild grain against a viewing reference",
+  "summary": "Texture continuity can come from comparing a film-out reference with a different production’s digital result, not from copying tool settings.",
+  "categories": [
+    "colour",
+    "finishing"
+  ],
+  "dimensions": [
+    "texture matching",
+    "reference review"
+  ],
+  "knowledge": {
+    "colourist": "Pankaj Bajpai",
+    "reference": "The Batman, whose film-out and scanned-back master was used for comparison.",
+    "constraint": "The series used a digital approximation rather than repeating the film-out."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/case-studies/thepenguin.php",
+      "medium": "colourist interview text",
+      "notes": "Pankaj Bajpai on recreating the texture of a film reference in a digital grade.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Bajpai describes comparisons with a high-resolution feature master in a DI theatre while emulating film grain structures digitally for the series.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-HATTON-TEXTURE-SEPARATE-FROM-COLOUR",
+    "TEC-GRAIN-MASTER-ENCODE-PAIR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Review licensed references and the test cut under the same viewing conditions; compare visible texture scale, changes between cuts and whether faces remain readable.",
+  "limitations": [
+    "Written evidence only; no film images, codec inspection or test renders used as evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

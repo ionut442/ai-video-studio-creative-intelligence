@@ -269,3 +269,9 @@
 - Added 3 candidates and improved 0. Library total: 168 unique records.
 - Compares alternative soundtrack editions with early describer consultation and adds a spotting exercise. Written sources only; no accessibility validation claimed.
 - [Batch manifest](Manifests/2026-12-10-42.json) · [Local validation queue](Research-Queue/2026-12-10-42.json)
+
+## CI-20261210-43 · 2026-12-10 · Film texture: approve the grade and the delivery encode
+
+- Added 4 candidates and improved 0. Library total: 172 unique records.
+- Compares documentary and episodic texture development, then adds a practical encode check and a decoder-support resource. Written evidence only.
+- [Batch manifest](Manifests/2026-12-10-43.json) · [Local validation queue](Research-Queue/2026-12-10-43.json)

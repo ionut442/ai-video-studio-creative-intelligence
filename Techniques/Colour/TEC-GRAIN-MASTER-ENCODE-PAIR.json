@@ -1,0 +1,83 @@
+{
+  "id": "TEC-GRAIN-MASTER-ENCODE-PAIR",
+  "recordType": "technique",
+  "title": "Approve grain twice: creative master and delivery encode",
+  "summary": "The chosen grain may change when processed for delivery. Compare master and derivative before deciding whether the grade or encode needs adjustment.",
+  "categories": [
+    "colour",
+    "finishing"
+  ],
+  "dimensions": [
+    "texture",
+    "delivery QC",
+    "compression"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Smooth gradient, face/cloth, dark movement and sharp overlay text",
+      "Matched no-grain and approved-grain master references",
+      "Final-size derivatives from intended encoder/platform where accessible"
+    ],
+    "review": [
+      "Check shadow clumping, temporal pulsing, softened detail and banding on gradients.",
+      "Inspect texture across cuts and check thin text boundaries.",
+      "Log render, decode/player and whether grain is baked or synthesized.",
+      "Use matched target constraints; don’t infer equal bitrate from equal settings across encoders."
+    ],
+    "acceptance": [
+      "Viewer prefers or can distinguish the intended look where it matters.",
+      "No derivative-only break in gradients or detailed motion.",
+      "Retain clean or lighter-grain variant if the target pipeline cannot preserve the treatment."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlight.ltd.uk/customers/case-studies/hatton.php",
+      "medium": "colourist interview text",
+      "notes": "Mark Mulcaster on representative test sequences, archive identity, controlled softness and separate grain tests.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmlight.ltd.uk/customers/case-studies/thepenguin.php",
+      "medium": "colourist interview text",
+      "notes": "Pankaj Bajpai on recreating the texture of a film reference in a digital grade.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://aomedia.org/specifications/afgs1/",
+      "medium": "specification maintainer explanatory text",
+      "notes": "Decoder-side synthesis is conditional on support.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A master/derivative comparison helps isolate design choices from codec artifacts. Tune only after examining both at the intended size.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-HATTON-TEXTURE-SEPARATE-FROM-COLOUR",
+    "REF-THE-PENGUIN-GRAIN-MATCH",
+    "RES-AOM-GRAIN-SYNTHESIS-DELIVERY-GATE",
+    "PLB-DELIVERY-QC-INTENT-FIXTURE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Make short matched rights-cleared encodes and record actual bitrate, pixel format and viewing path. Compare real-time playback and selected freeze frames, not one still alone.",
+  "limitations": [
+    "Proposed test; no encode or playback run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

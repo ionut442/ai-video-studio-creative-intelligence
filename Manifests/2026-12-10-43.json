@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-43",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-HATTON-TEXTURE-SEPARATE-FROM-COLOUR",
+      "type": "reference",
+      "path": "References/REF-HATTON-TEXTURE-SEPARATE-FROM-COLOUR.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-PENGUIN-GRAIN-MATCH",
+      "type": "reference",
+      "path": "References/REF-THE-PENGUIN-GRAIN-MATCH.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAIN-MASTER-ENCODE-PAIR",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRAIN-MASTER-ENCODE-PAIR.json",
+      "version": 1
+    },
+    {
+      "id": "RES-AOM-GRAIN-SYNTHESIS-DELIVERY-GATE",
+      "type": "resource",
+      "path": "Resources/RES-AOM-GRAIN-SYNTHESIS-DELIVERY-GATE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-43.json",
+  "schema": "Schemas/record.schema.json"
+}

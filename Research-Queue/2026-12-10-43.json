@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-43",
+  "queue": [
+    {
+      "id": "Q-20261210-43-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-HATTON-TEXTURE-SEPARATE-FROM-COLOUR",
+        "REF-THE-PENGUIN-GRAIN-MATCH"
+      ],
+      "reason": "Compare specimen texture under a known viewing path where access permits.",
+      "completionEvidence": "Authorized source version with visible texture notes and exact locators."
+    },
+    {
+      "id": "Q-20261210-43-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GRAIN-MASTER-ENCODE-PAIR",
+        "RES-AOM-GRAIN-SYNTHESIS-DELIVERY-GATE"
+      ],
+      "reason": "Compare approved master texture and decoded derivatives.",
+      "completionEvidence": "Matched original renders, bitrate/pixel-format log and player checks."
+    }
+  ]
+}
