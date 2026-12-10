@@ -2009,3 +2009,9 @@
 - Added 2 candidates and improved 0. Library total: 604 unique records.
 - Inspected the paired Möbius catalogue plate, connected the study to script-specific QA, and added a public UAE design discovery route.
 - [Batch manifest](Manifests/2026-12-10-332.json) · [Local validation queue](Research-Queue/2026-12-10-332.json)
+
+## CI-20261210-333 · 2026-12-10 · Compare opposite score and picture workflows from the same makers
+
+- Added 2 candidates and improved 0. Library total: 606 unique records.
+- Documented Baraka and Samsara's different starting dependencies and added an actionable sequence-specific scoring brief.
+- [Batch manifest](Manifests/2026-12-10-333.json) · [Local validation queue](Research-Queue/2026-12-10-333.json)

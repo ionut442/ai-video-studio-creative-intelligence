@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-333",
+  "queue": [
+    {
+      "id": "Q-20261210-333-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
+        "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+      ],
+      "reason": "Original silent/order A/B not performed.",
+      "completionEvidence": "Prepare an original short action, score independently and report action readability and cue choices from unprompted review."
+    }
+  ]
+}

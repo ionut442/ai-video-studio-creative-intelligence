@@ -1,0 +1,99 @@
+{
+  "id": "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+  "recordType": "playbook",
+  "title": "Choose what owns the edit: picture-first and score-first tests",
+  "summary": "Use a short A/B to choose sequence authority and clearly tell the composer which events are fixed, movable or optional.",
+  "categories": [
+    "editing",
+    "music direction",
+    "production handoff"
+  ],
+  "dimensions": [
+    "sequence authority",
+    "shot necessity",
+    "cue contract"
+  ],
+  "knowledge": {
+    "passes": [
+      {
+        "name": "picture-first",
+        "sequence": "Mark native action closure and read windows. Cut muted, freeze key boundaries, leave a composer room around selected edits."
+      },
+      {
+        "name": "score-first",
+        "sequence": "Mark phrase boundaries, silence and intentional offbeats. Keep essential action completes and select coverage to work with those rhythmic boundaries."
+      },
+      {
+        "name": "diagnostic",
+        "sequence": "Rescreen both in mute and with the same original motif. Distinguish lost action, generic rhythm and genuine mismatch instead of choosing which temp track sounds better."
+      }
+    ],
+    "cueSheet": [
+      "sequence and frame rate",
+      "intended change in attention",
+      "locked action landmarks",
+      "flex bounds for nonessential cuts",
+      "audio onset or release intention",
+      "muted comprehension requirement",
+      "rights status and original-score brief"
+    ],
+    "stopRule": "If the project is driven by spoken or observational sound, do not generalize a silent assembly pass into ignoring source audio. Use a protected dialogue/production sound lane and only mute score."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.in70mm.com/presents/1959_super_panavision/2012_samsara/interview/uk/index.htm",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Fricke and Magidson compare cutting Baraka to finished music with cutting Samsara before composing and describe motivations."
+    },
+    {
+      "id": "S2",
+      "url": "https://thequietus.com/culture/film/mark-magidson-interview-samsara-ron-fricke/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand producer interview",
+      "notes": "Magidson explains breaking edited sequences into scoring assignments."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.barakasamsara.com/samsara/about",
+      "accessed": "2026-12-10",
+      "medium": "official film site",
+      "notes": "Confirms nonverbal intent and credited composers Michael Stearns, Lisa Gerrard, and Marcello De Francisci."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fricke and Magidson describe two contrasting edit-to-music dependencies on distinct films and a defined after-picture scoring handoff.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose a dependency per sequence. Retain both versions until reviewers can articulate the tradeoff in story terms.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
+    "PLB-ROUGH-CUT-FIRST-RESPONSE",
+    "TEC-CHOREOGRAPHY-FIRST-PASS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use 18 seconds of rights-cleared original room or tabletop activity, a separately authored pulse and no borrowed footage. Compare a clear finish to each gesture, the perception of form when muted and the musical room left to bridge acts.",
+  "limitations": [
+    "Original proposed A/B, not production implementation verification or a controlled audience experiment."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

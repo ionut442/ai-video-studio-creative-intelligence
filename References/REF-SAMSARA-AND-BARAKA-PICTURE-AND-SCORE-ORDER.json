@@ -1,0 +1,93 @@
+{
+  "id": "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
+  "recordType": "reference",
+  "title": "Samsara and Baraka: same makers, different authority for music and cuts",
+  "summary": "Producer Mark Magidson distinguishes a film assembled to finished music from another cut in silence before composers wrote. A silent edit and an absence of final sound are not the same choice.",
+  "categories": [
+    "nonverbal cinema",
+    "editing",
+    "score"
+  ],
+  "dimensions": [
+    "picture-first or score-first lock",
+    "sequence-level composer handoff",
+    "shot necessity"
+  ],
+  "knowledge": {
+    "distinction": "For a score-first project, musical phrasing can determine coverage and edit events. For a picture-first study, use silence to test whether images carry form, then decide when musical cues should reinforce or challenge the progression.",
+    "handoff": "Magidson reports showing cuts early but commissioning music after the picture edit; scored sequences were assigned within a larger musical arc. This is more precise than claiming composers were wholly absent from the edit process.",
+    "ethicalBoundary": "Avoid flattening real cultural activity or communities into interchangeable symbolic plates. The safe original exercise uses one owned, clearly attributed process and doesn't reproduce the film's people, practices, travel, imagery, or music."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.in70mm.com/presents/1959_super_panavision/2012_samsara/interview/uk/index.htm",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Fricke and Magidson compare cutting Baraka to finished music with cutting Samsara before composing and describe motivations."
+    },
+    {
+      "id": "S2",
+      "url": "https://thequietus.com/culture/film/mark-magidson-interview-samsara-ron-fricke/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand producer interview",
+      "notes": "Magidson explains breaking edited sequences into scoring assignments."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.barakasamsara.com/samsara/about",
+      "accessed": "2026-12-10",
+      "medium": "official film site",
+      "notes": "Confirms nonverbal intent and credited composers Michael Stearns, Lisa Gerrard, and Marcello De Francisci."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.barakasamsara.com/baraka/about",
+      "accessed": "2026-12-10",
+      "medium": "official film site",
+      "notes": "Credits Michael Stearns for music and confirms core collaboration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Magidson says Baraka's images were cut to finished music. He says the Samsara team edited in silence, and noting earlier cuts were shared, composers did not sketch music until after the edit was complete.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The producer describes cue assignments by sequence; the official sites distinguish composer credits across the projects.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try both dependencies on a small scene when 'make it more rhythmic' leaves open whether the image or score owns each beat.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+    "REF-KOYAANISQATSI-ENVIRONMENT-AS-SUBJECT",
+    "REF-THE-RIDER-ROUGH-SOUND-AND-PICTURE-NOTES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Cut a neutral original tabletop assembly in silence with a fixed action target. Turn a duplicate of the same coverage over to original percussion. In each pass record the moves that are necessary before applying sound or tightening to the beat.",
+  "limitations": [
+    "Production testimony only; no original-film visual or audio playback, timing or production technique replication."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

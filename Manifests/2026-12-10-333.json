@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-333",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER",
+      "type": "reference",
+      "path": "References/REF-SAMSARA-AND-BARAKA-PICTURE-AND-SCORE-ORDER.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-333.json",
+  "schema": "Schemas/record.schema.json"
+}
