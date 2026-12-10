@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-296",
+  "queue": [
+    {
+      "id": "Q-20261210-296-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-GIRLS-WILL-BE-GIRLS-VISUAL-PERSPECTIVE-MATRIX"
+      ],
+      "reason": "Check directorial knowledge limits and neutral camera/room variation with owned footage.",
+      "completionEvidence": "Two viewpoint treatments, one comparative composition, and unaided continuity responses."
+    }
+  ]
+}

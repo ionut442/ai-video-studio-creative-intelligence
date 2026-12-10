@@ -1,0 +1,61 @@
+{
+  "id": "REF-GIRLS-WILL-BE-GIRLS-VISUAL-PERSPECTIVE-MATRIX",
+  "recordType": "reference",
+  "title": "Girls Will Be Girls: design camera motion and layer density around viewpoint",
+  "summary": "Shuchi Talati and Jih-E Peng describe deciding what the camera knows, how loose its movement feels, and how field depth and layered spaces distinguish the character’s experience.",
+  "categories": [
+    "Cinematography",
+    "Colour",
+    "References"
+  ],
+  "dimensions": [
+    "character knowledge",
+    "camera movement",
+    "layered room contrast"
+  ],
+  "knowledge": {
+    "documented": "The director and DP describe a constrained viewpoint; relatively rigid compositions and deeper focus alternate with more responsive movement. They describe color and texture contrasts between school and home, and experimenting with vertical space after looking at landscape painting. The article is published by a production supporter.",
+    "transfer": "Write a simple cue matrix: where the character is allowed to see, whether camera movement leads or follows, which layer directs the eye and what temperature contrast is motivated by the place. Only change one main variable at a time in a proof so the picture decision can be understood.",
+    "guardrail": "A shot framed on the character does not automatically equal what the character knows. Log when an insert reveals information independently, and confirm any added shot maintains the intended audience access."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/en/company/supporting-talents/international-support-program/girls-will-be-girls/exploring-the-challenges-and-creative-wins",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director/DP interview in sponsor publication",
+      "notes": "Discusses camera knowledge, movement, lighting approach and scene arrangement; equipment guidance is not adopted."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers describe selecting shot movement, home/school color and framing relative to the character's perspective and emotional beats.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating knowledge restrictions from surface style enables controlled variants and helps edit out accidental omniscience.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CITY-OF-WIND-CHARACTER-CENTRE-AGAINST-MAP",
+    "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+    "PLB-BLOCKING-PERSPECTIVE-AB"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film consenting adults in a neutral studio doorway and a workspace. Compare rigid viewpoint hold to responsive following, then independently compare layered composition with a cleaner field. Ask viewers what information the character already had and which adjustment made their experience clearer. Use safe owned footage and do not reproduce the source story.",
+  "limitations": [
+    "Written firsthand statements in a supported-production case. No independent viewing, color measurements, gear validation or point-by-point reconstruction."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

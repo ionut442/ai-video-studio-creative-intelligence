@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 51,
+  "total": 52,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1813,6 +1813,44 @@
         "https://www.zippyframes.com/about",
         "https://www.zippyframes.com/news/production/collective-animation-practices-in-central-asia",
         "https://www.zippyframes.com/shorts/xylem-michael-hughes?highlight=WyJ0aGUiLCJpbiIsInRvIiwiaXQiLCJ0aGUiLCJ0aGUgaW4iLCJpbiB0byIsInRvIGl0IiwidG8gaXQgdGhlIiwiaXQgdGhlIl0%3D"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "arri-isp-public-cinematographer-interviews",
+      "name": "ARRI International Support Program public craft interviews",
+      "url": "https://www.arri.com/en/company/supporting-talents/international-support-program",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "cinematography",
+        "editorial viewpoint",
+        "production credits",
+        "lighting and composition"
+      ],
+      "contentCategories": "Public initiative overview, individual supported projects and some filmmaker craft interviews.",
+      "searchAndFilters": "Browse public programme pages and follow deep project disclosures. No documented public archive API verified.",
+      "productionCredits": "Use project-specific credit lines; verify independent statements before deriving a technical rule.",
+      "writtenEvidence": "Reviewed programme overview, City of Wind credit and creative approach interview for Girls Will Be Girls.",
+      "visualEvidence": "No studio images reviewed for this inventory entry.",
+      "audiovisualEvidence": "No playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented official programme archive API verified."
+      },
+      "access": "Public project and interview text only. No account, application or signup used.",
+      "licensing": "Applicant terms concern the sponsor relationship and are not a reuse license for visitors. Original media permissions must be established separately.",
+      "researchValue": "Find firsthand DP and director accounts, especially emerging makers; separate sponsor framing from production testimony.",
+      "limitations": "This is a hardware company’s selected cases and cannot establish comparative tool quality, market presence or general results.",
+      "evidenceUrls": [
+        "https://www.arri.com/en/company/supporting-talents/international-support-program",
+        "https://www.arri.com/en/company/supporting-talents/international-support-program/city-of-wind",
+        "https://www.arri.com/en/company/supporting-talents/international-support-program/girls-will-be-girls/exploring-the-challenges-and-creative-wins",
+        "https://www.arri.com/resource/blob/373418/3bb66f1c7445b8237360293be5abc345/terms-for-the-arri-support-program-2024-05-07-data.pdf#page=1"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

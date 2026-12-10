@@ -1787,3 +1787,9 @@
 - Added 1 candidate and improved 0. Library total: 562 unique records.
 - Firsthand filmmaking account and local safe, original continuity/responsiveness exercise.
 - [Batch manifest](Manifests/2026-12-10-295.json) · [Local validation queue](Research-Queue/2026-12-10-295.json)
+
+## CI-20261210-296 · 2026-12-10 · Separate camera knowledge, movement and composition in a viewpoint matrix
+
+- Added 1 candidate and improved 0. Library total: 563 unique records.
+- Firsthand filmmaker interview in a sponsor archive; added the archive as a credited discovery source.
+- [Batch manifest](Manifests/2026-12-10-296.json) · [Local validation queue](Research-Queue/2026-12-10-296.json)
