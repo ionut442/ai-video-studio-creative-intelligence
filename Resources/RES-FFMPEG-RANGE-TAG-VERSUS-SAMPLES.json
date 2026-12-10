@@ -1,0 +1,96 @@
+{
+  "id": "RES-FFMPEG-RANGE-TAG-VERSUS-SAMPLES",
+  "recordType": "resource",
+  "title": "FFmpeg colour QA: separate a range tag from changed sample values",
+  "summary": "Inspect both luma values and metadata before and after encode. A full-range flag is not an expansion of the picture data, and intermediate flags need not survive the export.",
+  "categories": [
+    "Colour",
+    "Resources"
+  ],
+  "dimensions": [
+    "video range",
+    "metadata versus samples",
+    "export QC"
+  ],
+  "knowledge": {
+    "distinction": "Marking a frame as full-range describes how to interpret it. Mapping from video range to full range changes numeric samples. Diagnose which operation is missing before grading or normalizing the picture.",
+    "fixture": "FFmpeg 7.1.6, one synthetic 32x32 yuv420p frame with 16 and 235 luma halves and neutral chroma. Before encoding use signalstats for luma min/max and showinfo for frame range.",
+    "filterResults": [
+      {
+        "path": "setparams limited",
+        "range": "tv",
+        "min": 16,
+        "max": 235
+      },
+      {
+        "path": "setparams full only",
+        "range": "pc",
+        "min": 16,
+        "max": 235
+      },
+      {
+        "path": "explicit TV to PC scaling, then full label",
+        "range": "pc",
+        "min": 0,
+        "max": 255
+      }
+    ],
+    "roundTrip": "In the same preset encoded as FFV1/Matroska without an explicit video range option, ffprobe reported tv for all three streams. After the specific decode to yuv420p, sample pairs were 16/235, 30/218, and 16/235 respectively. The exact place the range was changed was not isolated; this is one negotiated pipeline outcome, not FFV1 behavior in general.",
+    "interpretation": "Verify metadata at the filter output, encoder input, delivery file and actual player as needed. Extraction can itself trigger conversion: list the pixel format and range used for any sample check."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#setparams",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Frame property tagging and range labels."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#scale",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Scale supports explicit source and destination ranges."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "accessed": "2026-12-10",
+      "medium": "official ffprobe documentation",
+      "notes": "Stream metadata inspection; results below/above are from an original test."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "In one run, metadata-only changed tv to pc while luma remained 16/235. Explicit range scaling yielded pc and samples 0/255 before encode.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In the tested encode/decode path the file streams were all marked tv, but the explicit decoded sample values of the mislabelled branch differed from the correctly matched paths.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-EBU-R103-LEVEL-TRIPWIRE",
+    "TEC-GRADIENT-BANDING-FIRST-FAILED-STAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a known limited/full patch chart in the real delivery codec. Record input interpretation, scope positions, output tags, pixel format and round-trip sample values. Only apply the mathematically relevant range transform once; preserve intended black, white and useful highlights according to the commissioning specification.",
+  "limitations": [
+    "Original synthetic diagnostic with no production footage, viewing test, multiple decoders, HDR transfer or gamut conversions tested. The surprising output normalization is a measured path result, not an isolated codec mechanism."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

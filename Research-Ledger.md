@@ -1619,3 +1619,9 @@
 - Added 1 candidate and improved 0. Library total: 537 unique records.
 - Cites the HTML poster contract and a sampled broadcast-title example; no claim that a host follows one universal thumbnail policy.
 - [Batch manifest](Manifests/2026-12-10-267.json) · [Local validation queue](Research-Queue/2026-12-10-267.json)
+
+## CI-20261210-268 · 2026-12-10 · Measure tagging versus luma remapping before and after a colour export
+
+- Added 1 candidate and improved 0. Library total: 538 unique records.
+- Executed synthetic frame flag/scale comparisons and FFV1 round-trip readback; preserved a measured output caveat without guessing the cause.
+- [Batch manifest](Manifests/2026-12-10-268.json) · [Local validation queue](Research-Queue/2026-12-10-268.json)

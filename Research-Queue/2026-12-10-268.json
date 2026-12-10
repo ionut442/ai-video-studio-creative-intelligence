@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-268",
+  "queue": [
+    {
+      "id": "Q-20261210-268-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FFMPEG-RANGE-TAG-VERSUS-SAMPLES"
+      ],
+      "reason": "Check actual production codec and player range without inferring which stage altered a mismatched flag.",
+      "completionEvidence": "Record matched sample patches, file tags and scope screenshots before/after delivery decode; log version and negotiated pixel format."
+    }
+  ]
+}
