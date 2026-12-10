@@ -1,0 +1,86 @@
+{
+  "id": "TEC-TITLE-READ-ZONE-OR-SCENE-GRID",
+  "recordType": "technique",
+  "title": "Title reads: reserve a field or build it into the set",
+  "summary": "Separate a stable reading area from a layout in which the scene’s geometry serves as the credit grid.",
+  "categories": [
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "reading hierarchy",
+    "title layout",
+    "negative space"
+  ],
+  "knowledge": {
+    "variants": [
+      "Reserved field: centre the title on a quiet value field and move the play to the edge.",
+      "Scene grid: align text to scene geometry but protect a quiet background and sufficient contrast around the credit."
+    ],
+    "controls": [
+      "editable focal zone",
+      "local value separation",
+      "minimum readable hold determined from the actual text and delivery",
+      "independent edge motion"
+    ],
+    "tests": [
+      "Compare first-read text accuracy at identical scale/shots and duration.",
+      "Check worst simultaneous decoration or occlusion at full-speed and on phone.",
+      "Do not rely on hue alone to protect legibility."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.artofthetitle.com/assets/resized/sm/upload/o0/3e/bm/la/monstersinc-titlecard2-0-660-0-0.jpg?k=faeeb8018e",
+      "medium": "public still inspected",
+      "notes": "Mixed lettering state inside the reserved field.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.artofthetitle.com/assets/sm/upload/jt/yi/vz/13/cmiyc_kd_credit.jpg?k=fe279aa3d3",
+      "medium": "public still inspected",
+      "notes": "A credit aligned within shelving geometry.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.artofthetitle.com/assets/sm/upload/43/jh/9c/vd/cmiyc_colors2.jpg?k=c8c71af5b7",
+      "medium": "public still inspected",
+      "notes": "Lime credits keyed to vertical lines.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The Monsters, Inc. sample uses a dark central title field with a brightly patterned edge. The cited Catch Me If You Can images attach credit hierarchy to shapes or lines in the constructed scene.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For a new title, select the variant with the clearer first read; an expressive letter state need not occupy a moving background.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MONSTERS-INC-DOOR-LETTERING",
+    "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC",
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Make two original short typography comps with identical words and exposure time. Put the same decorative system at the border in one and anchor it to the scene grid in the other; compare exact first-view reads.",
+  "limitations": [
+    "Stills support layout comparisons only; neither timing nor original fixture execution is verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

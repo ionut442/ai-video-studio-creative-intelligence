@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-36",
+  "queue": [
+    {
+      "id": "Q-20261210-36-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MONSTERS-INC-DOOR-LETTERING",
+        "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC"
+      ],
+      "reason": "Determine movement of the read zone and wordmark without assuming sampled stills are adjacent.",
+      "completionEvidence": "Authorized version, verified transitions and frame or time locators."
+    },
+    {
+      "id": "Q-20261210-36-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TITLE-MATERIAL-FROM-STORY",
+        "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
+      ],
+      "reason": "Compare field and scene-grid approaches with original artwork.",
+      "completionEvidence": "Matched samples and first-view word recognition logs."
+    }
+  ]
+}

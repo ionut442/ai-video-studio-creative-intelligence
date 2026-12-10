@@ -58,7 +58,8 @@
   "relatedIds": [
     "REF-MONSTERS-INC-DOOR-LETTERING",
     "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC",
-    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
   ],
   "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
   "implementation": "Make two original short versions with identical credit copy, soundtrack and duration. Compare what viewers actually read and infer, not only which style they like.",
@@ -69,5 +70,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

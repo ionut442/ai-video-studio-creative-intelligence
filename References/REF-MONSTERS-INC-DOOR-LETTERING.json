@@ -27,6 +27,27 @@
       "medium": "title designer interview text",
       "notes": "Boedoe on tone, cutouts, digital handoff and the handmade wordmark.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.artofthetitle.com/assets/resized/sm/upload/8i/3i/ro/5q/monstersinc-titlecard1-0-660-0-0.jpg?k=f4a2a31631",
+      "medium": "public article still inspected visually",
+      "notes": "title card 1",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.artofthetitle.com/assets/resized/sm/upload/o0/3e/bm/la/monstersinc-titlecard2-0-660-0-0.jpg?k=faeeb8018e",
+      "medium": "public article still inspected visually",
+      "notes": "title card 2",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.artofthetitle.com/assets/resized/sm/upload/3g/mf/7k/9z/monstersinc-titlecard3-0-660-0-0.jpg?k=faeeb8018e",
+      "medium": "public article still inspected visually",
+      "notes": "title card 3",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -36,20 +57,31 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "All three sampled cards retain a dark central reading field and a crowded border of coloured door shapes. The white outlined lettering in sample 1 differs from the mixed outlined and solid letters in sample 2 and the solid blue, eye-bearing logo in sample 3.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-CATCH-ME-IF-YOU-CAN-STAMP-LOGIC",
-    "TEC-TITLE-MATERIAL-FROM-STORY"
+    "TEC-TITLE-MATERIAL-FROM-STORY",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
   ],
   "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
   "implementation": "Try a playful graphic rule derived from an original prop, but design the final wordmark as an independent, readable state.",
   "limitations": [
-    "Written interview only; no independently inspected still pixels, playback or timing."
+    "Written interview only; no independently inspected still pixels, playback or timing.",
+    "Version 2 adds three non-consecutive or unverified-adjacency stills; no playback, frame timings, audio, or measured colour values. Version 1 used interview text only."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

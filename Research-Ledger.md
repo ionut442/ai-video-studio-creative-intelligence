@@ -227,3 +227,9 @@
 - Added 3 candidates and improved 0. Library total: 152 unique records.
 - Contrasts historical time with an analytical operation and adds a static comparison gate grounded in visualization research. No playback or local test executed.
 - [Batch manifest](Manifests/2026-12-10-35.json) · [Local validation queue](Research-Queue/2026-12-10-35.json)
+
+## CI-20261210-36 · 2026-12-10 · Title layout: reserved field versus scene geometry
+
+- Added 1 candidates and improved 3. Library total: 153 unique records.
+- Reviewed six published stills across two sequences, versioned both references and added an original reading-hierarchy test. No timings or audio inferred.
+- [Batch manifest](Manifests/2026-12-10-36.json) · [Local validation queue](Research-Queue/2026-12-10-36.json)

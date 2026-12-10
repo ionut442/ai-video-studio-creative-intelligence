@@ -29,6 +29,27 @@
       "medium": "title designer interview text",
       "notes": "Kuntzel and Deygas on stamps, silhouette, and digital layout.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.artofthetitle.com/assets/sm/upload/jt/yi/vz/13/cmiyc_kd_credit.jpg?k=fe279aa3d3",
+      "medium": "public article still inspected visually",
+      "notes": "designers’ credit sample",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.artofthetitle.com/assets/sm/upload/z1/pe/ru/yv/cmiyc_colors1.jpg?k=fbcf43ded6",
+      "medium": "public article still inspected visually",
+      "notes": "palette gallery sample 1",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.artofthetitle.com/assets/sm/upload/43/jh/9c/vd/cmiyc_colors2.jpg?k=c8c71af5b7",
+      "medium": "public article still inspected visually",
+      "notes": "palette gallery sample 2",
+      "accessed": "2026-12-10"
     }
   ],
   "observations": [
@@ -38,20 +59,31 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The makers’ credit sits across two white binder-like rectangles aligned within red shelving. In palette sample 1, black credit letters occupy the cyan scene and align with its black linework. In sample 2, lime credits and vertical lines share a black field above green scene blocks.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-MONSTERS-INC-DOOR-LETTERING",
-    "TEC-TITLE-MATERIAL-FROM-STORY"
+    "TEC-TITLE-MATERIAL-FROM-STORY",
+    "TEC-TITLE-READ-ZONE-OR-SCENE-GRID"
   ],
   "licensing": "Public links and original analysis only. Media and third-party assets remain subject to their owners’ rights.",
   "implementation": "Choose one physical mark-making operation that echoes a character’s process; keep credit baselines and safe areas independent.",
   "limitations": [
-    "Written interview only; no independently inspected still pixels, playback or timing."
+    "Written interview only; no independently inspected still pixels, playback or timing.",
+    "Version 2 adds three non-consecutive or unverified-adjacency stills; no playback, frame timings, audio, or measured colour values. Version 1 used interview text only."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
