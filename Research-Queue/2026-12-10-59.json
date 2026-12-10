@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-59",
+  "queue": [
+    {
+      "id": "Q-20261210-59-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+        "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+        "RES-TRANSOM-ROOM-TONE-HANDOFF"
+      ],
+      "reason": "Playback is needed to tell deliberate removal from a dropout or altered speaker intent.",
+      "completionEvidence": "Matched-picture A/B, listener interpretation notes, phone and speaker check, original-sync and sound-floor comparisons."
+    }
+  ]
+}

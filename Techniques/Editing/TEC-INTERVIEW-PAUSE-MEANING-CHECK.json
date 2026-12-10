@@ -1,0 +1,70 @@
+{
+  "id": "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+  "recordType": "technique",
+  "title": "Keep the interview pause when it carries meaning",
+  "summary": "A/B the uncut response with the shortest fair version; preserve uncertainty, recollection, or discomfort when pause duration contributes to the meaning.",
+  "categories": [
+    "editing",
+    "nonfiction",
+    "interviews"
+  ],
+  "dimensions": [
+    "reaction context",
+    "speech rhythm",
+    "editorial integrity"
+  ],
+  "knowledge": {
+    "pauseTypes": [
+      "logistical stop",
+      "search for words",
+      "reflection that changes the perceived certainty",
+      "silence that belongs to the question"
+    ],
+    "safeguard": "Hold the whole answer as the factual reference and preserve the incoming question or enough context to identify its subject."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://transom.org/2021/treat-an-interview-like-a-relationship/",
+      "medium": "presenter's first-person account",
+      "notes": "Section 6 reflects on pauses and the Ellen Burstyn exchange; embedded example was not played.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://transom.org/2014/get-good-tape-sync/",
+      "medium": "producer field recording tutorial",
+      "notes": "Sections 7 and 8: capture ambient bed and send original material without editing it.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Anna Sale distinguishes different reasons for pausing and describes one case where waiting changed what became audible in the exchange.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Silencing room noise or padding the pause from elsewhere can make a careful answer read as more evasive. Compare original and cut without telling viewers the expected answer.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "RES-TRANSOM-ROOM-TONE-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Hold original sync and transcript. Label the reason for the cut; then compare full and trimmed versions under the same imagery and music. Reject a trim if listeners characterize the speaker as materially more certain, quick, or evasive; avoid unrelated reaction shots or extending hesitation for drama.",
+  "limitations": [
+    "First-person article, not playback analysis.",
+    "No universal pause length; judgment depends on continuity and context."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

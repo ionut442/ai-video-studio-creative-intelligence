@@ -365,3 +365,9 @@
 - Added 3 candidates and improved 0. Library total: 214 unique records.
 - Documented W3C reference thresholds and After Effects text controls; separated text from meaning-bearing boundaries and queued export checks. No renders were inspected. Next: alternate to editorial or sound.
 - [Batch manifest](Manifests/2026-12-10-58.json) · [Local validation queue](Research-Queue/2026-12-10-58.json)
+
+## CI-20261210-59 · 2026-12-10 · Story silence, fair interview pauses and room-tone handoff
+
+- Added 3 candidates and improved 0. Library total: 217 unique records.
+- Distinguished subtractive dramatic mixing from preserving factual speech meaning. Read firsthand practitioner text; no interview or mix playback. Next: broaden motion-maker and finishing coverage.
+- [Batch manifest](Manifests/2026-12-10-59.json) · [Local validation queue](Research-Queue/2026-12-10-59.json)

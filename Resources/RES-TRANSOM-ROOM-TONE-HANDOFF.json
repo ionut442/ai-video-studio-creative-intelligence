@@ -1,0 +1,64 @@
+{
+  "id": "RES-TRANSOM-ROOM-TONE-HANDOFF",
+  "recordType": "resource",
+  "title": "Transom: hand off usable interview room tone",
+  "summary": "Collect clean location sound as its own material while delivering the original recordings untouched for synchronization.",
+  "categories": [
+    "dialogue",
+    "production sound",
+    "implementation"
+  ],
+  "dimensions": [
+    "room tone",
+    "sync preservation",
+    "handoff"
+  ],
+  "knowledge": {
+    "capture": "Record a clean period of no speech before changing the setup.",
+    "optionalMetadata": [
+      "room and position",
+      "take and mic channel",
+      "noise or HVAC state",
+      "whether the bed changes during the interview"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://transom.org/2014/get-good-tape-sync/",
+      "medium": "producer field recording tutorial",
+      "notes": "Sections 7 and 8: capture ambient bed and send original material without editing it.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Katie Mingle recommends capturing the room before leaving and keeping the separately recorded interview file unedited to avoid sync problems.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Flagging a bed whose noise source changed is more useful than handing the editor a single unlabeled tone clip.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+    "REF-THE-TERRITORY-AMBIENCE-CUTS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Keep the raw interview intact and identify clean ambient spans for each relevant noise state. Test an edited dialogue join with an unaltered overlap and matched tone. Listen for repeated cycles, doubled ambiance, a transition to digital silence or drift against the reference.",
+  "limitations": [
+    "Do not use a fixed duration as a universal threshold.",
+    "No room-tone file was downloaded or listened to."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

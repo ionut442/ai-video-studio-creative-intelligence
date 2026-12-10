@@ -1,0 +1,68 @@
+{
+  "id": "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+  "recordType": "technique",
+  "title": "Give a quiet turn a residual cue",
+  "summary": "Test subtracting score and effects while preserving just enough perspective to distinguish a deliberate quiet beat from a failed mix.",
+  "categories": [
+    "sound design",
+    "editing"
+  ],
+  "dimensions": [
+    "negative space",
+    "sonic perspective",
+    "story rhythm"
+  ],
+  "knowledge": {
+    "purpose": "Shift attention from a busy bed to what the audience must anticipate or infer.",
+    "silentVariants": [
+      "Keep a stable room floor after the cue disappears",
+      "Keep only one motivated breath, object, or offscreen cue",
+      "Use full silence only where the break reads as a distinct point of view"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmsound.org/murch/interview-with-walter-murch.htm",
+      "medium": "editor and mixer interview text",
+      "notes": "Murch on using silence sparingly and avoiding an unintended impression of equipment failure.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://filmsound.org/articles/designing_for_sound.htm",
+      "medium": "sound designer essay",
+      "notes": "Randy Thom argues for allocating story space to what sound can contribute.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch describes using silence selectively to activate imagination and says a too-abrupt drop can be mistaken for playback failure.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The minimum effective floor is a narrative choice, not a loudness target. A remaining motivated cue can preserve the viewpoint without refilling the beat.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Keep dialogue and picture fixed; listen to music-out plus existing atmosphere, one isolated cue, and no bed. Ask what changed in the story and whether sound seemed broken. Try the winner on stereo speakers, phone and headphones without normalizing away the intended contrast.",
+  "limitations": [
+    "No mix, playback or loudness test performed.",
+    "Do not apply the technique automatically to every transition."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

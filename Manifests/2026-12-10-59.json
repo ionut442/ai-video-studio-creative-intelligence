@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-59",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 2,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-INTERVIEW-PAUSE-MEANING-CHECK.json",
+      "version": 1
+    },
+    {
+      "id": "RES-TRANSOM-ROOM-TONE-HANDOFF",
+      "type": "resource",
+      "path": "Resources/RES-TRANSOM-ROOM-TONE-HANDOFF.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-59.json",
+  "schema": "Schemas/record.schema.json"
+}
