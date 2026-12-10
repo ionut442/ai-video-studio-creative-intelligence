@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-319",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES"
+  ],
+  "queue": "Research-Queue/2026-12-10-319.json",
+  "schema": "Schemas/record.schema.json"
+}

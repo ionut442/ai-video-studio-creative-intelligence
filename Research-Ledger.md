@@ -1925,3 +1925,9 @@
 - Added 2 candidates and improved 1. Library total: 590 unique records.
 - Added a documented Tim Prebble profile and a contrasting subjective-space style with a fixed-picture comparison exercise.
 - [Batch manifest](Manifests/2026-12-10-318.json) · [Local validation queue](Research-Queue/2026-12-10-318.json)
+
+## CI-20261210-319 · 2026-12-10 · Render and verify paired scenario states end to end
+
+- Added 0 candidates and improved 1. Library total: 590 unique records.
+- Encoded two original scenario graphics and measured every pair after decode to verify that motion does not introduce unintended combinations.
+- [Batch manifest](Manifests/2026-12-10-319.json) · [Local validation queue](Research-Queue/2026-12-10-319.json)

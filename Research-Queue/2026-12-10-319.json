@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-319",
+  "queue": [
+    {
+      "id": "Q-20261210-319-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ANIMATED-UNCERTAINTY-PRESERVE-PAIRED-OUTCOMES"
+      ],
+      "reason": "Original 2×96-frame geometry proof verified; no readability or comprehension review.",
+      "completionEvidence": "Compare the fixed count fallback and stepped version on a small screen; ask unprimed readers what counts as an observation and how many cases have A < B."
+    }
+  ]
+}

@@ -89,7 +89,27 @@
       "orderingRule": "Render one whole row at a time; don't sample independent A/B rows unless the model specifies independence. Caption what the slot represents. When a fixed sample order can bias the first seconds, add a static frequency and show complete counts rather than trusting a loop."
     },
     "fallback": "Provide a static order-count bar or eight paired small multiples with the same model assumptions and denominator. If the filmed chart is shown silently or cropped, keep the scenario label and denominator in frame.",
-    "decisionRule": "If the question is overall uncertainty of one value, a fixed dotplot may be simpler. If it is how often or under what joint assumptions one value beats another, preserve the paired draw."
+    "decisionRule": "If the question is overall uncertainty of one value, a fixed dotplot may be simpler. If it is how often or under what joint assumptions one value beats another, preserve the paired draw.",
+    "renderedFixture": {
+      "spec": "Two original 500×282 H.264 CRF 19, yuv420p clips: eight paired states at 24 fps with 12 identical source frames per state, 96 frames in each delivery. Fixed scale 1–8, a circle and square on separate rails, visible possible-scenario counter and statement that this is not time.",
+      "coordinates": "x=98+43*(v-1), row centers 124 and 182 px. A uses RGB(29,66,100), B RGB(122,57,18). Determine each decoded mark by sampling the eight potential centers and finding the nearest expected RGB for that mark.",
+      "reconciliation": {
+        "decodedFramesPerClip": 96,
+        "stateChangeFramesZeroBased": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84
+        ],
+        "forwardWinStates": 7,
+        "reverseWinStates": 1,
+        "unexpectedPairs": 0
+      },
+      "visualReview": "Inspected the original source contact sheet with the first state of each pairing, final frame of the forward pairing and the separate fixed count plate. The alternate shape is persistent without reliance on hue. Single-machine visual review is not an audience, phone or low-vision result."
+    }
   },
   "sources": [
     {
@@ -105,6 +125,13 @@
       "accessed": "2026-12-10",
       "medium": "primary research project",
       "notes": "Discrete small-screen encodings of uncertainty provide a static counterproposal rather than showing every result as motion."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#libx264_002c-libx264rgb",
+      "accessed": "2026-12-10",
+      "medium": "official codec documentation and original fixture context",
+      "notes": "Original fixture is generated and decoded locally; measured mark positions are not from this reference."
     }
   ],
   "observations": [
@@ -129,6 +156,13 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Both original clips decoded to 96 frames with zero unexpected mark pairs, exactly seven frame-index transitions each. The two variants' 7/8 and 1/8 counts survived encoding.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
@@ -139,12 +173,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Write one deterministic data file with scenarioId, A, B and context; use identical axis extent, different fixed objects, and a visible 'possible scenario, not time' label. Render the animated pair, manual step-through and reduced-motion count display. Ask how often A beats B and whether anything was recorded in the real world.",
   "limitations": [
-    "Original arithmetic check only; no motion audience test or professional chart implementation performed.",
+    "Arithmetic, actual encode/decode and one original contact-sheet inspection are complete. No independent interpretation, reading-time, mobile or delivery-platform tests were performed; stepped animation pace is a proof parameter.",
     "Do not generalize a small invented sample to a calibrated probability forecast, or add interpolated observations between draws."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
