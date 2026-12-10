@@ -1,0 +1,676 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-10",
+  "total": 20,
+  "groups": {
+    "curated": "Curated professional video",
+    "techniques": "Technique and shot discovery",
+    "craft": "Specialist craft and production credits",
+    "stills": "Colour and composition stills"
+  },
+  "platforms": [
+    {
+      "id": "directors-library",
+      "name": "Directors’ Library",
+      "url": "https://directorslibrary.com/",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "editing",
+        "cinematography",
+        "motion",
+        "commercial"
+      ],
+      "contentCategories": "Film/TV, shorts, music videos, campaigns, frames and BTS.",
+      "searchAndFilters": "Public search and director, location, format, festival, agency, and production-company entries.",
+      "productionCredits": "Director and production links visible in navigation; full specialist credits vary by project.",
+      "writtenEvidence": "BTS section and project writeups.",
+      "visualEvidence": "Frames section listed; frame claims need specific image access.",
+      "audiovisualEvidence": "Title playback may exist; project-specific access and membership not verified.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public index; membership link, restrictions vary.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Strong bridge from one work to a crew, project or production approach.",
+      "limitations": "Open project page and trace credits to makers.",
+      "evidenceUrls": [
+        "https://directorslibrary.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "vimeo-staff-picks",
+      "name": "Vimeo Staff Picks",
+      "url": "https://vimeo.com/channels/staffpicks",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "short film",
+        "editing",
+        "animation",
+        "experimental"
+      ],
+      "contentCategories": "Curated Vimeo channel.",
+      "searchAndFilters": "Channel navigation; underlying feed was not surfaced by this text browser.",
+      "productionCredits": "Uploader identity/description may lead to credits; not a structured Staff Picks credit field.",
+      "writtenEvidence": "Official Staff Picks FAQ documents curation; supporting descriptions are creator-dependent.",
+      "visualEvidence": "Check a specific public uploader page for thumbnails/stills.",
+      "audiovisualEvidence": "Hosted video, availability varies by region, privacy and creator.",
+      "officialApi": {
+        "status": "documented_platform_api",
+        "url": "https://help.vimeo.com/hc/en-us/articles/12427806914577-About-video-file-download-links-from-the-API",
+        "notes": "Account files and scope/plan restrictions are documented; Staff Picks endpoint and research access were not tested. No downloads authorized."
+      },
+      "access": "Public entry and FAQ; feed rendering, region and video privacy vary.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Best as discovery, then validate a credited uploader or filmmaker page.",
+      "limitations": "No assumption that Staff Picks entries have downloadable media.",
+      "evidenceUrls": [
+        "https://vimeo.com/channels/staffpicks",
+        "https://help.vimeo.com/hc/en-us/articles/12426104864017-FAQ-Vimeo-Staff-Picks"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "booooooom-tv",
+      "name": "Booooooom TV",
+      "url": "https://tv.booooooom.com/",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "short film",
+        "music video",
+        "animation",
+        "dance"
+      ],
+      "contentCategories": "Shorts, music videos, documentary, animation, dance and premieres.",
+      "searchAndFilters": "Public category URLs and search input.",
+      "productionCredits": "Maker names visible on some listing entries; check project credits individually.",
+      "writtenEvidence": "Public editorial entries and premieres.",
+      "visualEvidence": "Public listing imagery; licensed full-size material not assumed.",
+      "audiovisualEvidence": "Project-specific players were not independently played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public reading; submission terms are separate.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Good for distinct independent makers and formats.",
+      "limitations": "Use stills/players only when actually accessible on specific source pages.",
+      "evidenceUrls": [
+        "https://tv.booooooom.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "short-of-the-week",
+      "name": "Short of the Week",
+      "url": "https://www.shortoftheweek.com/",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "narrative",
+        "documentary",
+        "animation",
+        "editing"
+      ],
+      "contentCategories": "Short films and editorial collections.",
+      "searchAndFilters": "Public search and Films index; listing presents editorial collections.",
+      "productionCredits": "Director indicated on sampled home listing; editor and camera credits need title-page verification.",
+      "writtenEvidence": "Film blurbs and feature articles.",
+      "visualEvidence": "Check a title page for public stills.",
+      "audiovisualEvidence": "Linked titles and external YouTube channel; playback not verified.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public catalog; screening availability may differ by title.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Find shorts suitable for structure/coverage comparison.",
+      "limitations": "A listing blurb is not playback evidence.",
+      "evidenceUrls": [
+        "https://www.shortoftheweek.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "directors-notes",
+      "name": "Directors Notes",
+      "url": "https://directorsnotes.com/",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "editing",
+        "cinematography",
+        "motion",
+        "independent work"
+      ],
+      "contentCategories": "Live action, documentary, animation, music videos, branded and dance.",
+      "searchAndFilters": "Public search and category channels.",
+      "productionCredits": "Filmmaker attribution and project-specific contributors; verify chosen credits.",
+      "writtenEvidence": "Public interviews, process accounts and podcasts.",
+      "visualEvidence": "Sampled PLUS article links published stills and images.",
+      "audiovisualEvidence": "Sampled PLUS article links a filmmaker video; playback not verified here.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public articles; linked player availability varies.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "High-priority route from editorial discovery to first-person production evidence.",
+      "limitations": "Check whether process images are finished frames, tests, or BTS.",
+      "evidenceUrls": [
+        "https://directorsnotes.com/",
+        "https://directorsnotes.com/2026/12/08/plus-renaud-hallee/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "nowness",
+      "name": "NOWNESS",
+      "url": "https://www.nowness.com/",
+      "groups": [
+        "curated"
+      ],
+      "disciplines": [
+        "fashion film",
+        "music",
+        "dance",
+        "documentary"
+      ],
+      "contentCategories": "Art/design, culture, fashion, travel, music/dance series.",
+      "searchAndFilters": "Public topic and series navigation.",
+      "productionCredits": "Contributors section; specialist roles require project-level check.",
+      "writtenEvidence": "Public editorial summaries and project pages.",
+      "visualEvidence": "Check project-specific still availability.",
+      "audiovisualEvidence": "Play controls and runtimes visible; no title played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public entry; title-specific or regional restrictions not tested.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Strong comparator for guided visual essays, fashion and performance.",
+      "limitations": "Document exact film version and how it was accessed.",
+      "evidenceUrls": [
+        "https://www.nowness.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "eyecandy",
+      "name": "Eyecandy",
+      "url": "https://eyecannndy.com/",
+      "groups": [
+        "techniques"
+      ],
+      "disciplines": [
+        "transitions",
+        "camera moves",
+        "editing",
+        "motion"
+      ],
+      "contentCategories": "Visual technique examples and breakdowns.",
+      "searchAndFilters": "Public category links cover filming, compositing, rhythm and editing families; search/run results not tested.",
+      "productionCredits": "Check example/source work individually for original credits.",
+      "writtenEvidence": "Public breakdown index; not every example provides production context.",
+      "visualEvidence": "Examples are linked; images not inspected in inventory pass.",
+      "audiovisualEvidence": "Example timing and audio require individual playback.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public category index and login link.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "High-priority taxonomy and comparative discovery source.",
+      "limitations": "Do not copy the taxonomy wholesale; classify new recipes by mechanism and intent.",
+      "evidenceUrls": [
+        "https://eyecannndy.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "shotbook",
+      "name": "ShotBook",
+      "url": "https://shotbook.art/",
+      "groups": [
+        "techniques"
+      ],
+      "disciplines": [
+        "editing",
+        "camera moves",
+        "short-form video"
+      ],
+      "contentCategories": "Technique-tagged motion examples and some tutorials.",
+      "searchAndFilters": "Landing page demonstrates stacked technique, pace, orientation and tutorial filters.",
+      "productionCredits": "No consistent specialist-credit fields verified.",
+      "writtenEvidence": "Some tutorials advertised; verify on item.",
+      "visualEvidence": "Public demos/thumbnails listed; catalog imagery not directly inspected.",
+      "audiovisualEvidence": "Video catalog advertised; no public playback or account workflow tested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public product page, free search advertised; actual entitlements untested.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Find comparable placements of one technique across format and pace.",
+      "limitations": "Product demonstration is capability evidence, not a verified set of results.",
+      "evidenceUrls": [
+        "https://shotbook.art/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "frame-set",
+      "name": "Frame Set",
+      "url": "https://site.frameset.app/",
+      "groups": [
+        "techniques",
+        "stills"
+      ],
+      "disciplines": [
+        "cinematography",
+        "composition",
+        "motion",
+        "commercial"
+      ],
+      "contentCategories": "Frames and motions from film, commercials and music videos.",
+      "searchAndFilters": "Public product page advertises searchable frames and motion; query and filters not executed.",
+      "productionCredits": "Verify credits back to original title or production source.",
+      "writtenEvidence": "Workflow descriptions; no maker interview coverage verified.",
+      "visualEvidence": "Landing-page graphics listed; catalog stills not inspected.",
+      "audiovisualEvidence": "Motion collection advertised, with no playback tested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public marketing; app and possible plan limits not tested.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Useful potential pairing of composition and motion for a source.",
+      "limitations": "Do not infer camera, exact timing or asset reuse rights from search results.",
+      "evidenceUrls": [
+        "https://site.frameset.app/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "shotdeck",
+      "name": "ShotDeck",
+      "url": "https://shotdeck.com/",
+      "groups": [
+        "techniques",
+        "stills"
+      ],
+      "disciplines": [
+        "cinematography",
+        "colour",
+        "composition",
+        "art direction"
+      ],
+      "contentCategories": "Stills from films, series, music videos and commercials.",
+      "searchAndFilters": "Public product page advertises category and keyword search, including visual attributes.",
+      "productionCredits": "Title and artist discovery advertised; coverage for each role unverified.",
+      "writtenEvidence": "No production writeup verified in this pass.",
+      "visualEvidence": "Public landing description; catalog/account path not tested.",
+      "audiovisualEvidence": "No sequencing or playback established.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public marketing with pricing/login; access limits not tested.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Useful for composition and palette comparison, not isolated animation timing.",
+      "limitations": "Curator tags are not verified original camera metadata.",
+      "evidenceUrls": [
+        "https://shotdeck.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "promonews",
+      "name": "Promonews",
+      "url": "https://www.promonews.tv/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "music video",
+        "editing",
+        "sound",
+        "cinematography"
+      ],
+      "contentCategories": "Music-video posts, news, features and profiles.",
+      "searchAndFilters": "Public section navigation; title-level search not tested.",
+      "productionCredits": "Profiles and work entries; check engineer and colorist attribution title by title.",
+      "writtenEvidence": "Editorial articles and profiles visible.",
+      "visualEvidence": "Public project imagery may be present; inspect the exact item.",
+      "audiovisualEvidence": "Video entries are indexed; playback varies and was not tested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public entry; account features displayed.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "High-value lead source for music-video editors and post contributors.",
+      "limitations": "Use filmmaker statements as first-person evidence where present.",
+      "evidenceUrls": [
+        "https://www.promonews.tv/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "ads-of-the-world",
+      "name": "Ads of the World",
+      "url": "https://www.adsoftheworld.com/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "commercial",
+        "advertising",
+        "editing"
+      ],
+      "contentCategories": "Highlighted, professional, student campaigns and collections.",
+      "searchAndFilters": "Public keyword search and gallery navigation.",
+      "productionCredits": "Campaign listings lead to agency/creator data; required craft credits vary.",
+      "writtenEvidence": "Campaign descriptions; production details require a specific case.",
+      "visualEvidence": "Campaign pages may present visuals; not inspected here.",
+      "audiovisualEvidence": "Video availability is campaign-specific and untested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public index and account features.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Find different executions of a shared advertising idea.",
+      "limitations": "Submission or editorial description is not proof of technique or advertising performance.",
+      "evidenceUrls": [
+        "https://www.adsoftheworld.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "lbb-online",
+      "name": "Little Black Book",
+      "url": "https://lbbonline.com/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "commercial",
+        "postproduction",
+        "sound",
+        "colour"
+      ],
+      "contentCategories": "Creative library, news, awards, companies and talent.",
+      "searchAndFilters": "Public global/regional editions and search across work, news, people, companies.",
+      "productionCredits": "Talent and company links make credit-led discovery possible; verify individual credits.",
+      "writtenEvidence": "News, interviews and work stories.",
+      "visualEvidence": "Check article or project visuals; not audited platform-wide.",
+      "audiovisualEvidence": "Check specific campaign playback; not verified.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public entry; registration and membership features may vary.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Strong source for production, post, sound and editor leads.",
+      "limitations": "Prioritize attributed quotes and maker pages over editorial inference.",
+      "evidenceUrls": [
+        "https://lbbonline.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "dad",
+      "name": "D&AD",
+      "url": "https://www.dandad.org/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "commercial",
+        "design",
+        "typography",
+        "motion"
+      ],
+      "contentCategories": "Award archives, annual, insights and case studies.",
+      "searchAndFilters": "Public awards and archive navigation; interactive search not tested.",
+      "productionCredits": "Entrant and role details are project-specific; check each entry.",
+      "writtenEvidence": "Case studies and articles.",
+      "visualEvidence": "Some archive entries may include images; not yet checked.",
+      "audiovisualEvidence": "Playback is entry-specific; not tested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public entry; site warns about JavaScript dependence.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Curated award entry points and potential craft comparisons.",
+      "limitations": "Awards are discovery signals, not technique evidence by themselves.",
+      "evidenceUrls": [
+        "https://www.dandad.org/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "motionographer",
+      "name": "Motionographer",
+      "url": "https://motionographer.com/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "motion",
+        "typography",
+        "animation",
+        "sound design"
+      ],
+      "contentCategories": "Motion articles, awards, studio stories and behind-the-scenes.",
+      "searchAndFilters": "Search input and themed index links.",
+      "productionCredits": "Individual features identify featured studios and creators; check credits per project.",
+      "writtenEvidence": "BTS, interviews and studio profiles.",
+      "visualEvidence": "Title-page imagery not checked in this pass.",
+      "audiovisualEvidence": "Project-level links vary; playback untested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public editorial entry; full access can vary.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Priority for specialist process and motion/sound collaboration.",
+      "limitations": "Distinguish selected features from maker-confirmed production details.",
+      "evidenceUrls": [
+        "https://motionographer.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "art-of-the-title",
+      "name": "Art of the Title",
+      "url": "https://www.artofthetitle.com/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "titles",
+        "motion typography",
+        "sound",
+        "credits"
+      ],
+      "contentCategories": "Title sequences, designers and studios.",
+      "searchAndFilters": "Public search and title/studio indexes.",
+      "productionCredits": "Designer/studio index and title-specific crew listings; coverage varies.",
+      "writtenEvidence": "Title texts and maker interviews.",
+      "visualEvidence": "Title-specific stills must be assessed individually.",
+      "audiovisualEvidence": "Embedded or linked title sequences vary; not tested in inventory pass.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public editorial index; linked hosts may vary.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Priority for sequence grammar, roles and craft evidence.",
+      "limitations": "Do not infer shot or audio timing from an article or playlist listing.",
+      "evidenceUrls": [
+        "https://www.artofthetitle.com/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "filmgrab",
+      "name": "FILMGRAB",
+      "url": "https://film-grab.com/",
+      "groups": [
+        "stills"
+      ],
+      "disciplines": [
+        "colour",
+        "composition",
+        "cinematography",
+        "design"
+      ],
+      "contentCategories": "Film galleries with credit tags.",
+      "searchAndFilters": "Public gallery and film/director/DP search.",
+      "productionCredits": "Sampled Poetry page contains DP, production design and costume design entries.",
+      "writtenEvidence": "Catalog metadata, not necessarily scene commentary.",
+      "visualEvidence": "Public image listing for a titled gallery; exact frame access depends on browser.",
+      "audiovisualEvidence": "Still gallery only in sampled page; no playback verified.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public listing; stills remain reference-only unless independently licensed.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Strong for framing and palette comparison with specialist discovery.",
+      "limitations": "A gallery image does not establish pace, sequence order, or capture pipeline.",
+      "evidenceUrls": [
+        "https://film-grab.com/",
+        "https://film-grab.com/2026/12/09/poetry/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "shot-cafe",
+      "name": "SHOT.CAFE",
+      "url": "https://shot.cafe/",
+      "groups": [
+        "stills"
+      ],
+      "disciplines": [
+        "colour",
+        "composition",
+        "lighting"
+      ],
+      "contentCategories": "Film and commercial stills.",
+      "searchAndFilters": "First-party indexed copy exposes tag, film, director and camera search; direct fetch failed.",
+      "productionCredits": "Search by cinematographer documented in public index; individual credits not verified.",
+      "writtenEvidence": "Short About/educational-purpose notice; no source interviews verified.",
+      "visualEvidence": "Still imagery advertised; not inspected through this route.",
+      "audiovisualEvidence": "No playback evidence.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Direct fetch unavailable in current text browser; indexed publisher content readable.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Potential tag-based image comparison; prioritize a direct check later.",
+      "limitations": "Do not interpret indexed text as direct inspection of images.",
+      "evidenceUrls": [
+        "https://shot.cafe/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "first_party_indexed_text_only"
+    },
+    {
+      "id": "flim",
+      "name": "Flim",
+      "url": "https://flim.ai/",
+      "groups": [
+        "stills"
+      ],
+      "disciplines": [
+        "palette",
+        "composition",
+        "advertising",
+        "cinematography"
+      ],
+      "contentCategories": "Visual reference database and search/workflow products.",
+      "searchAndFilters": "Public product menu and search example; catalog queries not tested.",
+      "productionCredits": "Project-role fields not verified.",
+      "writtenEvidence": "Product descriptions, not maker attribution evidence.",
+      "visualEvidence": "Public marketing imagery listed; specific catalog frames not checked.",
+      "audiovisualEvidence": "Catalog motion/playback not checked.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Public marketing with signup/pricing; in-app restrictions not tested.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Alternate discovery provider when queries start from imagery and palette.",
+      "limitations": "No permission for extraction or commercial reuse inferred.",
+      "evidenceUrls": [
+        "https://flim.ai/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "stash",
+      "name": "Stash",
+      "url": "https://www.stashmedia.tv/",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "motion",
+        "VFX",
+        "animation",
+        "titles"
+      ],
+      "contentCategories": "Public features and Permanent Collection.",
+      "searchAndFilters": "Search input and Permanent Collection link.",
+      "productionCredits": "Sampled home entries identify motion designer, creative director, studio roles; verify original credits.",
+      "writtenEvidence": "Public BTS and process features.",
+      "visualEvidence": "Project feature images are possible; verify item.",
+      "audiovisualEvidence": "Public Watch links visible; archived titles may be gated; no playback tested.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No official API was substantiated in this pass; do not infer absence, entitlement or extraction permission."
+      },
+      "access": "Free trial/subscription and login shown; no sign-up or payment used.",
+      "licensing": "Link/reference research only. Check the specific rights holder and terms before any reuse. No media copied or published here.",
+      "researchValue": "Independent addition, useful for analog experiments, finishing and underserved motion designers.",
+      "limitations": "Prioritize public editorial material and maker-linked work, not the subscription library.",
+      "evidenceUrls": [
+        "https://www.stashmedia.tv/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    }
+  ]
+}

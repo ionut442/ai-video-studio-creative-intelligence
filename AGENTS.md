@@ -9,3 +9,5 @@
 8. Update `Manifests/index.json` with each batch path and current unique counts; batch manifests are historical. Record candidate updates with prior and new versions. Add a dated ledger entry recording new and improved counts, limits and the next coverage gaps.
 
 9. Within each available session, continue sequential research, validation and verified publication while supported execution and usage allow. Do not overlap publishers, exceed platform limits, buy services, or consume additional paid credits. Resume from the ledger on the next allowed run.
+
+10. Use and maintain [Research-Sources/index.json](Research-Sources/index.json). Rotate curated films, technique-led examples, specialist craft archives and stills databases. Prefer lawful direct visual observation and comparable examples where possible, but distinguish single stills, consecutive frame evidence, and audiovisual playback. Verify access and publishing rights independently, follow credit trails to makers, and add original technique names and variants instead of reproducing outside taxonomies.

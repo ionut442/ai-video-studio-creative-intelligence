@@ -138,3 +138,8 @@
 - Added 2 candidates and improved 0. Library total: 112 unique records.
 - Adds cross-background diagnosis and an explicit alpha handoff record. Official Adobe and OpenEXR docs inspected; format and app combinations remain untested.
 - [Batch manifest](Manifests/2026-12-10-21.json) · [Local validation queue](Research-Queue/2026-12-10-21.json)
+
+## 2026-12-10 · Research source inventory initialized
+
+- Logged all 19 requested platforms plus Stash. Includes public discovery, evidence, credits, access, API and licensing fields. SHOT.CAFE is indexed-text-only pending direct recheck. Vimeo provides an official platform API; no video-download or Staff Picks entitlement was inferred. All other unverified APIs are explicitly marked unknown.
+- The [inventory](Research-Sources/index.json) is separate from the counted knowledge records. Next: creator-led motion comparison with directly inspected imagery and a matched-transition taxonomy pass.

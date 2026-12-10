@@ -4,6 +4,8 @@ This public repository exchanges production research with AI Video Studio. It co
 
 ## Browse the research
 
+For discovery platforms, access notes, and evidence conventions, see the [research source inventory](Research-Sources/README.md).
+
 Start with the [manifest index and counts](Manifests/index.json). The first continuous batch compares musical response and modular geometry in motion identities: [batch manifest](Manifests/2026-12-10-01.json), [validation queue](Research-Queue/2026-12-10-01.json).
 
 ## Pilot: 20 candidates
