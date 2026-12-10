@@ -1655,3 +1655,9 @@
 - Added 1 candidate and improved 0. Library total: 543 unique records.
 - Commissioning institution and editor-published credits; no live film or audio evidence claimed.
 - [Batch manifest](Manifests/2026-12-10-273.json) · [Local validation queue](Research-Queue/2026-12-10-273.json)
+
+## CI-20261210-274 · 2026-12-10 · Almaty Food Fest: compare graphic jobs on stage, signage and city screens
+
+- Added 1 candidate and improved 0. Library total: 544 unique records.
+- Direct case photographs and distinct pre-play image, with an original cross-format rehearsal queued.
+- [Batch manifest](Manifests/2026-12-10-274.json) · [Local validation queue](Research-Queue/2026-12-10-274.json)

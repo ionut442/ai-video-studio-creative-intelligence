@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-274",
+  "queue": [
+    {
+      "id": "Q-20261210-274-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET"
+      ],
+      "reason": "Check different information hierarchies in three original festival applications.",
+      "completionEvidence": "Name/date recall at small size and audience sightline mock-up with stage action."
+    }
+  ]
+}

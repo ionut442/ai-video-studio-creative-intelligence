@@ -1,0 +1,68 @@
+{
+  "id": "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET",
+  "recordType": "reference",
+  "title": "Almaty Food Fest: give stage, signage and outdoor loops different jobs",
+  "summary": "Stage and event signage reuse salient colour and food tiles, while an outdoor city placement sits in a much busier visual environment and needs a separate legibility proof.",
+  "categories": [
+    "Motion Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "physical surface",
+    "at-a-distance typography",
+    "environment-aware versioning"
+  ],
+  "knowledge": {
+    "documented": "Energy Nation credits Motion Design Almaty and Daryn Arystanbekov and describes adaptations for stage, tents, maps, print and LED advertising. The producer's claims about number of placements are not derived from the images.",
+    "directComparison": "In the carousel directly above Project team, the stage photograph uses a wide top label, flank screens with large fields of red in that recorded moment, and an upright narrow series of food tiles around the aperture. The adjacent black-framed gallery crop shows red sponsor and date signage with a tile footer. In the case section for outdoor ads, the embedded pre-play still shows a vertical tiled panel against a roadside and pedestrian background.",
+    "transfer": "For outdoor motion retain one name or date in a stable frame-safe plane and keep most imagery optional. For a stage, define whether the surface should frame performers, orient a seated viewer or carry show timing; a hero title is not a map or sponsor board."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://energynation.kz/eng/cases/case-almaty-food-fest-2022/",
+      "accessed": "2026-12-10",
+      "medium": "event production case and gallery directly inspected",
+      "notes": "See One visual language across dozens of formats and carousel adjacent to Project team. Outdoor player poster inspected, no timing from playback."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Energy Nation credits the design and motion adaptation, and describes multiple surfaces.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Stage and sponsor/date photographs retain recognizable red and tile-like illustration treatment while setting information in different spatial zones. The street-player poster places tiled artwork inside a vertical roadside unit, not the environment of the stage.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Cross-surface consistency should preserve the hierarchy of each job, not the exact same number of elements.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-OYU-FESTIVAL-RADIAL-VARIATION-BOUNDED",
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
+    "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an imaginary produce market make an original portrait street loop, a wide stage hold and a date-and-sponsor board from one color/shape vocabulary. Test the street version as a small silent late-join sample and the stage at different simulated seated views with presenter silhouettes. Keep mandatory information visible in the correct context. Use neutral generated sample backgrounds rather than recording in traffic.",
+  "limitations": [
+    "Two production gallery photographs and one separate player poster inspected; no playback, exact screen specification, OOH effectiveness, real viewing distance or on-site measurement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

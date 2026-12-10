@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-274",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET",
+      "type": "reference",
+      "path": "References/REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-274.json",
+  "schema": "Schemas/record.schema.json"
+}
