@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-366",
+  "queue": [
+    {
+      "id": "Q-20261210-366-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-KHMER-PROTECT-COENG-CLUSTERS-AND-INK-HEIGHT"
+      ],
+      "reason": "Check native-reviewed Khmer text, actual font stacks and exact final reading hold in target render and caption deliverables.",
+      "completionEvidence": "Save codepoint/segment logs, measured ink boxes and blind native review; test fallback without per-character markup."
+    }
+  ]
+}

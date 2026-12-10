@@ -2207,3 +2207,9 @@
 - Added 2 candidates and improved 0. Library total: 652 unique records.
 - Firsthand Brazilian and Chilean material contrasted using four directly inspected published stills or fabrication specimens. No film timing or fabrication measurements claimed.
 - [Batch manifest](Manifests/2026-12-10-365.json) · [Local validation queue](Research-Queue/2026-12-10-365.json)
+
+## CI-20261210-366 · 2026-12-10 · Separate Khmer segmentation, shaping and vertical ink coverage
+
+- Added 1 candidate and improved 0. Library total: 653 unique records.
+- Eight independently generated Noto Khmer font/specimen tests distinguish scoped grapheme parity from codepoint/coeng damage and baseline clipping. No native or target compositor review claimed.
+- [Batch manifest](Manifests/2026-12-10-366.json) · [Local validation queue](Research-Queue/2026-12-10-366.json)

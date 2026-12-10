@@ -1,0 +1,92 @@
+{
+  "id": "TEC-KHMER-PROTECT-COENG-CLUSTERS-AND-INK-HEIGHT",
+  "recordType": "technique",
+  "title": "Shape Khmer before revealing clusters and test space around the baseline",
+  "summary": "Two local Noto Khmer faces shaped four specimens consistently when segmented with one recent ICU, but codepoint and coeng-split negatives changed the glyph masks. A tight vertical window clipped every full shape.",
+  "categories": [
+    "kinetic typography",
+    "localization",
+    "render validation"
+  ],
+  "dimensions": [
+    "Khmer shaping",
+    "invisible coeng",
+    "grapheme segmentation",
+    "vertical caption padding"
+  ],
+  "knowledge": {
+    "script": "Unicode Khmer includes logical sequences in which a coeng plus consonant selects a subjoined or otherwise positioned form. Microsoft documents pre-base and split-vowel behavior in its shaping implementation. Characters' logical order is not a set of independently moveable visual letters.",
+    "fixture": "Pillow RAQM 0.11.0 / HarfBuzz 14.5.0 at 60 px in Noto Sans Khmer Regular and Noto Serif Khmer Regular. Sample strings ចិញ្ចើម, ស្ញប់, កញ្ញា (Unicode examples) and ខ្មែរ. Compare one shaped input, per-grapheme shaping using Node 24.22.3 ICU 78.3 Intl.Segmenter('km'), per-codepoint shaping and a manually split coeng/consonant pair; keep original text visible on comparison log only.",
+    "findings": "Per-grapheme masks exactly matched full shaping in all 8 tests, not a universal guarantee. Per-codepoint and forced coeng split changed 8/8 each. On the first Sans sample advance was 149.41 px for whole/segmented, 300.59 per-codepoint and 186.31 forced split. Intended baseline y=88; among full-shape masks min top y=26 and max exclusive bottom y=114. A baseline window [56,104) removed ink in all 8 cases.",
+    "review": "Preserve source text and try whole-phrase, whole-word or verified cluster masks. Run in the actual render engine and compare to an unchanged hold. Do not blanket-claim per-grapheme renders preserve typography where kerning, context or a different runtime changes output; compare against intact shaping and use native review before publishing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://unicode.org/versions/Unicode17.0.0/core-spec/chapter-16/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode 17 core standard",
+      "notes": "Khmer section, Figure 16-2 examples and logical representation."
+    },
+    {
+      "id": "S2",
+      "url": "https://learn.microsoft.com/en-us/typography/script-development/khmer",
+      "accessed": "2026-12-10",
+      "medium": "Microsoft OpenType shaping documentation",
+      "notes": "Sections on coeng and subscript/pre-base/split-vowel behavior, scoped to described shaping engine."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/khmr-lreq/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Khmer script resource note",
+      "notes": "Points to segmentation, subjoined forms, and mark presentation relationships."
+    },
+    {
+      "id": "S4",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-10",
+      "medium": "official rasterizer documentation",
+      "notes": "Original tests used drawn mask comparisons and measured advance, not claims drawn from documentation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Khmer uses coeng to form subjoined consonants, and various signs can render around their logical bases.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "All 8 intact strings were byte-identical to their tested per-grapheme masks with the selected ICU/font versions; both codepoint and coeng-split controls differed on all 8 and a tight baseline window cropped ink on every intact mask.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Shape before scheduling motion units and verify independently that the text survives vertical clipping. Treat reported grapheme parity as scope-limited evidence, not a guarantee.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a native-reviewed localized name or caption, pin font and language tags, and compare unchanged whole-title against every moving reveal stage and final hold. Use extra vertical padding based on measured ink in the intended font; keep source Unicode and fallback references with the deliverable.",
+  "limitations": [
+    "Original mask comparison in PIL/RAQM and a Node segmentation model only; no native script review, fallback, actual CSS clipping, AE/Remotion equivalence, or audience legibility tested.",
+    "Matched static masks do not establish that independently animated components are a natural reveal unit."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
