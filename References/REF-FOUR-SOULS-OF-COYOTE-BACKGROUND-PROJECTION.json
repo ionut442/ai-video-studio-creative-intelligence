@@ -1,0 +1,80 @@
+{
+  "id": "REF-FOUR-SOULS-OF-COYOTE-BACKGROUND-PROJECTION",
+  "recordType": "reference",
+  "title": "Four Souls of Coyote: use projected depth for the background, not every drawing",
+  "summary": "Áron Gauder describes a Hungarian production that combines drawn imagery with 3D background camera movement. The result is a useful reference for deciding where motion needs depth without rebuilding the entire art direction.",
+  "categories": [
+    "Motion-Design",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "projection art",
+    "background depth",
+    "camera movement"
+  ],
+  "knowledge": {
+    "documented": "Gauder describes using projection for background camera movements in a film that combines 2D and 3D. Festival credits separately list background, animation direction and compositing contributors.",
+    "sampleScope": "Inspected the three public festival thumbnails associated with the case. They are small isolated stills, not proof of a projected layer, travel distance or exact alignment.",
+    "transfer": "Design a finite camera move around a drawn layout. Determine which unseen area may be exposed and keep a plain check pass separate from attractive textures."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cineuropa.org/en/interview/444760/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Gauder describes combining 2D with 3D projection mainly for background camera movements."
+    },
+    {
+      "id": "S2",
+      "url": "https://2023.kaff.hu/en/film-adatlap/672",
+      "accessed": "2026-12-10",
+      "medium": "Hungarian animation festival credits and gallery",
+      "notes": "Three reduced-size stills inspected: 08-mataoka-tuntetok.jpg, 7776-1232.png and Coyote-w-ducks.jpg."
+    },
+    {
+      "id": "S3",
+      "url": "https://nfi.hu/en/films/four-souls-of-coyote.html",
+      "accessed": "2026-12-10",
+      "medium": "Hungarian National Film Institute project record",
+      "notes": "Corroborates production and principal credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Gauder characterizes the use of 3D as supporting background camera moves.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three named small festival gallery images were inspected individually; moving camera behavior was not inspected.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Camera travel can be deliberately limited to what a drawn scene is built to reveal.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROJECTED-BACKGROUND-CAMERA-TRAVEL-BUDGET",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+    "REF-FLOW-REACTIVE-CAMERA-BEFORE-ENVIRONMENT-DETAIL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw a new landscape with known zones. Compare a lock-off, modest move and one edge case in a schematic viewport or still storyboard. Only keep added depth that reveals story information without image seams.",
+  "limitations": [
+    "No motion or audio playback and no claim about specific shots, exact tooling or cultural source rights. Use original neutral subject matter and do not copy source art."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

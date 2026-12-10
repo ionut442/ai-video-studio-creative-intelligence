@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-246",
+  "queue": [
+    {
+      "id": "Q-20261210-246-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FOUR-SOULS-OF-COYOTE-BACKGROUND-PROJECTION",
+        "TEC-PROJECTED-BACKGROUND-CAMERA-TRAVEL-BUDGET"
+      ],
+      "reason": "Check required views and a predictable projection edge failure.",
+      "completionEvidence": "Owned layered artwork, intended camera/crop bounds and starting/last/extreme frames."
+    }
+  ]
+}

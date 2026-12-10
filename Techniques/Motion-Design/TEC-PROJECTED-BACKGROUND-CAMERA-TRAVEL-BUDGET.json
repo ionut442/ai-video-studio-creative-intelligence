@@ -1,0 +1,68 @@
+{
+  "id": "TEC-PROJECTED-BACKGROUND-CAMERA-TRAVEL-BUDGET",
+  "recordType": "technique",
+  "title": "Prove a projected background’s allowed camera travel before locking illustration",
+  "summary": "Treat projection as a view-dependent background asset. Define the first, last and worst-looking views where surfaces remain coherent before committing to detailed texture.",
+  "categories": [
+    "Motion-Design",
+    "Cinematography"
+  ],
+  "dimensions": [
+    "2.5D",
+    "camera proof",
+    "background handoff"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Start with an owned sketch or gradient on simple surfaces (near, middle and far). Mark where foreground occlusion and project framing hide incomplete regions.",
+      "Plan the camera start/end, and compare one shallow move and one beyond the intended coverage. Inspect seam reveals at development resolution and holdpoints separately from motion.",
+      "If a stretched edge or empty plane appears, reduce travel or make that surface independently configurable; do not hide an error beneath extra blur."
+    ],
+    "pass": "Visible planes preserve the chosen viewing order, starting illustration readability and reasonable edges across alternate crops. Move or replace footage only when depth adds a useful perception."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cineuropa.org/en/interview/444760/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Gauder describes combining 2D with 3D projection mainly for background camera movements."
+    },
+    {
+      "id": "S2",
+      "url": "https://2023.kaff.hu/en/film-adatlap/672",
+      "accessed": "2026-12-10",
+      "medium": "Hungarian animation festival credits and gallery",
+      "notes": "Three reduced-size stills inspected: 08-mataoka-tuntetok.jpg, 7776-1232.png and Coyote-w-ducks.jpg."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes projected space and 2D art having separate roles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A bounded travel and no-motion proof makes the projected artwork’s limitations visible to the next owner.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FOUR-SOULS-OF-COYOTE-BACKGROUND-PROJECTION",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET",
+    "PLB-VIRTUAL-CAMERA-ANTICIPATES-OR-FOLLOWS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Set up a plain original scene in an already authorized tool, or mock the views as drawings. Save first/last/reference checks, separate crop coverage and one exposed-boundary negative control.",
+  "limitations": [
+    "Original fixture unrun and hardware/software choices not specified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

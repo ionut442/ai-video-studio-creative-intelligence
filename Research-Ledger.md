@@ -1487,3 +1487,9 @@
 - Added 1 candidate and improved 1. Library total: 514 unique records.
 - Compared three public Romanian studio case stills, improved the mixed-media style record and added Romanian Design Week to credited discovery.
 - [Batch manifest](Manifests/2026-12-10-245.json) · [Local validation queue](Research-Queue/2026-12-10-245.json)
+
+## CI-20261210-246 · 2026-12-10 · Four Souls of Coyote: prove how far a drawn background can support camera travel
+
+- Added 2 candidates and improved 0. Library total: 516 unique records.
+- Read the director’s perspective and sampled three public Hungarian festival stills; added an original view-boundary fixture without moving-image claims.
+- [Batch manifest](Manifests/2026-12-10-246.json) · [Local validation queue](Research-Queue/2026-12-10-246.json)
