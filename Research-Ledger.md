@@ -1673,3 +1673,9 @@
 - Added 1 candidate and improved 0. Library total: 547 unique records.
 - Directly inspected two static assets and multiple visual states of the public studio animation. No sequence duration or licensed asset transfer claimed.
 - [Batch manifest](Manifests/2026-12-10-276.json) · [Local validation queue](Research-Queue/2026-12-10-276.json)
+
+## CI-20261210-277 · 2026-12-10 · Measure why the same overlay opacity can yield different title contrast
+
+- Added 0 candidates and improved 1. Library total: 547 unique records.
+- Original compositing arithmetic fixture and cross-link to a directly observed Bukhara textured motion reference. Rendering and actual legibility remain queued.
+- [Batch manifest](Manifests/2026-12-10-277.json) · [Local validation queue](Research-Queue/2026-12-10-277.json)

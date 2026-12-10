@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-277",
+  "queue": [
+    {
+      "id": "Q-20261210-277-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOVING-PLATE-TITLE-CONTRAST"
+      ],
+      "reason": "Measure actual text backing near the brightest texture passage in the production renderer.",
+      "completionEvidence": "Log pixel sample, display transform, blend setting and clarity at smallest viewing size."
+    }
+  ]
+}
