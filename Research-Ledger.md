@@ -120,3 +120,9 @@
 - Added 4 candidates and improved 1. Library total: 104 unique records.
 - Adds a bilingual identity reference, text-fitting and shaping-aware reveal recipes, and an AE output check. Studio and standards text verified; render and fluent-reader checks queued.
 - [Batch manifest](Manifests/2026-12-10-18.json) · [Local validation queue](Research-Queue/2026-12-10-18.json)
+
+## CI-20261210-19 · 2026-12-10 · Proxy-to-original conform: validate the match, not just the relink
+
+- Added 3 candidates and improved 0. Library total: 107 unique records.
+- Adds a wrong-source tripwire, metadata-reporting guidance and a short conform acceptance fixture. Vendor and project documentation inspected; no local media or command executed.
+- [Batch manifest](Manifests/2026-12-10-19.json) · [Local validation queue](Research-Queue/2026-12-10-19.json)

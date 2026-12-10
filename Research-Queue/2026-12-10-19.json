@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-19",
+  "queue": [
+    {
+      "id": "Q-20261210-19-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+        "RES-FFPROBE-CONFORM-REPORT",
+        "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE"
+      ],
+      "reason": "Find deliberate filename collision and retime mismatch without modifying the studio timeline.",
+      "completionEvidence": "Original fixture, metadata report, comparison frames, and audio-channel checklist."
+    }
+  ]
+}

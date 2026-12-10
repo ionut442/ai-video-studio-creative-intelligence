@@ -1,0 +1,77 @@
+{
+  "id": "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+  "recordType": "playbook",
+  "title": "Prove the conform before grading the full edit",
+  "summary": "Use a deliberately difficult mini-timeline to prevent a correct-looking proxy edit from becoming a wrong original master.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "pipeline",
+    "conform",
+    "delivery QA"
+  ],
+  "knowledge": {
+    "fixtures": [
+      "Two same-name clips from different camera folders",
+      "One retime or speed transition",
+      "One dissolve with handles",
+      "One audio channel map that can be checked"
+    ],
+    "pass": "Confirm source identities and used frame boundaries; compare retime endpoints and audio activity per selected channel; verify full-resolution source for final export.",
+    "bugHandling": "Keep the editorial cut locked, record the mismatch and distinguish unsupported interchange features from actual resync errors."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf#page=154",
+      "medium": "official DaVinci Resolve 20 reference manual",
+      "notes": "Documents editable conform identity criteria including source timecode and reel-name extraction.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/in/premiere/desktop/organize-media/ingest-proxy-workflow/attach-proxies-to-full-resolution-media.html",
+      "medium": "official Premiere documentation",
+      "notes": "Describes attachment of externally created proxies.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ffmpeg.org/ffprobe.html",
+      "medium": "official ffprobe documentation",
+      "notes": "Describes selected stream and format reporting and how timecode location varies by container.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "The tools document matching, proxy attachment and metadata inspection as separate operations.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim": "A short fixture can expose common failures before reviewing the complete timeline.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+    "RES-FFPROBE-CONFORM-REPORT"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Construct the fixture with re-created test media and no external footage. Save expected IDs, reference frames and pass/fail details for each tool version.",
+  "limitations": [
+    "Proposed acceptance test, not executed; not a guarantee of interoperability."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

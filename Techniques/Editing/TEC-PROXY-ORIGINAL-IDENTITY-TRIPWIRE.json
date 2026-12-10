@@ -1,0 +1,74 @@
+{
+  "id": "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+  "recordType": "technique",
+  "title": "Catch a plausible but wrong proxy-to-original relink",
+  "summary": "Treat filenames as a clue, not unique identity, and add frame-level spot checks before starting final color and sound.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "offline editing",
+    "conform",
+    "media provenance"
+  ],
+  "knowledge": {
+    "collisionFixture": "Two fictional camera cards each contain C0001. Pick different visible slate marks and keep their card IDs and durations.",
+    "checkpoints": [
+      "Check first and last used source frame around an edit.",
+      "Check both sides of a retime, a handled dissolve, and the order of a multicam swap.",
+      "If evidence disagrees, stop and repair the match before grading."
+    ],
+    "log": [
+      "card/reel ID",
+      "source file hash where available",
+      "source start timecode and frame rate",
+      "selected frame range",
+      "proxy association"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf#page=154",
+      "medium": "official DaVinci Resolve 20 reference manual",
+      "notes": "Documents editable conform identity criteria including source timecode and reel-name extraction.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/in/premiere/desktop/organize-media/ingest-proxy-workflow/attach-proxies-to-full-resolution-media.html",
+      "medium": "official Premiere documentation",
+      "notes": "Describes attachment of externally created proxies.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "Resolve documents multiple metadata criteria for conform; Premiere documents attaching external proxies to full-resolution media.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim": "A successful relink command is not proof that the chosen file depicts the right frame.",
+      "classification": "proposed_interpretation",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-FFPROBE-CONFORM-REPORT",
+    "RES-PREMIERE-REFRAME-HANDLE-QA"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Compare a locked editorial review export with a conformed copy at the high-risk edits. Document intentionally different effects separately.",
+  "limitations": [
+    "Metadata fields vary by camera and workflow. No application export tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

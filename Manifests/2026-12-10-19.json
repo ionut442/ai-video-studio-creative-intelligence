@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-19",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-FFPROBE-CONFORM-REPORT",
+      "type": "resource",
+      "path": "Resources/RES-FFPROBE-CONFORM-REPORT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-19.json",
+  "schema": "Schemas/record.schema.json"
+}

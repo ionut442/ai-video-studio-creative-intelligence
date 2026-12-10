@@ -1,0 +1,62 @@
+{
+  "id": "RES-FFPROBE-CONFORM-REPORT",
+  "recordType": "resource",
+  "title": "ffprobe: report the evidence for a conform match",
+  "summary": "Use probe reports as a lightweight QA attachment without equating absent tags to zero or trusting matching names.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "FFmpeg",
+    "media metadata",
+    "conform QA"
+  ],
+  "knowledge": {
+    "inspect": [
+      "container and streams",
+      "frame-rate fields and timestamp time base",
+      "audio stream count and channel layout",
+      "source timecode tags or tracks where applicable"
+    ],
+    "normalization": "Keep both the original field expression and a clearly labeled normalized comparison. Distinguish absent metadata from known disagreement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffprobe.html",
+      "medium": "official ffprobe documentation",
+      "notes": "Describes selected stream and format reporting and how timecode location varies by container.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf#page=154",
+      "medium": "official DaVinci Resolve 20 reference manual",
+      "notes": "Documents editable conform identity criteria including source timecode and reel-name extraction.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "claim": "ffprobe documents stream and format selection and container-dependent timecode extraction; Resolve documents source timecode as one conform method.",
+      "classification": "credibly_documented",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+  ],
+  "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
+  "implementation": "Generate a compact metadata report for each original/proxy pair. Flag differences that require editorial review and use picture checks for actual alignment.",
+  "limitations": [
+    "No test media, ffprobe invocation, or assumptions about interpreting every camera format."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
