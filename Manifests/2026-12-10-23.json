@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-23",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LAWRENCE-COATES-LIGHT-RHYME",
+      "type": "reference",
+      "path": "References/REF-LAWRENCE-COATES-LIGHT-RHYME.json",
+      "version": 1
+    },
+    {
+      "id": "REF-2001-TRAJECTORY-RHYME",
+      "type": "reference",
+      "path": "References/REF-2001-TRAJECTORY-RHYME.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-GRAPHIC-MATCH-ANCHOR-AB.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOVEMENT-MATCH",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-MOVEMENT-MATCH.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "queue": "Research-Queue/2026-12-10-23.json",
+  "schema": "Schemas/record.schema.json"
+}

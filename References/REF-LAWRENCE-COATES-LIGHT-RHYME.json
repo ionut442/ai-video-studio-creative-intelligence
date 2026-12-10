@@ -1,0 +1,55 @@
+{
+  "id": "REF-LAWRENCE-COATES-LIGHT-RHYME",
+  "recordType": "reference",
+  "title": "Lawrence of Arabia: light links a detail to a landscape",
+  "summary": "An editor-led example of a motif moving across a major scale change, not of two silhouettes that must be pixel-aligned.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "editorial transition",
+    "graphic rhyme",
+    "film craft"
+  ],
+  "knowledge": {
+    "editor": "Anne V. Coates",
+    "transfer": "For an original piece, link a readable small light source to a large bright arrival in a new setting, and let the new scale be the point."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/features/anne-v-coates-lawrence-arabia-editor-1925-2018",
+      "medium": "film institute craft profile",
+      "notes": "Attributes the match-to-sun edit in Lawrence of Arabia to editor Anne V. Coates.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "BFI attributes the cut from the lit match to the desert sun to Anne V. Coates.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A localized bright element is an alternative anchor to a fully matching outline.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "REF-2001-TRAJECTORY-RHYME"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Compare an original practical light and an architectural opening against a neutral hard cut. Keep the destination recognizable.",
+  "limitations": [
+    "Written archival profile only; no verified frame positions, alignment, transition timing or audio."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+  "recordType": "technique",
+  "title": "Hold one match cue and change the rest on purpose",
+  "summary": "Separate a shared cue that carries attention from the change that carries meaning.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "transitions",
+    "visual continuity",
+    "shot comparison"
+  ],
+  "knowledge": {
+    "anchorChoices": [
+      "Dominant shape and screen position",
+      "Bright region or tonal mass",
+      "Motion direction and phase"
+    ],
+    "test": "Prepare reference frame pairs for the end of A and start of B. Check pairs muted and at full playback speed, then test one deliberately mismatched property.",
+    "errors": [
+      "Enforcing exact scale when a scale jump is the idea",
+      "Using same-action continuity as proof of an inter-scene visual rhyme",
+      "Fixing unclear destination meaning by making the transition longer"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film/match-cut.html",
+      "medium": "official editing guide",
+      "notes": "Distinguishes graphic, action and audio-based matches.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/features/anne-v-coates-lawrence-arabia-editor-1925-2018",
+      "medium": "film institute craft profile",
+      "notes": "Attributes the match-to-sun edit in Lawrence of Arabia to editor Anne V. Coates.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/74/90/2019667490/2019667490.pdf#page=139",
+      "medium": "original scholarly shot analysis archived by Library of Congress",
+      "notes": "Analyzes the related trajectories around the bone-to-satellite edit.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://eyecannndy.com/technique/match-cut",
+      "medium": "public technique index",
+      "notes": "Discovery leads only, not verified crew credits or inspected playback.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes picture, movement, and sound anchors. The BFI case and the original shot analysis document different types of transitions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Eyecandy provides a public example-discovery category, which does not establish that every listed case uses the same mechanism.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare a primary cue and an intended discontinuity as separate edit variables.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LAWRENCE-COATES-LIGHT-RHYME",
+    "REF-2001-TRAJECTORY-RHYME",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Make three original outgoing/incoming pairs with a shape, brightness, or motion anchor, plus an unrelated cut control. Ask what feels linked and what changed.",
+  "limitations": [
+    "No licensed playback, continuous vision, actual times, or local render claimed. Brightness and color matching are distinct from a verified grade."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -59,7 +59,8 @@
   ],
   "relatedIds": [
     "REF-JAPAN-NEONS-SAKURAS",
-    "REF-NIKE-AIR-MAX"
+    "REF-NIKE-AIR-MAX",
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB"
   ],
   "licensing": "Link and original recipe only. Use owned or authorized footage, audio, type and vectors in demonstrations.",
   "implementation": "Mark a physical phase in both takes, such as hand contact with a handle. Match the tracked subject's position and direction; cut during action and slip the incoming clip to audition overlap. Keep this a hard cut before evaluating whether additional transition work is necessary.",
@@ -70,5 +71,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

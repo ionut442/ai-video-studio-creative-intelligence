@@ -1,0 +1,51 @@
+{
+  "id": "REF-2001-TRAJECTORY-RHYME",
+  "recordType": "reference",
+  "title": "2001: compare a motion rhyme across unrelated images",
+  "summary": "Use a published shot analysis to ask how movement can lead the eye into a dramatically different scene.",
+  "categories": [
+    "References"
+  ],
+  "dimensions": [
+    "editorial transition",
+    "movement",
+    "time jump"
+  ],
+  "knowledge": {
+    "transfer": "If trajectory is the anchor, choose the two boundary frames by screen position and direction rather than by prop category.",
+    "contrast": "Relative motion can carry the rhyme while scale, location or object identity changes."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/74/90/2019667490/2019667490.pdf#page=139",
+      "medium": "original scholarly shot analysis archived by Library of Congress",
+      "notes": "Analyzes the related trajectories around the bone-to-satellite edit.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The study interprets the orbiting object as continuing the descending trajectory of the outgoing object within the surrounding sequence.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHIC-MATCH-ANCHOR-AB",
+    "REF-LAWRENCE-COATES-LIGHT-RHYME",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Original analysis and research links only. No source materials licensed or included.",
+  "implementation": "Test movement between unrelated benign objects; log direction, phase and boundary positions, and ask viewers if they felt the continuity.",
+  "limitations": [
+    "Documented scholarly analysis, not directly viewed. The referenced illustration could not be visually inspected with the available PDF tool."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -149,3 +149,9 @@
 - Added 3 candidates and improved 1. Library total: 115 unique records.
 - Three directly inspected public PLUS stills plus maker accounts. Contrasts authored beat events with responsive type. No motion sequence, playback timing, or audio claims; no source media stored.
 - [Batch manifest](Manifests/2026-12-10-22.json) · [Local validation queue](Research-Queue/2026-12-10-22.json)
+
+## CI-20261210-23 · 2026-12-10 · Match cuts: compare light, shape and trajectory
+
+- Added 3 candidates and improved 1. Library total: 118 unique records.
+- Uses a public technique index to find a gap, then compares editor-attributed and original shot-analysis evidence. Visual inspection of referenced film frames remains queued; no frame, audio or timing claims.
+- [Batch manifest](Manifests/2026-12-10-23.json) · [Local validation queue](Research-Queue/2026-12-10-23.json)

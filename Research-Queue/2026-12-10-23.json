@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-23",
+  "queue": [
+    {
+      "id": "Q-20261210-23-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LAWRENCE-COATES-LIGHT-RHYME",
+        "REF-2001-TRAJECTORY-RHYME"
+      ],
+      "reason": "Inspect one authorized version of each edit before asserting frame geometry or timing.",
+      "completionEvidence": "Exact version and sampled adjacent frames, marked visual/audio confidence."
+    },
+    {
+      "id": "Q-20261210-23-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-GRAPHIC-MATCH-ANCHOR-AB"
+      ],
+      "reason": "Test one primary anchor at a time on original footage.",
+      "completionEvidence": "Three pair comparisons, one neutral control and first-view responses."
+    }
+  ]
+}
