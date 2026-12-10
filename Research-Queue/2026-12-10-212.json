@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-212",
+  "queue": [
+    {
+      "id": "Q-20261210-212-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ETERNAL-MEMORY-RELATIONSHIP-MATCH-ACROSS-SOURCES",
+        "TEC-RELATIONAL-MATCH-INSTEAD-OF-SURFACE-MATCH"
+      ],
+      "reason": "Check whether a gesture match reads without false chronology.",
+      "completionEvidence": "Original A/B cuts, independent source map and viewer answers."
+    }
+  ]
+}

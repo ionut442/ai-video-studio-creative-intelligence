@@ -1,0 +1,66 @@
+{
+  "id": "TEC-RELATIONAL-MATCH-INSTEAD-OF-SURFACE-MATCH",
+  "recordType": "technique",
+  "title": "Match the relationship across time instead of matching the surface of two shots",
+  "summary": "Join attention, a response or a small shared habit across different footage sources. Preserve enough date and camera context to avoid turning the match into false chronology.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "match cut",
+    "documentary craft",
+    "point of view"
+  ],
+  "knowledge": {
+    "comparison": [
+      "Build a graphic match using similar framing with different intentions, then a relationship match based on the same intention or response with visibly different framing and medium.",
+      "Add an unambiguous story-time cue where two sources could appear to depict one occasion. Keep an authored effect separate from evidence of a source format.",
+      "Use technical cleanup only to improve access to the meaningful gesture; do not smooth away whose camera captures it or imply more apparent resolution than is there."
+    ],
+    "test": "Ask a cold viewer who notices whom, whether the moment is one or two occasions, and why the cut is meaningful. Compare those answers with the source-role map."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/maite-alberdi-eternal-memory-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Alberdi recounts pairing similar looks across historical and contemporary recordings and distinguishes who held the camera."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/interviews/eternal-memory-maite-alberdi",
+      "accessed": "2026-12-10",
+      "medium": "BFI director Q&A and stills",
+      "notes": "Describes participant-held camera material and the intimacy that made technical imperfections acceptable to the director."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes learning enough from a repeated exchanged look to build a bridge across years.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keeping a separate evidence cue makes a relationship match less likely to be mistaken for continuous chronology.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ETERNAL-MEMORY-RELATIONSHIP-MATCH-ACROSS-SOURCES",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film a simple original exchange with different textures and cameras. Compare both cuts with neutral sound at the same duration, then verify the source label and first/last frames in a short cutdown.",
+  "limitations": [
+    "Original exercise not run; no documentary participant contact or use of private footage."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,96 @@
+{
+  "id": "REF-ETERNAL-MEMORY-RELATIONSHIP-MATCH-ACROSS-SOURCES",
+  "recordType": "reference",
+  "title": "The Eternal Memory: cut for a remembered relationship without pretending camera sources match",
+  "summary": "Maite Alberdi describes a matched look across widely separated recordings and choosing participant-shot material for intimacy despite focus and exposure limitations.",
+  "categories": [
+    "Editing",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "archive edit",
+    "relational continuity",
+    "camera provenance"
+  ],
+  "knowledge": {
+    "sourceRoles": "The director distinguishes Augusto’s historical footage, her own filming and Paulina’s participant-held camera. The production credits Carolina Siraqyan as editor.",
+    "cut": "The director recounts recognizing a similar look the pair exchange in footage recorded years apart. Comparable emotional action mattered even though media and captures were not interchangeable.",
+    "sampleScope": "Two separate BFI stills were inspected: the couple share the frame while seated and reading in one and appear smiling together in the other. The stills are not identified as the reported matched-look pair."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/maite-alberdi-eternal-memory-interview/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Alberdi recounts pairing similar looks across historical and contemporary recordings and distinguishes who held the camera."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/interviews/eternal-memory-maite-alberdi",
+      "accessed": "2026-12-10",
+      "medium": "BFI director Q&A and stills",
+      "notes": "Describes participant-held camera material and the intimacy that made technical imperfections acceptable to the director."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.micromundo.cl/en/films/the-eternal-memory/",
+      "accessed": "2026-12-10",
+      "medium": "first-party production credits",
+      "notes": "Confirms Siraqyan’s editing and separate sound/camera credits."
+    },
+    {
+      "id": "S4",
+      "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-11/the-eternal-memory-2023-couple-reading-in-sofa.jpeg/1440x0/the-eternal-memory-2023-couple-reading-in-sofa.jpeg",
+      "accessed": "2026-12-10",
+      "medium": "BFI program still",
+      "notes": "Separate seated-reading sample."
+    },
+    {
+      "id": "S5",
+      "url": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2023-11/the-eternal-memory-2023-couple-smiling.jpeg/600x0/the-eternal-memory-2023-couple-smiling.jpeg",
+      "accessed": "2026-12-10",
+      "medium": "BFI program still",
+      "notes": "Separate smiling-together sample."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Alberdi recalls a gesture bridge across historical and present scenes and foregrounding participant-shot footage.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The two sampled stills show different moments with the couple together; they are not enough to determine chronology or whether they were adjacent.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One repeated relationship gesture can bind sources without flattening their differences in texture or point of view.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-RELATIONAL-MATCH-INSTEAD-OF-SURFACE-MATCH",
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+    "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With consenting performers and owned footage, cut matching acts of attention across two settings. Preserve source distinctions, and ask whether viewers grasp continuity without mistaking it for continuous real time.",
+  "limitations": [
+    "Two public stills plus written accounts only; no film or sound playback, no inference about the exact reported match or the private camera material."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

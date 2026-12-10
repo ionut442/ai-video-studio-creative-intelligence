@@ -1283,3 +1283,9 @@
 - Added 2 candidates and improved 0. Library total: 455 unique records.
 - Added a Chilean cinematography reference and independent exposure signal-path resource with official technical documentation. No footage or hardware tested.
 - [Batch manifest](Manifests/2026-12-10-211.json) · [Local validation queue](Research-Queue/2026-12-10-211.json)
+
+## CI-20261210-212 · 2026-12-10 · The Eternal Memory: match an exchange, not the format of its source
+
+- Added 2 candidates and improved 0. Library total: 457 unique records.
+- Added Chilean editorial research from two firsthand interviews and two credited BFI stills; documented a controlled cross-source edit comparison.
+- [Batch manifest](Manifests/2026-12-10-212.json) · [Local validation queue](Research-Queue/2026-12-10-212.json)
