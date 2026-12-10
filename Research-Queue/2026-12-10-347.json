@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-347",
+  "queue": [
+    {
+      "id": "Q-20261210-347-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+        "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS"
+      ],
+      "reason": "Distinguish documented workflow from observable listening evidence in an authorized edition.",
+      "completionEvidence": "Log exact editions, direct descriptive notes for the world boundary or ambience changes, distinguish observations from mix inference."
+    },
+    {
+      "id": "Q-20261210-347-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+        "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS"
+      ],
+      "reason": "Compare original dry/supporting-only/all-stem treatment and independent ambience layers using approved media.",
+      "completionEvidence": "Preserve stems, playback conditions, blind feedback and separate cue detection from dialogue comprehension."
+    }
+  ]
+}

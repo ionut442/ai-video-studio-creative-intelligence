@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-347",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+      "type": "reference",
+      "path": "References/REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS",
+      "type": "reference",
+      "path": "References/REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-347.json",
+  "schema": "Schemas/record.schema.json"
+}

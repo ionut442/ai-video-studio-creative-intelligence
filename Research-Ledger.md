@@ -2093,3 +2093,9 @@
 - Added 1 candidate and improved 1. Library total: 622 unique records.
 - An original measured three-cue FFmpeg check preserved all time bounds but lost two voice annotations and two placement settings; a visible-label variant preserved names. No player rendering claimed.
 - [Batch manifest](Manifests/2026-12-10-346.json) · [Local validation queue](Research-Queue/2026-12-10-346.json)
+
+## CI-20261210-347 · 2026-12-10 · Compare restraint and layer control in two Southeast Asian sound references
+
+- Added 2 candidates and improved 0. Library total: 624 unique records.
+- Firsthand accounts and official credits ground two complementary sound references, marking a story plane and shaping environments with independently controlled layers. No playback or measurements claimed.
+- [Batch manifest](Manifests/2026-12-10-347.json) · [Local validation queue](Research-Queue/2026-12-10-347.json)

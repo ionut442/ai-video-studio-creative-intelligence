@@ -1,0 +1,75 @@
+{
+  "id": "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS",
+  "recordType": "reference",
+  "title": "Tropical Malady: build the shape of an ambience from independent layers",
+  "summary": "Sound designer Akritchalerm Kalayanamitr discusses his work with Apichatpong Weerasethakul and a practice of selecting a relatively clean environmental base, then controlling distinctive sounds individually.",
+  "categories": [
+    "sound",
+    "cinematography",
+    "creative references"
+  ],
+  "dimensions": [
+    "environmental layering",
+    "sound-led scene",
+    "controlled contamination",
+    "firsthand process"
+  ],
+  "knowledge": {
+    "case": "The sound designer describes using unusual source material in Tropical Malady when it added meaning and working with Apichatpong to tell story through ambience. He describes clean beds being hard to find and having control over insects, birds, air and rumble in post. That latter description is about their working method, not a claim that each sound appears in a specific scene.",
+    "editorialControl": "Log a bed for environmental continuity, local events for geographic or dramatic cues, and the far texture that implies space. Make a neutral variant and alter one event or layer at a time; don't globally quiet the entire world to clear room for a cue.",
+    "provenance": "Label field recordings with location/date and use rights; label composites honestly rather than presenting them as unaltered field recordings."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/how-it-sounds-to-remember-the-sonic-work-of-akritchalerm-kalayanamitr",
+      "accessed": "2026-12-10",
+      "medium": "sound designer interview",
+      "notes": "Akritchalerm Kalayanamitr on source selection, layered environments and ambience carrying meaning."
+    },
+    {
+      "id": "S2",
+      "url": "https://iffr.com/en/iffr/2005/films/tropical-malady",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Confirms title and sound design credit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kalayanamitr recalls adding strange-sounding elements in Tropical Malady when they contributed meaning; he describes independent post layers in his collaboration with Weerasethakul.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "IFFR credits Akritchalerm Kalayanamitr for sound design.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean bed and separate cues let editors reduce one competing layer or introduce a story cue without emptying all the environmental continuity.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+    "REF-MEMORIA-SOUND-BEFORE-SCRIPT",
+    "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original sounds for a fictional nighttime shop and audition a constant bed, then the same bed with one purposeful locally motivated layer introduced. Blind listen for location and attention cue; verify the quiet version retains continuity through picture edits and the mono playback does not bury the key event.",
+  "limitations": [
+    "Interview and festival credits only, no original film audio, compilation playback, track isolation or cue timing reviewed.",
+    "No claim about which effect is exposed in any final scene or how a real location was miked in the film."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

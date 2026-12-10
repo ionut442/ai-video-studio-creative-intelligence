@@ -1,0 +1,82 @@
+{
+  "id": "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+  "recordType": "reference",
+  "title": "Leonor Will Never Die: mark a film-within-a-film without obscuring it",
+  "summary": "In the Filipino feature, the filmmaker describes sound designer Corinne de San Jose choosing a restrained sound treatment rather than making the embedded movie so muffled it distracted or distanced viewers.",
+  "categories": [
+    "sound",
+    "editing",
+    "creative references"
+  ],
+  "dimensions": [
+    "film within a film",
+    "narrative plane",
+    "intelligibility",
+    "intentional period texture"
+  ],
+  "knowledge": {
+    "distinction": "A reference marker can signal a change of narrative reality without recreating every limitation of the older exhibition medium. Decide which element should keep the viewer close to the scene and which elements are free to carry the patina.",
+    "credit": "Writer/director Martika Ramirez Escobar; sound designer Corinne de San Jose; editor Lawrence S. Ang; cinematographer Carlos Mauricio, as documented by the distributor.",
+    "use": "When the visual envelope already signals the world switch, audition a comparatively small treatment on supporting sound before processing dialogue aggressively. This is a proposed adaptation, not a reconstruction of Leonor's mix."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://filmmakermagazine.com/113213-leonor-will-never-die/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview excerpt",
+      "notes": "Director's answer about Corinne de San Jose's decision not to overdo a canned or muffled sound; indexed passage inspected."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.musicboxfilms.com/film/leonor-will-never-die/",
+      "accessed": "2026-12-10",
+      "medium": "official distributor notes and credits",
+      "notes": "Confirms story-within-story setup and crew roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sundance.org/blogs/leonor-will-never-die-offers-a-genre-bending-ride/",
+      "accessed": "2026-12-10",
+      "medium": "official festival editorial with filmmaker remarks",
+      "notes": "Supports distinction between two narrative planes and editing as part of story construction."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Escobar describes a deliberate choice not to make the embedded movie sound as canned or muffled as they could, to keep viewers engaged.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The distributor credits Corinne de San Jose for sound and Carlos Mauricio for photography.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try changing only a room or supporting layer first and preserve key lines; don't evaluate authenticity at the expense of narrative comprehension.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS",
+    "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
+    "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Cut an original benign scene between a quiet workshop and the same location interpreted as an old training tape. Compare no audio treatment, supporting-bed-only treatment, and all-stem treatment at a similar perceived dialogue level. Ask blind viewers where they detected the boundary and what instruction they understood before asking taste.",
+  "limitations": [
+    "Firsthand claim based on an indexed interview passage plus independently checked distributor credits. No direct film, trailer, sound or still reviewed in this pass.",
+    "No aspect-ratio changes within the film, track processing, EQ, cue timing or loudness measured."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
