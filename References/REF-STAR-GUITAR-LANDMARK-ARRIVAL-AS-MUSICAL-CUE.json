@@ -1,0 +1,94 @@
+{
+  "id": "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+  "recordType": "reference",
+  "title": "Star Guitar: a moving landscape can be the visual score",
+  "summary": "Michel and Olivier Gondry's work makes a progressing view the organizing device. A transferable distinction is musical cue arrival inside a sustained view rather than a cut on every beat.",
+  "categories": [
+    "music video",
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "spatial pulse",
+    "landmark-to-cue mapping",
+    "version-aware timing"
+  ],
+  "knowledge": {
+    "distinction": "A cut, an object arriving at an in-frame position and a change in relative speed are separate carriers of rhythm. Landmarks can create pulse within shots without changing the viewer's orientation.",
+    "fixture": "For a synthetic lateral scene, assign an authored music cue to a cue line crossed by one shape family. Use another lane for a slower part. Keep intervening texture non-cuing so a crossing remains meaningful.",
+    "versionBoundary": "MoMA's holdings page lists a duration that differs from the official label upload metadata; log exact authorized asset IDs before sharing timestamps."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.thechemicalbrothers.com/music-videos/star-guitar-video",
+      "accessed": "2026-12-10",
+      "medium": "artist video page",
+      "notes": "Rights-holder-facing release locator."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.moma.org/collection/works/120356",
+      "accessed": "2026-12-10",
+      "medium": "museum collection entry",
+      "notes": "Credits Michel and Olivier Gondry and records the institution's specific accession's duration."
+    },
+    {
+      "id": "S3",
+      "url": "https://wepresent.wetransfer.com/stories/idles-gondry-model-village",
+      "accessed": "2026-12-10",
+      "medium": "production feature with reproduced filmmaker statement",
+      "notes": "Discusses puzzle of natural-looking train material and generated additions in the filmmaker's own words, as context for a later collaboration."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.youtube.com/watch?v=0S43IwBF0uM",
+      "accessed": "2026-12-10",
+      "medium": "official artist upload",
+      "notes": "Version locator only. Search-returned runtime differs from MoMA catalogue object."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "MoMA records both Michel and Olivier Gondry alongside the work; the artist page identifies the music video, and production write-up describes a train-window framing and layered production.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding the frame's reading logic stable lets objects or parallax instead of edit rate express successive events.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "unknown_or_unverified",
+      "claim": "The exact cue-to-object list and the relation between the two reported durations were not established here.",
+      "sourceIds": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+    "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS",
+    "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Author a neutral illustrated landscape or an original tabletop track with three distinct rhythms using original sound. Compare one sustained shape/lane animation with a version using cuts at the same cues. Keep shot timing sheet independent of edit format.",
+  "limitations": [
+    "Written provenance and first-party title metadata only; no music playback or measured hit timing.",
+    "Do not extract music, graphics or repeat exact placements from this work."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

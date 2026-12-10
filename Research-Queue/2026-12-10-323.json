@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-323",
+  "queue": [
+    {
+      "id": "Q-20261210-323-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+        "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY"
+      ],
+      "reason": "Official and primary sources located, no direct clip playback.",
+      "completionEvidence": "Use the precise official asset and separately record visual onset, audible hits and unverified parts. Do not mix catalogue and upload timing."
+    },
+    {
+      "id": "Q-20261210-323-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+        "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY"
+      ],
+      "reason": "Original loop brief is only specified.",
+      "completionEvidence": "Review a sustained progression and parallel groups from the same authorized original rhythmic cue list; compare silent and matched-audio reads without copies."
+    }
+  ]
+}

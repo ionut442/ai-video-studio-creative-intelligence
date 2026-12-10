@@ -1949,3 +1949,9 @@
 - Added 1 candidate and improved 1. Library total: 593 unique records.
 - Linked two differentiated director workflows to a production comparison that separates orientation, emotion and chronology.
 - [Batch manifest](Manifests/2026-12-10-322.json) · [Local validation queue](Research-Queue/2026-12-10-322.json)
+
+## CI-20261210-323 · 2026-12-10 · Compare landmark rhythm with parallel movement vocabularies
+
+- Added 2 candidates and improved 0. Library total: 595 unique records.
+- Built two bounded Gondry-era research cases and cross-linked original tests for visual music, without relying on unverified timing or copyright assets.
+- [Batch manifest](Manifests/2026-12-10-323.json) · [Local validation queue](Research-Queue/2026-12-10-323.json)

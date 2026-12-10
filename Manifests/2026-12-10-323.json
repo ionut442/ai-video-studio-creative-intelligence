@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-323",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+      "type": "reference",
+      "path": "References/REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+      "type": "reference",
+      "path": "References/REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-323.json",
+  "schema": "Schemas/record.schema.json"
+}

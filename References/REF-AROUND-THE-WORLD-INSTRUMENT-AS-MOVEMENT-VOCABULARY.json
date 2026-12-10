@@ -1,0 +1,77 @@
+{
+  "id": "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+  "recordType": "reference",
+  "title": "Around the World: give concurrent sound families different movement vocabularies",
+  "summary": "Blanca Li describes developing a different way of moving for each instrument while Michel Gondry defined the corresponding character groups and setting.",
+  "categories": [
+    "music video",
+    "choreography",
+    "motion design"
+  ],
+  "dimensions": [
+    "parallel musical voices",
+    "recognizable move families",
+    "authorship and testing"
+  ],
+  "knowledge": {
+    "distinction": "Make simultaneous score parts read as separately recognizable systems. A distinctive movement family can survive a color-free render and be recognized even when groups share the frame.",
+    "workflow": "Assign each original score part one shape and one behavior dimension: travel direction, reach, contraction or repeat period. Stage overlap only after each family reads in isolation. Keep accompaniment continuous when the subject changes.",
+    "countertest": "Lessen color and costume distinction; ask a first-time observer to track a group across two busy passages. If only hue keeps the groups apart, reserve different movement spaces or phases."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://compagnie.blancali.com/archives/daft-punk-around-the-world",
+      "accessed": "2026-12-10",
+      "medium": "choreographer's production archive",
+      "notes": "Credits Blanca Li for choreography and Michel Gondry for direction."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.elobservador.com.uy/nota/blanca-li-la-responsable-del-video-que-lanzo-a-la-fama-a-los-daft-punk-201372619570",
+      "accessed": "2026-12-10",
+      "medium": "firsthand choreographer interview",
+      "notes": "Li distinguishes characters/set from the differing dance treatment per instrument; index provides text, live access may vary."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.daftpunk.com/",
+      "accessed": "2026-12-10",
+      "medium": "artist archive",
+      "notes": "Lists official music video treatments, commentary and making-of; no video sampled in this check."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Li says the brief associated instrument with character movement; Gondry had defined character groups and set, and she proposed differing dance styles for the parts.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Test a shared frame with multiple visual voices instead of letting every group accent the same large beat.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-STAR-GUITAR-LANDMARK-ARRIVAL-AS-MUSICAL-CUE",
+    "REF-SYNCHROMY-OPTICAL-CARDS-TO-TWO-OUTPUTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a brand-neutral graphic exercise with circles, bars and dots as three gesture families. Author three musical cues in an original loop, then test each family solo, full mix and muted/monochrome. Alternate a continuous wide version with an emphasis edit.",
+  "limitations": [
+    "Firsthand testimony and listings only; no exact musician-to-character mapping, speed setting or movement timing verified.",
+    "Exercise is not reuse of costumes, stage design, song performance, record or choreography."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
