@@ -515,3 +515,9 @@
 - Added 1 candidate and improved 1. Library total: 268 unique records.
 - Added the EDP portfolio to the permanent inventory (26 sources), a version-control reference, and a backlink from the existing EDP case comparison. No playback. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-83.json) · [Local validation queue](Research-Queue/2026-12-10-83.json)
+
+## CI-20261210-84 · 2026-12-10 · Archive conform: separate field order, deinterlacing and inverse telecine
+
+- Added 1 candidate and improved 0. Library total: 269 unique records.
+- Used official Adobe and FFmpeg documentation. Queued moving-edge and sync checks with known-cadence fixtures. No historic asset altered. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-84.json) · [Local validation queue](Research-Queue/2026-12-10-84.json)

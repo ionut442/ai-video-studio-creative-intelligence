@@ -1,0 +1,98 @@
+{
+  "id": "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM",
+  "recordType": "technique",
+  "title": "Classify archival motion cadence before applying a progressive conform",
+  "summary": "Choose treatment based on moving content, not only the container flag. Distinguish genuine interlacing, recoverable telecine and progressive material before adjusting archival footage for contemporary delivery.",
+  "categories": [
+    "editing",
+    "archive workflow",
+    "quality control"
+  ],
+  "dimensions": [
+    "temporal cadence",
+    "field order",
+    "progressive delivery",
+    "preservation"
+  ],
+  "knowledge": {
+    "diagnosis": [
+      "Save the source untouched and inspect motion sections, displays within the image and a few timeline cuts, not only a still or slate.",
+      "Record reported field order and actual visual symptoms: combing at moving edges, zigzag/backward motion when stepping fields, or repeated-frame pattern.",
+      "If content is mixed, treat segments separately and verify edit-boundary clocks; do not assume one report classifies the entire reel."
+    ],
+    "decision": [
+      {
+        "source": "Known progressive or verified progressive content in field packaging",
+        "treatment": "Avoid unnecessary temporal interpolation; treat metadata independently and compare moving edges."
+      },
+      {
+        "source": "Genuinely interlaced",
+        "treatment": "Compare deinterlacing derivatives with the right field order; preserve temporal sampling as required by the delivery brief."
+      },
+      {
+        "source": "Known recoverable telecine",
+        "treatment": "Test field matching and duplicate removal to recover progressive cadence. Do not equate this with blanket deinterlacing."
+      }
+    ],
+    "acceptance": [
+      "Moving diagonals and text do not show newly introduced combing or reversal.",
+      "Near cuts and end of reel, duration and audio sync are expected.",
+      "The delivery derivative is identifiable and source-to-timeline provenance remains recoverable."
+    ],
+    "toolNotes": "FFmpeg documents `idet`, `bwdif`, and `fieldmatch` as distinct tools. Adobe’s Always Deinterlace is documented as retaining one field and interpolating missing lines; compare before using it as a blanket repair."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html#fieldmatch",
+      "medium": "official FFmpeg filters documentation",
+      "notes": "Field matching recombines telecined fields; duplicate removal is separate, and mixed genuinely interlaced content needs special handling.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html#idet",
+      "medium": "official FFmpeg filters documentation",
+      "notes": "Lists a detection mode, not a guarantee of correct source diagnosis.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/modify-clip-properties/create-interlaced-or-non-interlaced-clips.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Distinguishes order reversal, deinterlacing and flicker reduction.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg distinguishes progressive-frame reconstruction from removal of repeated frames; Adobe distinguishes field reversal from interpolation and flicker reduction.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Classify cadence per source segment and keep source texture decisions apart from fixable temporal defects.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "TEC-EXPORT-INTENT-VERSUS-DEFECT",
+    "REF-NATIONAL-WAKE-ARCHIVAL-TITLES"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original fixtures with smooth lateral motion and a distinct sync mark: progressive, genuine interlace, and known telecine. Compare untreated and appropriate derivatives at one known delivery setup. Document tool version, field hypothesis, source locator and any scene-specific exception.",
+  "limitations": [
+    "No command or local test run. Filter support, deliverable cadence and preservation needs vary; do not infer source type from metadata alone."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

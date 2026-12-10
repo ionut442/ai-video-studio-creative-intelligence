@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-84",
+  "queue": [
+    {
+      "id": "Q-20261210-84-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+      ],
+      "reason": "No local fixture or mixed-cadence derivative was tested.",
+      "completionEvidence": "Known progressive/interlaced/telecine clips, explicit frame-step review, expected duration and sync logs."
+    }
+  ]
+}
