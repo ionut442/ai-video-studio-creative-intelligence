@@ -22,7 +22,8 @@
       "Shoot a fixed-camera reference and log fixed landmarks for breathing.",
       "For split field, move an extra or prop through the proposed seam to test it against motion and the intended crop.",
       "Compare comprehension in landscape and portrait previews; a changed crop may make the seam obvious or remove a required subject."
-    ]
+    ],
+    "framingTest": "Include a stationary background edge during the rack and compare the planned crop at both endpoints. Evaluate a breathing-induced framing change separately from the attention transfer."
   },
   "sources": [
     {
@@ -66,7 +67,8 @@
   "relatedIds": [
     "REF-ETERNITYS-GATE-SUBJECTIVE-SPLIT",
     "REF-1917-FOCUS-AND-FRAMING",
-    "TEC-VIEWPOINT-BEFORE-LENS"
+    "TEC-VIEWPOINT-BEFORE-LENS",
+    "TEC-FOCUS-BREATHING-FRAMING-TEST"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Frame two original objects at different distances. Compare rack, deeper staging and split-field variant with consistent screen size, duration and key lighting; log first-noticed cue, seam visibility and any measured edge shift.",
@@ -77,5 +79,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

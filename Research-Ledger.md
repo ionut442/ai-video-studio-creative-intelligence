@@ -527,3 +527,9 @@
 - Added 1 candidate and improved 0. Library total: 270 unique records.
 - Compared firsthand animator instruction with official viseme tools; queued original shot-scale comparisons. No audio or render tested. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-85.json) · [Local validation queue](Research-Queue/2026-12-10-85.json)
+
+## CI-20261210-86 · 2026-12-10 · Focus transfer: check optical framing changes before compensation
+
+- Added 1 candidate and improved 1. Library total: 271 unique records.
+- Used manufacturer documentation to add a locked-camera focus-breathing comparison and improved the existing focus selection guide. No gear tested. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-86.json) · [Local validation queue](Research-Queue/2026-12-10-86.json)

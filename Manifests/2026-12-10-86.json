@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-86",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-FOCUS-BREATHING-FRAMING-TEST",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-FOCUS-BREATHING-FRAMING-TEST.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FOCUS-TRANSFER-OR-SPLIT",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-FOCUS-TRANSFER-OR-SPLIT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-FOCUS-TRANSFER-OR-SPLIT"
+  ],
+  "queue": "Research-Queue/2026-12-10-86.json",
+  "schema": "Schemas/record.schema.json"
+}

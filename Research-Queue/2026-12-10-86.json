@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-86",
+  "queue": [
+    {
+      "id": "Q-20261210-86-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FOCUS-BREATHING-FRAMING-TEST",
+        "TEC-FOCUS-TRANSFER-OR-SPLIT"
+      ],
+      "reason": "No controlled camera or focal distance test was conducted.",
+      "completionEvidence": "Original focus pull variants with fixed reference edges, crop-margin review and lens/compensation notes."
+    }
+  ]
+}

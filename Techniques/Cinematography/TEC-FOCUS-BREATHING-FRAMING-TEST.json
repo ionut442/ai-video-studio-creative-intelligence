@@ -1,0 +1,82 @@
+{
+  "id": "TEC-FOCUS-BREATHING-FRAMING-TEST",
+  "recordType": "technique",
+  "title": "Separate a focus transfer from unintended reframing",
+  "summary": "On a locked camera, compare near and far focus with a fixed background edge. Decide whether the change in framing contributes to the reveal or distracts from it before enabling compensation or building a crop.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "camera QA"
+  ],
+  "dimensions": [
+    "focus breathing",
+    "composition stability",
+    "attention transfer",
+    "crop budget"
+  ],
+  "knowledge": {
+    "setup": [
+      "Lock the baseline camera and focal-length setting. Include a stationary edge visible near the planned crop and stage the intended foreground and background targets.",
+      "Record both focus endpoints and a repeatable pull at the distance you expect to use. Check the observed framing change separate from focus animation itself.",
+      "If compatible, compare in-camera compensation off/on, and annotate actual field of view and any changed framing margins. If using a metadata-driven post tool, verify the metadata and the actual software support."
+    ],
+    "decision": [
+      "Keep a visible breathing change only if it reads as part of the focus shift and does not clip needed content.",
+      "If it distracts, try a different lens or focus interval before assuming an arbitrary digital crop can restore good framing.",
+      "Compare the output crop with every target, readability and border movement rather than evaluating only blur."
+    ],
+    "review": "Match the focus timing and subject action across variants. Flag corner creep, unexpected width change, disappearing set details, or the viewer reading an unintended zoom."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/en/cine-lenses/signature-lenses/signature-primes-zooms/arri-signature-lenses-faq",
+      "medium": "lens manufacturer guide",
+      "notes": "Discusses visible focus breathing as varying across lenses and focal lengths.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpguide.sony.net/ilc/2510/v1/en/contents/0414M_lens_comp.html",
+      "medium": "Sony camera help guide",
+      "notes": "Describes focus-distance-dependent viewing angle and compatibility/field-of-view trade-offs.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://helpguide.sony.net/di-app/cpv3/v1/en/contents/0403_lens_breathing.html",
+      "medium": "Sony postproduction help guide",
+      "notes": "Documents metadata requirement for Catalyst's correction path.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Sony describes focus breathing as a change in view angle during focusing and warns its camera compensation is lens-dependent and can affect framing or image quality.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A fixed edge helps distinguish a distracting framing shift from a useful change in sharpness.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-FOCUS-TRANSFER-OR-SPLIT",
+    "TEC-VIEWPOINT-BEFORE-LENS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Shoot one safe original tabletop reveal at two focus endpoints. Compare two pull variants with rigidly fixed reference objects and mark crop positions at each endpoint in wide and tall output. Log lens, stabilization, distance and any compensation.",
+  "limitations": [
+    "No lens, camera mode or settings locally tested. Even documented compensation does not guarantee complete correction."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
