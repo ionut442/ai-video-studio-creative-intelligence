@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-73",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-KIZAZI-MOTO-TITLE-FAMILY",
+      "type": "reference",
+      "path": "References/REF-KIZAZI-MOTO-TITLE-FAMILY.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
+      "type": "reference",
+      "path": "References/REF-NATIONAL-WAKE-ARCHIVAL-TITLES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-73.json",
+  "schema": "Schemas/record.schema.json"
+}

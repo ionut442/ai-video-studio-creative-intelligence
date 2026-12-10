@@ -1,0 +1,101 @@
+{
+  "id": "REF-KIZAZI-MOTO-TITLE-FAMILY",
+  "recordType": "reference",
+  "title": "Kizazi Moto: Generation Fire — series opener and individual title flourishes",
+  "summary": "Motif Studios made both the anthology identity and title flourishes for its ten shorts. Two studio-gallery illustrations offer a limited comparison of scattered glyphs and grouped lettering, not of animation timing.",
+  "categories": [
+    "motion design",
+    "typography",
+    "title sequences"
+  ],
+  "dimensions": [
+    "title hierarchy",
+    "modularity",
+    "figure-ground",
+    "texture"
+  ],
+  "knowledge": {
+    "credits": {
+      "seriesProduction": "Triggerfish",
+      "titleDesign": "Motif Studios"
+    },
+    "paletteObservation": "Gallery item 00: separated angular letterforms with violet, blue and bright edge accents against black. Item 04: tightly grouped KIZAZI lettering with bright cyan stripes, magenta fields and colored edge offsets; the lower row was partially obscured in the captured viewport.",
+    "takeaway": "The pictures support evaluating distinct visibility states. The studio account, rather than the pictures, supports the separation of series and short-specific deliverables.",
+    "review": "For each title variant, compare the earliest correctly readable title state, the lockup shape, and contrast against the adjoining story scene."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.motifstudios.tv/kizazimoto",
+      "medium": "studio production write-up",
+      "notes": "Motif states its responsibility for logo, opener and title flourishes for ten shorts.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://static.wixstatic.com/media/7ad5e5_8aa9370d16ed401e88d2c26c3e16c56b~mv2.png",
+      "medium": "direct visual inspection, published still",
+      "notes": "Motif gallery item 00 as opened in browser.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://static.wixstatic.com/media/7ad5e5_e0fdbf028daf418cb8588449efacb482~mv2.png",
+      "medium": "direct visual inspection, published still",
+      "notes": "Motif gallery item 04 in browser; lower part not used as evidence.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://press.disneyplus.com/disney-plus/kizazi-moto-generation-fire/logos",
+      "medium": "commissioner press kit text",
+      "notes": "Corroborates anthology of ten shorts and publicity logo/key art offerings.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S5",
+      "url": "https://vimeo.com/843636735",
+      "medium": "studio video listing, not played",
+      "notes": "Official main-title listing and credit statement, no playback verified.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Motif produced the series logo, opener and title flourishes for ten shorts.",
+      "sourceIds": [
+        "S1",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Gallery item 00 places isolated angular pieces against black, whereas item 04 shows larger grouped and striped KIZAZI letterforms.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check identity legibility separately from the appeal of fragment states, particularly if variants change the letter treatment.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+    "REF-CASSANDRA-TYPE-ONLY-CREDITS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the gallery items as research references only and storyboard an original common opener plus two deliberately different individual flourishes.",
+  "limitations": [
+    "The stills are not verified consecutive frames or proof of their temporal order. Full visual motion, sound and the per-short variants were not reviewed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

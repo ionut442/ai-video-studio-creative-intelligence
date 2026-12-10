@@ -449,3 +449,9 @@
 - Added 2 candidates and improved 0. Library total: 249 unique records.
 - Read the makers’ paper-to-motion account, inspected one production credits still, and queued motion and legibility checks. No playback. Next: broaden contemporary motion workflows and global studio references.
 - [Batch manifest](Manifests/2026-12-10-72.json) · [Local validation queue](Research-Queue/2026-12-10-72.json)
+
+## CI-20261210-73 · 2026-12-10 · Anthology title families and archives in motion
+
+- Added 3 candidates and improved 0. Library total: 252 unique records.
+- Inspected two Motif gallery stills and compared their scope with Capture’s documented archival toolkit. Queued sequence views and an original variation test. Next: rotate into practical colour or sound.
+- [Batch manifest](Manifests/2026-12-10-73.json) · [Local validation queue](Research-Queue/2026-12-10-73.json)

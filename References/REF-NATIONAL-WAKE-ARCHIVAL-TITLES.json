@@ -1,0 +1,72 @@
+{
+  "id": "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
+  "recordType": "reference",
+  "title": "This Is National Wake — archival texture across titles, in-film graphics and trailer",
+  "summary": "Capture describes turning archival video, photos and ephemera into a documentary title and graphics package, with a related marketing treatment. Study how the same film identity can separate opening mood from the information carried by archive documents.",
+  "categories": [
+    "documentary editing",
+    "motion design",
+    "typography"
+  ],
+  "dimensions": [
+    "archive provenance",
+    "title design",
+    "grain",
+    "reuse"
+  ],
+  "knowledge": {
+    "attribution": "Capture designed the sequence and graphics for director Mirissa Neff; the production identified by the studio includes Near Odessa, XTR and iTVS.",
+    "roles": {
+      "titles": "Archive moving images and stills edited inside a period texture; the studio says the montage uses a song by the band.",
+      "inFilm": "Contact sheets, printed articles and other ephemera provide a different job: recognizable, potentially readable source objects.",
+      "campaign": "Studio reports reuse of the film mark in poster/marketing and the motion approach in the trailer."
+    },
+    "editorialGuard": "Keep added texture in a separate layer so archival source detail and provenance can be preserved in documentary and deliverable review."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wearecapture.com/this-is-national-wake-motion-design",
+      "medium": "studio design account",
+      "notes": "Distinguishes the opener, in-film graphics, poster reuse and trailer adaptation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.womex.com/virtual/piranha_arts_1/event/this_is_national",
+      "medium": "festival listing",
+      "notes": "Identifies the film, director and South African band context.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Capture distinguishes a music-led archive opener from animations of contact sheets and printed ephemera, and states its logo was reused in marketing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Shared texture can connect deliverables, but factual labels should sit above rather than inside the texture where it compromises reading.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Using a cleared sample, make a mood-led opener and a source-led in-film card from the same material; give the latter an independently approved read state.",
+  "limitations": [
+    "The written account was read; embedded playback was not verified. The standalone XTR/iTVS logo strip on the page is not evidence of the film title design.",
+    "No documentation of underlying rights or footage processing was obtained."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-73",
+  "queue": [
+    {
+      "id": "Q-20261210-73-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-KIZAZI-MOTO-TITLE-FAMILY",
+        "REF-NATIONAL-WAKE-ARCHIVAL-TITLES"
+      ],
+      "reason": "Still samples and maker descriptions do not establish sequence timing or complete treatments.",
+      "completionEvidence": "Legally playable versions with exact anchors for title readability and archival motion; no media copies."
+    },
+    {
+      "id": "Q-20261210-73-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+      ],
+      "reason": "Need to test independence of series recognition and variant identity.",
+      "completionEvidence": "Original opener, two title variants, flat still and reader-verification notes across two crops."
+    }
+  ]
+}
