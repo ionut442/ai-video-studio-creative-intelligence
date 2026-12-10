@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-90",
+  "queue": [
+    {
+      "id": "Q-20261210-90-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE",
+        "REF-BORROWERS-MACRO-DIORAMA-TITLES"
+      ],
+      "reason": "Maker interviews were read, but the relevant audiovisual demonstrations were not evaluated.",
+      "completionEvidence": "Authorized reference locators linked to specific visible or audible claims only."
+    },
+    {
+      "id": "Q-20261210-90-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM"
+      ],
+      "reason": "No safe original Foley exercise has been tested.",
+      "completionEvidence": "Material and perspective layer alternatives with independent recognition notes."
+    }
+  ]
+}

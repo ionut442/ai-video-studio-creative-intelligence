@@ -1,0 +1,55 @@
+{
+  "id": "REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE",
+  "recordType": "reference",
+  "title": "Marcel the Shell — build a miniature's environment through independent Foley layers",
+  "summary": "Sound designer Ruy Garcia describes replacing a conspicuous rolling loop with separate movement, rolling, interior steps and soft texture. He also distinguishes objective rain from the character’s subjective impacts.",
+  "categories": [
+    "sound design",
+    "Foley",
+    "animation"
+  ],
+  "dimensions": [
+    "physical scale",
+    "sound perspective",
+    "surface",
+    "masking"
+  ],
+  "knowledge": {
+    "rover": "Garcia describes a performed guide for specific movements, a separate resonant rolling recording, softened movement texture and small interior footfalls. The layers served different actions rather than multiplying variants of the same loop.",
+    "subjectiveRain": "Garcia describes a choice to make drops feel heavier to Marcel than to an outside observer.",
+    "editorialTakeaway": "Match the noise to what the character does and hears; small on screen does not imply quiet, high or physically literal in every scene."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/marcel-the-shell-sound-design/",
+      "medium": "firsthand supervising sound editor interview text",
+      "notes": "Rolling-ball movement, felt layer, interior footsteps and rain perspective sections. Embedded demonstrations were not auditioned.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Garcia describes separating natural rolling, changing movement, softness and interior activity, and giving rain a heavier subjectively experienced impact.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BORROWERS-MACRO-DIORAMA-TITLES",
+    "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM",
+    "TEC-FOLEY-GAIT-PERSPECTIVE-AND-SIGNATURE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the distinctions as a spotting guide for one original rolling miniature scene. Do not copy the recordings.",
+  "limitations": [
+    "No audio, timeline, plugin choices or individual sound results verified by listening."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

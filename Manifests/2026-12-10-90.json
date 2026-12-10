@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-90",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE",
+      "type": "reference",
+      "path": "References/REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BORROWERS-MACRO-DIORAMA-TITLES",
+      "type": "reference",
+      "path": "References/REF-BORROWERS-MACRO-DIORAMA-TITLES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-90.json",
+  "schema": "Schemas/record.schema.json"
+}

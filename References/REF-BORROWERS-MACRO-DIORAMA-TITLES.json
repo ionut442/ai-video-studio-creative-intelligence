@@ -1,0 +1,62 @@
+{
+  "id": "REF-BORROWERS-MACRO-DIORAMA-TITLES",
+  "recordType": "reference",
+  "title": "The Borrowers (2011) — a practical window diorama with separate atmosphere and type",
+  "summary": "Clemens Wirth describes building a material miniature for the BBC adaptation’s opening while handling some effects and the lettering digitally.",
+  "categories": [
+    "title design",
+    "cinematography",
+    "miniatures"
+  ],
+  "dimensions": [
+    "macro",
+    "practical design",
+    "analogue-digital split",
+    "fine detail"
+  ],
+  "knowledge": {
+    "design": "The miniature shop window was the framing idea. Wirth reports physical elements as the main image world, with snow, glass breath and typography among the elements handled in After Effects.",
+    "check": "Wirth points out that at macro scale incidental dust or hair is visible. Check material seams and accidental marks at larger viewing scale before building a digital finish around them.",
+    "takeaway": "Keep the miniature proof of scale on a practical plate and decide digitally which delicate elements are too hard to control in camera."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.artofthetitle.com/title/the-borrowers/",
+      "medium": "firsthand title designer interview",
+      "notes": "Clemens Wirth's practical and After Effects split and close-up on-set review challenges.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.clemenswirth.com/",
+      "medium": "title designer’s studio portfolio text",
+      "notes": "Identifies the commission as the opening for the 2011 BBC adaptation.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Wirth reports the largely analogue approach plus digital atmosphere and typography, and says close capture made dust/hair visibly important.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE",
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the maker’s split to plan an original miniature: practical interaction pass, atmosphere overlay, separate text pass and image review before committing to the composite.",
+  "limitations": [
+    "No stills or frames directly inspected for this record. The reference does not establish exact shot timing or placement of specific effects."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

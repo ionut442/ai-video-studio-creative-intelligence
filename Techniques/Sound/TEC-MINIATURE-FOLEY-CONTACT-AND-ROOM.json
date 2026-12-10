@@ -1,0 +1,69 @@
+{
+  "id": "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM",
+  "recordType": "technique",
+  "title": "Build miniature Foley from contact, body and space",
+  "summary": "Record contact detail, object-body resonance and placement as separate variables. Match each to the shot’s implied listener so a miniature can remain distinctive without sounding like a loop or a standard-size person.",
+  "categories": [
+    "sound design",
+    "Foley",
+    "animation"
+  ],
+  "dimensions": [
+    "scale",
+    "physical material",
+    "point of audition",
+    "repeat variation"
+  ],
+  "knowledge": {
+    "tracks": [
+      "Contact: a synchronized touch, strike, roll bump or careful step.",
+      "Body: a soft or resonant layer that carries the shell, vehicle or object’s material identity.",
+      "Space: distance/room information, or deliberately reduced space for a subjective close-up."
+    ],
+    "workflow": [
+      "Start with a dry synchronized object performance with direction and speed changes.",
+      "Add a short matching cue wherever the pictured surface changes rather than starting a loop at each cut.",
+      "For audience outside the miniature, keep environmental anchors. For its internal listener, allow a disproportionately heavy impact if narratively useful.",
+      "Compare the unprocessed, literal-small and piecewise layer variants at matched playback loudness."
+    ],
+    "acceptance": "A listener can tell when movement changes surface and infer whether perspective is inside or outside without noise becoming an effect novelty."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/marcel-the-shell-sound-design/",
+      "medium": "firsthand sound designer interview",
+      "notes": "Documents the separate rolling, softening, interior and rain perspective decisions.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The mixer discusses actual materials and different layers for specific movement roles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A contact/body/space split makes the narrative sense of scale editable independently of playback loudness.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MARCEL-SHELL-PERFORMED-SOUND-SCALE",
+    "REF-BORROWERS-MACRO-DIORAMA-TITLES",
+    "TEC-WATER-MEDIUM-BED-AND-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use safe household objects to record original cues for one short mini-world crossing. Compare a plain loop against dry contact and three-layer versions on headphones and phone. Document perspective and surface changes picked out by reviewers.",
+  "limitations": [
+    "No local Foley recording, listening or equipment test. Use cleared media and safe materials."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

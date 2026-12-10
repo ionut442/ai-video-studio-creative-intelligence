@@ -551,3 +551,9 @@
 - Added 1 candidate and improved 1. Library total: 275 unique records.
 - Combined W3C viewport and EBU framing guidance. Added a collision exercise and extended the caption-delivery playbook. No destination playback verified. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-89.json) · [Local validation queue](Research-Queue/2026-12-10-89.json)
+
+## CI-20261210-90 · 2026-12-10 · Miniature craft: physical dioramas and the sound of character scale
+
+- Added 3 candidates and improved 0. Library total: 278 unique records.
+- Compared firsthand macro title and sound design accounts. Queued local Foley and source-playback checks; did not claim images or audio were evaluated. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-90.json) · [Local validation queue](Research-Queue/2026-12-10-90.json)
