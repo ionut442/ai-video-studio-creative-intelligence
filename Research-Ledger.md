@@ -1355,3 +1355,9 @@
 - Added 2 candidates and improved 0. Library total: 477 unique records.
 - Compared two maker-led edition accounts, sampled two 2025 stills and added the public organizer archive to discovery. No paired video or audio playback.
 - [Batch manifest](Manifests/2026-12-10-223.json) · [Local validation queue](Research-Queue/2026-12-10-223.json)
+
+## CI-20261210-224 · 2026-12-10 · The Missing: compare sound continuity with a register reset
+
+- Added 2 candidates and improved 0. Library total: 479 unique records.
+- Read two Filipino filmmaker interviews and indexed festival credits. Added an original performance-anchored sound comparison without playback claims.
+- [Batch manifest](Manifests/2026-12-10-224.json) · [Local validation queue](Research-Queue/2026-12-10-224.json)

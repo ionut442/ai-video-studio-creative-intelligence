@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-224",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-MISSING-ROTO-REGISTER-AND-SOUND-BLEED",
+      "type": "reference",
+      "path": "References/REF-THE-MISSING-ROTO-REGISTER-AND-SOUND-BLEED.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-224.json",
+  "schema": "Schemas/record.schema.json"
+}

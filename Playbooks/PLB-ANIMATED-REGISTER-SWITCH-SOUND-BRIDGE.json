@@ -1,0 +1,67 @@
+{
+  "id": "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE",
+  "recordType": "playbook",
+  "title": "Prototype a sound bridge and a hard reset across animated registers",
+  "summary": "Keep performance constant while testing whether sound makes a shift feel like continuation, recollection or a new scene. Preserve asset roles even when the audience perceives one blend.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "sound transition",
+    "animation design",
+    "editorial acceptance"
+  ],
+  "knowledge": {
+    "fixture": [
+      "Prepare an original smooth drawn gesture and a flat/live-reference version of the same quiet action. Keep one intelligible owned line and its timing fixed.",
+      "Version A cuts both tracks at the visual transition. B carries a single environment timbre and moves it toward original music. C uses the same picture with continuity of line only.",
+      "Keep location bed, performance line and derived cue distinguishable in the session and notes."
+    ],
+    "review": "Ask when and where the viewer thinks the source changes, what they could hear, and whether uncertainty was deliberate or just confusing. Compare the same sequence without music and verify readable captions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/carl-joseph-papa-missing/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand writer/director interview",
+      "notes": "Carl Joseph Papa describes two visual registers, retained dialogue and the intentional exchange between sound and score."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasiancut.com/interview/carl-joseph-papa-interview-the-missing/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Papa describes rotoscoping as supporting the character’s doubt about his surroundings."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Papa outlines an explicit partnership between scene-specific sound design and score on the production.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched three-way test exposes which register transition changes the scene’s perceived continuity.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-MISSING-ROTO-REGISTER-AND-SOUND-BLEED",
+    "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE",
+    "TEC-LOCATION-TIMBRE-TO-SCORE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a short safe original example with common household audio, render three layouts at identical duration and comfortable audio level, and record viewers’ responses before changing animation timing.",
+  "limitations": [
+    "No created fixture run, and the proposed sequence does not reconstruct the source film."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

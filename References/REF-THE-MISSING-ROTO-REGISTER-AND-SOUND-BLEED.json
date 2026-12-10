@@ -1,0 +1,82 @@
+{
+  "id": "REF-THE-MISSING-ROTO-REGISTER-AND-SOUND-BLEED",
+  "recordType": "reference",
+  "title": "The Missing: shift drawing register while letting environment and score overlap",
+  "summary": "Carl Joseph Papa describes rotoscoped performance and a distinct hand-drawn memory register. Dialogue was retained while score and reconstructed sound were positioned to blend in selected passages.",
+  "categories": [
+    "Motion-Design",
+    "Sound",
+    "References"
+  ],
+  "dimensions": [
+    "rotoscoping",
+    "subjective sound",
+    "performance preservation"
+  ],
+  "knowledge": {
+    "picture": "The director says rotoscoping carried some of the filmed performance while a styled hand-drawn register marked another type of memory. This was a particular storytelling choice, not a rule that one style always means reality.",
+    "sound": "Papa describes building the track around usable dialogue and giving location references to sound designer Lamberto Casas, with Teresa Barrozo involved on the score side. He describes wanting score and environment to overlap through subjective scenes.",
+    "transfer": "Retain one reliable performer anchor while changing visual and sonic registers; control each change independently until review shows where uncertainty serves the experience."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/carl-joseph-papa-missing/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand writer/director interview",
+      "notes": "Carl Joseph Papa describes two visual registers, retained dialogue and the intentional exchange between sound and score."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasiancut.com/interview/carl-joseph-papa-interview-the-missing/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Papa describes rotoscoping as supporting the character’s doubt about his surroundings."
+    },
+    {
+      "id": "S3",
+      "url": "https://iffr.com/en/iffr/2024/films/the-missing",
+      "accessed": "2026-12-10",
+      "medium": "indexed festival programme and credits",
+      "notes": "Confirms rotoscoping/2D distinction, editor Benjamin Tolentino and composer Teresa Barrozo."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Papa distinguishes color and drawing choices as representing character uncertainty and a different memory register.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director says dialogue was the exception to newly designed surrounding sound and identifies separate sound and music collaborators.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Holding a one-line performance take stable across experimental visual/sound transitions separates a loss of intelligibility from change of register.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE",
+    "TEC-TWO-TREATMENTS-SHARED-GESTURE-AND-CUE",
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record a consented, original performer reading an ordinary line and responding to a familiar object. Build stylized and plain visual renderings with separate ambiences, then compare a cross-register audio bridge against a reset at the picture change.",
+  "limitations": [
+    "Written sources only; no film or sound played, and no claims about rotoscope settings, timing or the exact final mix."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
