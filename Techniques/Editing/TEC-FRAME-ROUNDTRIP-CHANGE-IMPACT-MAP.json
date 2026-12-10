@@ -1,0 +1,64 @@
+{
+  "id": "TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP",
+  "recordType": "technique",
+  "title": "Map picture revisions before starting a physical frame round trip",
+  "summary": "Preserve a reversible link from editable media to physically treated frames. A trim should not invalidate every scan, and a retime should not silently reuse the wrong pictures.",
+  "categories": [
+    "editing",
+    "motion design",
+    "production methodology"
+  ],
+  "dimensions": [
+    "picture changes",
+    "frame identity",
+    "version control",
+    "material finishing"
+  ],
+  "knowledge": {
+    "contract": "Identify an approved picture version and frame rate. Give each treated frame a shot ID plus source frame or rendered-composite ID, not merely a counter in the current sequence. Use crop-safe guides and keep digital clean plates.",
+    "changes": [
+      "Trim: if each source frame and transform is unchanged, reuse treated frames and record any new head/tail gaps.",
+      "Reframe, composite or retime: mark shots affected and inspect the new sampled source mapping. Rework only where old texture, crops or cadence cannot be reused without artifacts.",
+      "If a treatment is intentionally handmade and inconsistent, use registration anchors only to restore positional continuity, not random uniform smoothing."
+    ],
+    "proof": "In a short owned scene create a one-frame duplicate, a missing frame, a trim and a retime. Conform untreated and treated branches by the logged map; check prefix, first and last image, cadence and registration. Leave a plain fallback for unstable sections."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.spot.ph/entertainment/movies-music-tv/84078/glenn-barit-cleaners-movie-a4362-20201031-lfrm",
+      "accessed": "2026-12-10",
+      "medium": "production workflow article with firsthand designer/director statements",
+      "notes": "Digital edit and paper-treatment batching support the division; proposed mapping is original."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.screenslate.com/articles/more-raw-better-glenn-barit-cleaners",
+      "accessed": "2026-12-10",
+      "medium": "first-person interview on craft and the proof",
+      "notes": "Reinforces testing physical variation before feature-scale work."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Source-identified scans are safer to reuse after an editorial trim than scans keyed only to timeline position.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CLEANERS-HAND-HIGHLIGHTED-PICTURE-ROUNDTRIP",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a small spreadsheet or edit markers for frame identity, version, status and registration offset; keep the digital pass available for soft preview and for material rework.",
+  "limitations": [
+    "Original workflow proposal, not a reconstruction of the filmmaking team’s tracking system; no fixture conformed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

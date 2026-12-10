@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-172",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-CLEANERS-HAND-HIGHLIGHTED-PICTURE-ROUNDTRIP",
+      "type": "reference",
+      "path": "References/REF-CLEANERS-HAND-HIGHLIGHTED-PICTURE-ROUNDTRIP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-172.json",
+  "schema": "Schemas/record.schema.json"
+}

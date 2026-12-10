@@ -1043,3 +1043,9 @@
 - Added 2 candidates and improved 0. Library total: 395 unique records.
 - Compared two maker tool samples, authored a four-state original recovery proof, and documented two discovery catalogues. No live driver tested.
 - [Batch manifest](Manifests/2026-12-10-171.json) · [Local validation queue](Research-Queue/2026-12-10-171.json)
+
+## CI-20261210-172 · 2026-12-10 · Cleaners: preserve editorial identity through a tactile finishing round trip
+
+- Added 2 candidates and improved 0. Library total: 397 unique records.
+- Compared two published pictures and the maker’s craft accounts; distinguished selectivity from cadence and queued a change-impact fixture.
+- [Batch manifest](Manifests/2026-12-10-172.json) · [Local validation queue](Research-Queue/2026-12-10-172.json)

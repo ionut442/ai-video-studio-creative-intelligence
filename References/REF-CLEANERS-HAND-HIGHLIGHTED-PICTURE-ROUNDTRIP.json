@@ -1,0 +1,95 @@
+{
+  "id": "REF-CLEANERS-HAND-HIGHLIGHTED-PICTURE-ROUNDTRIP",
+  "recordType": "reference",
+  "title": "Cleaners: print the edited performance before adding selective colour by hand",
+  "summary": "Glenn Barit used manual highlighting and paper artifacts as an expressive extension of the story. Two distinct published images show different densities of applied colour; maker accounts describe a digital edit preceding the paper work.",
+  "categories": [
+    "mixed-media filmmaking",
+    "picture finishing",
+    "Philippines"
+  ],
+  "dimensions": [
+    "frame round trip",
+    "manual accent",
+    "texture provenance",
+    "approval sequencing"
+  ],
+  "knowledge": {
+    "contributors": "Torino lists Glenn Barit as director, Noah Loyola and Che Tagyamon as editors, and Steven Evangelio as cinematographer.",
+    "locators": "Torino film page → Images, right-hand multicolour image (not the adjacent director portrait); Screen Slate Q&A lead image, three figures against gray.",
+    "reading": "The right-hand image at Torino foregrounds the larger shared environment and many colour bands; the Q&A lead uses a restrained single hue on small surfaces against gray. Neither published image identifies a cut or release timestamp.",
+    "transfer": "Use a short proof to show how the paper treatment serves the story, then handle editable cut versions and physical recapture as different sources. The creator describes the paper’s imperfect qualities; avoid assuming the digitally reassembled result was technically defective."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.torinofilmfest.org/en/38-torino-film-festival/film/cleaners/41505/",
+      "accessed": "2026-12-10",
+      "medium": "film festival credits, director’s statement and directly inspected right gallery image",
+      "notes": "The artist describes why photocopy variation suits the subject."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.screenslate.com/articles/more-raw-better-glenn-barit-cleaners",
+      "accessed": "2026-12-10",
+      "medium": "first-person director interview and directly inspected lead image",
+      "notes": "Director discusses a proof and material variation; lead image observed."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.spot.ph/entertainment/movies-music-tv/84078/glenn-barit-cleaners-movie-a4362-20201031-lfrm",
+      "accessed": "2026-12-10",
+      "medium": "published firsthand process account plus production reporting",
+      "notes": "Describes digital edit followed by batches of paper frames that were hand highlighted."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Torino right gallery image includes figures and rows of desks set against bright nested yellow, violet and blue shapes, with larger areas of dark grain.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Screen Slate lead shows three grayscale figures with vivid orange details limited to clothing, hair or accessories.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The production account reports cutting the full feature digitally before batches of paper treatment; Barit explains the role of printing and highlighting variations.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A story-motivated accent can use physical imprecision while frame order must remain precise.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP",
+    "REF-JUNO-PAPER-ROUNDTRIP",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a short owned clip and review a sparse versus dense colour accent. Preserve untreated picture and a shot-to-frame map before the tactile pass.",
+  "limitations": [
+    "Two separately published visual samples only. No continuity, cadence, release footage or sound viewed. Avoid treating documented production estimates as measured frame counts."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

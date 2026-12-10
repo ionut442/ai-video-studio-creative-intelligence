@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-172",
+  "queue": [
+    {
+      "id": "Q-20261210-172-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CLEANERS-HAND-HIGHLIGHTED-PICTURE-ROUNDTRIP"
+      ],
+      "reason": "Only two static images inspected.",
+      "completionEvidence": "Authorized excerpt with exact source/version and separately sampled colour and cadence states."
+    },
+    {
+      "id": "Q-20261210-172-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP"
+      ],
+      "reason": "No original physical plates or conform.",
+      "completionEvidence": "Owned frame-ID map demonstrating correct reuse and rework after a trim and retime."
+    }
+  ]
+}
