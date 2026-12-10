@@ -23,7 +23,8 @@
       "Manual reversal makes digits or punctuation jump.",
       "Different font fallback moves the mask and breaks an accent."
     ],
-    "fallback": "Short fade or position change on a shaped text block; preserve a readable end state."
+    "fallback": "Short fade or position change on a shaped text block; preserve a readable end state.",
+    "groupOpacity": "Check fractional opacity and outline as well as readable hold. Apply fading to a shaped group; avoid separately fading the overlaps that happen to ensure the underlying connected script reads. Keep a live correct-copy equivalent when artwork must be unioned."
   },
   "sources": [
     {
@@ -59,7 +60,8 @@
   "relatedIds": [
     "REF-DESIGN-DOHA-BILINGUAL-IDENTITY",
     "TEC-MULTILINGUAL-TITLE-FIT",
-    "TEC-TYPE-MASK-REVEAL"
+    "TEC-TYPE-MASK-REVEAL",
+    "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Compare rendered frames with a shaping-aware static reference and a fluent reviewer’s reading, rather than testing only source strings.",
@@ -70,5 +72,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

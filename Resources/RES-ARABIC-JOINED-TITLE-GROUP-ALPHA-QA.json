@@ -1,0 +1,132 @@
+{
+  "id": "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA",
+  "recordType": "resource",
+  "title": "Test Arabic shaping and fade seams as separate failures",
+  "summary": "A three-font original fixture catches a purposely broken join even with identical right alignment. A separate generic overlap fixture shows how individually faded shapes produce a darker join than group opacity.",
+  "categories": [
+    "typography",
+    "motion design",
+    "quality control"
+  ],
+  "dimensions": [
+    "contextual joining",
+    "group transparency",
+    "stable mixed-script metrics"
+  ],
+  "knowledge": {
+    "shapingProof": {
+      "text": "مَكْتَب ٢٤",
+      "negative": "Insert U+200C after kāf and its sukun in this one fixture to deliberately break the join. Keep correct supplied native strings and any legitimate controls unchanged in production.",
+      "setup": "68 px, anchor right baseline (600,122), direction=rtl, language=ar; Pillow 13.0.0 RAQM 0.11.0. Compare 640×180 grayscale masks and advances.",
+      "baseNegativeAdvancePx": [
+        [
+          "Noto Naskh Arabic",
+          213.95,
+          227,
+          3131,
+          "8c67eaa2f0086872"
+        ],
+        [
+          "Noto Sans Arabic",
+          253.23,
+          276.36,
+          4665,
+          "504d7407d86875ac"
+        ],
+        [
+          "Noto Kufi Arabic",
+          252.42,
+          264.53,
+          4525,
+          "befb9d07506942ba"
+        ]
+      ],
+      "columns": [
+        "locally installed face",
+        "normal advance",
+        "broken join advance",
+        "different grayscale pixels",
+        "font file SHA-256 prefix"
+      ]
+    },
+    "overlapProof": {
+      "setup": "Two simple opaque rectangular masks overlap. Take their union before halving alpha, or halve alpha on each and source-over composite. This is general compositing math, not a measured Arabic glyph intersection.",
+      "sampleAlphaLeftOverlapRight": {
+        "group": [
+          127,
+          127,
+          127
+        ],
+        "separate": [
+          127,
+          191,
+          127
+        ]
+      }
+    },
+    "workflow": "Keep editable, correct text as the source. Shape once, and use an isolated group when fading. For outlines, verify the contour around the joined group or union in the target tool; inspect the result at fractional opacity and maximum stroke. Never edit joining controls to make a decorative treatment easier."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/alreq/",
+      "accessed": "2026-12-10",
+      "medium": "W3C layout requirements",
+      "notes": "Section 4.3.7 documents transparency, joining overlaps and external borders."
+    },
+    {
+      "id": "S2",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-10",
+      "medium": "official renderer documentation",
+      "notes": "Right-to-left shaping parameters; measurements came from original local raster generation."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.alpha_composite",
+      "accessed": "2026-12-10",
+      "medium": "official renderer documentation",
+      "notes": "Original generic alpha-over fixture compared grouped alpha with per-part layers."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "W3C describes how glyph-overlap joins can show through independent opacity or border styling and discusses grouping or unioning them.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The single intentional joining-control insertion changed advance by roughly 12–23 pixels and changed thousands of raster pixels across the three local font files, at the same right baseline.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "An original binary overlap stayed at alpha 127 when faded as a group, but the overlap rose to alpha 191 when the two parts faded independently.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-RTL-SHAPED-REVEAL",
+    "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
+    "TEC-DEVANAGARI-TITLE-SHAPE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Capture a middle-opacity and a full-opacity reference as well as a readable hold. Compare with native editorial text at the same right anchor, specifically checking connections, number order, marks, outline joins, visible spacing and any mask shift.",
+  "limitations": [
+    "Original Pillow shaping and generic overlap tests only; no real glyph-overlap compositing measured, no After Effects, browser or video delivery result and no native review.",
+    "Do not generalize width deltas to other fonts, locales or legitimate direction-control usage."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

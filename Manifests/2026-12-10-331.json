@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-331",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA",
+      "type": "resource",
+      "path": "Resources/RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-RTL-SHAPED-REVEAL",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-RTL-SHAPED-REVEAL.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-RTL-SHAPED-REVEAL"
+  ],
+  "queue": "Research-Queue/2026-12-10-331.json",
+  "schema": "Schemas/record.schema.json"
+}

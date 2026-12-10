@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-331",
+  "queue": [
+    {
+      "id": "Q-20261210-331-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA",
+        "TEC-RTL-SHAPED-REVEAL"
+      ],
+      "reason": "Synthetic local shaping and alpha controls verified; Studio and editorial/native review remain open.",
+      "completionEvidence": "At active software/font versions, compare live group, per-character mask/opacity and outline with a native-reviewed hold. Record actual middle-frame join contour and preserved copy."
+    }
+  ]
+}

@@ -1997,3 +1997,9 @@
 - Added 0 candidates and improved 1. Library total: 601 unique records.
 - Two original lossless encodes demonstrate when stretching the full frame loses the gesture that should stay readable.
 - [Batch manifest](Manifests/2026-12-10-330.json) · [Local validation queue](Research-Queue/2026-12-10-330.json)
+
+## CI-20261210-331 · 2026-12-10 · Measure Arabic shaping and group-opacity failure modes independently
+
+- Added 1 candidate and improved 1. Library total: 602 unique records.
+- Executed three font raster controls and a separate alpha-over proof, then added mid-fade QA to the linked RTL technique.
+- [Batch manifest](Manifests/2026-12-10-331.json) · [Local validation queue](Research-Queue/2026-12-10-331.json)
