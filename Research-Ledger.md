@@ -2129,3 +2129,9 @@
 - Added 1 candidate and improved 1. Library total: 631 unique records.
 - Firsthand Vietnamese filmmaking reference and a revised layered blocking workflow isolate two ways to earn closeness without a cut; a matched endpoint is a control, not a claim of equivalent perspective.
 - [Batch manifest](Manifests/2026-12-10-352.json) · [Local validation queue](Research-Queue/2026-12-10-352.json)
+
+## CI-20261210-353 · 2026-12-10 · Probe decoded surround channel identity independently of file metadata
+
+- Added 1 candidate and improved 1. Library total: 632 unique records.
+- An original valid-header FL/FC swap preserves all four probed stream metadata fields; per-channel decoded marker analysis identifies the two wrong lanes.
+- [Batch manifest](Manifests/2026-12-10-353.json) · [Local validation queue](Research-Queue/2026-12-10-353.json)

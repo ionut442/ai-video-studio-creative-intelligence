@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-353",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DELIVERY-QC-INTENT-FIXTURE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DELIVERY-QC-INTENT-FIXTURE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-DELIVERY-QC-INTENT-FIXTURE"
+  ],
+  "queue": "Research-Queue/2026-12-10-353.json",
+  "schema": "Schemas/record.schema.json"
+}

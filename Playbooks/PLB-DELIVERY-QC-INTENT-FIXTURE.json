@@ -16,7 +16,8 @@
       "Intentional fade to black",
       "Static legal or information card",
       "Unintended repeated action frames",
-      "A short lost audio region on one chosen channel"
+      "A short lost audio region on one chosen channel",
+      "A valid six-channel container with two intentionally exchanged channel markers, plus a correct sibling; both have identical metadata. Confirm the swapped channels are found from decoded signal without treating the debug ident as final delivery."
     ],
     "acceptance": [
       "Log both expected and spurious detections",
@@ -58,7 +59,8 @@
   "relatedIds": [
     "TEC-EXPORT-INTENT-VERSUS-DEFECT",
     "RES-FFMPEG-QC-EVENT-MARKERS",
-    "PLB-CAPTION-TWO-DELIVERABLES"
+    "PLB-CAPTION-TWO-DELIVERABLES",
+    "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Create a 20–30 second original test export and a labeled reference timeline; compare detector events and a manual review without altering the fixture.",
@@ -69,5 +71,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

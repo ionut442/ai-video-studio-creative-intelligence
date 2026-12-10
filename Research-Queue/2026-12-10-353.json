@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-353",
+  "queue": [
+    {
+      "id": "Q-20261210-353-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS",
+        "PLB-DELIVERY-QC-INTENT-FIXTURE"
+      ],
+      "reason": "Test identity through the target renderer's mapping/export with one positive and one valid-header/wrong-content control.",
+      "completionEvidence": "Retain decoded lane log, role map and actual device/player verdict; exclude routing fixtures from release."
+    }
+  ]
+}

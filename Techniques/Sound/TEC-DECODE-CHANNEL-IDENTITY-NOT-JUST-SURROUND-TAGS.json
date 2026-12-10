@@ -1,0 +1,75 @@
+{
+  "id": "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS",
+  "recordType": "technique",
+  "title": "Decode surround channel identity instead of trusting the wrapper",
+  "summary": "Two original six-channel WAV fixtures have identical 5.1 metadata, yet measured markers reveal that front left and front center payloads are swapped in one.",
+  "categories": [
+    "sound",
+    "delivery QC",
+    "implementation"
+  ],
+  "dimensions": [
+    "channel layout",
+    "stem identity",
+    "negative controls",
+    "decoded verification"
+  ],
+  "knowledge": {
+    "identity": "Channel count says how many streams/lanes are represented. Layout says how the decoder is expected to route those lanes. Neither alone proves the intended payload was assigned to the output lane.",
+    "fixture": "One second of 48 kHz 5.1 PCM float WAV, six concurrent original marker sines with amplitude 0.08. In FFmpeg native 5.1 order FL, FR, FC, LFE, BL, BR the marker frequencies are 211, 317, 503, 79, 701, 907 Hz. Negative fixture permutes FL and FC sample arrays before writing, preserving declared layout.",
+    "measured": "Both files report pcm_f32le, 48000 samples/s, 6 channels, 5.1. Raw decoded samples matched exactly. FFT max per channel reads 211,317,503,79,701,907 for control; 503,317,211,79,701,907 for the negative fixture, so only FL and FC fail identity.",
+    "decision": "Check destination's contract and channel names rather than assuming this order applies everywhere. Track labels, PCM-array lane mapping, channel ident and approved programme spot check separately. Put markers on a deliberately identified scratch render, never material delivered to viewers."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffmpeg-utils.html#Channel-Layout",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg utility documentation",
+      "notes": "Distinguishes FFmpeg 5.1 with back positions from 5.1(side); map labels deliberately."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "accessed": "2026-12-10",
+      "medium": "official inspection tool documentation",
+      "notes": "Both WAV files were measured independently; metadata is a necessary but insufficient check."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents different supported 5.1 layout names for back and side positions.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Two 48 kHz float PCM WAV files reported identical codec/rate/channel count/layout, but decoded markers revealed a deliberate FL/FC swap in the negative candidate.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve a routing witness in a non-delivery test file to catch mapping errors before checking actual programme in the target room/player.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DELIVERY-QC-INTENT-FIXTURE",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Route distinct scratch idents from named tracks through the same export settings to a separately named validation render. Verify expected declared layout, then decoded lane ident and LFE policy; test playback from the approved delivery file and prevent debug media from entering handoff.",
+  "limitations": [
+    "Original WAV and FFmpeg 7.1.6 test only; no Dolby/Atmos, distribution transcode, downmix, speaker playback or compliance testing.",
+    "Marker frequencies are fixture values, not destination requirements or recommendations for monitor calibration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
