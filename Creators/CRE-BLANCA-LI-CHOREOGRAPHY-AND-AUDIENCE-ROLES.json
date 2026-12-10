@@ -1,0 +1,103 @@
+{
+  "id": "CRE-BLANCA-LI-CHOREOGRAPHY-AND-AUDIENCE-ROLES",
+  "recordType": "creator",
+  "title": "Blanca Li: musical movement families and optional audience roles",
+  "summary": "A role-specific profile linking Li's account of assigning distinct instrument movements to a later work that adds audience participation without removing authored structure.",
+  "categories": [
+    "creator profile",
+    "choreography",
+    "moving image"
+  ],
+  "dimensions": [
+    "role boundaries",
+    "musical movement vocabulary",
+    "audience participation"
+  ],
+  "knowledge": {
+    "cases": [
+      {
+        "id": "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+        "test": "Could distinct groups still read at once without relying on colour?"
+      },
+      {
+        "id": "REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION",
+        "test": "Could two visitors follow the same emotional progression if only one opted to interact?"
+      }
+    ],
+    "productionBridge": "A movement vocabulary can serve sound structure, individual role recognition, or an invitation to act. Decide which effect you are asking of it before choosing the motion.",
+    "credit": "Keep direction, choreography, composition, performers and experience development as separately credited contributions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://compagnie.blancali.com/archives/daft-punk-around-the-world",
+      "accessed": "2026-12-10",
+      "medium": "company archive",
+      "notes": "Work and choreography credit for Around the World."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.elobservador.com.uy/nota/blanca-li-la-responsable-del-video-que-lanzo-a-la-fama-a-los-daft-punk-201372619570",
+      "accessed": "2026-12-10",
+      "medium": "firsthand choreographer interview",
+      "notes": "Describes differentiating instrument movement and authoring the choreography within the film brief."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.barbican.org.uk/digital-programmes/le-bal-de-paris",
+      "accessed": "2026-12-10",
+      "medium": "presenting venue with firsthand collaborators' statements",
+      "notes": "Li discusses audience role and contributions by separate collaborators."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.labiennale.org/en/dance/2022/dance-performances/blanca-li-le-bal-de-paris",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Credit breakdown for Le Bal de Paris."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Her company archives credit choreography for Gondry's music video; she also discusses choosing differentiated styles for musical parts.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The festival credits Li with conception, direction, libretto and choreography for Le Bal de Paris, and credits music, visual design and technical collaborators separately.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Translate movement into role or invitation only if the underlying signal remains decipherable without the same access to performance, audio or interaction.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION",
+    "REF-AROUND-THE-WORLD-INSTRUMENT-AS-MOVEMENT-VOCABULARY",
+    "TEC-CHOREOGRAPHY-FIRST-PASS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Write a short movement contract with its music parent, which role initiates, which gesture communicates that role, and static or nonparticipation equivalents. Test the most ambiguous interaction in 2D before raising production complexity.",
+  "limitations": [
+    "Selected public professional practice, not comprehensive and not based on personal contact or rehearsal access.",
+    "No exact movement, VR settings, soundtrack or costumes are reproduced."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

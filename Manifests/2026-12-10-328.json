@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-328",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "creator": 1
+  },
+  "records": [
+    {
+      "id": "REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION",
+      "type": "reference",
+      "path": "References/REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION.json",
+      "version": 1
+    },
+    {
+      "id": "CRE-BLANCA-LI-CHOREOGRAPHY-AND-AUDIENCE-ROLES",
+      "type": "creator",
+      "path": "Creators/CRE-BLANCA-LI-CHOREOGRAPHY-AND-AUDIENCE-ROLES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-328.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-328",
+  "queue": [
+    {
+      "id": "Q-20261210-328-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION",
+        "CRE-BLANCA-LI-CHOREOGRAPHY-AND-AUDIENCE-ROLES"
+      ],
+      "reason": "Venue account only; proposed original 2D tests not run.",
+      "completionEvidence": "Compare interaction/skip/timeout paths, verify all reach an equivalent key beat and retain an independent story route."
+    }
+  ]
+}

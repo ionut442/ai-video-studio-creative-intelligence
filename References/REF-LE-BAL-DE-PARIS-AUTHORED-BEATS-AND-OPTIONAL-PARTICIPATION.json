@@ -1,0 +1,78 @@
+{
+  "id": "REF-LE-BAL-DE-PARIS-AUTHORED-BEATS-AND-OPTIONAL-PARTICIPATION",
+  "recordType": "reference",
+  "title": "Le Bal de Paris: make participant freedom coexist with authored story beats",
+  "summary": "Venue and creator accounts distinguish a three-part story carried by professional dancers from optional audience movement within the experience.",
+  "categories": [
+    "choreography",
+    "interactive media",
+    "experience design"
+  ],
+  "dimensions": [
+    "optional participation",
+    "authored cue path",
+    "separable tour modules"
+  ],
+  "knowledge": {
+    "production": "Li describes authoring a scripted experience in which viewers may participate with live performers; the technical team describes a tourable, modular setup. Composer Tao Gutierrez describes songs carrying story and opening participation moments.",
+    "translation": "A conventional film has one viewer direction; an interaction-led version needs a stable invitation and a separate path that relays the same essential information without action.",
+    "proof": "Use a seated, offline 2D tabletop storyboard: invite a tap for an optional visual gesture, offer a visible skip, and test that timeout and action both rejoin the same labelled next beat. Do not copy headset tracking or collect any movement data."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.barbican.org.uk/digital-programmes/le-bal-de-paris",
+      "accessed": "2026-12-10",
+      "medium": "presenting venue with firsthand collaborators' statements",
+      "notes": "Contributors discuss costume, graphic space, music and separable touring modules."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.labiennale.org/en/dance/2022/dance-performances/blanca-li-le-bal-de-paris",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Documents the three ball scenes, story carried by performers and audience participation as choice."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Li and the programme describe audience members as participants in a narrative around scheduled scenes and live performers, with freedom to choose how they take part.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The composer distinguishes music as story information from opportunities for the public to dance; the technical team describes designing with touring repeatability in mind.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Plot the invitation, optional action and default route independently so accessibility or inaction does not become an editorial dead end.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "CRE-BLANCA-LI-CHOREOGRAPHY-AND-AUDIENCE-ROLES",
+    "REF-DATA-DREAMSCAPES-PARTICIPATION-TO-IDENTITY",
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Mock up three scripted cards, no public deployment. Test simple opt-in, skip and no-action paths, all with the same title and summary of the key beat. Document trigger, timeout and restart semantics and permit a noninteractive view.",
+  "limitations": [
+    "Production comments, no participation, audiovisual assessment, equipment guidance, audience performance data or system behavior observed.",
+    "Do not infer safety settings or reuse a venue's physical instructions or artwork."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

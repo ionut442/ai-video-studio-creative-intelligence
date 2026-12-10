@@ -1979,3 +1979,9 @@
 - Added 1 candidate and improved 1. Library total: 597 unique records.
 - Added the 1997 Rosas dance-film treatment from the company's archive, and a phase note for the choreography-first edit.
 - [Batch manifest](Manifests/2026-12-10-327.json) · [Local validation queue](Research-Queue/2026-12-10-327.json)
+
+## CI-20261210-328 · 2026-12-10 · Separate a choreographed story from the invitation to take part
+
+- Added 2 candidates and improved 0. Library total: 599 unique records.
+- Added a primary-source interactive performance case and credited profile linking music-video roles with audience agency.
+- [Batch manifest](Manifests/2026-12-10-328.json) · [Local validation queue](Research-Queue/2026-12-10-328.json)
