@@ -1,0 +1,84 @@
+{
+  "id": "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE",
+  "recordType": "reference",
+  "title": "Waru: continuous experience is not the same as a single source take",
+  "summary": "Eight viewpoints share a story-time frame and a real-time presentation rule. The producers separately disclose that most directors spliced takes when able to.",
+  "categories": [
+    "editing",
+    "production",
+    "narrative structure"
+  ],
+  "dimensions": [
+    "shared story clock",
+    "continuous presentation",
+    "take provenance"
+  ],
+  "knowledge": {
+    "distinction": "A story can preserve uninterrupted character time while editors join performance takes. Log story continuity separately from production continuity.",
+    "handoff": "Keep the duration or story-clock span common, name each chapter's allowed perspective, preserve source take identities, and note the purpose of each permitted seam.",
+    "context": "The film is authored by eight Māori women and the producers describe a specific shared purpose. Abstract the coordination rule, not the story or cultural practice."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tullstories.co.uk/films/waru/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand producers' notes, distributor-hosted",
+      "notes": "Kerry Warkia and Kiel McNaughton explain creative constraints and distinguish the intended effect from splicing takes."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nzfilm.co.nz/films/waru",
+      "accessed": "2026-12-10",
+      "medium": "official film listing",
+      "notes": "The New Zealand Film Commission describes the vignettes as presented in real time and credits the eight directors."
+    },
+    {
+      "id": "S3",
+      "url": "https://thespinoff.co.nz/atea/11-10-2017/the-women-of-waru-we-get-shit-done",
+      "accessed": "2026-12-10",
+      "medium": "firsthand participant interviews",
+      "notes": "Directors describe working from a Māori-led collective brief; publication's account specifies the shared timeframe."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Producers Kerry Warkia and Kiel McNaughton set a common duration and time of day, one shooting day per chapter and a single-shot goal; they report that most directors joined different takes when they had the option.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Film Commission describes the vignettes as presented as continuous shots in real time, which is not the same as documenting a single take.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The first-person interviews contextualize the brief as collective work led by Māori women, not a generic naturalism exercise.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER",
+    "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give three collaborators the same original, harmless shared event, such as a doors-open cue at a fictional exhibition. Each chapter follows one role in real time. If takes are joined, preserve source IDs, character timing and environmental audio boundaries in the handoff.",
+  "limitations": [
+    "Written evidence only; no splice was located in playback and no chapters are logged as physically uncut.",
+    "Do not reenact the film's subject matter or repurpose its cultural settings as validation material."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

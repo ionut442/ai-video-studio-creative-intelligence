@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-305",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE",
+      "type": "reference",
+      "path": "References/REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-305.json",
+  "schema": "Schemas/record.schema.json"
+}

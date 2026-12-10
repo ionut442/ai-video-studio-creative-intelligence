@@ -1,0 +1,95 @@
+{
+  "id": "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER",
+  "recordType": "technique",
+  "title": "Author parallel chapters with a shared story clock and distinct knowledge",
+  "summary": "Use a shared event ledger to prevent contradictory simultaneous chapters without forcing them to reveal the same information.",
+  "categories": [
+    "editing",
+    "story design",
+    "editorial handoff"
+  ],
+  "dimensions": [
+    "viewpoint knowledge",
+    "simultaneity",
+    "edit provenance"
+  ],
+  "knowledge": {
+    "eventLedger": {
+      "required": [
+        "id",
+        "story_frame",
+        "canonical_event",
+        "physically_visible_or_audible_to",
+        "reveal_policy",
+        "source_take_ids",
+        "sequence_in_out"
+      ],
+      "rule": "Do not confuse the event's canonical story frame with the playback time where it is revealed or with source timecode."
+    },
+    "procedure": [
+      "Lock two independent anchors: an event onset and its later outcome. Give each chapter a short action only its perspective can see.",
+      "Evaluate each viewpoint's timed reveals. A muffled/offscreen cue can signal simultaneity without identifying the cause; record that narrower knowledge explicitly.",
+      "Maintain intended omission separately from missing coverage. Reject reordered anchors and duplicated reveals that add no new access or stakes.",
+      "Keep splice notes in the provenance ledger without styling every splice as a visible time break."
+    ],
+    "fixture": "At 24 fps, a 12-second story window contains a cue at frame 72 and a door opening at frame 192. Room A sees what triggers the cue, room B hears a tone but sees the opening later, and room C sees neither trigger nor door but moves in response to a partner. Export each view, then show two alternate orders to a fresh viewer."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tullstories.co.uk/films/waru/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand producers' notes, distributor-hosted",
+      "notes": "Kerry Warkia and Kiel McNaughton explain creative constraints and distinguish the intended effect from splicing takes."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nzfilm.co.nz/films/waru",
+      "accessed": "2026-12-10",
+      "medium": "official film listing",
+      "notes": "The New Zealand Film Commission describes the vignettes as presented in real time and credits the eight directors."
+    },
+    {
+      "id": "S3",
+      "url": "https://filmfestivaltoday.com/interviews/interview-with-directors-of-vai",
+      "accessed": "2026-12-10",
+      "medium": "firsthand filmmaker interviews",
+      "notes": "Companion anthology case for comparing shared production rules with varying chapter continuity."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Waru establishes a coordinated story-time and duration constraint; its producers document separate take provenance.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A common event ledger can prevent accidental contradictions while allowing varying character knowledge and deliberate withholding.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE",
+    "REF-VAI-SHARED-MOTIF-LOCAL-CONTINUITY",
+    "TEC-PARALLEL-PROCESS-ARRIVAL-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a spreadsheet or JSON array of events and chapter mappings. Add a check for duplicate IDs, monotonic story frames inside each continuous chapter, consistent story timing for repeated anchors, and valid source IDs. Then ask viewers separately when events happened and what each perspective could know.",
+  "limitations": [
+    "Proposed production method, not the filmmakers' documented post workflow.",
+    "The fictional test is unrendered and unreviewed. A consistent ledger does not prove that simultaneous events read clearly."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

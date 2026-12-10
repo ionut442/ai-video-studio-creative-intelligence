@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-305",
+  "queue": [
+    {
+      "id": "Q-20261210-305-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE"
+      ],
+      "reason": "Producer notes confirm splicing in aggregate, not which shots or sessions anchored each chapter.",
+      "completionEvidence": "Log only publicly authorized viewed chapter boundaries, and do not infer hidden seams from continuity."
+    },
+    {
+      "id": "Q-20261210-305-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WARU-REAL-TIME-PRESENTATION-AND-TAKE-PROVENANCE",
+        "TEC-SHARED-STORY-CLOCK-AND-VIEWPOINT-LEDGER"
+      ],
+      "reason": "Original three-view fixture is specified but unrendered.",
+      "completionEvidence": "Three sequential views, alternate chapter order, shared frame ledger and an unprimed viewer's account of timing and individual knowledge."
+    }
+  ]
+}

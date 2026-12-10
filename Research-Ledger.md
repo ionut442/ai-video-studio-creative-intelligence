@@ -1841,3 +1841,9 @@
 - Added 1 candidate and improved 1. Library total: 572 unique records.
 - Measured two original colour-transition fixtures and linked the exact craft distinction to the Pasifika overview/stage case.
 - [Batch manifest](Manifests/2026-12-10-304.json) · [Local validation queue](Research-Queue/2026-12-10-304.json)
+
+## CI-20261210-305 · 2026-12-10 · Separate a shared story clock from take provenance
+
+- Added 2 candidates and improved 0. Library total: 574 unique records.
+- Firsthand Waru producers' notes qualify the single-shot premise; a linked original exercise makes concurrent viewpoint knowledge and source takes separately reviewable.
+- [Batch manifest](Manifests/2026-12-10-305.json) · [Local validation queue](Research-Queue/2026-12-10-305.json)
