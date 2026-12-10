@@ -1,0 +1,63 @@
+{
+  "id": "REF-GAPMINDER-TIME-TRAILS",
+  "recordType": "reference",
+  "title": "Gapminder: let time drive the position of a familiar mark",
+  "summary": "Historical change uses an explicit time control while the entity can remain recognizable and leave a trail.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "trend",
+    "time",
+    "bubble chart"
+  ],
+  "knowledge": {
+    "publisher": "Gapminder",
+    "presenter": "Hans Rosling",
+    "trackedMeasures": [
+      "life expectancy",
+      "income per person"
+    ],
+    "interaction": "Official guide documents selecting countries and enabling trails; this is not a claim that the same controls appear in the named film."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.gapminder.org/videos/200-years-that-changed-the-world/",
+      "medium": "publisher video page text",
+      "notes": "Description of the historical visualization and indicators; not playback.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tools-stage.gapminder.org/assets/guide.pdf#page=1",
+      "medium": "official guide text",
+      "notes": "Play, selected country trails, time slider and editable axes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Gapminder describes its video as showing historical development in income per person and life expectancy. Its tools guide separately documents play, time and selected-country trails.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-MOTION-TIME-OR-METHOD"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Choose two named entities before a crossing or separation; keep their labels and units stable and leave a trace or an end comparison.",
+  "limitations": [
+    "Guide and video description only; no actual sequence playback or screenshot pixels inspected."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

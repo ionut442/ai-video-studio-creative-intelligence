@@ -221,3 +221,9 @@
 - Added 3 candidates and improved 0. Library total: 149 unique records.
 - Compares two documented uses and adds an edge-safe finishing test. Source text only; local render and playback queued.
 - [Batch manifest](Manifests/2026-12-10-34.json) · [Local validation queue](Research-Queue/2026-12-10-34.json)
+
+## CI-20261210-35 · 2026-12-10 · Data motion: changing world versus changing method
+
+- Added 3 candidates and improved 0. Library total: 152 unique records.
+- Contrasts historical time with an analytical operation and adds a static comparison gate grounded in visualization research. No playback or local test executed.
+- [Batch manifest](Manifests/2026-12-10-35.json) · [Local validation queue](Research-Queue/2026-12-10-35.json)

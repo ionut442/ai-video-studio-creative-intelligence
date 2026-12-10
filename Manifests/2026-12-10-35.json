@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-35",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-GAPMINDER-TIME-TRAILS",
+      "type": "reference",
+      "path": "References/REF-GAPMINDER-TIME-TRAILS.json",
+      "version": 1
+    },
+    {
+      "id": "RES-DATAMATIONS-PIPELINE-EXPLANATION",
+      "type": "resource",
+      "path": "Resources/RES-DATAMATIONS-PIPELINE-EXPLANATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DATA-MOTION-TIME-OR-METHOD",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DATA-MOTION-TIME-OR-METHOD.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-35.json",
+  "schema": "Schemas/record.schema.json"
+}

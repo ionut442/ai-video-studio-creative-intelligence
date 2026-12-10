@@ -1,0 +1,87 @@
+{
+  "id": "TEC-DATA-MOTION-TIME-OR-METHOD",
+  "recordType": "technique",
+  "title": "Data motion: distinguish passing time from processing data",
+  "summary": "Use different cues for a changing measurement date, an analytical operation and a reveal that only serves the edit.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "data lineage",
+    "clarity",
+    "annotation"
+  ],
+  "knowledge": {
+    "stateContract": [
+      "Time: visible date, units and mark identity.",
+      "Method: visible operation, cohort/filter, denominator and evidence snapshot.",
+      "Editorial emphasis: no apparent data-state change if values are unchanged."
+    ],
+    "variants": [
+      "Motion: prime a single comparison, play it once, hold a trace.",
+      "Comparison: fixed axes and aligned static small multiples.",
+      "Method: stage only consequential operations; hold the result and show the denominator."
+    ],
+    "acceptance": [
+      "First-view test asks what changed, why, and at what date or operation.",
+      "Recheck absent, tied and nearly crossing series at phone size.",
+      "If animation obscures an exact answer, retain a persistent comparison frame."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tools-stage.gapminder.org/assets/guide.pdf#page=1",
+      "medium": "official guide text",
+      "notes": "Play, selected country trails, time slider and editable axes.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.microsoft.com/en-us/research/publication/datamations-animated-explanations-of-data-analysis-pipelines/",
+      "medium": "research publication abstract",
+      "notes": "Defines pipeline animation and the two reported experiments.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tvcg2008-trendvis.pdf#page=1",
+      "medium": "research article text",
+      "notes": "Abstract comparing motion, overlaid traces and small multiples for trend tasks.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Under the conditions of Robertson and colleagues’ study, static formats were faster for analytical trend tasks and small multiples were more accurate.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Ask separately whether a chart explains a phenomenon or the way its numbers were assembled. Mixing these without distinct labels can turn a filter operation into an apparent change in the world.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-GAPMINDER-TIME-TRAILS",
+    "RES-DATAMATIONS-PIPELINE-EXPLANATION",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Build a short original clip with a real time change followed by a filter operation. Compare with a static frame and require first-time reviewers to identify both transitions separately.",
+  "limitations": [
+    "No render or direct visual comparison performed; study result is not a universal mandate."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

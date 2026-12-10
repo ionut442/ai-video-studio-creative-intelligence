@@ -1,0 +1,56 @@
+{
+  "id": "RES-DATAMATIONS-PIPELINE-EXPLANATION",
+  "recordType": "resource",
+  "title": "Datamations: animate the method rather than the outcome",
+  "summary": "An animation explains the sequence of analytical operations that generates a table or plot.",
+  "categories": [
+    "motion design",
+    "infographics"
+  ],
+  "dimensions": [
+    "method",
+    "aggregation",
+    "evidence"
+  ],
+  "knowledge": {
+    "authors": [
+      "Xiaoying Pu",
+      "Sean Kross",
+      "Jake Hofman",
+      "Daniel G. Goldstein"
+    ],
+    "borrowableIdea": "Visualize salient data processing steps rather than morphing directly to the final chart.",
+    "originalFixture": "Show which rows are included, group by segment, then aggregate and reveal the denominator."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.microsoft.com/en-us/research/publication/datamations-animated-explanations-of-data-analysis-pipelines/",
+      "medium": "research publication abstract",
+      "notes": "Defines pipeline animation and the two reported experiments.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The authors describe animated explanations of analysis steps and two experiments comparing them with end-result plots or tables.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-MOTION-TIME-OR-METHOD"
+  ],
+  "licensing": "Public source links and original analysis only. Third-party media and assets remain subject to the rights holders.",
+  "implementation": "Use public synthetic rows to storyboard one surprising weighted result. Keep the operation name and sample count observable; do not copy third-party code.",
+  "limitations": [
+    "No implementation or experimental effect size verified in this record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

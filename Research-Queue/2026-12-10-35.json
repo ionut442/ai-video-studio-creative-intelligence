@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-35",
+  "queue": [
+    {
+      "id": "Q-20261210-35-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GAPMINDER-TIME-TRAILS"
+      ],
+      "reason": "Inspect historical trend staging in authorized playback.",
+      "completionEvidence": "Exact edition/locators and directly observed cue timing."
+    },
+    {
+      "id": "Q-20261210-35-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DATA-MOTION-TIME-OR-METHOD",
+        "RES-DATAMATIONS-PIPELINE-EXPLANATION"
+      ],
+      "reason": "Compare time, method and static versions with synthetic source data.",
+      "completionEvidence": "Rendered variants and recorded first-view answers, including denominator."
+    }
+  ]
+}
