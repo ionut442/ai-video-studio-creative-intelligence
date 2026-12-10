@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-61",
+  "queue": [
+    {
+      "id": "Q-20261210-61-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LUMA-PASS-RGB-GAMUT-FAIL",
+        "RES-EBU-R103-LEVEL-TRIPWIRE",
+        "TEC-REIMPORT-LEVELS-BEFORE-LOOK"
+      ],
+      "reason": "Range mismatches and true channel excursions can resemble each other in playback.",
+      "completionEvidence": "Declared range and matrix, four handoff snapshots, intentional mismatch comparison, luma-vs-RGB event, and verified corrected render."
+    }
+  ]
+}

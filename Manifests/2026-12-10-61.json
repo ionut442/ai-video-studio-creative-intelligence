@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-61",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 2,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "TEC-LUMA-PASS-RGB-GAMUT-FAIL",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-LUMA-PASS-RGB-GAMUT-FAIL.json",
+      "version": 1
+    },
+    {
+      "id": "RES-EBU-R103-LEVEL-TRIPWIRE",
+      "type": "resource",
+      "path": "Resources/RES-EBU-R103-LEVEL-TRIPWIRE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REIMPORT-LEVELS-BEFORE-LOOK",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-REIMPORT-LEVELS-BEFORE-LOOK.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-61.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "TEC-LUMA-PASS-RGB-GAMUT-FAIL",
+  "recordType": "technique",
+  "title": "A clean luma waveform does not clear RGB gamut",
+  "summary": "Check the finished encode for derived channel excursions and identify whether a concentrated color or a range/configuration error is at fault.",
+  "categories": [
+    "colour",
+    "broadcast delivery",
+    "quality control"
+  ],
+  "dimensions": [
+    "RGB gamut",
+    "encoded levels",
+    "signal monitoring"
+  ],
+  "knowledge": {
+    "testInputs": [
+      "brand saturated flat field plus fine graphic edge",
+      "colored highlight",
+      "neutral ramp"
+    ],
+    "decisionOrder": [
+      "confirm delivery matrix and range",
+      "inspect luma and derived RGB separately",
+      "isolate shot, graphic, or scaling stage",
+      "correct at the smallest responsible stage"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/docs/r/r103.pdf",
+      "medium": "EBU R 103 v3.0 PDF text",
+      "notes": "Annex 1: nominal, preferred and total ranges; limits on RGB components and Y; filtering.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "R 103 describes valid-looking component combinations that can produce RGB excursions after matrix conversion and addresses both Y and RGB limits.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "If only saturated graphics trip derived RGB while the neutral ramp passes, inspect the graphic path before moving global black or white.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-EBU-R103-LEVEL-TRIPWIRE",
+    "TEC-REIMPORT-LEVELS-BEFORE-LOOK",
+    "RES-ACES-RGC-REVIEW"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Reimport the final deliverable using its documented range and matrix. Save scope setup and event frame numbers; compare isolated plate and overlay. Try the smallest gamut correction that preserves hue separation and detail, then re-encode and repeat.",
+  "limitations": [
+    "Apply the broadcaster's specified thresholds and measurement settings, not a generic web rule.",
+    "Delivery compliance is not the same step as working-space gamut compression.",
+    "No scope or decode tool was run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

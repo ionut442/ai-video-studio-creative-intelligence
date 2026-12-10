@@ -1,0 +1,71 @@
+{
+  "id": "RES-EBU-R103-LEVEL-TRIPWIRE",
+  "recordType": "resource",
+  "title": "EBU R 103 test chart for level handling",
+  "summary": "An independently authored chart is a repeatable reference for finding clipping or remapping at a handoff, not a program-material approval test.",
+  "categories": [
+    "colour",
+    "signal verification",
+    "implementation"
+  ],
+  "dimensions": [
+    "sub-black and super-white",
+    "test chart",
+    "roundtrip"
+  ],
+  "knowledge": {
+    "author": "Thomas Berglund, NRK; published by EBU.",
+    "components": [
+      "EBU page describing the test",
+      "QuickTime example and DCTL generation option identified by publisher"
+    ],
+    "sequence": "Establish expected values and rendition first. Route a permitted known fixture through one stage at a time and inspect the first changed boundary."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/publications/testmaterial/r103_1080p25_qt_v210",
+      "medium": "EBU test resource instructions",
+      "notes": "Purpose of the NRK chart: test sub-black and super-white handling, especially in live workflows.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/docs/r/r103.pdf",
+      "medium": "EBU R 103 v3.0 PDF text",
+      "notes": "Annex 1: nominal, preferred and total ranges; limits on RGB components and Y; filtering.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "EBU distinguishes the chart's handling test from the expectation that prerecorded and graded material follow nominal limits closely.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A handoff may correctly retain the chart stress values while its downstream programme policy still rejects similar excursions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LUMA-PASS-RGB-GAMUT-FAIL",
+    "TEC-REIMPORT-LEVELS-BEFORE-LOOK",
+    "PLB-DELIVERY-QC-INTENT-FIXTURE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the published rendered reference only if local use and rights permit, or use an internally generated equivalent with declared sample values. Keep the fixture version, levels interpretation and monitored stage in the QC record. No need to install or execute third-party code for the reference test.",
+  "limitations": [
+    "No chart was downloaded or executed.",
+    "Rights for redistribution or bundling of code or media are not established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

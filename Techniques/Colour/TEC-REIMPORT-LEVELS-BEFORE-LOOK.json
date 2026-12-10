@@ -1,0 +1,79 @@
+{
+  "id": "TEC-REIMPORT-LEVELS-BEFORE-LOOK",
+  "recordType": "technique",
+  "title": "Roundtrip the level setting before changing the grade",
+  "summary": "Separate a file or monitoring range mismatch from a genuinely lifted or crushed creative grade by tracing a neutral ramp at each handoff.",
+  "categories": [
+    "colour",
+    "finishing",
+    "quality control"
+  ],
+  "dimensions": [
+    "narrow and full range",
+    "metadata interpretation",
+    "monitoring chain"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "code values in file",
+      "declared or inferred range used by decoder",
+      "scope reference setup",
+      "display input interpretation"
+    ],
+    "control": "Keep one known narrow-range reference and independently record the expected interpretation at each stage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/publications/r103cs",
+      "medium": "EBU explainer landing page",
+      "notes": "Credits Thomas Berglund and records changes to the illustrated signal-range handout.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/docs/other/r103cs.pdf",
+      "medium": "EBU explainer PDF text",
+      "notes": "Compares matching and mismatched signal interpretation along the source, post, SDI and display chain.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://tech.ebu.ch/docs/r/r103.pdf",
+      "medium": "EBU R 103 v3.0 PDF text",
+      "notes": "Annex 1: nominal, preferred and total ranges; limits on RGB components and Y; filtering.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The EBU explainer distinguishes source file levels, post-processing reference and display input in its matched and mismatched examples.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use the earliest stage where the measured values diverge rather than compensating in the final grade; then check whether the signal path or metadata carried the wrong assumption.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LUMA-PASS-RGB-GAMUT-FAIL",
+    "RES-EBU-R103-LEVEL-TRIPWIRE",
+    "RES-FFMPEG-QC-EVENT-MARKERS"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Compare source, timeline, encoded reread and output monitor using a neutral ramp with documented references. Rerun after changing only the range interpretation or setting at the proposed fault. Confirm both endpoints and mid-grays; make no compensating grade until the path is consistent.",
+  "limitations": [
+    "PDF text was inspected; examples were not measured or viewed as playback.",
+    "File-full and SDI full should not be assumed interchangeable."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

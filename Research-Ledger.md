@@ -377,3 +377,9 @@
 - Added 3 candidates and improved 0. Library total: 220 unique records.
 - Compared one published Broadgate process diagram and one Hebbia Block still, with maker process text; queued playback and an original state-pair test. Next: finishing and underrepresented craft references.
 - [Batch manifest](Manifests/2026-12-10-60.json) · [Local validation queue](Research-Queue/2026-12-10-60.json)
+
+## CI-20261210-61 · 2026-12-10 · Video range, RGB gamut and the neutral-ramp tripwire
+
+- Added 3 candidates and improved 0. Library total: 223 unique records.
+- Read EBU recommendation and test resources; separated signal handling, range interpretation and localized gamut correction. No chart execution or measurements. Next: rotate to camera and typography evidence.
+- [Batch manifest](Manifests/2026-12-10-61.json) · [Local validation queue](Research-Queue/2026-12-10-61.json)
