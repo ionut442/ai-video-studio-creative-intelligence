@@ -20,7 +20,8 @@
       "Lime/gray-green diagonal gallery image; dark spaced series name at the right of the lime field above the diagonal.",
       "Pale/orange diagonal gallery image immediately before the single-composition pull quote; dark prominent row on the orange side and still-multicolour shapes in the row above."
     ],
-    "design": "Track identity and information separately. The design keeps the grid as a recognisable setting while changing which message the contrast directs the audience to read. Pentagram also describes adapting the language to locator cards."
+    "design": "Track identity and information separately. The design keeps the grid as a recognisable setting while changing which message the contrast directs the audience to read. Pentagram also describes adapting the language to locator cards.",
+    "variantChoice": "If there is no semantic reason to conceal part of a field, use the same typographic grammar without concealment. The linked selective-reading style compares optional windows and small filled mark alternatives."
   },
   "sources": [
     {
@@ -56,7 +57,8 @@
   ],
   "relatedIds": [
     "TEC-FILTERED-GRID-READ-STATE",
-    "TEC-RTL-SHAPED-REVEAL"
+    "TEC-RTL-SHAPED-REVEAL",
+    "STY-SELECTIVE-READING-IDENTITY"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
   "implementation": "Use separate isolated studies for the low-contrast field and the fully legible phrase. Retain the same spatial grammar across title and functional locator, but prefer a clean locator if wayfinding is at risk.",
@@ -67,5 +69,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

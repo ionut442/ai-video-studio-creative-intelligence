@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-155",
+  "updated": "2026-12-10",
+  "counts": {
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "STY-SELECTIVE-READING-IDENTITY",
+      "type": "style",
+      "path": "Styles/STY-SELECTIVE-READING-IDENTITY.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BAIT-LAYERED-TITLE-VISIBILITY",
+      "type": "reference",
+      "path": "References/REF-BAIT-LAYERED-TITLE-VISIBILITY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-BAIT-LAYERED-TITLE-VISIBILITY"
+  ],
+  "queue": "Research-Queue/2026-12-10-155.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "STY-SELECTIVE-READING-IDENTITY",
+  "recordType": "style",
+  "title": "Selective-reading identity",
+  "summary": "Variants retain a recognizable layout or signal while exposing only the material appropriate to the moment. The audience never has to decode the treatment to obtain essential information.",
+  "categories": [
+    "motion identity",
+    "title design",
+    "editorial typography"
+  ],
+  "dimensions": [
+    "readable hierarchy",
+    "negative space",
+    "semantic reveal",
+    "format variation"
+  ],
+  "knowledge": {
+    "invariants": [
+      "One unchanging reference: position/spacing, glyph family or familiar silhouette.",
+      "Explicit read states: choose when identity, functional information and decorative material each has priority. Keep audience-critical copy available independent of color, masking or timing.",
+      "Use selectivity when the idea involves layers of meaning, points of view or alternate contexts. Avoid it as decoration for urgent prompts or when localization variants cannot preserve readable alternatives."
+    ],
+    "variants": [
+      {
+        "kind": "Select a message in place",
+        "example": "Bait places multiple messages in one field. Use contrasting legibility to redirect attention without moving the whole layout."
+      },
+      {
+        "kind": "Select material behind a separate label",
+        "example": "Criterion’s Parasite sleeve uses a physical code/shape layer while a separate title remains plainly visible. This is a static physical analogy."
+      },
+      {
+        "kind": "Swap the cue’s role according to scale",
+        "example": "The Scene uses a recognizable triangular cue both as wordmark interruption and a filled marker. The observed gallery states are not motion evidence."
+      }
+    ],
+    "designContract": "Name each role in a small content matrix: stable identity, required line, optional discovery, fallback. At smallest placement a decorative state may disappear; required information cannot.",
+    "failure": "If multiple hidden messages are equally legible, the reveal looks like noise. If no stable layer survives, viewers read it as an unintended rebrand."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pentagram.com/work/bait",
+      "accessed": "2026-12-10",
+      "medium": "first-party motion case study",
+      "notes": "Shared grid, selective visibility and extension to location identifiers."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.dannyrutledge.com/parasite",
+      "accessed": "2026-12-10",
+      "medium": "maker portfolio for physical packaging",
+      "notes": "Die-cut slip mechanism and theme; static cross-medium comparison."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.pentagram.com/work/the-scene/story",
+      "accessed": "2026-12-10",
+      "medium": "first-party brand identity design case",
+      "notes": "Negative-space shape, window and standalone marker roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Three case studies document geometrical continuity while changing what is exposed or how it functions.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "This collection defines a new selection principle, not the studios’ own taxonomy. Compare by what is allowed to be optional at each placement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BAIT-LAYERED-TITLE-VISIBILITY",
+    "REF-PARASITE-CRITERION-CODED-APERTURES",
+    "REF-THE-SCENE-TRIANGLE-IDENTITY",
+    "STY-GRID-CONSTRAINED-IDENTITY",
+    "TEC-FILTERED-GRID-READ-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use one owned brief to test three end states: full-screen title, functional locator and compact marker. Test contrast, line length and whether a first-viewer identifies the owner and any required line before exploring motion.",
+  "limitations": [
+    "Original synthesis of two motion/identity cases and one still package. No local application or release timing verified. Do not copy marks, lettering or decorative codes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

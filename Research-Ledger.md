@@ -941,3 +941,9 @@
 - Added 2 candidates and improved 0. Library total: 369 unique records.
 - Used Caroline Leaf’s archived transcript and the NFB’s own guide, preserving the distinction between described transitions and unobserved timing.
 - [Batch manifest](Manifests/2026-12-10-154.json) · [Local validation queue](Research-Queue/2026-12-10-154.json)
+
+## CI-20261210-155 · 2026-12-10 · Selective-reading identity: compare three different ways to expose meaning
+
+- Added 1 candidates and improved 1. Library total: 370 unique records.
+- Synthesized three separately evidenced cases into an original style and connected the Bait reference to the comparison. No new audiovisual claims.
+- [Batch manifest](Manifests/2026-12-10-155.json) · [Local validation queue](Research-Queue/2026-12-10-155.json)
