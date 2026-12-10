@@ -1,0 +1,97 @@
+{
+  "id": "REF-TOROS-NEZA-ANIMATED-RECOLLECTION-VERSUS-ARCHIVE",
+  "recordType": "reference",
+  "title": "Toros Neza: photograph what survives and illustrate what was recalled",
+  "summary": "Long Summer Days used an original animated register for recollections of the Mexican football team where off-field archive was missing. Keep recollection and newly authored pictures distinguishable from original visual evidence.",
+  "categories": [
+    "Motion-Design",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "sports documentary",
+    "memory reconstruction",
+    "mixed evidence"
+  ],
+  "knowledge": {
+    "documented": "The motion team reports recreating anecdotal material guided by protagonists’ voices where off-field archive was unavailable. The project lists Mar Post and The Lift separately, so motion reconstruction should not receive all editorial or camera credit.",
+    "visualScope": "The public Styleframes & Animation gallery includes several separate illustrated boards. Sampled files 5-scaled.jpg, 12-1.jpg and 19.jpg are not verified as consecutive frames or part of the final placement.",
+    "placementTest": "Keep one true-in-project action cue and one consciously invented expressive detail. Ask viewers what they believe is captured event footage rather than whether the illustration seems believable."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://longsummerdays.com/projects/toros-neza-a-reflection-of-mexican-football/",
+      "accessed": "2026-12-10",
+      "medium": "motion makers’ case and sample gallery",
+      "notes": "Documents the premise, credited collaboration and public styleframes."
+    },
+    {
+      "id": "S2",
+      "url": "https://longsummerdays.com/wp-content/uploads/2026/01/5-scaled.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "First sampled board."
+    },
+    {
+      "id": "S3",
+      "url": "https://longsummerdays.com/wp-content/uploads/2026/01/12-1.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "Second sampled board."
+    },
+    {
+      "id": "S4",
+      "url": "https://longsummerdays.com/wp-content/uploads/2026/01/19.jpg",
+      "accessed": "2026-12-10",
+      "medium": "public studio sample board",
+      "notes": "Third sampled board."
+    },
+    {
+      "id": "S5",
+      "url": "https://corporate.televisaunivision.com/press/2026/01/09/toros-neza-the-docuseries-that-chronicles-the-rebel-team-of-the-1990s-premieres-today-on-vix/",
+      "accessed": "2026-12-10",
+      "medium": "platform press release",
+      "notes": "Confirms launch and publisher explains premium-series access."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The motion studio describes protagonist-led recreation where original off-field footage did not exist in the project archive.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three distinct illustrated gallery boards were visible, each a separate sample rather than a verified shot sequence.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Show and disclose a change in evidence register when the narration advances an event not present in the image archive.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "REF-WHEN-WOMEN-SPEAK-THREE-EDITORIAL-ROLES",
+    "PLB-STAKEHOLDER-REVIEW-ARCHIVE-ORIENTATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Interview a consenting collaborator about a fictional or approved amateur event. Build a side-by-side counterexample: period-looking reconstruction versus clearly illustrated recollection. Check silent excerpt, full narration and portrait recrop for evidence confusion, and retain only claims supported in the exact cut.",
+  "limitations": [
+    "Public studio stills, not the premium docuseries; no playback, timing, choreography or final shot order asserted.",
+    "No asset or performance rights conferred and no archival style should imply evidence that does not exist."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

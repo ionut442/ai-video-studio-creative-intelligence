@@ -1265,3 +1265,9 @@
 - Added 2 candidates and improved 0. Library total: 451 unique records.
 - Read the studio’s primary case and three public sample boards, distinguished launch-era scope, and designed a shuffled-role comparison.
 - [Batch manifest](Manifests/2026-12-10-208.json) · [Local validation queue](Research-Queue/2026-12-10-208.json)
+
+## CI-20261210-209 · 2026-12-10 · Toros Neza: protect the difference between archive and animated recollection
+
+- Added 1 candidate and improved 1. Library total: 452 unique records.
+- Added a Mexican sports reference from three public studio boards, improved archive-role provenance checks, and catalogued Long Summer Days. Premium episodes not accessed.
+- [Batch manifest](Manifests/2026-12-10-209.json) · [Local validation queue](Research-Queue/2026-12-10-209.json)

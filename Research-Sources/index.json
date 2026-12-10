@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 41,
+  "total": 42,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1439,6 +1439,44 @@
         "https://www.rdvs.studio/about.html",
         "https://www.rdvs.studio/archive.html",
         "https://www.rdvs.studio/elo-tv.html"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "long-summer-days-mexico-motion",
+      "name": "Long Summer Days studio cases",
+      "url": "https://longsummerdays.com/",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Mexican motion graphics",
+        "sports documentary",
+        "2D animation",
+        "illustration"
+      ],
+      "contentCategories": "Public maker portfolio, project cases, contributor credits and still boards.",
+      "searchAndFilters": "Browse site and named project pages; no search interface or API verified.",
+      "productionCredits": "Use project-specific credit roles, including art, illustration, motion, cleanup and partner production.",
+      "writtenEvidence": "Reviewed official home, design, about and Toros Neza case pages.",
+      "visualEvidence": "Three public Toros Neza illustrated boards sampled individually.",
+      "audiovisualEvidence": "No playback; the publisher identifies the docuseries as premium.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio catalogue API found in targeted public search."
+      },
+      "access": "Case pages and stills public. No account, payment or restricted-episode access used.",
+      "licensing": "Copyright notice checked for the demo reel; no blanket asset-reuse license documented. Link only.",
+      "researchValue": "Find original studio credit and styleframe evidence for Latin American sports, branding and motion work.",
+      "limitations": "Case boards are not a proxy for final released edits or audiovisual timing.",
+      "evidenceUrls": [
+        "https://longsummerdays.com/",
+        "https://longsummerdays.com/design/",
+        "https://longsummerdays.com/about/",
+        "https://longsummerdays.com/projects/toros-neza-a-reflection-of-mexican-football/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-209",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-TOROS-NEZA-ANIMATED-RECOLLECTION-VERSUS-ARCHIVE",
+      "type": "reference",
+      "path": "References/REF-TOROS-NEZA-ANIMATED-RECOLLECTION-VERSUS-ARCHIVE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ARCHIVE-CUTAWAY-ROLE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-ARCHIVE-CUTAWAY-ROLE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-ARCHIVE-CUTAWAY-ROLE"
+  ],
+  "queue": "Research-Queue/2026-12-10-209.json",
+  "schema": "Schemas/record.schema.json"
+}

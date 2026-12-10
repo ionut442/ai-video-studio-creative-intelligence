@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-209",
+  "queue": [
+    {
+      "id": "Q-20261210-209-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TOROS-NEZA-ANIMATED-RECOLLECTION-VERSUS-ARCHIVE",
+        "TEC-ARCHIVE-CUTAWAY-ROLE"
+      ],
+      "reason": "Check that animated recollection remains distinguishable after recutting.",
+      "completionEvidence": "Approved fictional clip, source-detail map, derivative label proof and viewer attribution notes."
+    }
+  ]
+}
