@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-183",
+  "queue": [
+    {
+      "id": "Q-20261210-183-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT"
+      ],
+      "reason": "No standalone blur or read test rendered.",
+      "completionEvidence": "Sharp and three temporal placement variants measured against the same contact and legibility markers."
+    }
+  ]
+}

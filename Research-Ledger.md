@@ -1109,3 +1109,9 @@
 - Added 2 candidates and improved 0. Library total: 410 unique records.
 - Compared two published pictures and the director’s firsthand sound account; added an original counterpoint exercise and a world-cinema discovery source.
 - [Batch manifest](Manifests/2026-12-10-182.json) · [Local validation queue](Research-Queue/2026-12-10-182.json)
+
+## CI-20261210-183 · 2026-12-10 · Motion blur: compare shutter placement on a single contact beat
+
+- Added 1 candidate and improved 0. Library total: 411 unique records.
+- Read two vendor descriptions and proposed a controlled, duration-matched contact proof without assuming renderer equivalence.
+- [Batch manifest](Manifests/2026-12-10-183.json) · [Local validation queue](Research-Queue/2026-12-10-183.json)

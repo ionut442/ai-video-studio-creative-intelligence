@@ -1,0 +1,73 @@
+{
+  "id": "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT",
+  "recordType": "technique",
+  "title": "Test when blur occurs, not only how much is applied",
+  "summary": "Equal blur duration can yield different apparent contacts when the exposure window is placed differently around the frame. Check temporal alignment at collision, read and separation beats before adjusting blur amount.",
+  "categories": [
+    "motion design",
+    "animation finishing",
+    "compositing QA"
+  ],
+  "dimensions": [
+    "shutter angle",
+    "shutter phase",
+    "frame alignment",
+    "legibility"
+  ],
+  "knowledge": {
+    "distinguish": "Blur duration and temporal placement are separate controls. For animated geometry use the renderer’s time sampling when available; blurring existing footage via motion estimation is a different branch and should not be chained blindly across a cut.",
+    "fixture": "A simple original moving rectangle touches a static line and stops, while an essential label settles on a different layer. Render sharp, leading, centered and trailing temporal placements with same exposure duration, frame rate and velocity curve. Use the clear contact frame and first fully legible label as baselines.",
+    "inspect": [
+      "Look at the pre-contact, contact and post-contact frames, then replay at delivery rate. Compare whether the blurred boundary appears to reach the static line early, lag it or obscure the event; do not infer the result from software naming alone.",
+      "Compare still and moving label versions on dark and bright backgrounds. Keep functional type sharp at the readable interval even if the bold shape carries motion.",
+      "Do not use the fast viewport result as the only evidence for final 3D render behavior."
+    ],
+    "failure": "If phase and shape still disagree visually, verify frame-rate, motion or parenting before increasing samples or blur."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+      "accessed": "2026-12-10",
+      "medium": "official Adobe layer animation documentation",
+      "notes": "Separates angle from phase and describes controls; no project setup opened."
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.blender.org/manual/en/4.2/render/eevee/render_settings/motion_blur.html",
+      "accessed": "2026-12-10",
+      "medium": "official Blender 4.2 LTS EEVEE documentation",
+      "notes": "Start/center/end shutter alignment and viewport versus final capture."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe separates exposure duration and timing; Blender describes alternate offsets relative to the sampled frame.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare duration-matched versions at a simple contact to distinguish temporal alignment from extra softness.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-PIXEL-MOTION-BLUR-ISOLATION",
+    "TEC-WHIP-POSE-BLUR-JOIN",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record renderer, sample controls, delivery frame rate and which layer receives blur. Save exact contact locators and export one verified version with the clean readable state.",
+  "limitations": [
+    "No render, plugin, implementation or cross-app phase conversion verified. Centered is a test variant, not a recommendation for every motion."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
