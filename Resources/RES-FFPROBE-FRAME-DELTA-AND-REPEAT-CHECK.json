@@ -1,0 +1,146 @@
+{
+  "id": "RES-FFPROBE-FRAME-DELTA-AND-REPEAT-CHECK",
+  "recordType": "resource",
+  "title": "Audit frame timestamp gaps and repeated samples separately",
+  "summary": "A fixed-looking stream rate and clean frame count after conformance can hide a hole or a duplicated hold; inspect decoded timestamps and distinguish repeated content from captured frames.",
+  "categories": [
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "irregular frame timing",
+    "conform",
+    "repeated frames"
+  ],
+  "knowledge": {
+    "fixture": {
+      "scope": "FFmpeg 7.1.6 original 32x32 one second test, 25 fps base, FFV1 in Matroska. Delete source indices 7–10, preserving remaining timestamps. Compare unmodified, irregular, and fps-normalized exports.",
+      "rows": [
+        {
+          "case": "fixed",
+          "r": "25/1",
+          "avg": "25/1",
+          "timeBase": "1/1000",
+          "count": 25,
+          "deltasMs": {
+            "40": 24
+          },
+          "gaps": []
+        },
+        {
+          "case": "irregular",
+          "r": "25/1",
+          "avg": "25/1",
+          "timeBase": "1/1000",
+          "count": 21,
+          "deltasMs": {
+            "40": 19,
+            "200": 1
+          },
+          "gaps": [
+            [
+              240,
+              440
+            ]
+          ]
+        },
+        {
+          "case": "normalized",
+          "r": "25/1",
+          "avg": "25/1",
+          "timeBase": "1/1000",
+          "count": 25,
+          "deltasMs": {
+            "40": 24
+          },
+          "gaps": []
+        }
+      ],
+      "watermarkResult": [
+        16,
+        23,
+        30,
+        37,
+        44,
+        51,
+        58,
+        58,
+        58,
+        58,
+        58,
+        93,
+        100,
+        107,
+        114,
+        121,
+        128,
+        135,
+        142,
+        149,
+        156,
+        163,
+        170,
+        177,
+        184
+      ],
+      "watermarkMethod": "Run a separate source whose center luma increases by 7 for each input frame. After the same drop and fps normalization inspect decoded luma. Output indices 6–10 carry value 58; index 11 jumps to 93. This distinguishes duplicate-hold padding from captured intermediate states."
+    },
+    "guard": "Probe best-effort decoded timestamps with a known timebase, inspect delta outliers and tag editorially intentional holds separately from unintentional source gaps. Count the same region before/after retiming. Variable cadence is not itself an error; missing capture is a provenance claim and needs evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/doxygen/trunk/structAVStream.html",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg API documentation",
+      "notes": "Documents stream rate and timebase descriptor fields."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "accessed": "2026-12-10",
+      "medium": "official ffprobe documentation",
+      "notes": "Describes frame and stream listings."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#fps",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Describes fps conversion. Fixture behavior measured independently."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "All three test stream descriptions reported 25/1 in both rate fields. One irregular stream had 21 frames and a 200 ms timestamp delta rather than 40 ms in its gap.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "A separately encoded grayscale index fixture confirmed that normalization reinstated the 40 ms grid using repeated sample content, not new intermediate capture.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-FFPROBE-CONFORM-REPORT",
+    "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On original footage with visible frame indices, check the intended export and one proxy/conform version. Check expected irregular event phases, repeat counts and centre motion along with the packet times. Do not silently normalize an archival source where timing changes meaning; preserve the originals and document any conversion.",
+  "limitations": [
+    "Actual synthetic exports only. No variable phone source, live broadcast recording, player repeat mode, optical interpolation, production codec or perceptual validation tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

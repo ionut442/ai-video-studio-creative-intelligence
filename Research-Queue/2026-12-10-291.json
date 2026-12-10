@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-291",
+  "queue": [
+    {
+      "id": "Q-20261210-291-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FFPROBE-FRAME-DELTA-AND-REPEAT-CHECK"
+      ],
+      "reason": "Check production proxy/original cadence and intentional holds across a real timeline.",
+      "completionEvidence": "Frame-indexed findings, timestamp histogram and documented retranscode decisions."
+    }
+  ]
+}

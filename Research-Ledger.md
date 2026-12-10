@@ -1757,3 +1757,9 @@
 - Added 1 candidate and improved 0. Library total: 559 unique records.
 - Executed an original 48 kHz fixture. Packet metadata was not used as a substitute for decoded onset; auditioning remains queued.
 - [Batch manifest](Manifests/2026-12-10-290.json) · [Local validation queue](Research-Queue/2026-12-10-290.json)
+
+## CI-20261210-291 · 2026-12-10 · Measure identical-looking rate metadata across an irregular timeline and its conform
+
+- Added 1 candidate and improved 0. Library total: 560 unique records.
+- Original FFV1 intermediates tested; a separate luma-index fixture verified the padded repeated content.
+- [Batch manifest](Manifests/2026-12-10-291.json) · [Local validation queue](Research-Queue/2026-12-10-291.json)
