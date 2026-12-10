@@ -401,3 +401,9 @@
 - Added 3 candidates and improved 0. Library total: 230 unique records.
 - Inspected one Tekla presentation still and one documented cutout set photograph; compared how backing and plane separation solve different problems. No stop-motion playback. Next: rotate audio, production or editorial references.
 - [Batch manifest](Manifests/2026-12-10-64.json) · [Local validation queue](Research-Queue/2026-12-10-64.json)
+
+## CI-20261210-65 · 2026-12-10 · Separate sonic alignment from the moment the audience notices it
+
+- Added 1 candidate and improved 2. Library total: 231 unique records.
+- Corrected the Sound of Metal reference using Marder's firsthand account and revised the linked point-of-audition technique. Added a comparison exercise without claiming firsthand playback. Next: rotate across visual and editorial subjects.
+- [Batch manifest](Manifests/2026-12-10-65.json) · [Local validation queue](Research-Queue/2026-12-10-65.json)

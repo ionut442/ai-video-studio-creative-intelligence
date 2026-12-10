@@ -17,7 +17,8 @@
     "steps": [
       "Establish the external space with separately editable bed, action and speech.",
       "Create a contrasting near/body/material or selective-focus layer. Start with relative levels and proximity before choosing filtering.",
-      "At one narrative cue, crossfade or cut perspective on fixed picture; test the return cue and carry only essential information across the change."
+      "At one narrative cue, crossfade or cut perspective on fixed picture; test the return cue and carry only essential information across the change.",
+      "Try a second edit that begins character-aligned and postpones only the cue that makes that alignment obvious. Keep mental orientation and physical sound sources distinct in feedback."
     ],
     "parameters": "Experiment with momentary and 0.2–0.5 s handoffs; these are trials, not reference timings.",
     "avoid": "Unmotivated lowpass tricks, intelligibility loss, or representing a fabricated account of disability.",
@@ -52,12 +53,20 @@
       "classification": "proposed_interpretation",
       "claim": "Anchor a shift in listening position to a story beat by mixing alternate sound layers from the same picture timing.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The director says the film is already aligned with Ruben before the audience recognizes it, so an objective baseline is one method rather than a universal requirement.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
     "REF-SOUND-OF-METAL",
     "TEC-RHYTHMIC-CONTRAST",
-    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+    "PLB-ARCHIVE-SOUND-VERSUS-POV",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
   "implementation": "Anchor a shift in listening position to a story beat by mixing alternate sound layers from the same picture timing.",
@@ -68,5 +77,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

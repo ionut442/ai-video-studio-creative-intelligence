@@ -1,0 +1,68 @@
+{
+  "id": "TEC-AUDIENCE-NOTICES-LISTENING-POV",
+  "recordType": "technique",
+  "title": "Separate entering a listening viewpoint from noticing it",
+  "summary": "Cut the same scene twice: once with a clear external-to-subjective change, once with an already aligned mix whose subjective cue is withheld.",
+  "categories": [
+    "sound design",
+    "editing"
+  ],
+  "dimensions": [
+    "point of audition",
+    "reveal structure",
+    "narrative information"
+  ],
+  "knowledge": {
+    "variantA": "Build external reference from room, speech and object stems, then switch at the story beat.",
+    "variantB": "Seed an intimate detail or filtered sense of proximity without an obvious break, then remove a reliable spatial sound at the chosen beat.",
+    "studyControl": "Hold picture, words, cue placement and approximate surrounding loudness constant for the first test. In a separate pass, move only the awareness cue to test story rhythm.",
+    "failure": "The audience notices processing but cannot say whose experience matters, or believes silence indicates a device fault."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lwlies.com/interviews/darius-marder-sound-of-metal",
+      "medium": "director interview text",
+      "notes": "Distinguishes alignment from recognition and describes changed story placement.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmindependent.org/blog/darius-marder-on-acting-authenticity-and-the-aural-experience-of-sound-of-metal/",
+      "medium": "director interview text",
+      "notes": "Marder on preproduction and source recording; no embedded playback.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Marder describes a point of audition present before viewers recognize it and discusses experimenting with source recordings before production.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Ask a listener both when something changed and when they understood whose perspective they heard. The answers can diverge.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SOUND-OF-METAL",
+    "TEC-POINT-OF-AUDITION",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original stems and a fictional scene. Collect listener answers about awareness, motivation and terms they could still understand; repeat on small and full-range playback. Do not frame the experiment as an emulation of a real person's hearing.",
+  "limitations": [
+    "No mixes produced or film playback conducted.",
+    "Test controls are original proposals and not reconstruction of production settings."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

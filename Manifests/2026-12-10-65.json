@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-65",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-SOUND-OF-METAL",
+      "type": "reference",
+      "path": "References/REF-SOUND-OF-METAL.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-POINT-OF-AUDITION",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-POINT-OF-AUDITION.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-AUDIENCE-NOTICES-LISTENING-POV",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-AUDIENCE-NOTICES-LISTENING-POV.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    "REF-SOUND-OF-METAL",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "queue": "Research-Queue/2026-12-10-65.json",
+  "schema": "Schemas/record.schema.json"
+}

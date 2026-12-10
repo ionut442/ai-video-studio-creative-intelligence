@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-65",
+  "queue": [
+    {
+      "id": "Q-20261210-65-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-AUDIENCE-NOTICES-LISTENING-POV",
+        "TEC-POINT-OF-AUDITION"
+      ],
+      "reason": "The audience can perceive an effect without understanding the listening position.",
+      "completionEvidence": "Fixed-picture A/B with separate listener observations for effect onset and perspective recognition."
+    },
+    {
+      "id": "Q-20261210-65-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SOUND-OF-METAL"
+      ],
+      "reason": "Director's account establishes intent, not the exact audible sequence.",
+      "completionEvidence": "Authorized edition with exact cue locators and limits on what was heard."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "REF-SOUND-OF-METAL",
   "recordType": "reference",
   "title": "Sound of Metal: subjective point of audition",
-  "summary": "Design a clear shift in listening position, not a generic filter effect. Establish the scene in an external perspective before introducing a subjective one.",
+  "summary": "The director distinguishes the perspective he believes the film inhabits from the moment the audience recognizes that perspective.",
   "categories": [
     "narrative film",
     "sound design"
@@ -14,7 +14,8 @@
   ],
   "knowledge": {
     "study": "Compare what narrative information remains available between objective and subjective mixes.",
-    "next": "Authorized viewing and listening only: log entry/exit cues and audibility without claiming fidelity to any person's lived hearing experience."
+    "next": "Authorized viewing and listening only: log entry/exit cues and audibility without claiming fidelity to any person's lived hearing experience.",
+    "narrativeDiscovery": "Marder says the point of audition was already Ruben's before it became obvious to the audience. He credits Nielsen with moving the noticeable disruption earlier than expected from the script."
   },
   "sources": [
     {
@@ -42,17 +43,25 @@
       ]
     },
     {
+      "classification": "credibly_documented",
+      "claim": "Marder describes an earlier-than-scripted placement and says the audience becomes aware of a point of audition that was present from the opening.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
       "classification": "proposed_interpretation",
-      "claim": "Design a clear shift in listening position, not a generic filter effect. Establish the scene in an external perspective before introducing a subjective one.",
+      "claim": "Having the audience notice a listening perspective is a distinct editorial event from entering it.",
       "sourceIds": []
     }
   ],
   "relatedIds": [
     "TEC-POINT-OF-AUDITION",
-    "PLB-ARCHIVE-SOUND-VERSUS-POV"
+    "PLB-ARCHIVE-SOUND-VERSUS-POV",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
   ],
   "licensing": "Public links and independent notes only; production material and audio are not included.",
-  "implementation": "Design a clear shift in listening position, not a generic filter effect. Establish the scene in an external perspective before introducing a subjective one.",
+  "implementation": "Compare first establishing an explicit external baseline with an already-character-aligned baseline whose subjectivity becomes apparent later. These alternatives are design experiments, not equally documented descriptions of the film.",
   "limitations": [
     "Source text only; no complete audiovisual playback, measurements or local implementation tests in this batch."
   ],
@@ -60,5 +69,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
