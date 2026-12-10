@@ -683,3 +683,9 @@
 - Added 0 candidates and improved 2. Library total: 307 unique records.
 - Added two distinct, searchable discovery routes and improved two case links without counting sources as knowledge records. No media copied.
 - [Batch manifest](Manifests/2026-12-10-111.json) · [Local validation queue](Research-Queue/2026-12-10-111.json)
+
+## CI-20261210-112 · 2026-12-10 · Camera stabilization: preserve the intended reveal and geometry
+
+- Added 1 candidate and improved 0. Library total: 308 unique records.
+- Used Adobe’s documented stabilization and framing distinctions, plus a maker context for embodied camera movement. Queued local tests.
+- [Batch manifest](Manifests/2026-12-10-112.json) · [Local validation queue](Research-Queue/2026-12-10-112.json)

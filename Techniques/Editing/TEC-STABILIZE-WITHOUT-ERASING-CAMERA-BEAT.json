@@ -1,0 +1,77 @@
+{
+  "id": "TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT",
+  "recordType": "technique",
+  "title": "Stabilize the distraction without erasing the camera’s intentional beat",
+  "summary": "Choose which camera motion to preserve before smoothing. Compare geometric distortion and crop loss as well as shake removal, particularly around perspective and large foreground objects.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "postproduction"
+  ],
+  "dimensions": [
+    "stabilization",
+    "camera viewpoint",
+    "crop budget",
+    "parallax"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Mark the purposeful reveal, handheld relationship or reframe before starting analysis.",
+      "Compare the original with a minimal position/rotation treatment and a stronger local warp. Do not select by zero shake alone.",
+      "Examine trails and edges before auto-scaling so crop cost and most affected frames are visible.",
+      "Review near foreground, straight verticals, window frames, foreground silhouettes, edge content and the cut into adjacent clips.",
+      "For evidence-led work, avoid newly synthesized moving edges when they imply action or detail not actually present at that point."
+    ],
+    "decision": [
+      "Keep intentional body timing when it supports viewpoint.",
+      "Use a different edit point, alternate take or reshoot if any stabilization loses the moment or warps a key subject.",
+      "If scaling only is allowed, ensure required captions, gestures and safe margins survive the crop without moving the edit’s priority."
+    ],
+    "acceptance": "The chosen render reads as the same camera intention, with less distracting motion and no attention-grabbing edge or shape distortion."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/warp-stabilizer-settings.html",
+      "medium": "Adobe Premiere documentation",
+      "notes": "Distinguishes camera treatment complexity, boundary modes and auto-scale behavior; synthesized border pixels use nearby frames.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://seventh-row.com/2022/08/18/antoneta-alamat-kusijanovic-on-her-film-murina/",
+      "medium": "indexed firsthand director interview",
+      "notes": "Describes how performers' bodily movement informed camera movement, used only for the artistic example.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents distinct smaller and more complex stabilization approaches, crop trade-offs and edge synthesis.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Obvious geometric distortion or loss of the intended reframe can be a worse outcome than residual camera motion.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CROP-BUDGET-BY-STORY-BEAT",
+    "TEC-OBSERVATIONAL-CAMERA-DISCOVERY",
+    "TEC-PLANAR-PARALLAX-REVEAL-BUDGET"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Film an original modest handheld walk past a fixed vertical and a near object. Compare untreated, moderate stabilized and strong warp versions with the same timing, inspect actual delivery crop and record whether a reveal was slowed or lost.",
+  "limitations": [
+    "No stabilization run or test footage examined for this recipe. Effect options and results vary across versions and scenes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

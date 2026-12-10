@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-112",
+  "queue": [
+    {
+      "id": "Q-20261210-112-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STABILIZE-WITHOUT-ERASING-CAMERA-BEAT"
+      ],
+      "reason": "No local stabilization or crop review done.",
+      "completionEvidence": "Original movement variants with a fixed vertical, near foreground, preserved beat and delivery crop checks."
+    }
+  ]
+}
