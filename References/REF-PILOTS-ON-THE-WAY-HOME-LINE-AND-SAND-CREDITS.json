@@ -1,0 +1,80 @@
+{
+  "id": "REF-PILOTS-ON-THE-WAY-HOME-LINE-AND-SAND-CREDITS",
+  "recordType": "reference",
+  "title": "Pilots on the Way Home: credit line, texture and finishing as separate work",
+  "summary": "Estonian and Canadian production sources describe Olga and Priit Pärn’s layered sand and drawing work and divide responsibilities between sand-image stages, camera and compositing.",
+  "categories": [
+    "Motion-Design",
+    "References"
+  ],
+  "dimensions": [
+    "practical texture",
+    "layer ownership",
+    "animation craft"
+  ],
+  "knowledge": {
+    "documented": "The two producers agree on distinct credits for the sand-image levels, animation and compositing. NFB characterizes the combination as etching-like; the artist’s own interview connects her practice to etching and sand-animation work.",
+    "boundary": "Level A/B are credit labels in the material inspected, not independently documented render layers or directions for reconstructing their physical apparatus.",
+    "transfer": "Design a sturdy silhouette and a texture experiment as separately reviewable contributions. Test how far a tactile finish can change before it obscures the pose, not just how attractive it looks in isolation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://joonisfilm.ee/en/films/1965-2/",
+      "accessed": "2026-12-10",
+      "medium": "first-party production credit listing",
+      "notes": "Distinguishes character design, two credited sand-image levels, camera and compositing."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/pilots_on_the_way_home/",
+      "accessed": "2026-12-10",
+      "medium": "co-producer’s project description and credits",
+      "notes": "Describes sand lending an etching-like texture to line drawing, and credits collaborators."
+    },
+    {
+      "id": "S3",
+      "url": "https://beatbit.org/research/writing-animation-olga-priit-parn-part-i/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand makers’ interview",
+      "notes": "Olga Pärn describes resonance between etching and sand animation and developing their technique for this work."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both co-producers document differentiated sand-image and animation/compositing responsibilities.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Olga Pärn describes prior etching and sand-animation practice before working on this film.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A separate texture pass may preserve a drawing’s clarity while allowing its finished surfaces to have character.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE",
+    "TEC-TITLE-MATERIAL-FROM-STORY",
+    "REF-WOLF-HOUSE-PICTORIAL-AND-VOLUME-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use safe original textured paper or scans of owned stationery (no powders needed), one original silhouette and a stable contact pose. Test registration before letting the texture change independently over a shot.",
+  "limitations": [
+    "Production notes only; sensitive film images and footage were not needed and were not inspected, and no experimental physical technique claimed to reproduce the artwork."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

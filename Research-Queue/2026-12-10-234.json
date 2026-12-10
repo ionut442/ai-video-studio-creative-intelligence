@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-234",
+  "queue": [
+    {
+      "id": "Q-20261210-234-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-PILOTS-ON-THE-WAY-HOME-LINE-AND-SAND-CREDITS",
+        "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE"
+      ],
+      "reason": "Check whether independent texture variation preserves pose and contact recognition.",
+      "completionEvidence": "Original base and texture passes with full-view and reduced-size comparisons."
+    }
+  ]
+}

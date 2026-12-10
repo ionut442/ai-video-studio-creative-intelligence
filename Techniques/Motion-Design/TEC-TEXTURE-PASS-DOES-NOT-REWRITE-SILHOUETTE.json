@@ -1,0 +1,75 @@
+{
+  "id": "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE",
+  "recordType": "technique",
+  "title": "Let a tactile texture pass vary without rewriting the silhouette",
+  "summary": "Build a legible base pose and an independently reviewable texture layer. Separate useful temporal texture variation from jitter that hides motion or breaks continuity.",
+  "categories": [
+    "Motion-Design"
+  ],
+  "dimensions": [
+    "practical texture compositing",
+    "silhouette",
+    "temporal coherence"
+  ],
+  "knowledge": {
+    "variants": [
+      "Hold one matte over a short original action and swap only the texture amount.",
+      "Compare a static texture tied to the object, a changing texture confined to the object and a deliberately continuous field over the background.",
+      "Sample pose contact and two changes at both intended full view and thumbnail view. Reject texture that displaces the base edge or makes the contact difficult to see."
+    ],
+    "handoff": "Keep the base matte, source texture, registration markers and final composite distinct. Attribute real collaborators when the asset moves between files."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://joonisfilm.ee/en/films/1965-2/",
+      "accessed": "2026-12-10",
+      "medium": "first-party production credit listing",
+      "notes": "Distinguishes character design, two credited sand-image levels, camera and compositing."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.nfb.ca/film/pilots_on_the_way_home/",
+      "accessed": "2026-12-10",
+      "medium": "co-producer’s project description and credits",
+      "notes": "Describes sand lending an etching-like texture to line drawing, and credits collaborators."
+    },
+    {
+      "id": "S3",
+      "url": "https://beatbit.org/research/writing-animation-olga-priit-parn-part-i/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand makers’ interview",
+      "notes": "Olga Pärn describes resonance between etching and sand animation and developing their technique for this work."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Production materials describe line drawing and sand texture as different contributions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A three-variant texture comparison distinguishes contour errors from creative surface variation.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PILOTS-ON-THE-WAY-HOME-LINE-AND-SAND-CREDITS",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a simple original object sequence in an already available tool or rough paper samples. Log registration at the contact and key edge samples and compare muted reduced-size output.",
+  "limitations": [
+    "Original fixture unrun and no prerequisite specialized apparatus or consumable."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

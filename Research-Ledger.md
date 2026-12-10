@@ -1415,3 +1415,9 @@
 - Added 1 candidate and improved 1. Library total: 494 unique records.
 - Added a standards-based access resource and extended-description branch to the existing editorial playbook. No specific player support or compliance is claimed.
 - [Batch manifest](Manifests/2026-12-10-233.json) · [Local validation queue](Research-Queue/2026-12-10-233.json)
+
+## CI-20261210-234 · 2026-12-10 · Pilots on the Way Home: separate tactile finish from the line that carries action
+
+- Added 2 candidates and improved 0. Library total: 496 unique records.
+- Added Estonian sand-animation provenance and a safe owned illustration fixture. Production credits only; film media and unrelated content were not inspected.
+- [Batch manifest](Manifests/2026-12-10-234.json) · [Local validation queue](Research-Queue/2026-12-10-234.json)

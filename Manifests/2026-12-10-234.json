@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-234",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PILOTS-ON-THE-WAY-HOME-LINE-AND-SAND-CREDITS",
+      "type": "reference",
+      "path": "References/REF-PILOTS-ON-THE-WAY-HOME-LINE-AND-SAND-CREDITS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-234.json",
+  "schema": "Schemas/record.schema.json"
+}
