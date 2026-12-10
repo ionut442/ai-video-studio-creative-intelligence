@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-116",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION",
+      "type": "resource",
+      "path": "Resources/RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-OCCLUSION-OR-TRAVELING-MATTE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+  ],
+  "queue": "Research-Queue/2026-12-10-116.json",
+  "schema": "Schemas/record.schema.json"
+}

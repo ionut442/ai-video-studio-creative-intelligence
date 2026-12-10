@@ -21,7 +21,8 @@
       "Inspect full-cover proof before trying to hide a partial overlap.",
       "Check first reveal for plate drift and direction change.",
       "Check edge over contrasting plates and review loudness and room tone around the handoff."
-    ]
+    ],
+    "matteHandoff": "When the edge is reused across variants, log matte source, alpha or luma, polarity, and whether the same matte drives additional fill layers."
   },
   "sources": [
     {
@@ -65,7 +66,8 @@
   "relatedIds": [
     "REF-ROPE-LENS-OCCLUSION",
     "REF-BIRDMAN-EDITORIAL-HANDOFF",
-    "TEC-ALPHA-EDGE-BACKGROUND-SWAP"
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION"
   ],
   "licensing": "Original analysis and research links only. No source materials licensed or included.",
   "implementation": "Shoot two short tabletop passes with a benign moving card. Keep original handles, then compare a covered hard cut and a partial-tracked version at intended size.",
@@ -76,5 +78,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

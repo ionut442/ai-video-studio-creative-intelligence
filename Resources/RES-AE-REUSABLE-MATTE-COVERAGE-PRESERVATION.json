@@ -1,0 +1,76 @@
+{
+  "id": "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION",
+  "recordType": "resource",
+  "title": "Keep an After Effects template’s coverage independent of the fill artwork",
+  "summary": "Choose alpha when a designed cutout should control coverage and luma when brightness is intentionally the mask. Name and verify the source so a palette change or layer move does not accidentally change what is visible.",
+  "categories": [
+    "After Effects",
+    "motion design",
+    "compositing QA"
+  ],
+  "dimensions": [
+    "track matte",
+    "opacity",
+    "reusability",
+    "palette independence"
+  ],
+  "knowledge": {
+    "distinction": [
+      "An alpha matte varies with its source transparency. A luma matte varies with brightness, so recolouring its source can change coverage.",
+      "A selectable matte can be shared across several layers in versions that document that behavior. Preserve source, polarity, and dependencies in an editable handoff, especially when older projects might use different arrangements."
+    ],
+    "tests": [
+      "Render an opaque pure black shape with clear surroundings twice: instruction-level expectation is black can still reveal an alpha-matted fill, while the same dark region is not the bright reveal of a non-inverted luma matte.",
+      "Replace the fill palette and keep matte source fixed. Then change matte input only when measuring what affects coverage.",
+      "Test intended soft edges and inversion over color-contrasting backgrounds at full display size and in final output.",
+      "Test linked consumers after duplication or reorder; do not assume there are no shared downstream consumers."
+    ],
+    "acceptance": "The picture and matte change when deliberately requested, not because a fill or a layer was replaced upstream."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/after-effects/using/track-mattes-and-traveling-mattes.html",
+      "medium": "current Adobe track-matte documentation",
+      "notes": "Documents alpha and luma choice, inversion and selectable shared sources.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/select-and-arrange-layers/selecting-arranging-layers.html",
+      "medium": "Adobe layer arrangement documentation",
+      "notes": "Describes duplicate/reorder and layer selection context for track mattes.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe distinguishes alpha/luma source and polarity and supports multiple matte consumers in its current documented workflow.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A color-only variant and a coverage-only variant help expose an unintended coupling between art direction and transparency.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-OCCLUSION-OR-TRAVELING-MATTE",
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
+    "RES-AE-PRECOMP-BOUNDARY-AUDIT"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original solid shapes and two fills. Compare alpha, luma and inverted variants before/after palette swaps and layer duplication, with version and affected consumer layers recorded.",
+  "limitations": [
+    "No After Effects version or output tested. This is not a blanket claim about how any given legacy project stores matte links."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

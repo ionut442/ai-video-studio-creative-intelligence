@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-116",
+  "queue": [
+    {
+      "id": "Q-20261210-116-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-AE-REUSABLE-MATTE-COVERAGE-PRESERVATION",
+        "TEC-OCCLUSION-OR-TRAVELING-MATTE"
+      ],
+      "reason": "No alpha/luma test in an actual renderer completed.",
+      "completionEvidence": "Same-frame output matrix for palette swaps, alpha/luma, inversion and shared layers."
+    }
+  ]
+}

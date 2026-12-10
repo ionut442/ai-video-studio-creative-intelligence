@@ -707,3 +707,9 @@
 - Added 1 candidate and improved 0. Library total: 311 unique records.
 - Used BFI’s programme note and Adobe’s frame-hold documentation. Queued local tests of pose choice, sound continuity and reading purpose.
 - [Batch manifest](Manifests/2026-12-10-115.json) · [Local validation queue](Research-Queue/2026-12-10-115.json)
+
+## CI-20261210-116 · 2026-12-10 · Reusable mattes: keep palette changes independent from coverage
+
+- Added 1 candidate and improved 1. Library total: 312 unique records.
+- Used Adobe's matte source and polarity documentation, added a coverage fixture, and improved the traveling-edge handoff.
+- [Batch manifest](Manifests/2026-12-10-116.json) · [Local validation queue](Research-Queue/2026-12-10-116.json)
