@@ -1,0 +1,67 @@
+{
+  "id": "PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT",
+  "recordType": "playbook",
+  "title": "Animate by character responsibility and review by assembled shot",
+  "summary": "When character action is owned across scenes, schedule two reviews: one for continuity in the individual performance and another for interactions, screen geography and visual priority.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "animation workflow",
+    "pose continuity",
+    "assembly QA"
+  ],
+  "knowledge": {
+    "checks": [
+      "Define a compact gesture/shape profile for each original character with one allowed expressive exception.",
+      "Review solo reference poses against different environments, then assemble twice with the same timing to catch contact alignment, eye lines and crossing silhouette issues.",
+      "Log whether a change is a character choice, environmental interaction or integration correction so feedback reaches the right area."
+    ],
+    "acceptance": "The chosen behavior is recognizable between scenes and the shared action is still legible within an assembled frame. Different styles can remain intentionally distinct."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://archiv.zlinfest.cz/en/27255n-anca-damian-about-marona-s-fantastic-tale-my-film-is-a-like-a-sausage",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview via festival",
+      "notes": "Damian describes assigning characters across scenes and designing a nearly monochrome main character amid varied worlds."
+    },
+    {
+      "id": "S2",
+      "url": "https://moveablefest.com/anca-damian-maronas-fantastic-tale/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director Q&A",
+      "notes": "Damian discusses design differences as character expression and review across small studios."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Damian describes cross-scene character assignments and direct review across studios.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Isolating the work by character and reviewing it by both character and shot protects individuality without ignoring interactions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MARONA-CHARACTER-OWNERSHIP-THROUGH-MIXED-WORLDS",
+    "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw or animate a plain original exchange with two figures. Version each character layer and save assembled contact frames with a precise note about where coordination changed.",
+  "limitations": [
+    "Original fixture unrun and no software or central staffing arrangement required."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

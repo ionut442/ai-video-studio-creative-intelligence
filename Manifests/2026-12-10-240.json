@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-240",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-MARONA-CHARACTER-OWNERSHIP-THROUGH-MIXED-WORLDS",
+      "type": "reference",
+      "path": "References/REF-MARONA-CHARACTER-OWNERSHIP-THROUGH-MIXED-WORLDS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-240.json",
+  "schema": "Schemas/record.schema.json"
+}

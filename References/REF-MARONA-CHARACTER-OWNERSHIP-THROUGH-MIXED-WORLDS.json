@@ -1,0 +1,81 @@
+{
+  "id": "REF-MARONA-CHARACTER-OWNERSHIP-THROUGH-MIXED-WORLDS",
+  "recordType": "reference",
+  "title": "Marona’s Fantastic Tale: assign character continuity across changing visual worlds",
+  "summary": "Anca Damian describes giving animators responsibility for particular characters rather than isolated scenes. Story-specific graphic differences could then be reviewed without making all characters behave alike.",
+  "categories": [
+    "Motion-Design",
+    "Colour",
+    "References"
+  ],
+  "dimensions": [
+    "character continuity",
+    "animation supervision",
+    "mixed style"
+  ],
+  "knowledge": {
+    "roles": "Damian describes Brecht Evens’s central black-and-white character design, contrasted with a diverse world. GKIDS credits Gina Thorstensen and Sarah Mazzetti for background work.",
+    "review": "The director says an animator’s familiarity with one character across scenes supported suggestions and experimentation. She also describes direct feedback across studios. This is participant testimony, not a staffing prescription.",
+    "transfer": "Preserve a small character-specific pose vocabulary while reviewing shot-wide scale, relation, contact and hierarchy in the final ensemble."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://archiv.zlinfest.cz/en/27255n-anca-damian-about-marona-s-fantastic-tale-my-film-is-a-like-a-sausage",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview via festival",
+      "notes": "Damian describes assigning characters across scenes and designing a nearly monochrome main character amid varied worlds."
+    },
+    {
+      "id": "S2",
+      "url": "https://moveablefest.com/anca-damian-maronas-fantastic-tale/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director Q&A",
+      "notes": "Damian discusses design differences as character expression and review across small studios."
+    },
+    {
+      "id": "S3",
+      "url": "https://gkids.com/2020/11/10/gkids-unboxed-maronas-fantastic-tale/",
+      "accessed": "2026-12-10",
+      "medium": "official distributor credit context",
+      "notes": "Distinguishes character design and background arts collaborators."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Damian describes assigning particular characters across scenes and adapting visual styles to character experience.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The distributor identifies distinct character design and background roles.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Pairing continuity reviews by character with an assembly review by shot can catch distinct faults.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT",
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "REF-HINABI-CONTRASTING-VISUAL-SYSTEMS-AND-VOICE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use two original figures and two layouts. Preserve one figure’s preparatory move and endpoint across both layouts, and independently compare contact, line of action and silhouette after assembly.",
+  "limitations": [
+    "Written sources only. No film or audio played, and no render or pipeline comparison performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

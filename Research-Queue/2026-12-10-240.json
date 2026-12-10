@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-240",
+  "queue": [
+    {
+      "id": "Q-20261210-240-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-MARONA-CHARACTER-OWNERSHIP-THROUGH-MIXED-WORLDS",
+        "PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT"
+      ],
+      "reason": "Check character-specific gesture continuity and scene-level coordination.",
+      "completionEvidence": "Owned solo and assembled pass, contact frames and reviewer comments."
+    }
+  ]
+}

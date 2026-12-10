@@ -1451,3 +1451,9 @@
 - Added 2 candidates and improved 0. Library total: 505 unique records.
 - Inspected three maker-portfolio images and credited production notes. Added an original fixed-versus-flexible mascot test; no media playback or software use.
 - [Batch manifest](Manifests/2026-12-10-239.json) · [Local validation queue](Research-Queue/2026-12-10-239.json)
+
+## CI-20261210-240 · 2026-12-10 · Marona: retain a character’s motion identity across changing worlds
+
+- Added 2 candidates and improved 0. Library total: 507 unique records.
+- Added Romanian animation craft from two firsthand interviews and distributor credits; queued a small continuity and integration proof.
+- [Batch manifest](Manifests/2026-12-10-240.json) · [Local validation queue](Research-Queue/2026-12-10-240.json)
