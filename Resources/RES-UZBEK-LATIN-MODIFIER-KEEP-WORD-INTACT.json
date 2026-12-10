@@ -1,0 +1,275 @@
+{
+  "id": "RES-UZBEK-LATIN-MODIFIER-KEEP-WORD-INTACT",
+  "recordType": "resource",
+  "title": "Uzbek Latin titles: preserve modifier letters and whole-word reveal",
+  "summary": "Check visually similar apostrophe characters separately and avoid treating ordinary Unicode grapheme boundaries as an Uzbek editorial letter rule.",
+  "categories": [
+    "Typography",
+    "Motion Design",
+    "Resources"
+  ],
+  "dimensions": [
+    "orthographic unit",
+    "modifier letters",
+    "kinetic readability"
+  ],
+  "knowledge": {
+    "documented": "The CLDR Uzbek Latin exemplars show oʻ and gʻ as sequences, alongside sh and ch, and separately list U+02BC. Unicode assigns distinct numbers to the turned comma and modifier apostrophe. This is a practical test starting point, not adjudication of every spelling or author style.",
+    "measured": {
+      "scope": "One Intl-capable ECMAScript runtime and synthetic isolated inputs; not a language-wide tokenizer test.",
+      "results": [
+        {
+          "raw": "Oʻ",
+          "cp": [
+            "U+004F",
+            "U+02BB"
+          ],
+          "graphemes": [
+            "O",
+            "ʻ"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "Oʻ",
+              "isWord": true
+            }
+          ]
+        },
+        {
+          "raw": "Gʻ",
+          "cp": [
+            "U+0047",
+            "U+02BB"
+          ],
+          "graphemes": [
+            "G",
+            "ʻ"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "Gʻ",
+              "isWord": true
+            }
+          ]
+        },
+        {
+          "raw": "O‘",
+          "cp": [
+            "U+004F",
+            "U+2018"
+          ],
+          "graphemes": [
+            "O",
+            "‘"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "O",
+              "isWord": true
+            },
+            {
+              "text": "‘",
+              "isWord": false
+            }
+          ]
+        },
+        {
+          "raw": "G'",
+          "cp": [
+            "U+0047",
+            "U+0027"
+          ],
+          "graphemes": [
+            "G",
+            "'"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "G",
+              "isWord": true
+            },
+            {
+              "text": "'",
+              "isWord": false
+            }
+          ]
+        },
+        {
+          "raw": "aʼ",
+          "cp": [
+            "U+0061",
+            "U+02BC"
+          ],
+          "graphemes": [
+            "a",
+            "ʼ"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "aʼ",
+              "isWord": true
+            }
+          ]
+        },
+        {
+          "raw": "ʼ",
+          "cp": [
+            "U+02BC"
+          ],
+          "graphemes": [
+            "ʼ"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "ʼ",
+              "isWord": true
+            }
+          ]
+        },
+        {
+          "raw": "‘",
+          "cp": [
+            "U+2018"
+          ],
+          "graphemes": [
+            "‘"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "‘",
+              "isWord": false
+            }
+          ]
+        },
+        {
+          "raw": "'",
+          "cp": [
+            "U+0027"
+          ],
+          "graphemes": [
+            "'"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "'",
+              "isWord": false
+            }
+          ]
+        },
+        {
+          "raw": "sh",
+          "cp": [
+            "U+0073",
+            "U+0068"
+          ],
+          "graphemes": [
+            "s",
+            "h"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "sh",
+              "isWord": true
+            }
+          ]
+        },
+        {
+          "raw": "ch",
+          "cp": [
+            "U+0063",
+            "U+0068"
+          ],
+          "graphemes": [
+            "c",
+            "h"
+          ],
+          "NFCChanges": false,
+          "NFKCChanges": false,
+          "wordSegments": [
+            {
+              "text": "ch",
+              "isWord": true
+            }
+          ]
+        }
+      ]
+    },
+    "transfer": "Keep the source code points for reviewed copy. Do not convert modifiers into smart quotes or use normalization to assume lookalikes collapse. If animating smaller-than-word units, use explicit fluent-reviewed groups; otherwise preserve the complete shaped word.",
+    "warning": "A test word shown with the correct rendering can still fail search or caption text extraction if its source was normalized into an unintended code point."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unicode.org/cldr/charts/48/summary/uz.html",
+      "accessed": "2026-12-10",
+      "medium": "Unicode CLDR locale data",
+      "notes": "Lists Latin alphabetic exemplars for Uzbek."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.unicode.org/Public/UCD/latest/charts/nameslist/02b0/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode character name list",
+      "notes": "Confirms distinct code points."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.unicode.org/reports/tr29/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode segmentation annex",
+      "notes": "Distinguishes general text segmentation from language-specific tailoring."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "O plus the CLDR turned comma and G plus the same mark each split into two graphemes but remained one word segment in this fixture. Similar isolated quote variants produced distinct segmentation and none of the tested spellings changed in NFC or NFKC.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Whole-word reveal avoids showing an unintended unmodified base letter while a mark is still hidden.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRAPHEME-SAFE-STAGGER",
+    "RES-KAZAKH-CYRILLIC-GRAPHICS-CODEPOINT-AND-FONT-CHECK",
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give a fluent reviewer the source and export strings plus 3 timeline stills. Compare whole-word motion with deliberate grouped motion, verify wording and mark positions, and keep Latin or Cyrillic edition data distinct if the deliverable supports both. Log variant apostrophes as editorial decisions instead of replacing all punctuation.",
+  "limitations": [
+    "Original string fixture only; no conforming language authority beyond the cited exemplar data, font validation, text engine, subtitle render, or edit proof."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

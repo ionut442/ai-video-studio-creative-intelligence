@@ -1679,3 +1679,9 @@
 - Added 0 candidates and improved 1. Library total: 547 unique records.
 - Original compositing arithmetic fixture and cross-link to a directly observed Bukhara textured motion reference. Rendering and actual legibility remain queued.
 - [Batch manifest](Manifests/2026-12-10-277.json) · [Local validation queue](Research-Queue/2026-12-10-277.json)
+
+## CI-20261210-278 · 2026-12-10 · Measure Uzbek modifier boundaries and protect approved whole-word reveals
+
+- Added 1 candidate and improved 1. Library total: 548 unique records.
+- Executed ten original segmentation/normalization cases and improved the existing grapheme motion technique.
+- [Batch manifest](Manifests/2026-12-10-278.json) · [Local validation queue](Research-Queue/2026-12-10-278.json)

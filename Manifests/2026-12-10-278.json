@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-278",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-UZBEK-LATIN-MODIFIER-KEEP-WORD-INTACT",
+      "type": "resource",
+      "path": "Resources/RES-UZBEK-LATIN-MODIFIER-KEEP-WORD-INTACT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRAPHEME-SAFE-STAGGER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-GRAPHEME-SAFE-STAGGER.json",
+      "version": 6,
+      "previousVersion": 5
+    }
+  ],
+  "improved": [
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "queue": "Research-Queue/2026-12-10-278.json",
+  "schema": "Schemas/record.schema.json"
+}

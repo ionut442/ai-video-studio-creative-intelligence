@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-278",
+  "queue": [
+    {
+      "id": "Q-20261210-278-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-UZBEK-LATIN-MODIFIER-KEEP-WORD-INTACT",
+        "TEC-GRAPHEME-SAFE-STAGGER"
+      ],
+      "reason": "Verify Uzbek orthographic grouping, approved strings, and title-mask behavior in the actual rendering path.",
+      "completionEvidence": "Fluent-reviewed copy and source points; first readable, stable and exit images."
+    }
+  ]
+}
