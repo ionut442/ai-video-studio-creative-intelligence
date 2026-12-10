@@ -893,3 +893,9 @@
 - Added 1 candidates and improved 1. Library total: 356 unique records.
 - Read director/editor and cinematographer accounts, inspected a separate gallery still and broadened the existing in-story source-state fixture.
 - [Batch manifest](Manifests/2026-12-10-146.json) · [Local validation queue](Research-Queue/2026-12-10-146.json)
+
+## CI-20261210-147 · 2026-12-10 · Pachinko titles: add a contrasting emotion while keeping the title readable
+
+- Added 2 candidates and improved 0. Library total: 358 unique records.
+- Compared a foundry title card and supplied cast still; used designer testimony without treating stills or a buffering player as timed playback.
+- [Batch manifest](Manifests/2026-12-10-147.json) · [Local validation queue](Research-Queue/2026-12-10-147.json)

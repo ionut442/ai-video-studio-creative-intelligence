@@ -1,0 +1,70 @@
+{
+  "id": "TEC-TITLE-TONAL-CONTRAST-WITH-SOURCE-BOUNDARY",
+  "recordType": "technique",
+  "title": "Use a title opener to provide a counter-emotion without obscuring source boundaries",
+  "summary": "Test a title passage that deliberately contrasts with the preceding scene while retaining credit legibility, provenance and an honest orientation for the viewer.",
+  "categories": [
+    "title design",
+    "editorial tone",
+    "creative direction"
+  ],
+  "dimensions": [
+    "tone",
+    "provenance",
+    "music-picture relation",
+    "legibility"
+  ],
+  "knowledge": {
+    "comparisons": [
+      "Make two owned or scripted samples for the same project: tone-matched and counterpoint. Hold titles, duration and information equal; give the cast a specific in-character action rather than auto-cutting to any upbeat track.",
+      "When combining period context and staged images, maintain clear production provenance and avoid implying the fabricated event is part of an archive. If distinction is important to the audience’s reading, build it into picture, sound or a written label rather than a file name.",
+      "Test one clean title-card endpoint apart from the busiest moving credit field; inspect a readable full-frame and delivery crop."
+    ],
+    "decision": "Keep the emotional counterpoint only if unfamiliar viewers say it adds an intelligible promise and does not trivialize sensitive context. Use a neutral placeholder score if music is not yet cleared."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mande.net/fr/btl/awards/pachinko-main-title-designers-angus-wall-nadia-tzuo-interview",
+      "accessed": "2026-12-10",
+      "medium": "credited designer interview",
+      "notes": "Designers discuss a separately shot main-title performance and intended juxtaposition."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.artofthetitle.com/title/pachinko/",
+      "accessed": "2026-12-10",
+      "medium": "published title credits",
+      "notes": "Discovery and team attribution cross-check; not independent listening evidence."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The title designers describe creating new performance material and using the main title to express a tone different from ordinary story exposition.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A matched comparison around the same cold open tests whether an apparent mismatch is an intentional counterpoint or just stylistic disconnection.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PACHINKO-S1-TITLE-AS-TONAL-CONTRAST",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "TEC-MOVING-PLATE-TITLE-CONTRAST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Create the lowest-cost original test with two cuts and the same type; test the transition into and out of the opener, not only the isolated clip.",
+  "limitations": [
+    "No edit rendered, auditioned or cleared. Named show material and its music are not licensed by the research link."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

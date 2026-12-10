@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-147",
+  "queue": [
+    {
+      "id": "Q-20261210-147-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PACHINKO-S1-TITLE-AS-TONAL-CONTRAST"
+      ],
+      "reason": "No continuous opening or audio assessed.",
+      "completionEvidence": "Identify public release version and exact locators for source change, cast staging, story tone and typography."
+    },
+    {
+      "id": "Q-20261210-147-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TITLE-TONAL-CONTRAST-WITH-SOURCE-BOUNDARY"
+      ],
+      "reason": "No original opener A/B tested.",
+      "completionEvidence": "Matched length and credits, blind audience tone descriptions, and provenance checked after the crop."
+    }
+  ]
+}

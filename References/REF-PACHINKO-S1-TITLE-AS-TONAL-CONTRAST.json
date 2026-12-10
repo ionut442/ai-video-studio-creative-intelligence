@@ -1,0 +1,96 @@
+{
+  "id": "REF-PACHINKO-S1-TITLE-AS-TONAL-CONTRAST",
+  "recordType": "reference",
+  "title": "Pachinko season one: main titles as emotional counterpoint",
+  "summary": "Elastic’s season-one opener pairs historical framing with separately shot expressive cast material; the studio attributes the release’s joyful intent to the series creator’s brief.",
+  "categories": [
+    "main titles",
+    "Korean diaspora storytelling",
+    "picture editing",
+    "typography"
+  ],
+  "dimensions": [
+    "emotional counterpoint",
+    "source types",
+    "cast staging",
+    "title hierarchy"
+  ],
+  "knowledge": {
+    "credits": "Soo Hugh (series creator); Elastic studio; Angus Wall and Nadia Tzuo (title creative directors); Nathaniel Park and Rachel Fowler (editors); Benjamin Woodlock/Abstract Office (title typography credit). The foundry identifies Anomique as the title-card face.",
+    "locators": [
+      "Abstract Office standalone still labelled CONFORM_MAIN_ep101_v009+(01981).jpg; not a verified frame time.",
+      "Second Apple TV+ image in the trade interview under Tzuo/Wall discussion of casting; older performer in pale jacket in a machine-lined aisle with small credit left."
+    ],
+    "reading": "The high-energy cast frame and restrained independent lockup do different jobs. The sequence is not asserted to represent actual historical scenes. An alternative later season has a separate credited upload and is not included in this visual analysis."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mande.net/fr/btl/awards/pachinko-main-title-designers-angus-wall-nadia-tzuo-interview",
+      "accessed": "2026-12-10",
+      "medium": "first-person creative-director interview",
+      "notes": "Tzuo discusses the separately shot cast dance, distinct historic framing and celebration direction."
+    },
+    {
+      "id": "S2",
+      "url": "https://abstractoffice.squarespace.com/news/2022/4/20/pachinko",
+      "accessed": "2026-12-10",
+      "medium": "title typographer’s project credit page",
+      "notes": "Identifies the font and lists credited editing and design team."
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/58ed5afce58c6218948ae8a8/0d1b58c3-f4e6-46a6-a8e1-bbab91410484/CONFORM_MAIN_ep101_v009%2B%2801981%29.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected foundry still",
+      "notes": "Dark title field with amber wordmark and small blue dot."
+    },
+    {
+      "id": "S4",
+      "url": "https://mande.net/media/2022/08/pachinko-titles-2.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected Apple TV+ supplied still published with interview",
+      "notes": "Cast and overlaid credit in brightly coloured aisle."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The title card uses a wide amber wordmark and single small blue dot on dark ground, while the cast still places small light credits left of a figure amid red and cyan details.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The credited designers describe intentionally balancing the history-facing material with newly shot, celebratory cast dance.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A simple lockup can make identification stable while performance and setting deliver a contrasting emotion.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-TONAL-CONTRAST-WITH-SOURCE-BOUNDARY",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Use the reference to test whether a bespoke opener communicates a perspective absent from normal episode coverage. Keep the end lockup and small role credits separate from the emotional flourish.",
+  "limitations": [
+    "Two discrete season-one published stills and first-person testimony. Public Apple upload remained buffering; no music listened to or edit timing measured. Vimeo verification was not attempted; no season-two visual claims."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
