@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-303",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
+      "type": "resource",
+      "path": "Resources/RES-MAORI-MACRON-RASTER-HEADROOM-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES"
+  ],
+  "queue": "Research-Queue/2026-12-10-303.json",
+  "schema": "Schemas/record.schema.json"
+}

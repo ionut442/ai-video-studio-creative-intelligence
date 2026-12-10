@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-303",
+  "queue": [
+    {
+      "id": "Q-20261210-303-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
+        "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES"
+      ],
+      "reason": "Synthetic Pillow raster evidence is complete; production compositor, final size, temporal mask and native review remain unverified.",
+      "completionEvidence": "Pinned font hash, NFC/NFD and masked/unmasked proofs at final vertical/wide sizes, plus target-language reviewer acceptance of actual copy."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
+  "recordType": "resource",
+  "title": "Te reo Māori macron QA: compare normalization and measure mask headroom",
+  "summary": "In a measured three-font local proof, a mask that passed unmarked capitals cut ink from marked capitals even though precomposed and decomposed strings rendered identically.",
+  "categories": [
+    "typography",
+    "quality control",
+    "localization"
+  ],
+  "dimensions": [
+    "orthographic fidelity",
+    "Unicode normalization",
+    "raster mask headroom"
+  ],
+  "knowledge": {
+    "fixture": {
+      "canvas": "900 × 160 grayscale",
+      "anchor": "left-baseline at x=12, y=108",
+      "sizePx": 64,
+      "software": "Pillow 13.0.0, RAQM 0.11.0, HarfBuzz 14.5.0",
+      "strings": [
+        "AEIOU",
+        "ĀĒĪŌŪ",
+        "aeiou",
+        "āēīōū",
+        "ĀĒĪŌŪ āēīōū"
+      ],
+      "data": [
+        {
+          "font": "DejaVuSans.ttf",
+          "sha256prefix": "57f73e11f5199943",
+          "unmarkedTop": 60,
+          "markedTop": 50,
+          "inkPixelsLostAtY60": 490
+        },
+        {
+          "font": "DejaVuSerif-Bold.ttf",
+          "sha256prefix": "aac3f559445d23f0",
+          "unmarkedTop": 60,
+          "markedTop": 50,
+          "inkPixelsLostAtY60": 612
+        },
+        {
+          "font": "PlayfairDisplay_400Regular_Italic.ttf",
+          "sha256prefix": "40a6afa92220254c",
+          "unmarkedTop": 61,
+          "markedTop": 53,
+          "inkPixelsLostAtY60": 352
+        }
+      ]
+    },
+    "procedure": [
+      "Confirm the approved copy, including vowel length; do not make editorial spelling corrections from the test set.",
+      "Normalize copies of the same source string to NFC and NFD, render against the same baseline with one pinned font, and compare alpha pixels.",
+      "Repeat the masked/unmasked comparison in the real title at maximum excursion and at every hold. Leave room for stroke, movement, and final resampling."
+    ],
+    "testCode": "Create Image.new('L',(900,160)) and draw ImageDraw.Draw(img).text((12,108), unicodedata.normalize(form, s), font=f, anchor='ls', fill=255), where f is a 64-px ImageFont.truetype(..., layout_engine=ImageFont.Layout.RAQM). Read img.getbbox(); count nonzero pixels in img.crop((0,0,900,60)). Run ImageChops.difference(nfc,nfd).getbbox() to detect pixel differences."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unicode.org/cldr/charts/49/summary/mi.html",
+      "accessed": "2026-12-10",
+      "medium": "Unicode locale data",
+      "notes": "Lists the main Māori exemplars and marked vowels."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.unicode.org/reports/tr15/",
+      "accessed": "2026-12-10",
+      "medium": "Unicode standard annex",
+      "notes": "Defines canonical equivalence and NFC/NFD."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html",
+      "accessed": "2026-12-10",
+      "medium": "renderer documentation",
+      "notes": "Defines baseline anchors used by the original local fixture; measurements are generated in this record, not quoted from this page."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.digital.govt.nz/standards-and-guidance/design-and-ux/content-design-guidance/grammar-and-punctuation",
+      "accessed": "2026-12-10",
+      "medium": "government guidance",
+      "notes": "Notes macron use and exceptions for some words and dialects; see linked Māori Language Commission guidance."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Māori locale exemplars include the five macron vowels; normalization is a representation operation, not a way to repair approved copy.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "All three font files mapped both uppercase and lowercase marked vowel code points and U+0304; each raster matched pixel-for-pixel between NFC and NFD for all five fixture strings.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "A top-edge crop at y=60 removed zero nonzero pixels from unmarked AEIOU. It removed 490, 612 and 352 from marked ĀĒĪŌŪ in the listed font order; marked top ink reached 10, 10 and 8 px above each matching unmarked top.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+    "RES-KAZAKH-CYRILLIC-GRAPHICS-CODEPOINT-AND-FONT-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Pin the actual font and shaping path. Generate paired end-frame and high-excursion frames using approved strings. Fail the fully readable interval if the masked frame loses nonzero mark-area pixels compared with the same unmasked render. Then perform human copy and reading review at delivery size.",
+  "limitations": [
+    "Original grayscale measurements in one Python shaping path are not Studio, browser, After Effects or video compression results.",
+    "CLDR exemplars are a stress-test seed, not orthographic authority for names, dialect decisions, or editorial text.",
+    "The measured 8–10 px is not a universal margin."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

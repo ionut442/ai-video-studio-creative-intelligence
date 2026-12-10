@@ -1829,3 +1829,9 @@
 - Added 2 candidates and improved 0. Library total: 570 unique records.
 - Two Pacific design cases distinguish masterbrand recognition from reading a service name, and festival atmosphere from identifying a named stage.
 - [Batch manifest](Manifests/2026-12-10-302.json) · [Local validation queue](Research-Queue/2026-12-10-302.json)
+
+## CI-20261210-303 · 2026-12-10 · Measure clipping of Māori macrons in title masks
+
+- Added 1 candidate and improved 1. Library total: 571 unique records.
+- Built and measured an original three-font QA fixture; extended the display type technique with a separate motion-mask check.
+- [Batch manifest](Manifests/2026-12-10-303.json) · [Local validation queue](Research-Queue/2026-12-10-303.json)

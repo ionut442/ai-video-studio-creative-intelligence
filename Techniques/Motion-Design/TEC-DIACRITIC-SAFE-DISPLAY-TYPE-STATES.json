@@ -22,7 +22,8 @@
       "Provide a plain title or closed-caption equivalent when the illustrated silhouette intentionally distorts words. For an essential call to action, default to the plain treatment if native review is unavailable."
     ],
     "variant": "Compare full-word silhouette deformation with motion confined to the backdrop or extrusion. Preserve the same font size, center and copy so the test isolates the effect.",
-    "acceptance": "Two outputs for wide and tall placements, independently legible essential copy, no missing mark through the read interval and no overlay collision."
+    "acceptance": "Two outputs for wide and tall placements, independently legible essential copy, no missing mark through the read interval and no overlay collision.",
+    "maskHeadroom": "Pin the font and use original marked and unmarked baseline fixtures to detect clipping. Compare NFC/NFD separately from mask geometry. The linked Māori fixture demonstrates measurable clipping even when both Unicode forms render identically."
   },
   "sources": [
     {
@@ -50,7 +51,9 @@
   "relatedIds": [
     "REF-WE-ARE-VIETNAMESE-ILLUSTRATION-AND-TYPE-BOARDS",
     "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
-    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS"
+    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS",
+    "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
+    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use the current typography editor; keep plain copy editable, work in a separate effects group, and export a visual diff sheet between static reference and three time samples.",
@@ -61,5 +64,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
