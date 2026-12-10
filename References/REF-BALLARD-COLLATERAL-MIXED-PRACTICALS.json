@@ -1,0 +1,73 @@
+{
+  "id": "REF-BALLARD-COLLATERAL-MIXED-PRACTICALS",
+  "recordType": "reference",
+  "title": "Ballard and Collateral — retain or restrain practical-source colour",
+  "summary": "Firsthand cinematography excerpts describe two responses to mixed practicals: preserve a controlled office contrast or restrain competing street-light hues when they distract from the mood.",
+  "categories": [
+    "cinematography",
+    "colour"
+  ],
+  "dimensions": [
+    "mixed light",
+    "production design",
+    "colour temperature",
+    "tint"
+  ],
+  "knowledge": {
+    "ballard": "An indexed quote attributed to Kelly describes a cold-case office with cooler overhead tones and warm tungsten-like practicals; controllable light sources fitted into set housings helped maintain the variation.",
+    "collateral": "The ASC feature excerpt attributes to Paul Cameron the account that very mixed street lighting could give excessive colour variety; existing-vapor colour families could be approached for supplemental lighting rather than standardized away.",
+    "comparison": "One setup treats separation as a designed feature; the other checks whether every hue earns attention inside a single shot. Neither is evidence for a preset or fixed white-balance value."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/article/ballard-vibrant-noir-cinematography/",
+      "medium": "indexed firsthand interview excerpt",
+      "notes": "Kelly describes warm practicals, cooler overhead tones, and separately controllable lighting inside set housings.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/article/hell-on-wheels-collateral/",
+      "medium": "indexed cinematographer interview excerpt",
+      "notes": "Paul Cameron describes comparing warmer and cooler-green looks and restraining mixed lighting where it weakened the scene.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Ballard used warm practicals against cooler overhead sources in a controlled set.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "For Collateral, mixed practical-source hues could be too busy; filmmaker accounts describe targeting a more limited look.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat background practical hue contrast as part of the production design, not as a global grade applied to every surface.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Recreate the comparison without copying either show: light the face consistently, then vary whether competing practicals in the background are retained or subdued.",
+  "limitations": [
+    "Indexed excerpts only; full article access and film stills were not verified in this pass.",
+    "No source measurements, white-balance settings or actual spectral equivalence inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-74",
+  "queue": [
+    {
+      "id": "Q-20261210-74-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BALLARD-COLLATERAL-MIXED-PRACTICALS"
+      ],
+      "reason": "Only maker excerpts were available for the film references.",
+      "completionEvidence": "Verified authorized frame locators and descriptions; no inference of source settings from finished images."
+    },
+    {
+      "id": "Q-20261210-74-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+      ],
+      "reason": "Need to test subject continuity under two source zones.",
+      "completionEvidence": "Two shot sizes in three variants, neutral reference clips and reviewer notes."
+    }
+  ]
+}

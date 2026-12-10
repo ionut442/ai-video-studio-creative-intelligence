@@ -1,0 +1,91 @@
+{
+  "id": "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+  "recordType": "technique",
+  "title": "Anchor mixed-source colour where the subject reads",
+  "summary": "Establish and document a neutral reference under the principal subject light, then make deliberate choices about warm/cool variation and green/magenta cast elsewhere rather than neutralizing the whole shot.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "production workflow"
+  ],
+  "dimensions": [
+    "white balance",
+    "tint",
+    "mixed light",
+    "continuity"
+  ],
+  "knowledge": {
+    "setup": [
+      "Set one monitoring transform and lock exposure/white balance across a short coverage block.",
+      "Shoot a neutral grey target under the subject's dominant source, and under any practical zone the subject crosses.",
+      "Record colour temperature and tint separately. Use the first target as a diagnostic anchor before applying the creative look; the face need not grade to technical neutrality."
+    ],
+    "adjustmentOrder": [
+      "Reduce spill or change the offending practical first if possible.",
+      "Compare shot pairs in the same display view and inspect the face, important wardrobe/product materials, and neutrals.",
+      "Adjust only the distracting secondary zone, then check whether the motivated colour distinction still survives."
+    ],
+    "compare": [
+      "Preserve warm desk/light-pool contrast with a cooler environment.",
+      "Make background palette less busy by suppressing one divergent source or lowering its dominance.",
+      "Keep a deliberate cast throughout if the narrative point is that the person enters another source zone."
+    ],
+    "failureSignals": [
+      "Different tint across reverse shots is mistaken for a wardrobe or skin change.",
+      "A global grade makes secondary practicals look interchangeable.",
+      "Temperature correction alone leaves a distracting green cast."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/en/learn/image-science/color-faq",
+      "medium": "camera manufacturer image-science FAQ",
+      "notes": "Describes independent temperature/tint controls and a neutral grey target on RGB waveform or vectorscope.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/article/ballard-vibrant-noir-cinematography/",
+      "medium": "indexed cinematographer interview excerpt",
+      "notes": "Motivated warm and cool practicals as a documented setup.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/article/hell-on-wheels-collateral/",
+      "medium": "indexed cinematographer interview excerpt",
+      "notes": "Illustrates a creative limit on competing practical hues.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ARRI differentiates Kelvin from green–magenta tint and recommends checking a neutral target before an artistic look.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The neutral target under the key anchors diagnosis without requiring practicals or the final skin rendering to be neutral.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BALLARD-COLLATERAL-MIXED-PRACTICALS",
+    "REF-PAST-LIVES-COLOUR"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Shoot two simple light zones and repeat a subject crossing. Compare reference-only, full neutralization and source-selective variants across a wide and a reverse; log observed spill changes and whether the sequence holds together.",
+  "limitations": [
+    "Not a calibration procedure for every camera. Source colour temperature does not fully specify spectral rendering; compare the subject/material in camera.",
+    "No local camera or grading test performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
