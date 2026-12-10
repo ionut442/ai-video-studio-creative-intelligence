@@ -2123,3 +2123,9 @@
 - Added 2 candidates and improved 0. Library total: 630 unique records.
 - Union's firsthand Poor Things case and interviews paired with 42 decoded original frames; the masked warp preserved the horizon and lower plate while the global negative control moved the edge. No original playback claimed.
 - [Batch manifest](Manifests/2026-12-10-351.json) · [Local validation queue](Research-Queue/2026-12-10-351.json)
+
+## CI-20261210-352 · 2026-12-10 · Test whether the camera or the character initiates proximity
+
+- Added 1 candidate and improved 1. Library total: 631 unique records.
+- Firsthand Vietnamese filmmaking reference and a revised layered blocking workflow isolate two ways to earn closeness without a cut; a matched endpoint is a control, not a claim of equivalent perspective.
+- [Batch manifest](Manifests/2026-12-10-352.json) · [Local validation queue](Research-Queue/2026-12-10-352.json)

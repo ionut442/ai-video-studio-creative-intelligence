@@ -22,7 +22,8 @@
       "Layered pass: add one doorway, crossing or foreground relationship. Allow the camera to adapt to a later reaction unless a specified composition is essential."
     ],
     "qa": "Review separately for recognizable action, natural performance and clear space. If an extra mark improves one dimension and makes another less coherent, keep the natural single-angle fallback or combine only after consent and continuity review.",
-    "constraint": "Do not add marks mechanically because time remains. Stop once agreed coverage and performance are captured."
+    "constraint": "Do not add marks mechanically because time remains. Stop once agreed coverage and performance are captured.",
+    "initiativePass": "Hold the approach cue and endpoint subject size steady between two takes: first the camera approaches a stationary actor; then the actor advances while the camera remains still. Let the performer play a justified action instead of a timing mark. Compare which version makes approach feel initiated by the observer or the subject; record a disagreement as evidence, not automatically a continuity error."
   },
   "sources": [
     {
@@ -43,7 +44,8 @@
   "relatedIds": [
     "REF-REHANA-LAYERED-BLOCKING-AND-LIVE-PERFORMANCE",
     "PLB-BLOCKING-PERSPECTIVE-AB",
-    "TEC-PARALLEL-PROCESS-ARRIVAL-CUES"
+    "TEC-PARALLEL-PROCESS-ARRIVAL-CUES",
+    "REF-YELLOW-COCOON-SHELL-WHO-CLOSES-THE-DISTANCE"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Keep original takes distinct; log fixed, optional and discarded blocking rules for camera and edit. Compare unprompted reaction recall at normal speed.",
@@ -54,5 +56,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

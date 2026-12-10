@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-352",
+  "queue": [
+    {
+      "id": "Q-20261210-352-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-YELLOW-COCOON-SHELL-WHO-CLOSES-THE-DISTANCE"
+      ],
+      "reason": "Find one example of each movement mode in a rights-authorized screening; record camera/actor relation and any audible cue separately.",
+      "completionEvidence": "Provide edition and exact observed ranges without inferring setups."
+    },
+    {
+      "id": "Q-20261210-352-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-YELLOW-COCOON-SHELL-WHO-CLOSES-THE-DISTANCE",
+        "TEC-REHEARSE-BLOCKING-IN-LAYERS"
+      ],
+      "reason": "Compare two neutral owned takes with matching final head scale and scripted objective.",
+      "completionEvidence": "Read blind feedback on initiative attribution and any changed background information."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "REF-YELLOW-COCOON-SHELL-WHO-CLOSES-THE-DISTANCE",
+  "recordType": "reference",
+  "title": "Inside the Yellow Cocoon Shell: who closes the distance?",
+  "summary": "Phạm Thiên Ân distinguishes moving a camera toward a character from a character approaching a still camera; both can arrive at intimacy but invite different readings of who initiated it.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "sound"
+  ],
+  "dimensions": [
+    "camera initiative",
+    "performer initiative",
+    "held framing",
+    "ambient detail"
+  ],
+  "knowledge": {
+    "distinction": "A wide start establishes environment; closeness after travel need not imply the same point of view. A moving camera can make the observation more assertive. A person approaching an unmoving camera can preserve apparent autonomy or produce a different surprise. Those are proposed readings, not universal or measured responses.",
+    "location": "Phạm describes adapting action to what locations and weather offered, fine-tuning line delivery to fit the rhythm, and planning for incidental sounds to expand off-screen space. A fixed camera is not synonymous with a fixed event pattern.",
+    "rehearsal": "Before deciding on a long shot, identify what movement, hold or new sound affords that a cut cannot. Test actor-path and camera-path alternatives under comparable endpoint sizes. Keep intentional quiet pauses when the viewer still has something concrete to inspect or hear."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/lucid-transitions-a-conversation-with-pham-thien-an",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Phạm on wide starts, camera motion, intimacy and taking turns between camera and actor."
+    },
+    {
+      "id": "S2",
+      "url": "https://thefilmstage.com/inside-the-yellow-cocoon-shell-director-pham-thien-an-on-stillness-long-takes-and-vietnamese-history/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "Phạm explicitly differentiates stationary-actor and stationary-camera options and describes incorporating weather and time of day."
+    },
+    {
+      "id": "S3",
+      "url": "https://miff.com.au/blog/between-metamorphoses-interview-pham-thien-an",
+      "accessed": "2026-12-10",
+      "medium": "official festival filmmaker interview",
+      "notes": "Firsthand on performance rhythm, changes for environments and attending to small sounds."
+    },
+    {
+      "id": "S4",
+      "url": "https://medias.unifrance.org/medias/203/24/268491/presse/inside-the-yellow-cocoon-shell-presskit-english.pdf#page=25",
+      "accessed": "2026-12-10",
+      "medium": "official press kit and credits",
+      "notes": "Confirms director, cinematographer Dinh Duy Hung and sound credits."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Phạm describes designing both camera-closes and character-closes cases and a wide-to-close idea tied to environment and emotional proximity.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Phạm describes rewriting actions for actual places and preplanning a sound pipeline attentive to ordinary events.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two takes ending at similar subject size can differ in viewer attribution of initiative even if neither contains a cut.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-REHEARSE-BLOCKING-IN-LAYERS",
+    "PLB-BLOCKING-PERSPECTIVE-AB",
+    "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short benign exchange involving a person setting down a notebook. Film a camera approach on a safe level path while the person stays still, then a still-camera version where the person approaches. Keep framing at endpoint, background cue and dialogue fixed where possible; use equally quiet mixes. Ask blind readers who initiated the closeness and which environmental clue survived. Log alternate point of view readings as well as preferred take.",
+  "limitations": [
+    "Firsthand testimony and press credits only. No timing, actor movement, sound placement, camera optics, or perceptual outcomes directly examined in the film.",
+    "Matching subject size is a control for one variable; background motion and acoustic perspective may still differ and should be logged."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
