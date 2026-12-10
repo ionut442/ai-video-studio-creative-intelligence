@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-44",
+  "queue": [
+    {
+      "id": "Q-20261210-44-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MENAGERIE-NESTED-ROUTINES",
+        "REF-CLOSE-THE-SHUTTERS-TITLE-LOOP"
+      ],
+      "reason": "Check eligible playback for local repetition and full-scene seam, without inferring audio from stills.",
+      "completionEvidence": "Exact editions, observed locators and whether the source itself loops."
+    },
+    {
+      "id": "Q-20261210-44-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+      ],
+      "reason": "Compare three loop scopes and evaluate seam motion and sound.",
+      "completionEvidence": "Original repeated renders and seam inspection notes."
+    }
+  ]
+}

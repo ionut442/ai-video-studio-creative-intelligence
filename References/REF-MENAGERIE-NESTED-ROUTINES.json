@@ -1,0 +1,67 @@
+{
+  "id": "REF-MENAGERIE-NESTED-ROUTINES",
+  "recordType": "reference",
+  "title": "Menagerie: local routines accumulate into a whole-film loop",
+  "summary": "Jack Gray built outward from short character studies to a larger repeating world.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "loop hierarchy",
+    "staging",
+    "graphic density"
+  ],
+  "knowledge": {
+    "filmmaker": "Jack Gray",
+    "soundDesigner": "Judy Kim",
+    "local": "Character-specific routine cycles.",
+    "global": "Gray describes choosing a whole-film loop because the individual actions repeat."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/2022/04/22/jack-gray-menagerie/",
+      "medium": "maker interview text",
+      "notes": "Gray on character studies, the global loop and sound designer Judy Kim.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://directorsnotes.com/wp-content/uploads/2022/04/menagerie_bts04.jpg",
+      "medium": "one article image inspected visually",
+      "notes": "Image filename menagerie_bts04; no temporal adjacency inferred.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Gray describes assembling looping character motions into a larger looping structure and collaborating with sound designer Judy Kim.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The inspected pool composition separates figures across the yard, buildings and foreground street; flat outlined figures and repeating house shapes leave multiple distinct activity zones visible at once.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CLOSE-THE-SHUTTERS-TITLE-LOOP",
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Group original loops by region and vary activity phases without making every zone compete for equal attention.",
+  "limitations": [
+    "Published still images and maker text only; no loop playback, cycle length or audio checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

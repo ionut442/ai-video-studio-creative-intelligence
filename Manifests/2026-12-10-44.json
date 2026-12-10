@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-44",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MENAGERIE-NESTED-ROUTINES",
+      "type": "reference",
+      "path": "References/REF-MENAGERIE-NESTED-ROUTINES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CLOSE-THE-SHUTTERS-TITLE-LOOP",
+      "type": "reference",
+      "path": "References/REF-CLOSE-THE-SHUTTERS-TITLE-LOOP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-44.json",
+  "schema": "Schemas/record.schema.json"
+}

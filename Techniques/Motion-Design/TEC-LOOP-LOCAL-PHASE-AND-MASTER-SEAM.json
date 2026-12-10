@@ -1,0 +1,71 @@
+{
+  "id": "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+  "recordType": "technique",
+  "title": "Choose what must loop: the element, the scene or both",
+  "summary": "A clean local cycle does not guarantee a clean whole-video seam. Define continuity at each scope and test the delivered loop.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "looping",
+    "rhythm",
+    "continuity"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Mark the duration in frames and continuity requirements separately for each layer.",
+      "For a seamless master, either choose local periods that divide its length or stage/reset incompatible layers under a motivated occlusion or cut.",
+      "Choose offsets to separate competing events while preserving the start-to-end phase of each visible cyclic layer.",
+      "Compare boundary motion, background lighting and audio bed; do not review only two frozen endpoint frames."
+    ],
+    "example": "A 96-frame master can repeat compatible 24- and 32-frame layers; a 28-frame element would need a hidden transition, a deliberate reset or different timing.",
+    "acceptance": [
+      "Review two full repetitions at delivery cadence.",
+      "Export the start frame once; avoid duplicating the wrapped frame unless an intentional hold is tested.",
+      "Check no visible pop or audio click at the seam.",
+      "An isolated title loop is allowed to stop if the exit is editorially motivated."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/2022/04/22/jack-gray-menagerie/",
+      "medium": "maker interview text",
+      "notes": "Gray on character studies, the global loop and sound designer Judy Kim.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://directorsnotes.com/2017/11/17/ynon-lan-close-the-shutters/",
+      "medium": "filmmaker’s process article",
+      "notes": "Lan on photo-collage memories and opening-title marks looped separately.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Decide whether a loop is an accent or a whole-piece contract before building a period plan; the two filmmaker accounts motivate different scopes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MENAGERIE-NESTED-ROUTINES",
+    "REF-CLOSE-THE-SHUTTERS-TITLE-LOOP",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Build a 96-frame synthetic fixture with one compatible layer pair and one incompatible layer. Compare a flawed seam, a hide/reset version and a local-only title cycle.",
+  "limitations": [
+    "Frame counts describe an original exercise, not either film. No local renders or listening performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

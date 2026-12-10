@@ -1,0 +1,76 @@
+{
+  "id": "REF-CLOSE-THE-SHUTTERS-TITLE-LOOP",
+  "recordType": "reference",
+  "title": "Close the Shutters: a material loop for a local title moment",
+  "summary": "A handmade title loop sits within a mixed-media film without requiring the entire piece to follow that repetition.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "lettering",
+    "tactile motion",
+    "collage"
+  ],
+  "knowledge": {
+    "filmmaker": "Ynon Lan",
+    "music": "Daniel Markovich",
+    "soundDesign": "Ron Cohen",
+    "scope": "Title loop is explicitly documented; do not extend the claim to the film's end."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://directorsnotes.com/2017/11/17/ynon-lan-close-the-shutters/",
+      "medium": "filmmaker’s process article",
+      "notes": "Lan on photo-collage memories and opening-title marks looped separately.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://directorsnotes.com/wp-content/uploads/2017/11/close_the_shutters_BTS-Title-Design.jpg",
+      "medium": "public process photo inspected visually",
+      "notes": "Title design photo; not a frame of the animation.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://directorsnotes.com/wp-content/uploads/2017/11/close_the_shutters_Plant-Scene-Frame-from-Film.jpg",
+      "medium": "one published film still inspected visually",
+      "notes": "Plant scene; distinct from the opening-title process image.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lan says he looped marks made on black photographic paper for the opening title. He describes making memories using manually cut still-photo sequences animated as collage.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The title process photo shows pale, uneven letter marks on a black sheet beside a knife. The separate plant still groups crisp, overlapping photographic fragments around leaves and a hand.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MENAGERIE-NESTED-ROUTINES",
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+    "TEC-TITLE-MATERIAL-FROM-STORY"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use a short designed texture or pose loop in a title layer without requiring the edit, score or underlying narrative to restart with it.",
+  "limitations": [
+    "Published still images and maker text only; no loop playback, cycle length or audio checked."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -275,3 +275,9 @@
 - Added 4 candidates and improved 0. Library total: 172 unique records.
 - Compares documentary and episodic texture development, then adds a practical encode check and a decoder-support resource. Written evidence only.
 - [Batch manifest](Manifests/2026-12-10-43.json) · [Local validation queue](Research-Queue/2026-12-10-43.json)
+
+## CI-20261210-44 · 2026-12-10 · Animation loops: local phase and master seam
+
+- Added 3 candidates and improved 0. Library total: 175 unique records.
+- Inspected three process or film images across two creator accounts. Separates short title cycles from whole-film loops; no artifact timing inferred.
+- [Batch manifest](Manifests/2026-12-10-44.json) · [Local validation queue](Research-Queue/2026-12-10-44.json)
