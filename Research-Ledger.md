@@ -2015,3 +2015,9 @@
 - Added 2 candidates and improved 0. Library total: 606 unique records.
 - Documented Baraka and Samsara's different starting dependencies and added an actionable sequence-specific scoring brief.
 - [Batch manifest](Manifests/2026-12-10-333.json) · [Local validation queue](Research-Queue/2026-12-10-333.json)
+
+## CI-20261210-334 · 2026-12-10 · Measure when snapping to a score grid breaks an action hold
+
+- Added 0 candidates and improved 1. Library total: 606 unique records.
+- Verified actual frame occupancy across three safe original edit strategies so picture and score ownership can be decided explicitly.
+- [Batch manifest](Manifests/2026-12-10-334.json) · [Local validation queue](Research-Queue/2026-12-10-334.json)

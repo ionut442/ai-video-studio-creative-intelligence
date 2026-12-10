@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-334",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST",
+      "type": "playbook",
+      "path": "Playbooks/PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+  ],
+  "queue": "Research-Queue/2026-12-10-334.json",
+  "schema": "Schemas/record.schema.json"
+}

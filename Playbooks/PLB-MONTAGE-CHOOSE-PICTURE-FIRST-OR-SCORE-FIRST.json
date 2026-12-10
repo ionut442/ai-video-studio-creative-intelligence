@@ -37,7 +37,60 @@
       "muted comprehension requirement",
       "rights status and original-score brief"
     ],
-    "stopRule": "If the project is driven by spoken or observational sound, do not generalize a silent assembly pass into ignoring source audio. Use a protected dialogue/production sound lane and only mute score."
+    "stopRule": "If the project is driven by spoken or observational sound, do not generalize a silent assembly pass into ignoring source audio. Use a protected dialogue/production sound lane and only mute score.",
+    "originalBoundaryProof": {
+      "scope": "Original 96×54, 80-frame, 24 fps FFV1 sequence per variant. Three independent action rows land at frame indices [22,43,65]. Markers reveal a visible final pose at x=70; readback matched every original RGB frame. This measures a designed 3-frame hold, not human reading duration.",
+      "rule": "Treat first closed picture as inclusive and cut as exclusive. Set minimum cut=closedFrame+3 and latest approved cuts [30,54,74]; use a 12-frame beat period at 24 fps for the original test. Give an off-grid picture cut permission when no beat fits both constraints.",
+      "results": [
+        {
+          "strategy": "nearest beat",
+          "cuts": [
+            24,
+            48,
+            72
+          ],
+          "decodedClosedHolds": [
+            2,
+            5,
+            7
+          ],
+          "violations": [
+            "first action loses one of the specified three frames"
+          ]
+        },
+        {
+          "strategy": "allow off-grid",
+          "cuts": [
+            25,
+            48,
+            72
+          ],
+          "decodedClosedHolds": [
+            3,
+            5,
+            7
+          ],
+          "violations": []
+        },
+        {
+          "strategy": "always next legal beat",
+          "cuts": [
+            36,
+            48,
+            72
+          ],
+          "decodedClosedHolds": [
+            10,
+            5,
+            7
+          ],
+          "violations": [
+            "first intended exit 36 is past latest 30 and source row ends at 32"
+          ]
+        }
+      ],
+      "note": "Compare with music of equal level in actual production; no sound generated for this fixture."
+    }
   },
   "sources": [
     {
@@ -60,6 +113,13 @@
       "accessed": "2026-12-10",
       "medium": "official film site",
       "notes": "Confirms nonverbal intent and credited composers Michael Stearns, Lisa Gerrard, and Marcello De Francisci."
+    },
+    {
+      "id": "S4",
+      "url": "https://ffmpeg.org/ffprobe-all.html",
+      "accessed": "2026-12-10",
+      "medium": "official frame inspection documentation",
+      "notes": "Original lossless readback was performed on the author's own frames, not on referenced films."
     }
   ],
   "observations": [
@@ -79,6 +139,13 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In an original three-window render, nearest beat snapping shortened one defined three-frame action hold to two. Choosing an off-grid frame met the hold and deadline, whereas waiting for the next beat exceeded the allowed endpoint.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -89,11 +156,11 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use 18 seconds of rights-cleared original room or tabletop activity, a separately authored pulse and no borrowed footage. Compare a clear finish to each gesture, the perception of form when muted and the musical room left to bridge acts.",
   "limitations": [
-    "Original proposed A/B, not production implementation verification or a controlled audience experiment."
+    "Synthetic encode/decode and timing constraints verified, not movement comprehension, music-picture judgment, audience review or production implementation."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

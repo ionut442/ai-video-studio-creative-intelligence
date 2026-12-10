@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-334",
+  "queue": [
+    {
+      "id": "Q-20261210-334-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-MONTAGE-CHOOSE-PICTURE-FIRST-OR-SCORE-FIRST"
+      ],
+      "reason": "Verified lossless visual cue fixture, no real music or actor review.",
+      "completionEvidence": "Compare an original mute and scored scene, retaining a composer brief for deliberate offbeat exits and checking readability with unprompted viewers."
+    }
+  ]
+}
