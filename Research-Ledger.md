@@ -1277,3 +1277,9 @@
 - Added 1 candidate and improved 1. Library total: 453 unique records.
 - Confirmed the broadcaster’s two-screen requirement, inspected one official launch still, and added an identity gate to the existing reframe comparison.
 - [Batch manifest](Manifests/2026-12-10-210.json) · [Local validation queue](Research-Queue/2026-12-10-210.json)
+
+## CI-20261210-211 · 2026-12-10 · El Conde and EL Zone: distinguish a capture commitment from its monitoring view
+
+- Added 2 candidates and improved 0. Library total: 455 unique records.
+- Added a Chilean cinematography reference and independent exposure signal-path resource with official technical documentation. No footage or hardware tested.
+- [Batch manifest](Manifests/2026-12-10-211.json) · [Local validation queue](Research-Queue/2026-12-10-211.json)

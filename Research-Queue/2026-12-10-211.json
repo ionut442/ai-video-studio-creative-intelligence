@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-211",
+  "queue": [
+    {
+      "id": "Q-20261210-211-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK",
+        "RES-EL-ZONE-LOG-SIGNAL-BEFORE-LOOK"
+      ],
+      "reason": "Prove material separation and log-to-monitor interpretation before relying on the look.",
+      "completionEvidence": "Original comparison frames, gamma settings and independent neutral-reference check."
+    }
+  ]
+}

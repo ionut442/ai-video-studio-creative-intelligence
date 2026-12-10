@@ -1,0 +1,81 @@
+{
+  "id": "REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK",
+  "recordType": "reference",
+  "title": "El Conde: preflight a monochrome commitment before relying on post conversion",
+  "summary": "Ed Lachman’s finishing flexibility was bounded by an intentional monochrome capture decision. Use that case to distinguish subject separation proven during setup from optional conversions that can change later.",
+  "categories": [
+    "Colour",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "monochrome origination",
+    "tonal separation",
+    "production agreement"
+  ],
+  "knowledge": {
+    "choice": "Lachman and equipment collaborators describe why the Chile shoot favored digital monochrome origination, including local film-lab constraints and the creative approval to capture black-and-white rather than keep a conventional colour fallback.",
+    "test": "Massinger reports prototype lab and outdoor filter tests. Lachman says a fixed tonal intent let wardrobe and design make choices for the photographed gray relationships instead of a hypothetical colour deliverable.",
+    "transfer": "Special hardware is not required for a useful preflight. Compare cloth, face, background, highlights and clear visual hierarchy through an intended monochrome viewing output. Verify the delivery/version decision with whoever is responsible before using an irreversible capture route."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arrirental.com/en/about/overview/news/ed-lachman-asc-drives-development-of-the-alexa-mini-lf-monochrome",
+      "accessed": "2026-12-10",
+      "medium": "equipment partner case with firsthand cinematographer and tester",
+      "notes": "Documents the approval, mono capture development, and comparison of old filters on the prototype."
+    },
+    {
+      "id": "S2",
+      "url": "https://thefilmstage.com/cinematographer-ed-lachman-on-being-pablo-larrains-dance-partner-for-el-conde/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer Q&A",
+      "notes": "Lachman discusses testing set and wardrobe for values, study of exposure and choosing originals rather than only desaturating."
+    },
+    {
+      "id": "S3",
+      "url": "https://theasc.com/video/clubhouse-conversations-el-conde/",
+      "accessed": "2026-12-10",
+      "medium": "ASC production conversation page",
+      "notes": "Corroborates focus on digital mono and exposure latitude mapping; text only."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lachman and Massinger describe camera development and tests before a dedicated mono production.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Lachman reports designing set and wardrobe against gray values under a monochrome commitment.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A creative black-and-white promise and a contractual ability to deliver colour should be logged as different decisions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "RES-EL-ZONE-LOG-SIGNAL-BEFORE-LOOK",
+    "REF-MANK-MONOCHROME-CAPTURE",
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With owned props and materials, compare the ordinary colour image and a monitored monochrome intent; keep originals unless a different route is explicitly approved. Test whether two hues become indistinguishable and recover separation with material, light or blocking rather than contrast globally.",
+  "limitations": [
+    "Written sources only; no footage inspected or numerical camera/optical behavior generalized.",
+    "No purchase, hardware modification or specific sensor recommendation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

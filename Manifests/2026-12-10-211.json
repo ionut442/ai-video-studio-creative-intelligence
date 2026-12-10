@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-211",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK",
+      "type": "reference",
+      "path": "References/REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK.json",
+      "version": 1
+    },
+    {
+      "id": "RES-EL-ZONE-LOG-SIGNAL-BEFORE-LOOK",
+      "type": "resource",
+      "path": "Resources/RES-EL-ZONE-LOG-SIGNAL-BEFORE-LOOK.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-211.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "RES-EL-ZONE-LOG-SIGNAL-BEFORE-LOOK",
+  "recordType": "resource",
+  "title": "EL Zone: verify the log exposure path separately from a creative monitor look",
+  "summary": "A stop-relative exposure view is not the same as a display-referred IRE overlay. Confirm the monitor receives the recognized camera log and preserve a separate page for the intended look.",
+  "categories": [
+    "Cinematography",
+    "Resources"
+  ],
+  "dimensions": [
+    "exposure communication",
+    "monitor QC",
+    "false colour"
+  ],
+  "knowledge": {
+    "signals": [
+      "Identify and record camera output gamma and monitor interpretation. The documented SmallHD mode requires log input; a baked display look is not that input.",
+      "Keep a clean or creatively transformed monitoring page distinct from exposure diagnostics so departments can discuss appearance and capture separately.",
+      "Use a known neutral reference and record exposure changes with the camera log kept fixed. If the overlay does not move as expected, verify signal interpretation before grading or relighting."
+    ],
+    "comparison": "An IRE scale can still be useful as an output/display guard, but do not assign its thresholds universal scene-referred stop values across transfer curves."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://guide.smallhd.com/a/1684353-exposure-assist-false-color",
+      "accessed": "2026-12-10",
+      "medium": "official SmallHD production monitor documentation",
+      "notes": "Distinguishes IRE presets and EL Zone, and requires a recognized log input for stop values."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.elzonesystem.com/media",
+      "accessed": "2026-12-10",
+      "medium": "system inventor’s explanation",
+      "notes": "Explains mapping stops and distinguishing from an IRE-based display value."
+    },
+    {
+      "id": "S3",
+      "url": "https://thefilmstage.com/cinematographer-ed-lachman-on-being-pablo-larrains-dance-partner-for-el-conde/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer Q&A",
+      "notes": "Lachman discusses testing set and wardrobe for values, study of exposure and choosing originals rather than only desaturating."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The documented option maps above and below 18% gray in its stop-based mode and requires log input.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A two-page monitor check can separate camera exposure language from how the scene will feel after the look.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK",
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "If supported equipment is already available, compare a neutral card and two textured samples with unchanged lighting. Move exposure by a known amount, note diagnostics, toggle only the display look, and check diagnostic readings against a supported reference. If unsupported, use a recorded reference and label the units as IRE or code values rather than stops.",
+  "limitations": [
+    "Documentation only, no firmware, monitor or calibration used in this research; verify your exact supported gamma and signal chain.",
+    "No arbitrary skin stop target, universal camera latitude or purchase required."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
