@@ -1,0 +1,68 @@
+{
+  "id": "TEC-TREAT-EMBEDDED-WORLD-SUPPORT-NOT-FOCUS-STEM",
+  "recordType": "technique",
+  "title": "Test a format sound effect on the bed before routing it across the mix",
+  "summary": "An original FFmpeg experiment demonstrates that routing a filter on the supporting bed preserved a separately mixed focus-band signal that an identical whole-mix filter attenuated by about 21 dB.",
+  "categories": [
+    "sound",
+    "editing",
+    "validation"
+  ],
+  "dimensions": [
+    "audio stems",
+    "side-by-side mix",
+    "format character",
+    "signal controls"
+  ],
+  "knowledge": {
+    "fixture": "Two seconds mono float PCM at 48 kHz. Focus proxy: 400 Hz at 0.14 amplitude plus 3000 Hz at 0.06; bed: 80 Hz at 0.12 plus 1700 Hz at 0.08. All three original mixes use summed stems without normalization or clipping: dry, bed-only low-pass, whole-mix low-pass. Filter is 900 Hz, two-pole, single precision, set for this fixture only.",
+    "measurement": "Decoded 96,000 samples in each export. Project middle second onto the four generated frequencies. Relative to dry, 1700 Hz changed -11.425 dB in both treated mixes; 3000 Hz remained within 0.001 dB in bed-only but changed -21.154 dB in whole-mix version. Focus 400 Hz unchanged within 0.001 dB in bed-only, -0.166 dB in whole-mix.",
+    "guardrails": "Band-isolation check only. Equal gain, channel layout and duration in export do not imply equal perceived loudness or intelligibility. Test with actual licensed dialogue and noise after bench checks, including transition boundaries and target playback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#lowpass",
+      "accessed": "2026-12-10",
+      "medium": "official tool documentation",
+      "notes": "Describes cutoff frequency and poles. Numeric outcomes are from original FFmpeg 7.1.6 fixture."
+    },
+    {
+      "id": "S2",
+      "url": "https://filmmakermagazine.com/113213-leonor-will-never-die/",
+      "accessed": "2026-12-10",
+      "medium": "director interview excerpt",
+      "notes": "Inspiration for testing a restrained treatment, not evidence of this routing or EQ in the reference film."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded PCM measurements show identical bed target attenuation in the two filtered versions, while routing only the bed avoids attenuation of the independent 3000 Hz focus proxy.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try routing texture away from the important narrative signal; verify with real speech before adopting. A measured spectral distinction is not a listener's judgement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+    "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS",
+    "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Implement dry, bed-only and all-stem mixes with common length and explicitly controlled gain, and listen blind at matched dialogue levels first. Compare boundary recognition, transcription and fatigue on speakers/headphones. If the essential speech is on a contaminated single track, don't claim separation; audition a more conservative effect or rebuild a clean bed.",
+  "limitations": [
+    "No speech, film audio, human audition, loudness matching, filter preset recommendation or Studio validation.",
+    "Steady-state math on separate synthetic tones; real stems contain overlapping energy and may need a different approach."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -17,7 +17,8 @@
   "knowledge": {
     "distinction": "A reference marker can signal a change of narrative reality without recreating every limitation of the older exhibition medium. Decide which element should keep the viewer close to the scene and which elements are free to carry the patina.",
     "credit": "Writer/director Martika Ramirez Escobar; sound designer Corinne de San Jose; editor Lawrence S. Ang; cinematographer Carlos Mauricio, as documented by the distributor.",
-    "use": "When the visual envelope already signals the world switch, audition a comparatively small treatment on supporting sound before processing dialogue aggressively. This is a proposed adaptation, not a reconstruction of Leonor's mix."
+    "use": "When the visual envelope already signals the world switch, audition a comparatively small treatment on supporting sound before processing dialogue aggressively. This is a proposed adaptation, not a reconstruction of Leonor's mix.",
+    "independentFixture": "An original decoded-tone fixture in the linked technique proves stem isolation for one possible implementation. It does not measure intelligibility or identify this film's sound processing."
   },
   "sources": [
     {
@@ -66,7 +67,8 @@
   "relatedIds": [
     "REF-TROPICAL-MALADY-AMBIENCE-AS-INDEPENDENT-LAYERS",
     "TEC-WORLDSOURCE-DRY-AND-ROOM-PERSPECTIVE",
-    "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION"
+    "REF-NORMAL-PEOPLE-ESTABLISH-SOUND-WORLD-BEFORE-SUBTRACTION",
+    "TEC-TREAT-EMBEDDED-WORLD-SUPPORT-NOT-FOCUS-STEM"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Cut an original benign scene between a quiet workshop and the same location interpreted as an old training tape. Compare no audio treatment, supporting-bed-only treatment, and all-stem treatment at a similar perceived dialogue level. Ask blind viewers where they detected the boundary and what instruction they understood before asking taste.",
@@ -78,5 +80,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

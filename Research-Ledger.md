@@ -2099,3 +2099,9 @@
 - Added 2 candidates and improved 0. Library total: 624 unique records.
 - Firsthand accounts and official credits ground two complementary sound references, marking a story plane and shaping environments with independently controlled layers. No playback or measurements claimed.
 - [Batch manifest](Manifests/2026-12-10-347.json) · [Local validation queue](Research-Queue/2026-12-10-347.json)
+
+## CI-20261210-348 · 2026-12-10 · Measure whether a format effect touches the focus or just the bed
+
+- Added 1 candidate and improved 1. Library total: 625 unique records.
+- Decoded three original mono PCM variants. Bed attenuation was identical; 3000 Hz focus marker remained unchanged with bed-only routing but fell 21.154 dB with a whole-mix filter. No listening outcome claimed.
+- [Batch manifest](Manifests/2026-12-10-348.json) · [Local validation queue](Research-Queue/2026-12-10-348.json)

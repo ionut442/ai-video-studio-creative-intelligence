@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-348",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-TREAT-EMBEDDED-WORLD-SUPPORT-NOT-FOCUS-STEM",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-TREAT-EMBEDDED-WORLD-SUPPORT-NOT-FOCUS-STEM.json",
+      "version": 1
+    },
+    {
+      "id": "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE",
+      "type": "reference",
+      "path": "References/REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE"
+  ],
+  "queue": "Research-Queue/2026-12-10-348.json",
+  "schema": "Schemas/record.schema.json"
+}

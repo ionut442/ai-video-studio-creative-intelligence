@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-348",
+  "queue": [
+    {
+      "id": "Q-20261210-348-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TREAT-EMBEDDED-WORLD-SUPPORT-NOT-FOCUS-STEM",
+        "REF-LEONOR-WILL-NEVER-DIE-CONTROL-THE-FORMAT-SOUND-CUE"
+      ],
+      "reason": "Run a blind comparison on cleared original dialogue with realistic overlapping frequencies and mixes matched on dialogue level.",
+      "completionEvidence": "Document raw mix stems, listening environment, transcription, boundary-spotting and preferences; record if cue fails without aggressive processing."
+    }
+  ]
+}
