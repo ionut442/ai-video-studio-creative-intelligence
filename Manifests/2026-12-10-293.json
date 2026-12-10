@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-293",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TYPE-CHROMA-SUBSAMPLING-CHECK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-10-293.json",
+  "schema": "Schemas/record.schema.json"
+}

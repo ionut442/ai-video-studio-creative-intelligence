@@ -26,7 +26,133 @@
       "Review the original master and final encoded rendition at 1× and at the smallest viewing size. Distinguish softness, edge colour bleeding and motion flicker from incorrect colour tags or post-scaling.",
       "If only the delivered edge fails, change luma separation, stroke width, spacing or the sampling path allowed by the destination. Do not expect encoding an already subsampled input into a richer format to reconstruct missing original detail."
     ],
-    "acceptance": "Important characters, punctuation and fine rules remain distinct in both still and moving states without depending on hue alone."
+    "acceptance": "Important characters, punctuation and fine rules remain distinct in both still and moving states without depending on hue alone.",
+    "measuredFixture": {
+      "scope": "Original 32x32 FFV1 round-trip in FFmpeg 7.1.6. Source Y 126 and Cr 128 with Cb alternating 208/48 in 1, 2 and 4 pixel strips. Tested 4:4:4 against negotiated 4:2:0 and compared center samples, avoiding interpretation of the edge as periodic interior.",
+      "formatComparison": [
+        {
+          "format": "yuv444p",
+          "Y": [
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126
+          ],
+          "Cb": [
+            208,
+            48,
+            208,
+            48,
+            208,
+            48,
+            208,
+            48
+          ],
+          "CbMin": 48,
+          "CbMax": 208
+        },
+        {
+          "format": "yuv420p",
+          "Y": [
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126
+          ],
+          "Cb": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ],
+          "CbMin": 111,
+          "CbMax": 145
+        }
+      ],
+      "widthComparison": [
+        {
+          "inputStripeW": 1,
+          "Y": [
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126
+          ],
+          "Cb": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        {
+          "inputStripeW": 2,
+          "Y": [
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126
+          ],
+          "Cb": [
+            183,
+            73,
+            183,
+            73,
+            183,
+            73,
+            183,
+            73
+          ]
+        },
+        {
+          "inputStripeW": 4,
+          "Y": [
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126,
+            126
+          ],
+          "Cb": [
+            200,
+            200,
+            56,
+            56,
+            200,
+            200,
+            56,
+            56
+          ]
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -42,6 +168,13 @@
       "medium": "Apple codec glossary",
       "notes": "Distinguishes 4:2:2 image sources and full-resolution 4:4:4:4 variants used for graphics/composites. Not a delivery mandate.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/doxygen/trunk/pixfmt_8h.html",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg pixel-format documentation",
+      "notes": "Defines chroma sample rate of the two test formats."
     }
   ],
   "observations": [
@@ -56,21 +189,29 @@
       "classification": "proposed_interpretation",
       "claim": "A true delivery comparison of both brightness-led and hue-led thin marks can isolate a fragile design from an editor-preview issue.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In the synthetic conversion, 1 px Cb alternation was preserved in the 4:4:4 center and reduced to constant 128 in the 4:2:0 center even as Y remained 126. Tested 2 px and 4 px strips retained partial Cb contrast. Edge samples varied, and no stroke-size mandate follows.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-GRAIN-MASTER-ENCODE-PAIR",
     "RES-AE-GLYPH-STROKE-ORDER",
-    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+    "STY-SEPARATION-BY-FIELD-LIGHT-OR-CONTOUR"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Render original title fixtures with tight and generous strokes over dark and similar-luma background cards. Encode controlled comparisons with source and delivered chroma recorded; freeze on repeated frame locators and test normal-speed reading.",
   "limitations": [
-    "No codec or final platform rendition tested here. Perceived results vary with scaling, codec and display."
+    "Original pixel-format conversion and synthetic FFV1 re-read were measured. No platform encode, moving title, scaling setup, compression artifact, human legibility or mandatory minimum stroke width verified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

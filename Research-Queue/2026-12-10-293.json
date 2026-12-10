@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-293",
+  "queue": [
+    {
+      "id": "Q-20261210-293-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+      ],
+      "reason": "Run a chosen production encoder and check actual character legibility, not only synthetic stripes.",
+      "completionEvidence": "Measured output format, fixed glyph backdrop, small-size moving and held status."
+    }
+  ]
+}

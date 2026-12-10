@@ -1769,3 +1769,9 @@
 - Added 1 candidate and improved 1. Library total: 561 unique records.
 - Official programme and visitor information corroborate different date roles; added an original versioning playbook and linked the sampled artwork.
 - [Batch manifest](Manifests/2026-12-10-292.json) · [Local validation queue](Research-Queue/2026-12-10-292.json)
+
+## CI-20261210-293 · 2026-12-10 · Measure thin hue-only edges surviving or collapsing after chroma conversion
+
+- Added 0 candidates and improved 1. Library total: 561 unique records.
+- A controlled 4:4:4/4:2:0 FFV1 fixture and independent stripe widths were encoded, decoded, and inspected numerically.
+- [Batch manifest](Manifests/2026-12-10-293.json) · [Local validation queue](Research-Queue/2026-12-10-293.json)
