@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-242",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS",
+      "type": "reference",
+      "path": "References/REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-242.json",
+  "schema": "Schemas/record.schema.json"
+}

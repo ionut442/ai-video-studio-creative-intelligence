@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-242",
+  "queue": [
+    {
+      "id": "Q-20261210-242-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS",
+        "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE"
+      ],
+      "reason": "Check restrained scene intent in the required views.",
+      "completionEvidence": "Owned scene pair, clear output labels and reviewed relative separation."
+    }
+  ]
+}

@@ -1463,3 +1463,9 @@
 - Added 2 candidates and improved 0. Library total: 509 unique records.
 - Consulted Dana Bunescu’s Romanian interview and ICR credits; queued a consented capture/rough-edit comparison without direct listening claims.
 - [Batch manifest](Manifests/2026-12-10-241.json) · [Local validation queue](Research-Queue/2026-12-10-241.json)
+
+## CI-20261210-242 · 2026-12-10 · Fjord: preserve restrained warm–cool relationships through delivery
+
+- Added 1 candidate and improved 1. Library total: 510 unique records.
+- Added a cinematographer-led color reference with one festival still and extended the preflight with a cross-display continuity test.
+- [Batch manifest](Manifests/2026-12-10-242.json) · [Local validation queue](Research-Queue/2026-12-10-242.json)

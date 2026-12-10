@@ -1,0 +1,80 @@
+{
+  "id": "REF-FJORD-RESTRAINED-WARM-COOL-ACROSS-DISPLAYS",
+  "recordType": "reference",
+  "title": "Fjord: keep the warm–cool distinction subtle through changes in place and display",
+  "summary": "Tudor Vladimir Panduru describes preserving practical warmth against cold Norwegian daylight without exaggerating the difference, then reassessing the feel across HDR and projection.",
+  "categories": [
+    "Colour",
+    "Cinematography",
+    "References"
+  ],
+  "dimensions": [
+    "mixed light",
+    "look intent",
+    "delivery formats"
+  ],
+  "knowledge": {
+    "documented": "Panduru describes starting with location light, keeping naturally warm interior practicals and creating a restrained split-tone look. He separately describes differences between HDR monitoring and projected presentation.",
+    "visualScope": "One image labeled Fjord from the Cannes programme gallery was inspected (the second film image following the embedded press links). A single still does not establish a lighting setup, output channel or look-transform equivalence.",
+    "transfer": "Protect the relative cool/warm relation and legibility of faces, white textures and dark detail. Treat each output as a review state and not as evidence it has the same luminance or tonal distribution."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.arri.com/news-en/capturing-fjord-with-tudor-vladimir-panduru-rsc",
+      "accessed": "2026-12-10",
+      "medium": "firsthand cinematographer account with equipment manufacturer",
+      "notes": "Panduru describes mixed light, own LUT intent and viewing-format differences; no hardware reliance in the exercise."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/fjord/",
+      "accessed": "2026-12-10",
+      "medium": "official Cannes film entry and public still",
+      "notes": "One gallery image sampled; independently identifies production."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Panduru reports preserving interior warmth and cooler exteriors while avoiding an exaggerated contrast.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Panduru distinguishes the impression of detail across viewing formats.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One labeled static festival image could be inspected; it was not a comparison of delivered versions.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing intended relationships rather than exact values can expose outputs that keep calibration but lose story tone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-GRADE-LOOK-TEST-WITH-COSTUME-AND-REFLECTANCE",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+    "TEC-HDR-SDR-FOCAL-HIERARCHY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an owned indoor/window setup, make neutral and restrained warm/cool alternatives. Verify a neutral anchor and subject readability on both authorized delivery views, without assuming household monitors can verify cinema mastering.",
+  "limitations": [
+    "Written sources and one public still only. No project movie, sound, grade or display hardware tested; no cinema brightness or capture settings generalized."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
