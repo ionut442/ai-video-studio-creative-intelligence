@@ -26,7 +26,8 @@
       "If a supported cue position genuinely helps, test it in the actual player across language length, larger text, and controls on/off. Provide a layout fallback when placement is ignored.",
       "For cutdowns, scan the shortest reference cue through the longest multiline state, including in/out transitions from adjacent graphics."
     ],
-    "acceptance": "The viewer can read captions, recognize the person or action, and find any essential annotation without competing overlays or losing their place."
+    "acceptance": "The viewer can read captions, recognize the person or action, and find any essential annotation without competing overlays or losing their place.",
+    "conversionControl": "Compare a renderer-approved placed cue and a default-position copy from the same transcription. If necessary picture content becomes unreadable under the fallback, reserve space in the edit so both versions remain accessible."
   },
   "sources": [
     {
@@ -49,6 +50,13 @@
       "medium": "W3C WebVTT specification",
       "notes": "Defines cue line and position behavior; destination behavior must still be verified.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.w3.org/TR/ttml-imsc1.2/",
+      "accessed": "2026-12-10",
+      "medium": "W3C IMSC 1.2 Recommendation",
+      "notes": "Distinguishes intentional visible area from presentation choices."
     }
   ],
   "observations": [
@@ -65,12 +73,21 @@
       "classification": "proposed_interpretation",
       "claim": "A separate shot-timed collision map catches picture whose elements are individually within a safe margin but overlap during captions.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "When a sidecar converter preserves timing but loses placement, treat this as a collision risk, not a text transcription problem.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "PLB-CAPTION-TWO-DELIVERABLES",
     "TEC-CROP-BUDGET-BY-STORY-BEAT",
-    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use an original interview excerpt with a name key and a demo action. Render both crops, test styled subtitles and a standalone caption track separately, and check a multiline foreign-language cue at larger chosen playback text size.",
@@ -81,5 +98,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

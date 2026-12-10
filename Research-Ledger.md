@@ -1055,3 +1055,9 @@
 - Added 1 candidate and improved 1. Library total: 398 unique records.
 - Compared two published gallery stills and the director’s craft interview. Improved an attention handoff with a benign deadline proof, without inferring release edits.
 - [Batch manifest](Manifests/2026-12-10-173.json) · [Local validation queue](Research-Queue/2026-12-10-173.json)
+
+## CI-20261210-174 · 2026-12-10 · Caption delivery: verify region rules and default fallback in the destination
+
+- Added 1 candidate and improved 1. Library total: 399 unique records.
+- Read dated W3C format references and accessibility guidance; added a portability fixture and improved the shot collision workflow.
+- [Batch manifest](Manifests/2026-12-10-174.json) · [Local validation queue](Research-Queue/2026-12-10-174.json)

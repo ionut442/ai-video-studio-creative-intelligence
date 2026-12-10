@@ -1,0 +1,86 @@
+{
+  "id": "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+  "recordType": "resource",
+  "title": "WebVTT and IMSC caption placement: validate the target renderer, not only the file",
+  "summary": "Cue parameters and region encodings are meaningful within each subtitle specification, but custom placement and viewer settings still depend on the target player. Preserve a safe visual layout and unstyled, accessible copy.",
+  "categories": [
+    "delivery QA",
+    "caption accessibility",
+    "implementation reference"
+  ],
+  "dimensions": [
+    "sidecar layout",
+    "regions",
+    "player overrides",
+    "format conversion"
+  ],
+  "knowledge": {
+    "distinguish": [
+      "WebVTT: line, position, size and alignment are not interchangeable. In the cited snapshot, a region reference may be bypassed by certain per-cue settings; position/alignment for in-region cues relate to that region.",
+      "IMSC 1.2: region geometry and Active Area have different roles. Active Area records expected minimum visibility; the specification intentionally leaves aspects of presentation mode to the system.",
+      "Player preferences can affect location, size, colours and wrapping. A valid file, preserved text and time bounds do not prove that the visual layout was preserved."
+    ],
+    "matrix": "For each destination log container, caption profile/version, player/device, expected fallback, default view, larger text, longest localized cue and user controls visibility. Keep an unstyled baseline from same transcript and timing.",
+    "guard": "Deliver the requested separate accessible track when supported. If the audience requires fixed positioning and the target cannot support it, revise burned graphics rather than relying solely on cue-placement tricks."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/2026/CRD-webvtt1-20260520/",
+      "accessed": "2026-12-10",
+      "medium": "dated W3C WebVTT Candidate Recommendation snapshot",
+      "notes": "Cue and region settings, especially §4.4. Snapshot name is a version, not a widespread support claim."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/ttml-imsc1.2/",
+      "accessed": "2026-12-10",
+      "medium": "dated W3C IMSC 1.2 Recommendation",
+      "notes": "Active Area and presentation alternatives. Chosen profile is a reference, not a requirement for every service."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "accessed": "2026-12-10",
+      "medium": "W3C WAI guidance",
+      "notes": "Positioning/styling section discusses consumer preferences."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "WebVTT’s region clause and IMSC’s Active Area section describe different layout relationships.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The accessibility guidance documents user-selectable positioning or styles in some players.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "QA semantic equivalence, timing and spatial collision independently after conversion.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+    "RES-REMOTION-CAPTION-SIDECAR",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a small owned fixture with an essential lower-third, a position-only cue, a region-only cue with a multiline translation and a default cue. Verify in the intended desktop, mobile and protected presentation variants.",
+  "limitations": [
+    "Specification reading only; no subtitle converter, playback device, support list or user override tested. Consumer platforms may reject or ignore metadata."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

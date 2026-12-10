@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-174",
+  "queue": [
+    {
+      "id": "Q-20261210-174-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+        "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
+      ],
+      "reason": "No local browser/device or converter test executed.",
+      "completionEvidence": "Target delivery matrix showing semantic/time agreement and no visual collision in styled and default modes."
+    }
+  ]
+}

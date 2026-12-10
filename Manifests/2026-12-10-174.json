@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-174",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+      "type": "resource",
+      "path": "Resources/RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY.json",
+      "version": 1
+    }
+  ],
+  "improved": [
+    {
+      "id": "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-174.json",
+  "schema": "Schemas/record.schema.json"
+}
