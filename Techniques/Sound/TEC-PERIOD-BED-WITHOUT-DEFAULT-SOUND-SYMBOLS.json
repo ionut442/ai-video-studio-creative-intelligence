@@ -1,0 +1,73 @@
+{
+  "id": "TEC-PERIOD-BED-WITHOUT-DEFAULT-SOUND-SYMBOLS",
+  "recordType": "technique",
+  "title": "Build a period sound bed without relying on period shorthand",
+  "summary": "Use a short provenance table to choose what can plausibly be heard, remove obvious defaults, and add an authored accent only when the story needs a different point of audition.",
+  "categories": [
+    "sound design",
+    "production research",
+    "editing"
+  ],
+  "dimensions": [
+    "world cues",
+    "offscreen space",
+    "provenance",
+    "subjectivity"
+  ],
+  "knowledge": {
+    "roles": [
+      "Near action: one texture plausibly attached to what a viewer sees.",
+      "Offscreen world: one narrow environmental cue attributed to setting or time, not generic crowd or market noise.",
+      "Subjective event: an intentionally authored interruption reserved for a beat, documented separately so it is not misread as location evidence."
+    ],
+    "experiment": [
+      "Prepare quiet period-neutral Foley, period-specific documented ambiance, and a version with one authorial accent. Keep dialogue, frame and apparent level comparable.",
+      "Ask listeners to describe the space, the sense of era and whether they think they heard a literal source. Remove an identifying cue if it implies the wrong location, genre or technology."
+    ],
+    "checks": "Keep the role, source, permission, and what it establishes in one note. Use self-recorded or cleared material only."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.slantmagazine.com/film/interview-lucrecia-martel-on-the-making-of-zama/",
+      "accessed": "2026-12-10",
+      "medium": "director Q&A",
+      "notes": "Martel contrasts natural sound with the expectation of conventional period signifiers."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.conlosojosabiertos.com/in-faraway-land-lucrecia-martel-on-zama/",
+      "accessed": "2026-12-10",
+      "medium": "director Q&A",
+      "notes": "Berenblum’s regional source research and separate designed component."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Martel describes an environment research process that differs from generating a subjective tonal cue.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A layer-based comparison helps distinguish historical information from an emotional audible treatment.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE",
+    "TEC-AUDIENCE-NOTICES-LISTENING-POV"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "Start with a short approved staged shot and three original listening versions. Keep equipment unchanged and assess where audience assumptions come from.",
+  "limitations": [
+    "No production ambience, taste study or listening test performed. Do not treat this as historical verification of an undocumented atmosphere."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

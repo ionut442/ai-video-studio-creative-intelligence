@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-160",
+  "queue": [
+    {
+      "id": "Q-20261210-160-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE"
+      ],
+      "reason": "No authorized release audio auditioned.",
+      "completionEvidence": "Versioned notes separating setting, offscreen sound, and subjective cue."
+    },
+    {
+      "id": "Q-20261210-160-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PERIOD-BED-WITHOUT-DEFAULT-SOUND-SYMBOLS"
+      ],
+      "reason": "No original scene auditioned.",
+      "completionEvidence": "Matched scene and listener summaries of literal source, place and authored accent."
+    }
+  ]
+}

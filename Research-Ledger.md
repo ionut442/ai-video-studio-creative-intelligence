@@ -971,3 +971,9 @@
 - Added 0 candidates and improved 2. Library total: 375 unique records.
 - Added Anne V. Coates’s firsthand craft account and a direct-cut control to the existing linked records. No reference playback or measurements claimed.
 - [Batch manifest](Manifests/2026-12-10-159.json) · [Local validation queue](Research-Queue/2026-12-10-159.json)
+
+## CI-20261210-160 · 2026-12-10 · Zama: separate researched environmental sound from period shorthand
+
+- Added 2 candidates and improved 0. Library total: 377 unique records.
+- Used Martel’s firsthand accounts and a controlled original listening plan, without attributing release timestamps or audible observations.
+- [Batch manifest](Manifests/2026-12-10-160.json) · [Local validation queue](Research-Queue/2026-12-10-160.json)

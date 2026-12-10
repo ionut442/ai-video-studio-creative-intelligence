@@ -1,0 +1,80 @@
+{
+  "id": "REF-ZAMA-UNSETTLED-PERIOD-SOUNDSCAPE",
+  "recordType": "reference",
+  "title": "Zama: make historical space unfamiliar through sound",
+  "summary": "Lucrecia Martel describes resisting ready-made period-film atmosphere and using actual environmental possibilities alongside selectively unfamiliar tones.",
+  "categories": [
+    "Argentine cinema",
+    "sound design",
+    "historical fiction"
+  ],
+  "dimensions": [
+    "offscreen space",
+    "environmental sound",
+    "subjectivity",
+    "tonal ambiguity"
+  ],
+  "knowledge": {
+    "distinctions": [
+      "Period plausibility and genre familiarity are different jobs. Martel describes avoiding the conventional sonic shorthand that would give audiences a ready-made sense of the period.",
+      "In another interview Martel names sound designer Guido Berenblum and musician Luciano Azzigotti when describing a deliberately unsettling tonal effect; regional environmental research was a separate job.",
+      "Do not infer that the fictional landscape contains no ordinary birds or carts. The documented intention concerns choices and framing, not a census of the final track."
+    ],
+    "credit": "Lucrecia Martel, director; Guido Berenblum, sound design collaborator. The effect contribution is attributed as described in Martel’s interview, not a full list of sound credits."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.slantmagazine.com/film/interview-lucrecia-martel-on-the-making-of-zama/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Conceptual distinction between natural elements and familiar period-film shorthand."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.conlosojosabiertos.com/in-faraway-land-lucrecia-martel-on-zama/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand director interview",
+      "notes": "Specific collaboration and research examples for the tonal and environmental material."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bfi.org.uk/interviews/lucrecia-martel-time-zama",
+      "accessed": "2026-12-10",
+      "medium": "film institute director interview",
+      "notes": "Broader framing of the past as unfamiliar rather than straightforward genre reconstruction."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Martel discusses rejecting expected period cues and separately recounts both environmental research and a deliberately constructed tone.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A periodic tone can shape perception without being evidence of what a location naturally sounded like.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PERIOD-BED-WITHOUT-DEFAULT-SOUND-SYMBOLS",
+    "TEC-ARCHIVE-SOUND-PROVENANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized media, type and artwork for tests; linked assets are not licensed by inclusion.",
+  "implementation": "When designing an original historical scene, label evidence-based atmosphere separately from period shorthand and subjective interpretation. Choose the most useful source for each role.",
+  "limitations": [
+    "Written sources only; no mixed clip, audio timestamps, environmental stems or listening result verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
