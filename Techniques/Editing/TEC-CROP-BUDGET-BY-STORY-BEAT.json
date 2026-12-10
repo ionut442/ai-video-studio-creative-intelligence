@@ -1,0 +1,76 @@
+{
+  "id": "TEC-CROP-BUDGET-BY-STORY-BEAT",
+  "recordType": "technique",
+  "title": "Budget crop space for complete actions",
+  "summary": "Tag the objects needed to understand a beat, then decide which shots can be cropped and which need reblocking or replacement.",
+  "categories": [
+    "Editing"
+  ],
+  "dimensions": [
+    "aspect ratio",
+    "shot design",
+    "editing"
+  ],
+  "knowledge": {
+    "fields": [
+      "beat",
+      "minimum proof elements",
+      "motion extents",
+      "text anchor",
+      "placement-overlay test",
+      "delivery variant"
+    ],
+    "example": "For a handoff, keep both hands and object visible at contact; for an interview, prioritize eyes and look room instead of following every gesture.",
+    "routing": {
+      "oneFocus": "Static or gently guided crop.",
+      "competingFocus": "Cut by speaker or add an insert distinctly before contact.",
+      "incompatibleSubjects": "Shoot separate vertical coverage or change the editorial beat."
+    },
+    "qa": "Check first, peak and trailing frames of action in addition to the crop's visual center."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://support.google.com/google-ads/answer/9128498?hl=en-en",
+      "medium": "official Google Ads placement documentation",
+      "notes": "Describes player cropping modes and overlay-dependent safe areas for YouTube advertising.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.google/products/ads-commerce/vertical-video-youtube/",
+      "medium": "first-party design guidance",
+      "notes": "Contrasts automated reframing with template and vertical-native creative approaches.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Google describes both format-dependent overlays and automated reframing, alongside recommendations for designing vertical assets.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A tracker centered on the nearest face can miss a separate object that carries the story.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SPORTS-COMPLETE-ACTION",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Annotate a five-shot assembly before reframing; flag any crop that hides the causal action or makes a cut illegible.",
+  "limitations": [
+    "Not a universal ratio or safe-area guide. Validate the current named platform and placement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,54 @@
+{
+  "id": "RES-PREMIERE-REFRAME-HANDLE-QA",
+  "recordType": "resource",
+  "title": "Premiere Auto Reframe: audit nests and transition handles",
+  "summary": "Use Adobe's sequence duplication as a draft step without silently breaking motion or soft edits.",
+  "categories": [
+    "Resources"
+  ],
+  "dimensions": [
+    "Premiere",
+    "aspect ratio",
+    "transition QA"
+  ],
+  "knowledge": {
+    "fixture": [
+      "A sustained moving subject",
+      "A keyed motion move or speed change",
+      "A dissolve using source handles",
+      "A lower third and a distinct audio bridge"
+    ],
+    "review": "Compare nested and unnested drafts against the locked master at every soft cut. Rebuild a failing dissolve with proper source handles or choose a deliberate cut after review."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html",
+      "medium": "official Premiere documentation",
+      "notes": "Documented sequence duplication, tracking, nesting, and missing transition handles.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe documents that it creates a duplicate sequence, that nesting can retain motion adjustments, and that nesting can omit the source handles required by soft transitions.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-CROP-BUDGET-BY-STORY-BEAT"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Preserve the source sequence; inspect speed, local crop keyframes, overlays, audio and source boundaries on the delivery copy.",
+  "limitations": [
+    "No Premiere version or effect behavior was run locally. Documentation is not a guarantee for a specific edit."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-12",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1,
+    "resource": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CROP-BUDGET-BY-STORY-BEAT",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CROP-BUDGET-BY-STORY-BEAT.json",
+      "version": 1
+    },
+    {
+      "id": "RES-PREMIERE-REFRAME-HANDLE-QA",
+      "type": "resource",
+      "path": "Resources/RES-PREMIERE-REFRAME-HANDLE-QA.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-VERTICAL-CROP-REFRAME-RECUT",
+      "type": "playbook",
+      "path": "Playbooks/PLB-VERTICAL-CROP-REFRAME-RECUT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-12.json",
+  "schema": "Schemas/record.schema.json"
+}

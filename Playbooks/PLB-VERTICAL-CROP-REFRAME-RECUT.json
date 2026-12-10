@@ -1,0 +1,77 @@
+{
+  "id": "PLB-VERTICAL-CROP-REFRAME-RECUT",
+  "recordType": "playbook",
+  "title": "Choose between crop, tracked reframe and vertical-native recut",
+  "summary": "Compare three treatments on the same brief and select the first that preserves both the hook and the proof.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "format adaptation",
+    "editorial QA",
+    "mobile video"
+  ],
+  "knowledge": {
+    "brief": "Original 12-second process demo with a speaker, hands-on proof and an end card.",
+    "variants": {
+      "A": "center crop with reflowed text",
+      "B": "manual or tracked shot reframing with the same edit",
+      "C": "vertical-native arrangement with alternate inserts and independently timed type"
+    },
+    "decision": "Reject any version that hides the proof or relies on text beneath a placement overlay; use the quickest remaining version that reads cleanly."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html",
+      "medium": "official Premiere documentation",
+      "notes": "Documented sequence duplication, tracking, nesting, and missing transition handles.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://support.google.com/google-ads/answer/9128498?hl=en-en",
+      "medium": "official Google Ads placement documentation",
+      "notes": "Describes player cropping modes and overlay-dependent safe areas for YouTube advertising.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.google/products/ads-commerce/vertical-video-youtube/",
+      "medium": "first-party design guidance",
+      "notes": "Contrasts automated reframing with template and vertical-native creative approaches.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The official sources distinguish a sequence-reframing tool, placement-specific player changes, and creative designed directly for a vertical viewing environment.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A controlled vertical comparison should keep the brief constant while allowing the picture edit to change in the native variant.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-CROP-BUDGET-BY-STORY-BEAT",
+    "RES-PREMIERE-REFRAME-HANDLE-QA",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public research links and original analysis only. No underlying media, artwork, software or font reuse rights asserted.",
+  "implementation": "Export all routes and compare muted on the target player through a placement preview. Ask a reviewer to explain the proof before seeing the other crops.",
+  "limitations": [
+    "No cross-platform metric or performance lift claimed; placement behavior can change."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

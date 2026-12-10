@@ -78,3 +78,9 @@
 - Added 5 candidates; improved 1 existing records. Library total: 80 unique records.
 - Compares a story-led opener with an information-heavy conference title. Adds a credit-window check and scoped AE instancing; no playback, layout measurements or template execution.
 - [Batch manifest](Manifests/2026-12-10-11.json) · [Local validation queue](Research-Queue/2026-12-10-11.json)
+
+## CI-20261210-12 · 2026-12-10 · Multiformat editing: protect the story, not just the subject
+
+- Added 3 candidates; improved 0 existing records. Library total: 83 unique records.
+- Adds a beat-by-beat crop budget, a nesting/transition verification workflow and a three-way format test. Placement and tool behavior documented, not locally executed.
+- [Batch manifest](Manifests/2026-12-10-12.json) · [Local validation queue](Research-Queue/2026-12-10-12.json)

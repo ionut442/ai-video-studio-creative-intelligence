@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-12",
+  "queue": [
+    {
+      "id": "Q-20261210-12-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CROP-BUDGET-BY-STORY-BEAT",
+        "RES-PREMIERE-REFRAME-HANDLE-QA",
+        "PLB-VERTICAL-CROP-REFRAME-RECUT"
+      ],
+      "reason": "Evaluate actual trim, tracking, title placement and audience comprehension.",
+      "completionEvidence": "Three original exports, soft-cut in/out frame comparison, and dated target-player preview notes."
+    }
+  ]
+}
