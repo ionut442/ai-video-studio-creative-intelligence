@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-247",
+  "queue": [
+    {
+      "id": "Q-20261210-247-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WHITE-PLASTIC-SKY-REBLOCK-WITH-PERFORMANCE-ANCHORS",
+        "TEC-REBLOCK-ROTOSCOPE-HOLD-CONTACT-AND-EYELINE"
+      ],
+      "reason": "Check timing, contact and eye-line through a controlled reblock.",
+      "completionEvidence": "Two owned variants and reviewed performance-versus-stage change map."
+    }
+  ]
+}

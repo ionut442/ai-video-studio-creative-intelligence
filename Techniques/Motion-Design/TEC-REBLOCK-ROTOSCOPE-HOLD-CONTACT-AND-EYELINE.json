@@ -1,0 +1,75 @@
+{
+  "id": "TEC-REBLOCK-ROTOSCOPE-HOLD-CONTACT-AND-EYELINE",
+  "recordType": "technique",
+  "title": "Reblock a rotoscope composite without drifting contact and eye line",
+  "summary": "Compare permissible character relocation against the performance’s physical and emotional anchors. Keep reference timing and contact on a separate evidence layer.",
+  "categories": [
+    "Motion-Design",
+    "Editing"
+  ],
+  "dimensions": [
+    "hybrid staging",
+    "eye-line",
+    "contact QA"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Start with an owned low-risk live action reference and a rough independent environment; log onset, glance, foot/hand contact and counterpart response.",
+      "Mock up a translation/framing-only version and one with altered relative staging. Check proportion, floor plane, contact, gaze and onset at the exact same beats.",
+      "When placement visually requires new contact, record or redraw the replacement deliberately rather than editing the source provenance to claim a one-to-one trace."
+    ],
+    "pass": "The key relationship and sight direction still read, no grounded prop or foot slides, and the final handoff specifies what differs from the original acting reference."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemareporters.com/interview-en/sky-dome-2123-meeting-with-sarolta-szabo-and-tibor-banoczki/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview",
+      "notes": "Describes naturalistic live-action performance reference and later changes to camera or blocking made possible by separately built backgrounds."
+    },
+    {
+      "id": "S2",
+      "url": "https://sfu.sk/en/news/interview-with-juraj-krasnohorsky/",
+      "accessed": "2026-12-10",
+      "medium": "Slovak Film Institute producer interview",
+      "notes": "Describes international split between 2D and 3D production departments."
+    },
+    {
+      "id": "S3",
+      "url": "https://filmsboutique.com/media/presskits/Presskit_White-Plastic-sky.pdf#page=10",
+      "accessed": "2026-12-10",
+      "medium": "sales agent press kit with filmmaker comments",
+      "notes": "Documents the performance-first rationale and hybrid design."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker descriptions distinguish filmed reference, later drawn interpretation and independently changeable environments.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An anchor timeline limits which originally captured relationships a late staging adjustment can meaningfully change.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHITE-PLASTIC-SKY-REBLOCK-WITH-PERFORMANCE-ANCHORS",
+    "TEC-FLAT-KEY-ART-TO-VOLUMETRIC-POSE-PASS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original footage and already-authorized tools or pose boards. Inspect start, contact and completion frames and compare a muted whole scene before approving a revision.",
+  "limitations": [
+    "Original fixture unrun and no interpolation or projection software requirement."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

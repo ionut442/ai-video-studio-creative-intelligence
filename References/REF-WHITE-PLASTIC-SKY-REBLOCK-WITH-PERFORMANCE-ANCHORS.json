@@ -1,0 +1,81 @@
+{
+  "id": "REF-WHITE-PLASTIC-SKY-REBLOCK-WITH-PERFORMANCE-ANCHORS",
+  "recordType": "reference",
+  "title": "White Plastic Sky: preserve filmed performance while adjusting drawn blocking",
+  "summary": "The directors describe filming for natural performances, then using rotoscoped actors and separate 3D backgrounds to retain controlled flexibility in later staging.",
+  "categories": [
+    "Motion-Design",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "rotoscope",
+    "hybrid assembly",
+    "performance integrity"
+  ],
+  "knowledge": {
+    "documented": "Sarolta Szabó and Tibor Bánóczki describe working from a timed animatic and recorded performances, with some freedom to revise camera or actors’ placement in the separately constructed 3D spaces.",
+    "roles": "Producer Juraj Krasnohorský explains the project’s 2D and 3D responsibilities were separated across the two countries. Project division of labor is not an instruction to reassign all production by technique.",
+    "transfer": "Treat timing, gesture and contact with an acting partner or prop as performance locks. Decide explicitly what may be repositioned without changing the relationship or story beat."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinemareporters.com/interview-en/sky-dome-2123-meeting-with-sarolta-szabo-and-tibor-banoczki/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand co-director interview",
+      "notes": "Describes naturalistic live-action performance reference and later changes to camera or blocking made possible by separately built backgrounds."
+    },
+    {
+      "id": "S2",
+      "url": "https://sfu.sk/en/news/interview-with-juraj-krasnohorsky/",
+      "accessed": "2026-12-10",
+      "medium": "Slovak Film Institute producer interview",
+      "notes": "Describes international split between 2D and 3D production departments."
+    },
+    {
+      "id": "S3",
+      "url": "https://filmsboutique.com/media/presskits/Presskit_White-Plastic-sky.pdf#page=10",
+      "accessed": "2026-12-10",
+      "medium": "sales agent press kit with filmmaker comments",
+      "notes": "Documents the performance-first rationale and hybrid design."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The co-directors describe revising layout and camera with backgrounds separate from rotoscoped performance.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The producer describes distinct 2D and 3D workstreams.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Working on an independent environment can preserve some editorial flexibility if performance invariants are not confused with positioning parameters.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-REBLOCK-ROTOSCOPE-HOLD-CONTACT-AND-EYELINE",
+    "REF-THE-MISSING-ROTO-REGISTER-AND-SOUND-BLEED",
+    "PLB-ANIMATE-BY-CHARACTER-VERIFY-BY-SHOT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Film a simple consented exchange of a harmless object, then make an original outlined pose pass and schematic set. Compare a minor staging adjustment with alignment unchanged against a reblock that moves prop contact, and identify which alteration changes the apparent performance.",
+  "limitations": [
+    "Written sources only. No playback, shot verification or actual production files accessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

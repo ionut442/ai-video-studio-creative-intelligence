@@ -1493,3 +1493,9 @@
 - Added 2 candidates and improved 0. Library total: 516 unique records.
 - Read the director’s perspective and sampled three public Hungarian festival stills; added an original view-boundary fixture without moving-image claims.
 - [Batch manifest](Manifests/2026-12-10-246.json) · [Local validation queue](Research-Queue/2026-12-10-246.json)
+
+## CI-20261210-247 · 2026-12-10 · White Plastic Sky: revise staging without losing the performance’s anchors
+
+- Added 2 candidates and improved 0. Library total: 518 unique records.
+- Read the filmmakers’ and producer’s primary accounts; added an original performance/geometry proof without media inspection.
+- [Batch manifest](Manifests/2026-12-10-247.json) · [Local validation queue](Research-Queue/2026-12-10-247.json)
