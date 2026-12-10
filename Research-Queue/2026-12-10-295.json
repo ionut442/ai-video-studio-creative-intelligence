@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-295",
+  "queue": [
+    {
+      "id": "Q-20261210-295-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-LUNANA-AVAILABLE-LIGHT-AND-UNPROMPTED-ACTION"
+      ],
+      "reason": "Compare original uninterrupted coverage under variable and matched light conditions.",
+      "completionEvidence": "Two consented activity cuts with scene-continuity and intervention notes."
+    }
+  ]
+}

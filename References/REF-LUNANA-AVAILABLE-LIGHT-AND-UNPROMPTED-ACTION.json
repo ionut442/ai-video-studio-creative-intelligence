@@ -1,0 +1,68 @@
+{
+  "id": "REF-LUNANA-AVAILABLE-LIGHT-AND-UNPROMPTED-ACTION",
+  "recordType": "reference",
+  "title": "Lunana: use available light around an activity that can continue unprompted",
+  "summary": "Pawo Choyning Dorji describes filming with very little artificial lighting and occasionally recording classroom activity that did not stop to perform for the camera.",
+  "categories": [
+    "Cinematography",
+    "Editing",
+    "References"
+  ],
+  "dimensions": [
+    "available light",
+    "observational coverage",
+    "participatory context"
+  ],
+  "knowledge": {
+    "documented": "Dorji explains that location constraints meant nearly all of the feature used natural light, and that some classroom filming let the activity continue without scripted gestures. The underlying work remains a scripted fiction with adapted material, not proof that all scenes are documentary.",
+    "contrast": "Compare with Winter Sleep, where motivated interiors were deliberately made repeatable across shoot days. Naturalistic appearance does not select one production method. An uninterrupted activity may reward fewer lighting corrections; exact continuity across multiple shooting sessions may require a controllable look.",
+    "transfer": "Identify when the scene can continue safely on its own and how much time/light naturally repeats. Maintain one neutral reference and gather an alternate if the apparent source change would misleadingly imply a separate time or emphasis."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://somethingcurated.com/2023/03/06/interview-director-pawo-choyning-dorji-on-making-bhutans-first-ever-oscar-nominated-film/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand writer-director interview",
+      "notes": "Describes working with natural light and filming some ordinary activity without acting direction."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.samuelgoldwynfilms.com/press-detail/?filmname=lunana-a-yak-in-the-classroom",
+      "accessed": "2026-12-10",
+      "medium": "distributor film press page",
+      "notes": "Confirms official title and production context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Dorji reports using primarily available illumination and allowing some classroom activity to proceed for the camera.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A contrast between recordable unprompted activity and multi-day matching can guide where to use fixed or variable light.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WINTER-SLEEP-MOTIVATED-INTERIOR-CONTINUITY",
+    "TEC-DAYLIGHT-CONTINUITY-WITH-MOTIVATED-SHADE",
+    "REF-QASH-STORYBOARD-FOR-SET-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In a safe owned indoor workspace, with consenting adults, observe a benign repeated sorting task with constant camera positions. Capture two natural light states and one controlled-source alternative. Assess if the activity remains spontaneous and if cuts read as the same moment. Document consent and distinguish observation from staged repeats.",
+  "limitations": [
+    "Written firsthand material only; no film or sound played; no recreation of remote location conditions, actual classroom participants, or production hardware."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

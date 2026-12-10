@@ -1781,3 +1781,9 @@
 - Added 0 candidates and improved 1. Library total: 561 unique records.
 - Three explicit runtime zones checked with a synthetic date; distinguished venue time from calendar-only publishing.
 - [Batch manifest](Manifests/2026-12-10-294.json) · [Local validation queue](Research-Queue/2026-12-10-294.json)
+
+## CI-20261210-295 · 2026-12-10 · Lunana and repeatable interiors: compare different routes to naturalism
+
+- Added 1 candidate and improved 0. Library total: 562 unique records.
+- Firsthand filmmaking account and local safe, original continuity/responsiveness exercise.
+- [Batch manifest](Manifests/2026-12-10-295.json) · [Local validation queue](Research-Queue/2026-12-10-295.json)
