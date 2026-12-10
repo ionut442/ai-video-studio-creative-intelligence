@@ -1559,3 +1559,9 @@
 - Added 0 candidates and improved 2. Library total: 531 unique records.
 - Executed seven synthetic casing tests and one grapheme test in one standalone ECMAScript runtime. No visual or authoring-host verification claimed.
 - [Batch manifest](Manifests/2026-12-10-257.json) · [Local validation queue](Research-Queue/2026-12-10-257.json)
+
+## CI-20261210-258 · 2026-12-10 · Measure title-hold endpoint differences across five rational render rates
+
+- Added 1 candidate and improved 0. Library total: 532 unique records.
+- Executed an original integer boundary fixture with full-versus-partial coverage counts; actual encodes and legibility queued.
+- [Batch manifest](Manifests/2026-12-10-258.json) · [Local validation queue](Research-Queue/2026-12-10-258.json)

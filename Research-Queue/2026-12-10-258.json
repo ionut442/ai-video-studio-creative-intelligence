@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-258",
+  "queue": [
+    {
+      "id": "Q-20261210-258-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK"
+      ],
+      "reason": "Check actual transcodes and display states against the original synthetic boundary calculation.",
+      "completionEvidence": "Exported timestamps, sample frame captures and comparison of input cue/controlled hold against the converter output."
+    }
+  ]
+}

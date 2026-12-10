@@ -1,0 +1,125 @@
+{
+  "id": "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK",
+  "recordType": "resource",
+  "title": "Frame-rate variants: audit readable holds as half-open intervals",
+  "summary": "Distinguish a frame sampled inside a title’s readable hold from a whole display interval that fits, using rational rates and an explicit end-exclusive boundary.",
+  "categories": [
+    "Motion Design",
+    "Editing",
+    "Resources"
+  ],
+  "dimensions": [
+    "frame quantization",
+    "readable hold",
+    "cross-rate QC"
+  ],
+  "knowledge": {
+    "definition": "A cue stores [start,end), with end belonging to the next state. For constant rate n/d and origin 0, frame i starts at i*d/n; a sample is within the hold if start ≤ i*d/n < end. Count only fully contained intervals if the following boundary matters. Never round a rate such as 30000/1001 to 30 while calculating actual time.",
+    "method": "For nonnegative start/end expressed as integer milliseconds, compare i*1000*d to ms*n. The first sampled index is ceil(start*n/(1000*d)); the end-exclusive sampled index is ceil(end*n/(1000*d)); for intervals ending within the hold use floor(end*n/(1000*d)) as the end-exclusive index. Clamp counts at zero and use safe integer arithmetic.",
+    "measuredFixture": {
+      "windowMs": [
+        1320,
+        2520
+      ],
+      "originMs": 0,
+      "ratios": [
+        {
+          "fps": "24/1",
+          "first": 32,
+          "lastExclusive": 61,
+          "pointSamples": 29,
+          "containedLastExclusive": 60,
+          "fullFrameIntervals": 28
+        },
+        {
+          "fps": "25/1",
+          "first": 33,
+          "lastExclusive": 63,
+          "pointSamples": 30,
+          "containedLastExclusive": 63,
+          "fullFrameIntervals": 30
+        },
+        {
+          "fps": "30000/1001",
+          "first": 40,
+          "lastExclusive": 76,
+          "pointSamples": 36,
+          "containedLastExclusive": 75,
+          "fullFrameIntervals": 35
+        },
+        {
+          "fps": "30/1",
+          "first": 40,
+          "lastExclusive": 76,
+          "pointSamples": 36,
+          "containedLastExclusive": 75,
+          "fullFrameIntervals": 35
+        },
+        {
+          "fps": "24000/1001",
+          "first": 32,
+          "lastExclusive": 61,
+          "pointSamples": 29,
+          "containedLastExclusive": 60,
+          "fullFrameIntervals": 28
+        }
+      ]
+    },
+    "scope": "These counts concern sampled poses and conservative occupied display intervals, not a reading-speed standard, color, motion blur, perceived legibility or render correctness."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/webcodecs/",
+      "accessed": "2026-12-10",
+      "medium": "W3C WebCodecs specification",
+      "notes": "Distinguishes presentation timestamps and duration. The proposed fixture uses exact rational frame math rather than lossy per-frame timestamp accumulation."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#fps",
+      "accessed": "2026-12-10",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Frame conversion uses timestamp rounding and EOF policies; probe delivery rather than assuming an edit cue exactly matches a transcode."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "An original integer fixture run produced 29 sampled title frames but 28 fully contained frame intervals at 24/1; at 25/1 both counts were 30. The same fixture produced 36 sampled and 35 fully contained at 30000/1001.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents configurable timestamp rounding and end-of-file behavior in the fps filter.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicitly audit the last complete hold interval when a graphic must yield to the next cue cleanly.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-NESTED-CADENCE-PRESERVATION",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-CREDIT-ROLL-READABLE-TRAVEL-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an owned lower-third test, render actual delivery fps variants and compare the last readable pose and first non-readable pose against the cue sheet. Count displayed frames from exported timestamps when variable-rate or discontinuous timing is possible; use timestamp origin/clip offsets and note the converter policy. Perform readability review at intended display size independently.",
+  "limitations": [
+    "Integer fixture executed; no After Effects, Remotion, FFmpeg or video output executed. Fixed origin and constant rate only for the numeric fixture, not a prescribed reading hold."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
