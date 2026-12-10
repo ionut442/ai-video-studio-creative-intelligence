@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-196",
+  "queue": [
+    {
+      "id": "Q-20261210-196-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-WRITING-WITH-FIRE-MIXED-SOURCE-CONFORM",
+        "PLB-DOC-EMBEDDED-CAPTION-MASTER"
+      ],
+      "reason": "Prove provenance across the owned documentary fixture.",
+      "completionEvidence": "Two inspected exports and cue/role visibility sheet plus scope review of subject and wall balance."
+    }
+  ]
+}

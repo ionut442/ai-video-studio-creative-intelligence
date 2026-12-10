@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-196",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-WRITING-WITH-FIRE-MIXED-SOURCE-CONFORM",
+      "type": "reference",
+      "path": "References/REF-WRITING-WITH-FIRE-MIXED-SOURCE-CONFORM.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DOC-EMBEDDED-CAPTION-MASTER",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DOC-EMBEDDED-CAPTION-MASTER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-196.json",
+  "schema": "Schemas/record.schema.json"
+}

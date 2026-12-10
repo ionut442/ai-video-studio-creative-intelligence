@@ -1,0 +1,62 @@
+{
+  "id": "PLB-DOC-EMBEDDED-CAPTION-MASTER",
+  "recordType": "playbook",
+  "title": "Prove nested captions and archive identity across a common documentary master",
+  "summary": "Verify clean and access exports without silently removing text baked into embedded source footage.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "timeline roles",
+    "documentary provenance",
+    "delivery QA"
+  ],
+  "knowledge": {
+    "fixture": "Make four owned eight-second shots: a room interview, a vertical phone insert with baked-in text, an original browser-like frame that contains a second insert and its own editable in-world caption, and a return to the room carrying an accessibility caption.",
+    "map": [
+      "Keep source identity, transform, retime, text provenance, any repositioning, and delivery visibility per clip.",
+      "Separate editorial titles, in-world authored text, baked-in archive text and accessibility captions. Tag whether the clean spec calls for any text removal.",
+      "Use identical timebase/first frame and a locked offline comparison; export a per-delivery layer checklist with the grade version."
+    ],
+    "reject": "Reject changed framing at re-conform, a missing required source caption, duplicate dialogue subtitles, and first/last cue mismatches. If clean delivery demands removal of unavoidable baked text, raise a spec exception rather than inventing fake clean evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://hpaonline.com/oscar-nominated-documentary-writing-with-fire-completed-with-davinci-resolve-studio/",
+      "accessed": "2026-12-10",
+      "medium": "industry release with firsthand colorist account",
+      "notes": "Sidharth Meer discusses bouncing wall colour, smartphone clips, authored web-style embeds and versioned delivery."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Writing With Fire combined nested web-like material and subtitles alongside separately controllable elements.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicit caption provenance paired with clean/access exports catches text that basic proxy identity checks miss.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WRITING-WITH-FIRE-MIXED-SOURCE-CONFORM",
+    "PLB-CONFORM-ACCEPTANCE-MINI-TIMELINE",
+    "PLB-CAPTION-TWO-DELIVERABLES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Compare frames at each layer change in both exports. Disable each optional text role separately and verify that the expected entries (and only those) disappear. Open both exports in an independent player and recheck in-world/access text collisions.",
+  "limitations": [
+    "Original fixture, not run; no published example interface or footage needed.",
+    "Do not assume all delivery types share timebase, subtitle-format or clean-element requirements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

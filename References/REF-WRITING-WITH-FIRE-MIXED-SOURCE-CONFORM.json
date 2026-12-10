@@ -1,0 +1,73 @@
+{
+  "id": "REF-WRITING-WITH-FIRE-MIXED-SOURCE-CONFORM",
+  "recordType": "reference",
+  "title": "Writing With Fire: retain place and separate documentary source layers",
+  "summary": "Balance reflected wall colour on faces without making the room anonymous, then keep phone originals, nested graphics and captions independently reviewable.",
+  "categories": [
+    "Colour",
+    "Editing"
+  ],
+  "dimensions": [
+    "mixed-source grading",
+    "location colour",
+    "nested caption layers"
+  ],
+  "knowledge": {
+    "grade": "Vivid painted walls can reflect colour onto a subject. Preserve the wall while reducing an intrusive cast on the face.",
+    "conform": "The published account distinguishes native phone footage, overlay graphics and web-style videos with their own subtitles; these are source roles, not interchangeable flattened pixels.",
+    "delivery": "The colorist describes toggling layers for different deliveries rather than keeping independent grades across duplicated timelines."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://hpaonline.com/oscar-nominated-documentary-writing-with-fire-completed-with-davinci-resolve-studio/",
+      "accessed": "2026-12-10",
+      "medium": "industry release with firsthand colorist account",
+      "notes": "Sidharth Meer discusses bouncing wall colour, smartphone clips, authored web-style embeds and versioned delivery."
+    },
+    {
+      "id": "S2",
+      "url": "https://bridgepostworks.com/project/writing-with-fire?colorist=SIDHARTH+MEER",
+      "accessed": "2026-12-10",
+      "medium": "finishing studio project credits",
+      "notes": "Confirms Sidharth Meer, directors and cinematographers."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Meer describes balancing skin against reflective wall colour without removing the surroundings’ colour.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The production reports different treatment of phone material and independent render states for several picture, graphic and audio layers.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A coherent grade can still preserve separate source roles for finishing and review.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DOC-EMBEDDED-CAPTION-MASTER",
+    "REF-LION-MIXED-SOURCE-GRADE",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On owned footage, compare a global correction versus a subject-led correction using the same display transform. Mark a stable skin region and recognizable background patch across two shots, then review at playback speed; do not make a universal skin target from the scope.",
+  "limitations": [
+    "No clip, gallery still or audio was inspected; grading claims are attributed to the credited colorist, not independently measured.",
+    "No camera profiles, measured colour values, software settings or exact layer order are asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

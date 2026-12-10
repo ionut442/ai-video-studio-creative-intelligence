@@ -1187,3 +1187,9 @@
 - Added 2 candidates and improved 0. Library total: 431 unique records.
 - Used two firsthand composer accounts and festival credits; added an original edit-change proof and a separate Singapore post catalogue.
 - [Batch manifest](Manifests/2026-12-10-195.json) · [Local validation queue](Research-Queue/2026-12-10-195.json)
+
+## CI-20261210-196 · 2026-12-10 · Writing With Fire: source identity survives conform and caption variants
+
+- Added 2 candidates and improved 0. Library total: 433 unique records.
+- Reviewed the credited finishing studio and attributed firsthand account. Added a layer-level verification fixture; no footage or audio inspected.
+- [Batch manifest](Manifests/2026-12-10-196.json) · [Local validation queue](Research-Queue/2026-12-10-196.json)
