@@ -1,0 +1,68 @@
+{
+  "id": "TEC-ANCHORED-GRAPHIC-ACCENT",
+  "recordType": "technique",
+  "title": "Anchored drawn accents for mixed-media motion",
+  "summary": "Attach short drawn marks to action or attention cues, then remove them before the next reading beat.",
+  "categories": [
+    "motion design",
+    "mixed media"
+  ],
+  "dimensions": [
+    "graphic hierarchy",
+    "compositing",
+    "rhythm"
+  ],
+  "knowledge": {
+    "steps": [
+      "Define each overlay’s function: gesture echo, impact confirmation or perspective shift.",
+      "Draw original shapes, pick a clear anchor on the object, and keep stroke width stable at target scale. Layers outside the physical space should read as graphic annotations rather than new objects.",
+      "Time accents near the event and try removing all but the strongest. Keep essential typography on a separate unstepped lane."
+    ],
+    "qa": "With audio muted, the accent should clarify where to look; check clean exit and no occlusion of action or text."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.imageworks.com/our-craft/feature-animation/movies/spider-man-spider-verse",
+      "medium": "first-party studio technical breakdown",
+      "notes": "Linework, stepped animation and graphic compositing",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.imageworks.com/news/mitchells-vs-machines-combines-animation-styles",
+      "medium": "first-party production article",
+      "notes": "Combination of animation styles",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Imageworks documents drawn linework and 2D effects integrated with CG in Spider-Verse, and discusses combining visual styles in Mitchells.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Attach short drawn marks to action or attention cues, then remove them before the next reading beat.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Attach short drawn marks to action or attention cues, then remove them before the next reading beat.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

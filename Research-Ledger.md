@@ -36,3 +36,9 @@
 - Added 4 candidates (1 reference, 2 technique, 1 playbook); improved 0 existing records. Library total: 50 unique records.
 - Fills the documentary editorial-planning gap with dual-thread orientation and fact-role tagging. First-person written editor evidence; no playback or paper-cut tests yet.
 - [Batch manifest](Manifests/2026-12-10-04.json) · [Local validation queue](Research-Queue/2026-12-10-04.json)
+
+## CI-20261210-05 · 2026-12-10 · Selective motion cadence and hand-drawn accents
+
+- Added 5 candidates (1 reference, 2 technique, 1 resource, 1 style); improved 0 existing records. Library total: 55 unique records.
+- Contrasts pose cadence with anchored editorial marks; proposes a lightweight controlled A/B on original art. New evidence is written studio/tool documentation, not film playback.
+- [Batch manifest](Manifests/2026-12-10-05.json) · [Local validation queue](Research-Queue/2026-12-10-05.json)

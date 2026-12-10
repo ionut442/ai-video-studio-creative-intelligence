@@ -1,0 +1,45 @@
+{
+  "batchId": "CI-20261210-05",
+  "schemaVersion": "0.1.0",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 2,
+    "resource": 1,
+    "style": 1
+  },
+  "records": [
+    {
+      "id": "REF-SPIDER-VERSE-ILLUSTRATION",
+      "type": "reference",
+      "path": "References/REF-SPIDER-VERSE-ILLUSTRATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SELECTIVE-POSE-CADENCE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SELECTIVE-POSE-CADENCE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANCHORED-GRAPHIC-ACCENT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANCHORED-GRAPHIC-ACCENT.json",
+      "version": 1
+    },
+    {
+      "id": "RES-REMOTION-POSTERIZATION",
+      "type": "resource",
+      "path": "Resources/RES-REMOTION-POSTERIZATION.json",
+      "version": 1
+    },
+    {
+      "id": "STY-POSE-LED-MIXED-MEDIA",
+      "type": "style",
+      "path": "Styles/STY-POSE-LED-MIXED-MEDIA.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-05.json",
+  "schema": "Schemas/record.schema.json"
+}

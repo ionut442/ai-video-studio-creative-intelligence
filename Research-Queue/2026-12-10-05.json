@@ -1,0 +1,31 @@
+{
+  "batchId": "CI-20261210-05",
+  "schemaVersion": "0.1.0",
+  "queue": [
+    {
+      "id": "Q-20261210-05-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SELECTIVE-POSE-CADENCE",
+        "RES-REMOTION-POSTERIZATION",
+        "STY-POSE-LED-MIXED-MEDIA"
+      ],
+      "reason": "Separate pose readability from a generic low-frame-rate effect.",
+      "completionEvidence": "Three renders with identical art and duration; frame comparison and 1× readability notes."
+    },
+    {
+      "id": "Q-20261210-05-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SPIDER-VERSE-ILLUSTRATION",
+        "TEC-ANCHORED-GRAPHIC-ACCENT"
+      ],
+      "reason": "Establish directly observed cadence and line behavior.",
+      "completionEvidence": "Authorized source playback with explicit sampled ranges plus an original compositing fixture."
+    }
+  ]
+}

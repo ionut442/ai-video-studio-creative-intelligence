@@ -1,0 +1,69 @@
+{
+  "id": "TEC-SELECTIVE-POSE-CADENCE",
+  "recordType": "technique",
+  "title": "Selective pose cadence rather than global posterization",
+  "summary": "Hold designed foreground poses while retaining continuous motion elsewhere only where the spatial relationship still reads.",
+  "categories": [
+    "motion design",
+    "animation"
+  ],
+  "dimensions": [
+    "cadence",
+    "pose clarity",
+    "camera"
+  ],
+  "knowledge": {
+    "setup": "Original foreground, camera or background layer, and editable position/rotation channels.",
+    "steps": [
+      "Author readable silhouettes at conventional cadence and identify the intended hold beats.",
+      "At 24 fps audition a foreground sample every two frames; keep camera/essential readout independently timed. Compare all-on-ones and all-stepped controls.",
+      "Adjust holds around contact and high-speed travel rather than quantizing the entire edit."
+    ],
+    "qa": "Check silhouette and edge jitter at 1×; frame-step contact points for sliding; guard readability on small screens."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.imageworks.com/our-craft/feature-animation/movies/spider-man-spider-verse",
+      "medium": "first-party studio technical breakdown",
+      "notes": "Linework, stepped animation and graphic compositing",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.remotion.dev/docs/posterization",
+      "medium": "official tool documentation",
+      "notes": "Inputs quantized before interpolation",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Imageworks documents stepped animation and the challenge of integrating it with camera motion; Remotion documents quantizing animation input frames.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Hold designed foreground poses while retaining continuous motion elsewhere only where the spatial relationship still reads.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "RES-REMOTION-POSTERIZATION"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Hold designed foreground poses while retaining continuous motion elsewhere only where the spatial relationship still reads.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

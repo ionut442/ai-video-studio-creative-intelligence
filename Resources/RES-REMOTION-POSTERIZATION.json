@@ -1,0 +1,54 @@
+{
+  "id": "RES-REMOTION-POSTERIZATION",
+  "recordType": "resource",
+  "title": "Remotion posterization: cadence test fixture",
+  "summary": "Prototype the same two-second motion with continuous sampling, foreground-only stepped sampling and all-stepped sampling.",
+  "categories": [
+    "motion implementation",
+    "quality control"
+  ],
+  "dimensions": [
+    "cadence",
+    "frame sampling"
+  ],
+  "knowledge": {
+    "limits": "Check installed version before using the option. For explicit fallback, sample frame time with floor(frame/step)*step and only for selected channels.",
+    "success": "Compare final positions when the last frame is off-step, check repeatability, and recalibrate step for each output FPS rather than copying a frame count."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.remotion.dev/docs/posterization",
+      "medium": "official tool documentation",
+      "notes": "Inputs quantized before interpolation",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Remotion documents a posterize option that quantizes input values before interpolation; when the input is frame number the step is in frames.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Prototype the same two-second motion with continuous sampling, foreground-only stepped sampling and all-stepped sampling.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Prototype the same two-second motion with continuous sampling, foreground-only stepped sampling and all-stepped sampling.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
