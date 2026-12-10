@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-102",
+  "queue": [
+    {
+      "id": "Q-20261210-102-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LINE-BOIL-KEEP-STRUCTURE-READABLE"
+      ],
+      "reason": "No original shape or texture variants have been rendered.",
+      "completionEvidence": "Three controlled examples, smallest-output reading notes, and settings or seed sufficient to repeat them."
+    }
+  ]
+}

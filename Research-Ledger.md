@@ -623,3 +623,9 @@
 - Added 1 candidate and improved 2. Library total: 292 unique records.
 - Added a coverage-logic exercise from the editors’ direct accounts and clarified two existing records’ credit and sync language. No playback claimed. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-101.json) · [Local validation queue](Research-Queue/2026-12-10-101.json)
+
+## CI-20261210-102 · 2026-12-10 · Hand-drawn motion texture: split line boil from the stable drawing
+
+- Added 1 candidate and improved 0. Library total: 293 unique records.
+- Used practitioner-tool documentation to distinguish animated texture and changed geometry. Queued a controlled readback and repeatability test. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-102.json) · [Local validation queue](Research-Queue/2026-12-10-102.json)

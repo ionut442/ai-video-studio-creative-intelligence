@@ -1,0 +1,84 @@
+{
+  "id": "TEC-LINE-BOIL-KEEP-STRUCTURE-READABLE",
+  "recordType": "technique",
+  "title": "Animate surface grain without boiling the readable outline",
+  "summary": "Choose whether irregular variation belongs to the underlying drawn shape or just its surface. Keep anchors in place where a line carries readable meaning, rather than adding random movement to every edge.",
+  "categories": [
+    "motion design",
+    "animation",
+    "typography"
+  ],
+  "dimensions": [
+    "line texture",
+    "texture randomization",
+    "pose stability",
+    "visual contrast"
+  ],
+  "knowledge": {
+    "setups": [
+      "Static geometry with animated ink or pencil texture; keep shape silhouette and counters stable.",
+      "Redrawn silhouette at intentionally selected poses; keep critical contact and readable edges anchored.",
+      "Restrained mixed approach: texture changes between poses on expressive elements only, with fixed type, boundaries and UI information."
+    ],
+    "comparison": [
+      "Draw one original quiet hold beside an expressive moving pose.",
+      "Review baseline, texture-only and geometry-jitter samples; compare at output size and 1× speed. Keep seeds/settings for deterministic re-rendering where the system allows.",
+      "Check whether texture changes read as material, blur, temporal noise, or unwanted flicker. Never call it a hand-drawn redraw if only a texture filter was used.",
+      "For tight typography, prefer still texture under the word or changing it around the word rather than letting an animated stroke close a counter."
+    ],
+    "acceptance": "The eye registers intentional material life while the silhouette, required shapes and reading order remain stable. Effects with visible modulation need any required flash/flicker review."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.toonboom.com/help/harmony-25/premium/reference/node/filter/animate-pencil-line-texture-node.html",
+      "medium": "indexed Toon Boom official node documentation",
+      "notes": "Documents a randomized transformation on pencil line texture at render, including a pattern seed.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://docs.toonboom.com/help/harmony-24/premium/effects/override-texture-pencil-line.html",
+      "medium": "indexed Toon Boom official texture documentation",
+      "notes": "Describes animating a pencil texture’s position independently of drawing exposure.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://studio.blender.org/blog/new-grease-pencil-texture-brushes/",
+      "medium": "Blender Studio documentation post",
+      "notes": "Provides tool-side context for treating lineart and texture as distinct design roles.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Toon Boom documents independently modulating pencil-line texture, distinct from changing which drawing is exposed.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable shape and time-varying surface can balance drawn energy with readability, but should be compared with no modulation on the intended output.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "STY-POSE-LED-MIXED-MEDIA",
+    "RES-W3C-FLASH-REVIEW"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original loose linework and a simple title word. Render baseline, texture-only variation and outer-edge variation with identical underlying motion. Compare it at planned crops and retain the least disruptive version that still reads as material.",
+  "limitations": [
+    "No line art was animated locally and no visibility or photosensitivity limits tested. Tool features and node names are edition-specific."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
