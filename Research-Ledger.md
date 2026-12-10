@@ -2273,3 +2273,9 @@
 - Added 1 candidate and improved 1. Library total: 667 unique records.
 - Noto Sans and Serif CJK TC original masks retain tested Han orientation and change punctuation/metrics under real top-to-bottom shaping. CSS and production rendering remain separately queued.
 - [Batch manifest](Manifests/2026-12-10-376.json) · [Local validation queue](Research-Queue/2026-12-10-376.json)
+
+## CI-20261210-377 · 2026-12-10 · Separate archival perspective from synchronized coverage
+
+- Added 2 candidates and improved 0. Library total: 669 unique records.
+- Added a documented film reference and an original provenance-first archival pairing technique. No film playback, still comparison or practical test claimed.
+- [Batch manifest](Manifests/2026-12-10-377.json) · [Local validation queue](Research-Queue/2026-12-10-377.json)

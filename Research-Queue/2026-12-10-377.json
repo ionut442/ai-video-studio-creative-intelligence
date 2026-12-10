@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-377",
+  "queue": [
+    {
+      "id": "Q-20261210-377-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PLAN-CONTRAPLAN-ARCHIVE-PERSPECTIVES-NOT-COVERAGE"
+      ],
+      "reason": "Check attribution, sequencing and sound with authorized playback.",
+      "completionEvidence": "Timecoded scene notes with explicitly supported and unsupported chronology."
+    },
+    {
+      "id": "Q-20261210-377-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PAIR-ARCHIVE-VIEWPOINTS-WITHOUT-IMPLYING-SYNC"
+      ],
+      "reason": "Test whether parallel cut structure changes chronology claims.",
+      "completionEvidence": "Original A/B versions and blind-coded event, date and synchronization answers."
+    }
+  ]
+}

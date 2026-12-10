@@ -1,0 +1,95 @@
+{
+  "id": "REF-PLAN-CONTRAPLAN-ARCHIVE-PERSPECTIVES-NOT-COVERAGE",
+  "recordType": "reference",
+  "title": "Plan contraplan: archival perspectives are not camera coverage",
+  "summary": "Radu Jude and Adrian Cioflâncă’s short provides a documented example of using separate archives to establish a relationship without treating the title's shot/reverse-shot as literal coverage.",
+  "categories": [
+    "documentary",
+    "editing"
+  ],
+  "dimensions": [
+    "archive provenance",
+    "point of view",
+    "continuity"
+  ],
+  "knowledge": {
+    "film": "Plan contraplan / Shot Reverse Shot (2026)",
+    "editor": "Cătălin Cristuțiu",
+    "distinction": "The editorial relationship is about who is looking and what each archive can show. A cut does not independently establish a shared instant, common camera axis or reciprocal gaze.",
+    "reviewQuestions": [
+      "When does each source first identify its viewpoint?",
+      "What does the narration establish that the image cannot?",
+      "Where would a viewer plausibly read an implied response?"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.berlinale.de/en/2026/programme/202616535.html",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Confirms film, directors, credited archive photographer and editorial and voice credits."
+    },
+    {
+      "id": "S2",
+      "url": "https://shortsblog.berlinale.de/2026/02/18/plan-contraplan-shot-reverse-shot-interviews-press-etc/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "The directors describe intersecting visual narratives and the reciprocal look."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.scena9.ro/article/plan-contraplan-scurtmetraj-berlinale-radu-jude-adrian-cioflanca-edward-serotta",
+      "accessed": "2026-12-10",
+      "medium": "direct filmmaker and research-team interview",
+      "notes": "Jude distinguishes ordinary apparent spatial continuity from the expanded meaning of the title; identifies the role of archival documents."
+    },
+    {
+      "id": "S4",
+      "url": "https://bieff.ro/en/film/shot-reverse-shot/",
+      "accessed": "2026-12-10",
+      "medium": "official festival programme",
+      "notes": "Confirms archival photography, research, sound and voiceover roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The directors describe their film through two intersecting visual narratives and use shot/reverse-shot in an expanded rather than simply spatial sense.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Festival credits separate archival photography, voices, research, editing and sound responsibilities.",
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Study the pairing as a way to make authorship and asymmetric knowledge legible, not as evidence of synchronized viewpoints.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PAIR-ARCHIVE-VIEWPOINTS-WITHOUT-IMPLYING-SYNC",
+    "REF-RADU-JUDE-ARCHIVE-DETAIL-THROUGH-ROUGH-SLOWDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "During authorized playback, log the initial attribution of each source, visible or spoken chronology qualifiers, and pairs that suggest reciprocity. Record separately what can be verified from underlying provenance.",
+  "limitations": [
+    "Film playback and audio not verified; no timestamps, cut lengths, or gallery-frame comparisons are claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

@@ -1,0 +1,71 @@
+{
+  "id": "TEC-PAIR-ARCHIVE-VIEWPOINTS-WITHOUT-IMPLYING-SYNC",
+  "recordType": "technique",
+  "title": "Pair archival viewpoints without implying they happened together",
+  "summary": "Establish whether each pair shares a documented event, only a context, or merely an editorial idea before building visual continuity between it.",
+  "categories": [
+    "editing",
+    "documentary"
+  ],
+  "dimensions": [
+    "evidence continuity",
+    "montage",
+    "source attribution"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Log each image's creator or collection, date precision, what is visible, and the chronology supported by its provenance.",
+      "Assign the pair to documented shared event, shared context only, or conceptual pairing. Keep verified simultaneity separate even inside a documented shared event.",
+      "If the material only shares a context, identify the separate dates or collections at the point where matching gaze, action or sound might imply continuity.",
+      "Have readers in an unbriefed review describe what the two images prove, not just what they feel."
+    ],
+    "failureMode": "A simultaneous-looking sound bridge and matched eyelines can imply direct response between images that only support a comparison.",
+    "test": "Use two authorized staged photos of a neutral studio setup. Compare a falsely continuous mock edit with a source-labeled and temporally separated edit, then log viewers’ event, date, and simultaneity inferences independently."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://shortsblog.berlinale.de/2026/02/18/plan-contraplan-shot-reverse-shot-interviews-press-etc/",
+      "accessed": "2026-12-10",
+      "medium": "filmmaker interview",
+      "notes": "The directors describe intersecting visual narratives and the reciprocal look."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.scena9.ro/article/plan-contraplan-scurtmetraj-berlinale-radu-jude-adrian-cioflanca-edward-serotta",
+      "accessed": "2026-12-10",
+      "medium": "direct filmmaker and research-team interview",
+      "notes": "Jude distinguishes ordinary apparent spatial continuity from the expanded meaning of the title; identifies the role of archival documents."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmakers explicitly describe an expanded meaning of shot/reverse-shot built out of separate visual records.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The event/context/concept categories and viewer check are independent editorial QA proposals, not the filmmakers’ stated workflow.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PLAN-CONTRAPLAN-ARCHIVE-PERSPECTIVES-NOT-COVERAGE",
+    "TEC-ARCHIVE-CUTAWAY-ROLE",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Put provenance and chronology qualifiers in the source log and cut notes; use visible or spoken attribution where the edit otherwise implies a relation the records cannot support.",
+  "limitations": [
+    "Suggested procedure and test have not been run; an attribution label does not itself establish evidentiary accuracy or rights clearance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
