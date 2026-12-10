@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 58,
+  "total": 59,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2082,6 +2082,45 @@
         "https://premiosquirino.org/en/winners-2024/",
         "https://premiosquirino.org/en/white-paper/",
         "https://premiosquirino.org/aviso-legal/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "anagata-khmer-type-and-identity-cases",
+      "name": "Anagata Design Khmer typography and identity cases",
+      "url": "https://anagata.design/projects",
+      "groups": [
+        "curated",
+        "techniques",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Khmer typographic engineering",
+        "Khmer–Latin identities",
+        "Cambodian type design",
+        "display legibility"
+      ],
+      "contentCategories": "Public Cambodian branding and type-engineering cases, plus maker specifications and retail specimens in the related foundry. Proprietary case work and foundry licensing must be assessed separately.",
+      "searchAndFilters": "Browse by project/type design, then inspect maker text and selected images. Follow exact foundry product and terms for a retail face rather than assuming a case font can be licensed.",
+      "productionCredits": "Studio projects and insights identify partners and contributors; use separate releases to verify team roles and permissions.",
+      "writtenEvidence": "Reviewed PlerngKob, Grab Community KH and Anagata Type's broadcasting and distribution terms.",
+      "visualEvidence": "Directly inspected four maker-published geometry/lettering plates across both cases.",
+      "audiovisualEvidence": "No playback used in this verification.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted public search did not substantiate any documented official API. Site and font rendering access are not extraction permissions."
+      },
+      "access": "Case pages and those graphic specimens are public; no account or fee used. Production font access not obtained.",
+      "licensing": "Viewing the studio's portfolio conveys no rights to use private client fonts or logos. Retail EULA distinguishes broadcasting/video from standard rights; no purchase, inquiry or download made.",
+      "researchValue": "Find challenging non-Latin reference specimens, compare localized geometry and type readability, and identify which specialist role is credited.",
+      "limitations": "Case samples cannot establish native reader fluency, full coverage, actual motion timing or current pricing.",
+      "evidenceUrls": [
+        "https://anagata.design/projects/plerngkob",
+        "https://anagata.design/projects/grab-community-kh",
+        "https://anagata.design/insights",
+        "https://anagatatype.com/eula"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

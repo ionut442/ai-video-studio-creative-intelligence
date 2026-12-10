@@ -2213,3 +2213,9 @@
 - Added 1 candidate and improved 0. Library total: 653 unique records.
 - Eight independently generated Noto Khmer font/specimen tests distinguish scoped grapheme parity from codepoint/coeng damage and baseline clipping. No native or target compositor review claimed.
 - [Batch manifest](Manifests/2026-12-10-366.json) · [Local validation queue](Research-Queue/2026-12-10-366.json)
+
+## CI-20261210-367 · 2026-12-10 · Match Khmer and Latin through selected geometry, not outline uniformity
+
+- Added 2 candidates and improved 0. Library total: 655 unique records.
+- Four directly inspected Anagata studio specimens show two distinct approaches, with case and retail rights explicitly separated. Added the public studio catalogue to the discovery inventory.
+- [Batch manifest](Manifests/2026-12-10-367.json) · [Local validation queue](Research-Queue/2026-12-10-367.json)

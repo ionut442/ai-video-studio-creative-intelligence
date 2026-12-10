@@ -1,9 +1,9 @@
 {
   "schemaVersion": "0.1.0",
   "updated": "2026-12-10",
-  "totalUniqueRecords": 653,
+  "totalUniqueRecords": 655,
   "counts": {
-    "reference": 294,
+    "reference": 296,
     "technique": 209,
     "resource": 74,
     "style": 11,
@@ -1478,6 +1478,10 @@
     {
       "id": "CI-20261210-366",
       "path": "Manifests/2026-12-10-366.json"
+    },
+    {
+      "id": "CI-20261210-367",
+      "path": "Manifests/2026-12-10-367.json"
     }
   ]
 }

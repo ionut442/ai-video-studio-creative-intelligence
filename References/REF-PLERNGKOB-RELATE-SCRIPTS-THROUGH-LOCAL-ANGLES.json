@@ -1,0 +1,82 @@
+{
+  "id": "REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES",
+  "recordType": "reference",
+  "title": "PlerngKob: align local diagonals in Khmer and Latin rather than matching letter outlines",
+  "summary": "Anagata designed two stacked wordmarks and a geometric symbol around a shared angular feature. The relationship survives even though the scripts occupy different widths and have different marks.",
+  "categories": [
+    "typography",
+    "motion design",
+    "Cambodian brand identity"
+  ],
+  "dimensions": [
+    "Khmer–Latin alignment",
+    "geometry handoff",
+    "localized wordmark",
+    "separate reading pose"
+  ],
+  "knowledge": {
+    "documented": "Anagata describes designing the new symbol on an isometric grid and relating it to localized logotypes through 30-degree treatments. The linked maker diagram labels local angle examples rather than specifying the same construction for all letters.",
+    "observed": "The first comparison juxtaposes a curved illustrative flame and an angular simplified symbol. A separate yellow plate stacks white Khmer and Latin marks with printed positive and negative 30° local guides, different line widths and marks above/below the apparent line. Layout fit and common relationship are separate problems.",
+    "transfer": "Design a linking gesture from a shared local geometry, not an interpolation between arbitrary cross-script glyphs. Preserve separate reading states; give Khmer shaped marks their own top/bottom clearance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://anagata.design/projects/plerngkob",
+      "accessed": "2026-12-10",
+      "medium": "studio case study",
+      "notes": "Rebranding context, isometric grid and localized wordmark relation."
+    },
+    {
+      "id": "S2",
+      "url": "https://anagata.design/wp-content/uploads/2023/09/PlerngKob-Brand-Identity-Design-2.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio geometry plate",
+      "notes": "Two symbol approaches on a single plate."
+    },
+    {
+      "id": "S3",
+      "url": "https://anagata.design/wp-content/uploads/2023/10/PlerngKob-Brand-Identity-Design-7.2.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio construction plate",
+      "notes": "Stacked marks plus local angle callouts, not a motion timeline."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Anagata documents geometry as a shared cue between symbol and the two wordmarks.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The published construction plate shows angled cuts and repeated local guide directions with unequal line widths.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A common directional cue can transfer even when glyph structures cannot be morphed safely.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GRAB-COMMUNITY-KH-KEEP-RECOGNITION-AT-DISPLAY",
+    "TEC-KHMER-PROTECT-COENG-CLUSTERS-AND-INK-HEIGHT",
+    "TEC-SEPARATE-RECOGNITION-POSE-FROM-READING-POSE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Practice with invented symbols and original licensed Khmer/Latin test words. Compare shared diagonal accents against independent reveals. Native proof both labels intact; test across crops rather than forcing identical width or box height.",
+  "limitations": [
+    "Two studio stills and firsthand documentation; no native review, visual contrast measurement, motion, spacing metrics or brand asset rights."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

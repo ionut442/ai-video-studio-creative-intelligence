@@ -1,0 +1,93 @@
+{
+  "id": "REF-GRAB-COMMUNITY-KH-KEEP-RECOGNITION-AT-DISPLAY",
+  "recordType": "reference",
+  "title": "Grab Community KH: keep a cross-script texture without over-simplifying Khmer",
+  "summary": "Anagata describes adapting a proprietary display face for Khmer, noting its first removal of distinctive notches was too direct a translation of the Latin forms. Published specimens show shared parallel-stroke vocabulary across stand-alone and multiline material.",
+  "categories": [
+    "typography",
+    "motion design",
+    "localization"
+  ],
+  "dimensions": [
+    "cross-script visual tone",
+    "recognition landmarks",
+    "display versus reading",
+    "style transfer"
+  ],
+  "knowledge": {
+    "documented": "Anagata worked with Grab's design team on a proprietary display family intended for headings and subheadings, not a general body/subtitle recommendation.",
+    "observed": "One white-on-green specimen compares a Latin word, matching multi-line arrow and Khmer glyphs. Another green specimen shows increased above- and below-base ink in multiline Khmer. The photographed typographic system can be compared without claiming measured ocular recognition or a contrast ratio.",
+    "contrast": "PlerngKob shares local diagonals between wordmarks, while these specimens share line logic at typeface level. Both need script-specific design decisions and reading proofs.",
+    "rights": "Grab Community KH is described as proprietary; it is not shown as a publicly reusable font. Anagata Type's separate retail license explicitly calls for dedicated broadcasting/internet video rights in many uses; confirm exact licensed scope independently."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://anagata.design/projects/grab-community-kh",
+      "accessed": "2026-12-10",
+      "medium": "credited designer case study",
+      "notes": "Design/engineering scope and rationale for rejecting the first stripped-down approach."
+    },
+    {
+      "id": "S2",
+      "url": "https://anagata.design/wp-content/uploads/2020/03/Grab-Community-KH-Type-Design-6.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio comparison plate",
+      "notes": "White parallel-stroke comparison on green, not a readability study."
+    },
+    {
+      "id": "S3",
+      "url": "https://anagata.design/wp-content/uploads/2020/03/Grab-Community-KH-Type-Design-7.jpg",
+      "accessed": "2026-12-10",
+      "medium": "directly inspected studio specimen",
+      "notes": "Multiline Khmer artwork showing vertically layered marks."
+    },
+    {
+      "id": "S4",
+      "url": "https://anagatatype.com/eula",
+      "accessed": "2026-12-10",
+      "medium": "published foundry retail license text",
+      "notes": "Rights categories distinct from proprietary design-case assets."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Anagata describes retaining Khmer recognition while pursuing geometric affinity with the Latin display family and reports an initial simplification looked too foreign.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In two maker plates parallel strokes link the bilingual forms and extend around some Khmer bases in a multilingual-type display example.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The associated retail EULA has a separately stated broadcasting/internet-video license condition.",
+      "sourceIds": [
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES",
+    "TEC-KHMER-PROTECT-COENG-CLUSTERS-AND-INK-HEIGHT",
+    "PLB-TITLE-FONTS-RENDER-AND-EDIT-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prototype a nonproprietary headline treatment at both wide and compact display sizes; compare title with a quiet caption treatment using a suitable independently licensed typeface. Native proof short and long lines, backed by measured ink and legibility at final sizes, before applying a stroke effect.",
+  "limitations": [
+    "Two public static specimens, maker text and foundry terms only. No font acquired, animation played, proportions or native recognition measured.",
+    "No legal permission or brand endorsement implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

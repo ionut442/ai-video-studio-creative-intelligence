@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-367",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES",
+      "type": "reference",
+      "path": "References/REF-PLERNGKOB-RELATE-SCRIPTS-THROUGH-LOCAL-ANGLES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GRAB-COMMUNITY-KH-KEEP-RECOGNITION-AT-DISPLAY",
+      "type": "reference",
+      "path": "References/REF-GRAB-COMMUNITY-KH-KEEP-RECOGNITION-AT-DISPLAY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-367.json",
+  "schema": "Schemas/record.schema.json"
+}
