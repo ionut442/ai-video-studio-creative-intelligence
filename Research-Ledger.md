@@ -2255,3 +2255,9 @@
 - Added 1 candidate and improved 1. Library total: 663 unique records.
 - Original orthographic voxel and PNG proof distinguished compatible height support from a plausible baseline shift that deletes parts of both views. The method is independent of the referenced Golden Horse poster.
 - [Batch manifest](Manifests/2026-12-10-373.json) · [Local validation queue](Research-Queue/2026-12-10-373.json)
+
+## CI-20261210-374 · 2026-12-10 · Separate a held pose from the screen projection clock
+
+- Added 1 candidate and improved 2. Library total: 664 unique records.
+- Three original decoded motion tests expose alternate-frame contact slip or a stuttering backdrop depending on where the hold is applied. Added cited first-person context, not production implementation claims.
+- [Batch manifest](Manifests/2026-12-10-374.json) · [Local validation queue](Research-Queue/2026-12-10-374.json)

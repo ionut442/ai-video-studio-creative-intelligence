@@ -1,0 +1,83 @@
+{
+  "id": "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM",
+  "recordType": "technique",
+  "title": "Hold local pose, not the already projected screen position",
+  "summary": "In a 60-frame original marker test, screen-space actor holds caused alternating contact slip; whole-shot holds removed slip but stopped the background. Holding only the local pose preserved both.",
+  "categories": [
+    "animation",
+    "motion design",
+    "compositing"
+  ],
+  "dimensions": [
+    "stepped character poses",
+    "live camera transform",
+    "contact slide",
+    "layer timing"
+  ],
+  "knowledge": {
+    "distinction": "Pose attributes and projected positions are not the same. A pose may hold while a common scene and camera move through another frame; grip/contact constraints may also need a current scene transform. Two objects can still look detached if one was flattened earlier.",
+    "experiment": "Three 20-frame synthetic 24 fps marker sequences encoded as lossless FFV1. Stationary hand/peg world contact and a moving 2 px/frame virtual pan. Actor silhouette updates every second frame in scene coordinates. Inspect four decoded pixel-marker lanes: hand, peg, independent background landmark, separate changing silhouette.",
+    "outcomes": "Scene-space pose hold: 0 contact errors, 0 background holds, 10 distinct world silhouette states. Holding already-projected actor: 10 of 20 contact frames wrong by up to 2 px, 0 background holds. Holding whole shot: contact stayed locked but 10 of 19 adjacent background comparisons had no motion. All decoded pixels exact.",
+    "adapter": "In a compositor, separate the pose sampling clock from world/camera projection and keep stage/order documented. It may be an intentional screen-space lock for flat poster work; don't apply that to a scene contact and assume it remains valid."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.imageworks.com/our-craft/feature-animation/movies/spider-man-spider-verse",
+      "accessed": "2026-12-10",
+      "medium": "credited studio case study",
+      "notes": "Describes stepping and challenge with camera/simulation; not a claim about this test implementation."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.wired.com/video/watch/how-animators-created-the-spider-verse",
+      "accessed": "2026-12-10",
+      "medium": "firsthand artist transcript",
+      "notes": "Separate camera and character cadence illustrated in narration; no direct film frame pattern asserted."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ffmpeg.org/ffmpeg-codecs.html#FFV1",
+      "accessed": "2026-12-10",
+      "medium": "official encoder documentation",
+      "notes": "Original tests made separately with marker pixels and decoded readback."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Imageworks and Beveridge describe separate pose and camera cadence choices.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded 20-frame variants separate alternating 2 px grip error from whole-frame background stutter and exact local-hold-plus-projection behavior.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Put a background and a grip witness in cadence tests, not just duplicated frame detection.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "RES-AE-NESTED-CADENCE-PRESERVATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Author a two-step local hand grip in an original tabletop shot with a toy and a moving virtual camera. Use independent marker overlays first. Then review target compositor with animation cadence toggled but camera fixed to continuous, especially before merge, after nesting and at fast contact transitions.",
+  "limitations": [
+    "Original graphic marker proof, not renderer fidelity or artistic acceptability. No actual film playback, AE/Remotion test, production animation method, or measured film timing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

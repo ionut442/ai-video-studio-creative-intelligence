@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-374",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SPIDER-VERSE-ILLUSTRATION",
+      "type": "reference",
+      "path": "References/REF-SPIDER-VERSE-ILLUSTRATION.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-SELECTIVE-POSE-CADENCE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SELECTIVE-POSE-CADENCE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "queue": "Research-Queue/2026-12-10-374.json",
+  "schema": "Schemas/record.schema.json"
+}

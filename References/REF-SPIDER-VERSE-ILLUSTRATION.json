@@ -14,7 +14,8 @@
   ],
   "knowledge": {
     "study": "Separate performance cadence, graphic line behavior and print-inspired surface treatment.",
-    "localReview": "On authorized playback, sample a continuous segment in frame order, log whether object, camera and overlays hold together, and report only measured cadences."
+    "localReview": "On authorized playback, sample a continuous segment in frame order, log whether object, camera and overlays hold together, and report only measured cadences.",
+    "cadenceProof": "Use the linked original transform fixture to distinguish a scene-space hold from holding composited positions. Do not equate that fixture with their production implementation."
   },
   "sources": [
     {
@@ -23,6 +24,13 @@
       "medium": "first-party studio technical breakdown",
       "notes": "Linework, stepped animation and graphic compositing",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.wired.com/video/watch/how-animators-created-the-spider-verse",
+      "accessed": "2026-12-10",
+      "medium": "firsthand animator interview transcript",
+      "notes": "Transcript lines around the forest section: Joshua Beveridge on separate camera and character cadence and relationship progression. No clip playback or exact verification."
     }
   ],
   "observations": [
@@ -37,11 +45,19 @@
       "classification": "proposed_interpretation",
       "claim": "Use illustrated poses and selected line overlays to clarify expression rather than copying a comic-book surface treatment.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Beveridge describes camera-on-ones with stepped character work and intentionally changing relative rhythms in a specific forest sequence to develop the relationship. This is testimony, not a pattern for every shot.",
+      "sourceIds": [
+        "S2"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-SELECTIVE-POSE-CADENCE",
-    "TEC-ANCHORED-GRAPHIC-ACCENT"
+    "TEC-ANCHORED-GRAPHIC-ACCENT",
+    "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Use illustrated poses and selected line overlays to clarify expression rather than copying a comic-book surface treatment.",
@@ -52,5 +68,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-374",
+  "queue": [
+    {
+      "id": "Q-20261210-374-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM",
+        "TEC-SELECTIVE-POSE-CADENCE"
+      ],
+      "reason": "Check actual scene, grip and background with a frozen actor pose nested into continuous camera render.",
+      "completionEvidence": "Save pose/world clock and frame-step grip/plate witness."
+    },
+    {
+      "id": "Q-20261210-374-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SPIDER-VERSE-ILLUSTRATION"
+      ],
+      "reason": "Check authorized cadence sequence frame in order; assign only observed cadence and keep source version.",
+      "completionEvidence": "Record pose versus background witness and relationship overlap, not a universal per-character frame rate."
+    }
+  ]
+}
