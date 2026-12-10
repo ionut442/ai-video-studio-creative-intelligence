@@ -1,0 +1,70 @@
+{
+  "id": "TEC-MATERIAL-CORRESPONDENCE",
+  "recordType": "technique",
+  "title": "Match a material cue, not a claim",
+  "summary": "Make a single transferable cue such as grain direction, sheen transfer or translucency legible in both inspiration and proof shots.",
+  "categories": [
+    "product motion",
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "material",
+    "visual continuity",
+    "composition"
+  ],
+  "knowledge": {
+    "steps": [
+      "Write a factual one-sentence product attribute and note whether the source relationship is manufacturing, inspiration or metaphor.",
+      "Choose one stable cue and align scale, angle or light direction to make the relationship readable. Capture real product detail separately.",
+      "Try direct juxtaposition and one motivated match; preserve a clean proof hold and add wording only if ambiguity remains."
+    ],
+    "qa": "An unprompted viewer names the intended attribute but does not infer a false manufacturing or performance relationship. Product colour and finish remain correct."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://design.google/library/beneath-the-surface-seed-studio",
+      "medium": "first-party brand/production interview",
+      "notes": "Google Seed Studio on pairing material inspiration with final products",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://mvsm.com/project/apple-screen",
+      "medium": "first-party studio case study",
+      "notes": "ManvsMachine on a recognizable material as a springboard for exploring technical performance",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Seed Studio discusses pairing nature-derived inspiration with final products, while ManvsMachine documents starting from a familiar material to explore design possibilities.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Make a single transferable cue such as grain direction, sheen transfer or translucency legible in both inspiration and proof shots.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-GOOGLE-SEED-MATERIAL-FILMS",
+    "REF-MVSM-EYE-CANDY",
+    "TEC-MOVEMENT-MATCH"
+  ],
+  "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
+  "implementation": "Make a single transferable cue such as grain direction, sheen transfer or translucency legible in both inspiration and proof shots.",
+  "limitations": [
+    "Primary written materials only; no reference playback, frame measurement or local render test in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

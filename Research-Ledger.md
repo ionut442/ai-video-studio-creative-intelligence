@@ -48,3 +48,9 @@
 - Added 4 candidates (2 technique, 1 resource, 1 playbook); improved 0 existing records. Library total: 59 unique records.
 - Adds a design-system-based distinction between useful and decorative motion and separates video export checks from web interaction requirements. No compliance claim was made or reproducibility fixture run.
 - [Batch manifest](Manifests/2026-12-10-06.json) · [Local validation queue](Research-Queue/2026-12-10-06.json)
+
+## CI-20261210-07 · 2026-12-10 · Product films: visual metaphor versus material evidence
+
+- Added 4 candidates (2 reference, 1 technique, 1 playbook); improved 0 existing records. Library total: 63 unique records.
+- Adds motion-directed product storytelling that distinguishes actual surface design from expressive material metaphor. Only documented production intent was verified; frame, audio and render validation remain queued.
+- [Batch manifest](Manifests/2026-12-10-07.json) · [Local validation queue](Research-Queue/2026-12-10-07.json)

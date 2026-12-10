@@ -1,0 +1,38 @@
+{
+  "batchId": "CI-20261210-07",
+  "schemaVersion": "0.1.0",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 2,
+    "technique": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-GOOGLE-SEED-MATERIAL-FILMS",
+      "type": "reference",
+      "path": "References/REF-GOOGLE-SEED-MATERIAL-FILMS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-MVSM-EYE-CANDY",
+      "type": "reference",
+      "path": "References/REF-MVSM-EYE-CANDY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MATERIAL-CORRESPONDENCE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MATERIAL-CORRESPONDENCE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-PRODUCT-METAPHOR-PROOF",
+      "type": "playbook",
+      "path": "Playbooks/PLB-PRODUCT-METAPHOR-PROOF.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-07.json",
+  "schema": "Schemas/record.schema.json"
+}

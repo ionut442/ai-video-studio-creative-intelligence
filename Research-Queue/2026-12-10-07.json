@@ -1,0 +1,30 @@
+{
+  "batchId": "CI-20261210-07",
+  "schemaVersion": "0.1.0",
+  "queue": [
+    {
+      "id": "Q-20261210-07-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-PRODUCT-METAPHOR-PROOF",
+        "TEC-MATERIAL-CORRESPONDENCE"
+      ],
+      "reason": "Choose an abstraction/proof ratio using the same factual claim.",
+      "completionEvidence": "Two rights-cleared original concept cuts and a cold audience read with claim verification."
+    },
+    {
+      "id": "Q-20261210-07-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-GOOGLE-SEED-MATERIAL-FILMS",
+        "REF-MVSM-EYE-CANDY"
+      ],
+      "reason": "Distinguish described goals from actually observed image/sound behavior.",
+      "completionEvidence": "Authorized playback notes and selected time references with clear medium labels."
+    }
+  ]
+}
