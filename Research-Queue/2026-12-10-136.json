@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-136",
+  "queue": [
+    {
+      "id": "Q-20261210-136-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+        "TEC-WIDTH-BUDGET-TYPE"
+      ],
+      "reason": "No operator or rendering fixture run.",
+      "completionEvidence": "Three-card before/after with one per-instance text override, one shared style change, isolated relink and no overflow in target poses."
+    }
+  ]
+}

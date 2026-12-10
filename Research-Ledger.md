@@ -827,3 +827,9 @@
 - Added 1 candidates and improved 1. Library total: 340 unique records.
 - Used the director’s statement and edition metadata; separated native monochrome, a neutral conversion, and a shot-by-shot regrade. No version playback or pixel comparisons.
 - [Batch manifest](Manifests/2026-12-10-135.json) · [Local validation queue](Research-Queue/2026-12-10-135.json)
+
+## CI-20261210-136 · 2026-12-10 · Title revision QA: distinguish a local copy fix from a shared template change
+
+- Added 0 candidates and improved 2. Library total: 340 unique records.
+- Clarified documented instance editing and connected the width-budget record to an original three-card adoption check. No app project edited or rendered.
+- [Batch manifest](Manifests/2026-12-10-136.json) · [Local validation queue](Research-Queue/2026-12-10-136.json)

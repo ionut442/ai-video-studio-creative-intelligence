@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-136",
+  "updated": "2026-12-10",
+  "counts": {},
+  "records": [
+    {
+      "id": "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+      "type": "resource",
+      "path": "Resources/RES-AE-ESSENTIAL-TITLE-PROPERTIES.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-WIDTH-BUDGET-TYPE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-WIDTH-BUDGET-TYPE.json",
+      "version": 4,
+      "previousVersion": 3
+    }
+  ],
+  "improved": [
+    "RES-AE-ESSENTIAL-TITLE-PROPERTIES",
+    "TEC-WIDTH-BUDGET-TYPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-136.json",
+  "schema": "Schemas/record.schema.json"
+}
