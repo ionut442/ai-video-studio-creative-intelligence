@@ -563,3 +563,9 @@
 - Added 2 candidates and improved 0. Library total: 280 unique records.
 - Inspected two Janus stills, read Hamaguchi’s remarks, and kept optical filter guidance separate from any claims about the production. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-91.json) · [Local validation queue](Research-Queue/2026-12-10-91.json)
+
+## CI-20261210-92 · 2026-12-10 · In-story recordings: separate capture, playback and memory
+
+- Added 2 candidates and improved 0. Library total: 282 unique records.
+- Used Charlotte Wells’s firsthand accounts to distinguish recording provenance from a period texture. No passage played. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-92.json) · [Local validation queue](Research-Queue/2026-12-10-92.json)

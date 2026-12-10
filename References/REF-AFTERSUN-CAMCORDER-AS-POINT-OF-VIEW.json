@@ -1,0 +1,66 @@
+{
+  "id": "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW",
+  "recordType": "reference",
+  "title": "Aftersun — a camcorder provides a point of view, not just a period texture",
+  "summary": "Charlotte Wells describes the camera as adding Sophie’s literal point of view and relates how playback allows the father to encounter her view of him. Keep the source identity separate from the broader film’s memory frame.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "fiction reference"
+  ],
+  "dimensions": [
+    "diegetic media",
+    "point of view",
+    "memory structure",
+    "source clarity"
+  ],
+  "knowledge": {
+    "function": "The BFI interview distinguishes the camera’s role as a shared activity between daughter and father from what it later lets the father see about how she watches him.",
+    "secondAccount": "Filmmaker quotes Wells on conveying separate points of view within an adult-Sophie frame; the interview discusses a television shot connecting DV and present action.",
+    "transfer": "Track who records, what the recording could realistically show, and who has access to it later. A source change can disclose who is looking before it changes the texture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/postcard-from-edge-charlotte-wells-aftersun",
+      "medium": "firsthand director interview",
+      "notes": "Wells on adding the camcorder, Sophie’s point of view, and what Calum sees when watching her recording.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://filmmakermagazine.com/116893-interview-charlotte-wells-aftersun/",
+      "medium": "indexed director interview text",
+      "notes": "Wells discusses differentiating views and the adult Sophie frame; indexed discussion includes TV/DV device.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Wells describes the camcorder giving a literal view and playback as a way for Calum to glimpse how Sophie sees him.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A different recording medium can mark an attributed view while remaining an incomplete record of the event.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+    "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use the interview as a story-design prompt: create an original event, a partial recording of it by a character, and one later viewing. Keep clear which evidence is captured and what is merely inferred.",
+  "limitations": [
+    "No passage, cut timings or audio examined. Aftersun is fiction, not a claim that the on-screen recordings are real family archive."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

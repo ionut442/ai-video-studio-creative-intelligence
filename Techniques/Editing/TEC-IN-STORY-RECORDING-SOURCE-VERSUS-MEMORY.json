@@ -1,0 +1,79 @@
+{
+  "id": "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
+  "recordType": "technique",
+  "title": "Make recorded evidence, playback and memory visually distinguishable",
+  "summary": "Write a source map before adding a tape look. When an original scene alternates an in-story recording, a character watching it and a memory or reconstruction, indicate the source at the transition where the viewer needs it.",
+  "categories": [
+    "editing",
+    "production methodology",
+    "graphic treatment"
+  ],
+  "dimensions": [
+    "source attribution",
+    "diegetic screen",
+    "memory",
+    "editorial ethics"
+  ],
+  "knowledge": {
+    "sourceStates": {
+      "capture": "Record whose device and position generated the image and what that source could see or hear.",
+      "playback": "Show the viewer/device relation at least once before cropping or moving full-screen, and note the relevant date or time gap when the story needs it.",
+      "memory": "Use a separate visual or sound cue if representing a reconstruction, an impression or a fictionally subjective frame. Do not silently put it inside the recording’s available view."
+    },
+    "test": [
+      "Compare a source-anchored cut with the same cut using a texture cue only.",
+      "On first viewing, ask who recorded the image, who is watching now, and which details the recording does not establish.",
+      "In nonfiction flag reconstructions or unverified links according to the project’s editorial rules; any simulated recording should not stand as existing evidence."
+    ],
+    "failureSignals": [
+      "A texture carries the sole source clue, but final compression makes it disappear.",
+      "The edit implies an unseen event was captured by the source device.",
+      "Screen blue or tape noise changes without a change in point of view or medium."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/postcard-from-edge-charlotte-wells-aftersun",
+      "medium": "director interview",
+      "notes": "Documented example of the camcorder as Sophie’s view and a tool for another character’s perception.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://filmmakermagazine.com/116893-interview-charlotte-wells-aftersun/",
+      "medium": "indexed director interview",
+      "notes": "Discussion of DV/TV and a larger framing point of view.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The filmmaker describes deliberately using an in-story recording to provide an attributed view.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use source ownership and playback context as more durable story signals than visual degradation alone.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Create an original scripted test with one event seen by a character, its embedded playback, and an imagined continuation. Keep the dialogue fixed and A/B source-state signals at two output sizes. Run a first-viewer attribution check.",
+  "limitations": [
+    "No universal visual cue or overlay style. No local edit, rendering or viewer test performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

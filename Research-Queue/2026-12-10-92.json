@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-92",
+  "queue": [
+    {
+      "id": "Q-20261210-92-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW"
+      ],
+      "reason": "Director testimony is not a timeline inspection.",
+      "completionEvidence": "Authorized examples with exact locators and whether the recording device or playback context is visible."
+    },
+    {
+      "id": "Q-20261210-92-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY"
+      ],
+      "reason": "No original scene or comprehension comparison has been tested.",
+      "completionEvidence": "Two versions and first-viewer identification of capture, playback and imagined detail."
+    }
+  ]
+}
