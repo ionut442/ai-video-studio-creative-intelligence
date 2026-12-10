@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-08",
+  "queue": [
+    {
+      "id": "Q-20261210-08-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-DATA-MOTION-A-B",
+        "TEC-DATA-ENTITY-CONSTANCY"
+      ],
+      "reason": "Test benefits instead of extrapolating from research directly.",
+      "completionEvidence": "Two equal-duration cuts with true entity IDs and a small comprehension test."
+    },
+    {
+      "id": "Q-20261210-08-2",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS"
+      ],
+      "reason": "Ensure motion doesn't imply invented evidence.",
+      "completionEvidence": "Synthetic irregular dates and null intervals; frame-step and verify captions and held states."
+    }
+  ]
+}

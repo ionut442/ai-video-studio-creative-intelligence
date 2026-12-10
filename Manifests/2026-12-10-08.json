@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-08",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1,
+    "technique": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "RES-HEER-ROBERTSON-TRANSITIONS",
+      "type": "resource",
+      "path": "Resources/RES-HEER-ROBERTSON-TRANSITIONS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DATA-ENTITY-CONSTANCY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DATA-ENTITY-CONSTANCY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANIMATE-OBSERVATIONS-NOT-GAPS.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DATA-MOTION-A-B",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DATA-MOTION-A-B.json",
+      "version": 1
+    }
+  ],
+  "queue": "Research-Queue/2026-12-10-08.json",
+  "schema": "Schemas/record.schema.json"
+}

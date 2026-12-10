@@ -1,0 +1,63 @@
+{
+  "id": "RES-HEER-ROBERTSON-TRANSITIONS",
+  "recordType": "resource",
+  "title": "Animated Transitions in Statistical Data Graphics",
+  "summary": "Use the original research as a starting hypothesis for transition choices; judge each animation by the viewer task.",
+  "categories": [
+    "data visualization",
+    "motion research"
+  ],
+  "dimensions": [
+    "object constancy",
+    "chart transitions"
+  ],
+  "knowledge": {
+    "practicalUse": "Compare trajectories using stable IDs and a staged transition, with a static baseline. Reproduce the intended comprehension task, not a universal duration.",
+    "limits": "Research outcomes do not transfer automatically from a controlled chart task to narrated video."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://idl.uw.edu/papers/animated-transitions",
+      "medium": "original research summary",
+      "notes": "Heer and Robertson's taxonomy and experiments, not a universal rule",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/interactive-charts-and-animations",
+      "medium": "official data visualization guidance",
+      "notes": "Trade-offs and use cases for animation",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Heer and Robertson study transitions between statistical graphics, introduce a taxonomy and test selected alternatives; official ONS guidance treats animation as useful in particular circumstances rather than a default.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use the original research as a starting hypothesis for transition choices; judge each animation by the viewer task.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-ENTITY-CONSTANCY",
+    "PLB-DATA-MOTION-A-B"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Use the original research as a starting hypothesis for transition choices; judge each animation by the viewer task.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

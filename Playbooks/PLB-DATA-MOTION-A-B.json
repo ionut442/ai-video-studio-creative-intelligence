@@ -1,0 +1,75 @@
+{
+  "id": "PLB-DATA-MOTION-A-B",
+  "recordType": "playbook",
+  "title": "Choose animated or static data explanation by task",
+  "summary": "Compare a fixed small-multiple view with a single moving-chart view using exactly the same source data.",
+  "categories": [
+    "data explainers",
+    "production methodology"
+  ],
+  "dimensions": [
+    "comprehension",
+    "statistical graphics",
+    "timing"
+  ],
+  "knowledge": {
+    "fixture": "Use synthetic or licensed data with a rank change, one missing date and one clearly named category.",
+    "A": "Static sequence or small multiples, equal axes and visible units.",
+    "B": "Entity-keyed motion, stage a single change, then hold readable proof. Do not animate a missing interval as observations.",
+    "review": "Compare general trend, exact lookup, missingness and recall. Keep animation only where it improves the target task and retain a static alternative."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://idl.uw.edu/papers/animated-transitions",
+      "medium": "original research summary",
+      "notes": "Heer and Robertson's taxonomy and experiments, not a universal rule",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/guidance/interactive-charts-and-animations",
+      "medium": "official data visualization guidance",
+      "notes": "Trade-offs and use cases for animation",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/line-chart",
+      "medium": "official chart guidance",
+      "notes": "Time-series line conventions",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Published experiments and ONS guidance differentiate perceptual tasks and animation use cases.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare a fixed small-multiple view with a single moving-chart view using exactly the same source data.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-DATA-ENTITY-CONSTANCY",
+    "TEC-ANIMATE-OBSERVATIONS-NOT-GAPS",
+    "RES-HEER-ROBERTSON-TRANSITIONS"
+  ],
+  "licensing": "Original analysis and links only. Clear any data, media, fonts and software independently before use.",
+  "implementation": "Compare a fixed small-multiple view with a single moving-chart view using exactly the same source data.",
+  "limitations": [
+    "Written sources and documentation only; no reference playback or real render validation in this batch."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
