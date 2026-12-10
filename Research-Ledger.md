@@ -1571,3 +1571,9 @@
 - Added 0 candidates and improved 1. Library total: 532 unique records.
 - Directly inspected three public stills, the prefatory video poster and two sampled playback states. No screenshots, soundtrack or source media committed.
 - [Batch manifest](Manifests/2026-12-10-259.json) · [Local validation queue](Research-Queue/2026-12-10-259.json)
+
+## CI-20261210-260 · 2026-12-10 · Compare stepped framing across Salt screening formats and derive an original rehearsal
+
+- Added 1 candidate and improved 1. Library total: 533 unique records.
+- Directly inspected a poster triptych, wide venue presentation and sampled muted play; added an original mask/type practice recipe without publishing media.
+- [Batch manifest](Manifests/2026-12-10-260.json) · [Local validation queue](Research-Queue/2026-12-10-260.json)

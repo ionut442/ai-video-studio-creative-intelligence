@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-260",
+  "queue": [
+    {
+      "id": "Q-20261210-260-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
+        "TEC-STEPPED-CORNER-FRAME-RESERVED-TEXT"
+      ],
+      "reason": "Check independent text/shape lanes in original wide and vertical applications.",
+      "completionEvidence": "Small-format legibility and crop checks, title start/end samples and loop seam compared against still export."
+    }
+  ]
+}

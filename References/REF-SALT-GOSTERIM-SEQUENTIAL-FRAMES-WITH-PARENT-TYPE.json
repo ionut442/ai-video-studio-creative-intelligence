@@ -16,7 +16,8 @@
   "knowledge": {
     "documented": "The studio describes the screening programme’s identity as an expression of sequential film frames and says it reinterpreted Salt’s typography with movement. The asset set spans poster, social, screen loop and motion components.",
     "transfer": "Let the parent institution supply text hierarchy and navigation cues. Use a strand-specific sequence of imagery to signal the programme; it should remain recognizable in an isolated poster or muted loop.",
-    "failure": "If the strip reads as three simultaneous recommendations, the poster loses one event’s title and promise. Use a dominant frame or a lower contrast band of subordinate frames."
+    "failure": "If the strip reads as three simultaneous recommendations, the poster loses one event’s title and promise. Use a dominant frame or a lower contrast band of subordinate frames.",
+    "directSampleLocators": "On the maker case page: composite of three upright posters below the first video row; a public Flow_Render_1920x1080 embedded player below it; dark venue presentation showing a projected seal image farther down. The projection presentation is not independently verified as a photograph rather than a mock-up."
   },
   "sources": [
     {
@@ -32,6 +33,13 @@
       "accessed": "2026-12-10",
       "medium": "institution screening programme",
       "notes": "A public example of Salt’s screening information, not proof of which template was used."
+    },
+    {
+      "id": "S3",
+      "url": "https://vimeo.com/1118680817?fl=pl&fe=ti",
+      "accessed": "2026-12-10",
+      "medium": "public studio video via case-page embed",
+      "notes": "Flow_Render_1920x1080, a single muted playing snapshot sampled; not full motion timing."
     }
   ],
   "observations": [
@@ -48,20 +56,36 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Three upright poster samples repeat cyan stepped corner forms while a portrait, a seal and shop imagery occupy the dominant photographic area. They keep the credit/brand at upper right, with programme name and supporting information visually separate at the left. A venue presentation has the stepped form and small bilingual title group at upper left over a much wider image.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A sampled state of the Flow study shows multiple image panels with cyan stepped blocks and small separate title banners.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
-    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY"
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "TEC-STEPPED-CORNER-FRAME-RESERVED-TEXT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use original clips of a print workshop. Build one poster and a muted loop from a master typography system and three owned frames. Test thumbnail and mid-loop freeze states for one clearly understood event, title and date; test a high-motion cut and a static alternative. Do not copy Salt typography, artwork or sequences.",
   "limitations": [
-    "Case-study descriptions and institution page only. No official playback, independently inspected frame sequence, hold length or audience effect."
+    "Three posters on one presentation sheet, one separate venue presentation and one identifiable muted Flow sample directly inspected. No exact frame offsets, uninterrupted sequence, audio, production mask implementation or audience effect verified."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

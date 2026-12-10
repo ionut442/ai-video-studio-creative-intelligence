@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-260",
+  "updated": "2026-12-10",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-STEPPED-CORNER-FRAME-RESERVED-TEXT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-STEPPED-CORNER-FRAME-RESERVED-TEXT.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
+      "type": "reference",
+      "path": "References/REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE"
+  ],
+  "queue": "Research-Queue/2026-12-10-260.json",
+  "schema": "Schemas/record.schema.json"
+}

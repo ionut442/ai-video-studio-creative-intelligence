@@ -1,0 +1,65 @@
+{
+  "id": "TEC-STEPPED-CORNER-FRAME-RESERVED-TEXT",
+  "recordType": "technique",
+  "title": "Stepped corner framing: reserve fixed text space for a moving mask",
+  "summary": "Use a modular corner shape to establish family resemblance while independently reserving areas for readable title, date and source image.",
+  "categories": [
+    "Motion Design",
+    "Typography"
+  ],
+  "dimensions": [
+    "stepped framing",
+    "fixed information slots",
+    "responsive crop"
+  ],
+  "knowledge": {
+    "roles": "A stepped mask interrupts the edge of moving pictures; it cannot be solely responsible for type contrast. Specify a small independent backing for important text when the photographic field varies.",
+    "variants": [
+      "Static corner plus moving picture for a distant or silent display.",
+      "Moving expansion from an edge while text stays aligned to a fixed column.",
+      "Print-like snapshot with the selected stepped state rather than a random motion frame."
+    ],
+    "contract": "Reserve an information-safe rectangle and a separate image subject area. At different aspect ratios, recompute step widths and text slots rather than stretching one composite.",
+    "pitfall": "Thin steps can flicker after scaling; never infer that a video frame readable on a large screen will survive thumbnail or a crop. Contrast-check the text backing against the actual frame."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://informalproject.co/all/salt_gosterim/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand portfolio and directly observed visuals",
+      "notes": "Visible repeated steps and distinct image/type roles in poster and venue formats; implementation below is original."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The reference repeats a stepped corner motif between upright posters and a wide presentation while main photography varies.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separating the moving motif from a fixed readability plane makes the idea transferable to a brand without copying the source composition.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
+    "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM",
+    "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw an original four-step shape with no source brand marks. On consenting or owned workshop imagery keep title and date in a separate layer with a backing. Render a static state and a short low-motion expansion at 16:9 and 9:16. Compare crop, text at the default poster and first fully legible sample, and continuity at the loop seam.",
+  "limitations": [
+    "Direct source evidence covers visible design states. The rendering recipe, scaled legibility and seam behavior were not executed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
