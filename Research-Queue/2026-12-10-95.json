@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-95",
+  "queue": [
+    {
+      "id": "Q-20261210-95-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-STEREO-WIDTH-MONO-STORY-CHECK"
+      ],
+      "reason": "No stereo/mono listening test performed.",
+      "completionEvidence": "Original mix and width alternatives, phase notes, speaker conditions and independent cue identification."
+    }
+  ]
+}

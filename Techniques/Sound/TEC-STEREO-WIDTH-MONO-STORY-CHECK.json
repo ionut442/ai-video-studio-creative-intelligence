@@ -1,0 +1,75 @@
+{
+  "id": "TEC-STEREO-WIDTH-MONO-STORY-CHECK",
+  "recordType": "technique",
+  "title": "Keep the story cue when stereo folds to mono",
+  "summary": "Check the master and the cue itself as a mono sum. Keep story-critical material intelligible on small speakers without discarding the stereo contrast that supports the scene.",
+  "categories": [
+    "sound design",
+    "mixing",
+    "delivery QA"
+  ],
+  "dimensions": [
+    "mono compatibility",
+    "stereo width",
+    "phase correlation",
+    "sound hierarchy"
+  ],
+  "knowledge": {
+    "sequence": [
+      "Pick one event, syllable or feature of the music that must survive; write it down before adjusting width.",
+      "At matched perceived level, compare stereo, a controlled mono sum, and a small speaker. A missing cue, thinner tone or altered hierarchy is more actionable than the full mix simply sounding narrower.",
+      "Check the problem window on a correlation or phase display, then solo the cue or stem to localize the issue.",
+      "Compare reducing width on that element, relying on a stable dry center, or replacing a cancellation-prone layer. Verify the stereo version again."
+    ],
+    "distinctions": [
+      "Mono sum is not the same as soloing left or right.",
+      "A meter is a diagnostic, not proof that a named sound remains intelligible.",
+      "Sonic pleasure from optional spatial layers need not be identical in mono if the event and direction-independent meaning still register."
+    ],
+    "acceptance": "The intended cue can still be identified at its exact point in both playback conditions. The stereo version still conveys useful depth or width and neither is favored merely by louder playback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://help.apple.com/logicpro/mac/10.4.5/en.lproj/lgcef24f45d0.html",
+      "medium": "Apple Logic Pro documentation",
+      "notes": "Explains correlation as a measure of left/right phase relationship and warns that out-of-phase stereo components may cancel when summed.",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html",
+      "medium": "Adobe Audition documentation",
+      "notes": "Documents phase-analysis tools as diagnostics for audio channels.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Apple describes phase cancellation when out-of-phase material is combined to mono.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check actual narrative cue survival instead of using a master correlation reading as a pass/fail criterion.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MINIATURE-FOLEY-CONTACT-AND-ROOM",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Media rights remain with their holders.",
+  "implementation": "Use original center dialogue or a dry contact sound plus a stereo ambience. Compare one ordinary mix and one exaggerated width variant, then locate the failing part at matched level and revise only that stem.",
+  "limitations": [
+    "No mix auditioned and no tool or codec locally verified. Follow the intended outlet’s actual downmix if a delivery spec requires it."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

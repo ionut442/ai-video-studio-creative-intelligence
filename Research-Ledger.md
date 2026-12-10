@@ -581,3 +581,9 @@
 - Added 1 candidate and improved 0. Library total: 284 unique records.
 - Used Dragonframe’s documented causes to design static capture controls before an intentional light cue. No new hardware or local test. Next: rotate craft.
 - [Batch manifest](Manifests/2026-12-10-94.json) · [Local validation queue](Research-Queue/2026-12-10-94.json)
+
+## CI-20261210-95 · 2026-12-10 · Sound delivery: stereo width must not hide a cue in mono
+
+- Added 1 candidate and improved 0. Library total: 285 unique records.
+- Grounded a level-matched cue check in official phase-analysis references. No listening or render executed. Next: rotate craft.
+- [Batch manifest](Manifests/2026-12-10-95.json) · [Local validation queue](Research-Queue/2026-12-10-95.json)
