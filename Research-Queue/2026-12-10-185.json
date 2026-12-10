@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-185",
+  "queue": [
+    {
+      "id": "Q-20261210-185-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SACRED-GAMES-EPISODE-EMBLEM-FAMILY"
+      ],
+      "reason": "Embedded player unavailable; three episode cards rather than released opener playback.",
+      "completionEvidence": "Authorized opener and episode asset versions with exact observations. Do not infer release audio from breakdown."
+    },
+    {
+      "id": "Q-20261210-185-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+      ],
+      "reason": "No original emblem layouts or timing tested.",
+      "completionEvidence": "Wide and tall read-state proof for longest name under sparse and dense flourishes."
+    }
+  ]
+}

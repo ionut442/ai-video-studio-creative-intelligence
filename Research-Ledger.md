@@ -1121,3 +1121,9 @@
 - Added 1 candidate and improved 1. Library total: 412 unique records.
 - Reviewed Plau’s design, role and hinting account, and added a lookalike-glyph proof to the optical-type technique. No fonts acquired.
 - [Batch manifest](Manifests/2026-12-10-184.json) · [Local validation queue](Research-Queue/2026-12-10-184.json)
+
+## CI-20261210-185 · 2026-12-10 · Sacred Games: keep the episode title hierarchy through emblem changes
+
+- Added 1 candidate and improved 1. Library total: 413 unique records.
+- Compared three public stills, cross-checked studio credits and extended the chapter system with a low-clearance/title-read control.
+- [Batch manifest](Manifests/2026-12-10-185.json) · [Local validation queue](Research-Queue/2026-12-10-185.json)

@@ -35,7 +35,8 @@
       "The shortest version keeps only the distorted pose",
       "The series look overpowers a chapter’s independently designed world",
       "Period texture gets interpreted as an archival artifact"
-    ]
+    ],
+    "largestVariantCheck": "Compare the largest sparse flourish and the densest interior against the exact same lower title boundary, long chapter name and clean series fallback. Keep card, shared opener and process demo as separate asset versions."
   },
   "sources": [
     {
@@ -51,6 +52,13 @@
       "medium": "studio design account",
       "notes": "Documentary example of moving identity shared across distinct jobs.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.artofthetitle.com/title/sacred-games/",
+      "accessed": "2026-12-10",
+      "medium": "gallery of three directly inspected episode emblem cards",
+      "notes": "Episode states vary the graphic without changing title hierarchy materially."
     }
   ],
   "observations": [
@@ -66,12 +74,20 @@
       "classification": "proposed_interpretation",
       "claim": "Keeping a stable identification state and varying one expressive axis provides a way to make chapter-specific titles without losing the larger identity.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use concise card states to compare expressiveness at a fixed title hierarchy, without treating gallery order as an animated transition.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-KIZAZI-MOTO-TITLE-FAMILY",
     "REF-NATIONAL-WAKE-ARCHIVAL-TITLES",
-    "PLB-OPENER-CARD-AND-SEQUENCE"
+    "PLB-OPENER-CARD-AND-SEQUENCE",
+    "REF-SACRED-GAMES-EPISODE-EMBLEM-FAMILY"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Build plain, quiet-variant and high-energy-variant comps with original vectors and an editable title layer. Test 16:9, 9:16 and a flat still with two readers; record exactly which title they read and whether they put it at the right level.",
@@ -82,5 +98,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-185",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-SACRED-GAMES-EPISODE-EMBLEM-FAMILY",
+      "type": "reference",
+      "path": "References/REF-SACRED-GAMES-EPISODE-EMBLEM-FAMILY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH"
+  ],
+  "queue": "Research-Queue/2026-12-10-185.json",
+  "schema": "Schemas/record.schema.json"
+}

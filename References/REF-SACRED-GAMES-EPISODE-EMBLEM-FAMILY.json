@@ -1,0 +1,91 @@
+{
+  "id": "REF-SACRED-GAMES-EPISODE-EMBLEM-FAMILY",
+  "recordType": "reference",
+  "title": "Sacred Games: hold the hierarchy while changing episode emblems",
+  "summary": "Three separately inspected Plexus episode cards share a restrained central hierarchy and individually constructed radial motifs. The maker’s breakdown is a different asset from the opening title and uses a separately credited track.",
+  "categories": [
+    "main title design",
+    "episodic identity",
+    "India"
+  ],
+  "dimensions": [
+    "variant envelope",
+    "series recognition",
+    "asset provenance",
+    "title hierarchy"
+  ],
+  "knowledge": {
+    "contributors": "Plexus and the offline editor’s portfolio credit Varun Grover for concept, Vijesh Rajan for direction, Yashoda Parthasarthy for creative direction, Aniruddh Mehta for logo and mandala design, and Magic Farm Studio/Chandrashekhar Parab for offline editing.",
+    "locators": "Art of the Title → View 8 images → Episodes One, Two and Three. These are numbered episode card stills, not the shared opener or consecutive frames.",
+    "comparison": "A common radial center, metallic gold on a near-black field, relatively small type and horizontal rules carry family recognition. The radial negative space, central artwork and boundaries differ more than the basic hierarchy.",
+    "boundary": "The maker lists an audio track for the process video separately from the opening credits music. Do not source soundtrack or release timing from the process clip."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.artofthetitle.com/title/sacred-games/",
+      "accessed": "2026-12-10",
+      "medium": "credited release gallery and three episode card stills directly inspected",
+      "notes": "Episode One through Three, gallery states only."
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/278198784",
+      "accessed": "2026-12-10",
+      "medium": "maker-authored breakdown description and credits",
+      "notes": "Separately identifies process material and its own soundtrack; not played."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.magicfarmstudio.com/title-sequences",
+      "accessed": "2026-12-10",
+      "medium": "offline studio's project and credits catalogue",
+      "notes": "Cross-check for maker and editorial roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Episode One uses long spoke-like marks around a small central medallion. Episode Two has a dense rounded radial field and an oval dark center.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Episode Three has concentric decoration and repeated tapered gold forms with a dark center. All three place small episode labeling and the chapter name below the graphic with horizontal rules.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Plexus describes its upload as a motion graphics breakdown and lists a separate track for that version.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Changing internal density while retaining a centered title boundary protects the feeling of a set.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ANTHOLOGY-TITLE-FAMILY-AND-FLOURISH",
+    "REF-KIZAZI-MOTO-TITLE-FAMILY",
+    "TEC-MODULAR-DENSITY-STATE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build original circular or modular chapter symbols for a different brief; lock the read-state grid before transforming them. Compare one open and one dense center using the longest chapter name and reduced-size delivery.",
+  "limitations": [
+    "Three stills only. Embedded site player reported unavailable; no released title viewed or audio assessed. No symbolism, font, tempo or duration inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
