@@ -1181,3 +1181,9 @@
 - Added 2 candidates and improved 0. Library total: 429 unique records.
 - Used Lim Ting Li’s firsthand design account and separated credited titles; created an original lead-role cue fixture.
 - [Batch manifest](Manifests/2026-12-10-194.json) · [Local validation queue](Research-Queue/2026-12-10-194.json)
+
+## CI-20261210-195 · 2026-12-10 · Atlantics: keep composition drafts separate from final film cues
+
+- Added 2 candidates and improved 0. Library total: 431 unique records.
+- Used two firsthand composer accounts and festival credits; added an original edit-change proof and a separate Singapore post catalogue.
+- [Batch manifest](Manifests/2026-12-10-195.json) · [Local validation queue](Research-Queue/2026-12-10-195.json)

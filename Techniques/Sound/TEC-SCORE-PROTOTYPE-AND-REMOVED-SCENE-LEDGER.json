@@ -1,0 +1,61 @@
+{
+  "id": "TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER",
+  "recordType": "technique",
+  "title": "Keep a score prototype tied to its approved picture and intended role",
+  "summary": "Review a single cue idea against picture before commissioning a sequence of variants. When a scene disappears, keep music provenance and remove its now-invalid timing assumptions.",
+  "categories": [
+    "score editing",
+    "post-production",
+    "revision workflow"
+  ],
+  "dimensions": [
+    "rough cut",
+    "music restraint",
+    "version labels",
+    "cue handoff"
+  ],
+  "knowledge": {
+    "start": "On a short original scene, return a quiet and expressive version of the same approved source. Have the director evaluate what needs more or less foreground without changing the picture version midreview.",
+    "register": "Record cue name, stable asset ID, picture version, actual referenced timebase, intended story job, review state and usage agreement. Distinguish pitch, approved to picture, cut for editorial reason, alternate arrangement and independently released asset.",
+    "change": "Remove the source scene in a duplicate timeline. Identify transferred edit points, misplaced lead-ins and now-unexplained harmony. If only a story function survives, start a new approved cue entry rather than copying the old time range.",
+    "acceptance": "The next editor can tell which cue lines belong in the valid mix and which are old trials, without relying on filename or assuming commercial rights."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://floodmagazine.com/72139/in-conversation-fatima-al-qadiri-on-her-haunted-digital-score-for-mati-diops-atlantics/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer interview",
+      "notes": "One prototype and iterative feedback; validation plan is original."
+    },
+    {
+      "id": "S2",
+      "url": "https://flash---art.com/article/andrea-lissoni-fatima-al-qadiri/",
+      "accessed": "2026-12-10",
+      "medium": "composer account of unused prologue music",
+      "notes": "Real example of why planned music needs distinct provenance."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A removed scene should invalidate timing claims even when the underlying composition remains in the project archive.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY",
+    "TEC-SCORE-AND-FOLEY-OWN-SEPARATE-BEATS",
+    "TEC-TIME-LOCATOR-DOMAIN-AND-VERSION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a short cue register and an owned before-and-after timeline. Validate clean reassembly or a cleared fallback from the current picture cut.",
+  "limitations": [
+    "No editing or listening fixture run and no score claims for materials not confirmed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

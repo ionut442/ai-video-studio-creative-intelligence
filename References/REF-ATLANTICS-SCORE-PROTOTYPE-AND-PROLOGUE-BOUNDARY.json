@@ -1,0 +1,85 @@
+{
+  "id": "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY",
+  "recordType": "reference",
+  "title": "Atlantics: approve the scale of one scene’s cue before expanding the score",
+  "summary": "Fatima Al Qadiri describes beginning with one scene, reducing expressive overwhelm at Mati Diop’s direction, and a separate composition originally considered for a dropped prologue. A development cue is not release evidence.",
+  "categories": [
+    "music supervision",
+    "editorial sound",
+    "Senegal",
+    "score craft"
+  ],
+  "dimensions": [
+    "composer feedback",
+    "score restraint",
+    "cue provenance",
+    "picture versioning"
+  ],
+  "knowledge": {
+    "contributors": "Cannes credits Mati Diop as director, Fatima Al Qadiri as composer and Benoit De Clerck among its sound credits.",
+    "workflow": "The composer describes making one early cue after viewing a cut. Her description connects the wave-like idea to the character’s perception and discusses revising scenes to leave room for their existing intensity.",
+    "boundary": "In another account the composer says an instrumental composition was considered for a prologue the director dropped and later discusses it in the context of a separate album. The planned version is not a licensed or verified final film cue."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://floodmagazine.com/72139/in-conversation-fatima-al-qadiri-on-her-haunted-digital-score-for-mati-diops-atlantics/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer production Q&A",
+      "notes": "Scoring first prototype, director feedback and balance of intensity."
+    },
+    {
+      "id": "S2",
+      "url": "https://flash---art.com/article/andrea-lissoni-fatima-al-qadiri/",
+      "accessed": "2026-12-10",
+      "medium": "firsthand composer interview",
+      "notes": "Separates music considered for a removed prologue from later album work."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/f/atlantique/",
+      "accessed": "2026-12-10",
+      "medium": "official festival credits",
+      "notes": "Confirms title and music role."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Al Qadiri describes proposing one cue against a rough picture and adapting to feedback about restraint.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "She describes an arrangement considered for a prologue that was not retained.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A composer’s approved tone, an unused cue and a final mix each need their own version labels.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER",
+    "REF-CHILE-1976-COLOUR-CARRIER-AND-SCORE-CONTRAST",
+    "REF-ROBOMAX-LIM-SCORE-AND-EFFECTS-LEAD-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original scene build one foreground/background comparison before producing more cue variants; when the edited segment changes retain notes on why and whether an alternative can be authorized elsewhere.",
+  "limitations": [
+    "No soundtrack, sequence, album or stems heard. No cues acquired or attributed to a release locator."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

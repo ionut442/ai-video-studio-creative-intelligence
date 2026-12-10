@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-195",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY",
+      "type": "reference",
+      "path": "References/REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-195.json",
+  "schema": "Schemas/record.schema.json"
+}

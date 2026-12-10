@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-10",
-  "total": 38,
+  "total": 39,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -1328,6 +1328,43 @@
         "https://black-belt.co.za/",
         "https://black-belt.co.za/work/",
         "https://black-belt.co.za/2026/04/18/mnet-movies/"
+      ],
+      "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "mocha-chai-singapore-post",
+      "name": "Mocha Chai Laboratories post-production case credits",
+      "url": "https://mochachailab.com/portfolio/",
+      "groups": [
+        "craft",
+        "curated"
+      ],
+      "disciplines": [
+        "Asian sound post",
+        "colour grading",
+        "mastering",
+        "editorial finishing"
+      ],
+      "contentCategories": "Public project catalogue and firsthand studio accounts spanning Singapore and regional co-productions, with credit, service and production entries.",
+      "searchAndFilters": "Named portfolio grid and individual project pages; no specialized metadata search verified.",
+      "productionCredits": "Decalcomania distinguishes sound editors, colourists, post producers and mastering; corroborate individual projects and dates.",
+      "writtenEvidence": "Verified studio portfolio, Decalcomania, About and Terms pages. Do not treat the current team list as historical project credits.",
+      "visualEvidence": "No original stills visually inspected in this pass.",
+      "audiovisualEvidence": "No clips heard or played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio catalogue API substantiated through targeted search."
+      },
+      "access": "Catalogue and credit pages public; access to production masters, screenings and any services not implied.",
+      "licensing": "Website terms inspected and studio indicates rights reserved. No verified reuse rights for its portfolio materials; link only and provide original analysis.",
+      "researchValue": "Find sound, colour and editorial specialists and team differences in Singapore and regional co-productions.",
+      "limitations": "Case credit lists are not master metadata or a verified release/technical pipeline.",
+      "evidenceUrls": [
+        "https://mochachailab.com/portfolio/",
+        "https://mochachailab.com/portfolio/decalcomania/",
+        "https://mochachailab.com/about/",
+        "https://mochachailab.com/terms-of-use/"
       ],
       "verifiedOn": "2026-12-10",
       "verification": "public_page_inspected"

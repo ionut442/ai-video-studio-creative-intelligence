@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-195",
+  "queue": [
+    {
+      "id": "Q-20261210-195-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY"
+      ],
+      "reason": "Written composer statements only.",
+      "completionEvidence": "Authorized version with heard score and ambience distinctly tagged; confirm release versus draft."
+    },
+    {
+      "id": "Q-20261210-195-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SCORE-PROTOTYPE-AND-REMOVED-SCENE-LEDGER"
+      ],
+      "reason": "Owned cue versioning not exercised.",
+      "completionEvidence": "Rough and revised short timelines with independently reconstructable cue status."
+    }
+  ]
+}
