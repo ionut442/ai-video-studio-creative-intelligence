@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-292",
+  "updated": "2026-12-10",
+  "counts": {
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA",
+      "type": "playbook",
+      "path": "Playbooks/PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+      "type": "reference",
+      "path": "References/REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ"
+  ],
+  "queue": "Research-Queue/2026-12-10-292.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1763,3 +1763,9 @@
 - Added 1 candidate and improved 0. Library total: 560 unique records.
 - Original FFV1 intermediates tested; a separate luma-index fixture verified the padded repeated content.
 - [Batch manifest](Manifests/2026-12-10-291.json) · [Local validation queue](Research-Queue/2026-12-10-291.json)
+
+## CI-20261210-292 · 2026-12-10 · Use distinct event-date fields for exhibition access and programme milestones
+
+- Added 1 candidate and improved 1. Library total: 561 unique records.
+- Official programme and visitor information corroborate different date roles; added an original versioning playbook and linked the sampled artwork.
+- [Batch manifest](Manifests/2026-12-10-292.json) · [Local validation queue](Research-Queue/2026-12-10-292.json)

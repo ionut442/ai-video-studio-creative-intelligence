@@ -1,0 +1,99 @@
+{
+  "id": "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA",
+  "recordType": "playbook",
+  "title": "Version event dates by meaning before exporting the graphics",
+  "summary": "A date can be correct for programme milestones but wrong for visiting access. Give each display string a canonical event role and verify it through print, player poster and motion cut.",
+  "categories": [
+    "Motion Design",
+    "Editing",
+    "Typography"
+  ],
+  "dimensions": [
+    "event metadata",
+    "temporal versioning",
+    "production QC"
+  ],
+  "knowledge": {
+    "documentedExample": "The Bukhara Biennial archive lists closing celebrations through November 20, 2025, and the separate Visit page lists the public period through November 23. The credited motion example visibly used a November 20 endpoint; the reason is not independently known and it need not be an error.",
+    "fields": [
+      "edition ID and timezone",
+      "opening dates",
+      "closing programme dates",
+      "public access period",
+      "specific venue hours",
+      "display copy/locale",
+      "canonical source with date checked",
+      "asset owner and version"
+    ],
+    "workflow": [
+      "Tag each asset as announcement, programme unit or visit instruction.",
+      "Resolve all editable text from a shared vocabulary, then apply locale format without re-parsing the printed string.",
+      "Test one changed milestone and one changed access date: poster, CTA, captions and motion hold must change only when their event role warrants it.",
+      "Proof rendered last date and timezone when shown instead of trusting templates or silent update badges. Preserve archived copies but don't reuse outdated live calls to action."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bukharabiennial.uz/en/bb2025/programme",
+      "accessed": "2026-12-10",
+      "medium": "official event programme archive",
+      "notes": "Closing celebration interval expressed as programme dates."
+    },
+    {
+      "id": "S2",
+      "url": "https://bukharabiennial.uz/en/bb2025/visit",
+      "accessed": "2026-12-10",
+      "medium": "official visiting information archive",
+      "notes": "Separate public visiting period."
+    },
+    {
+      "id": "S3",
+      "url": "https://cdn.manuelraeder.com/wp-content/uploads/BBBB_horizontal_4K_ORANGE_UZ-Animated-Image-Small.gif",
+      "accessed": "2026-12-10",
+      "medium": "public studio animated graphic visually sampled",
+      "notes": "A date range ending on the date separately listed as programme close; no intent assumed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Organizer sources document different end dates for two named contexts, programme celebrations versus public visit period.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One sampled motion state displays the earlier endpoint.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Explicit asset semantics prevent a correct date for one context from misleading viewers in another.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+    "REF-ISTANBUL-DESIGN-BIENNIAL-PROGRAMME-AXES",
+    "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a fictional event with separately chosen date ranges. Update only public access and compare all derived artifacts, including opening frame and late-join graphics; separately update only a programming cue and verify the access copy did not shift. Blind-review which dates tell someone when to go and which describe a live session.",
+  "limitations": [
+    "Historical, not advice about current access. No determination of why the studio chose the earlier date or which file was officially distributed. Original change rehearsal not yet run."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

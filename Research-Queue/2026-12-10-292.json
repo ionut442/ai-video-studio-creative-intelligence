@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-292",
+  "queue": [
+    {
+      "id": "Q-20261210-292-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA",
+        "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ"
+      ],
+      "reason": "Prove event date semantics survive multi-format change management.",
+      "completionEvidence": "Role-aware test cases, copy source and render proof for still, motion and accessibility tracks."
+    }
+  ]
+}

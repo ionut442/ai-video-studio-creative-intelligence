@@ -16,7 +16,8 @@
   "knowledge": {
     "credits": "The commissioning biennial lists Studio Manuel Raeder for graphic design; the project credits Oyjon Khayrullaeva for organ illustrations. The observation here is on the documented invitation and animated Uzbek artwork; it does not infer a production role for every visible motif.",
     "comparison": "The condensed mark is four dark B forms descending on a diagonal. The upright invitation separately places white text groups across irregular pale-blue zones on green and includes the small diagonal mark. The orange horizontal animated artwork has different sampled states with irregular pale forms, partly obstructed decorative typography, and a larger plain single-line date in later sampled states.",
-    "transfer": "Keep the graphic surface and its reading order separate. Let a texture cover decorative typography during an expressive phase, but provide an independently readable information hold. Do not copy the poster layout into a horizontal loop mechanically."
+    "transfer": "Keep the graphic surface and its reading order separate. Let a texture cover decorative typography during an expressive phase, but provide an independently readable information hold. Do not copy the poster layout into a horizontal loop mechanically.",
+    "dateBoundary": "The animation shows a date range ending November 20, and the organizer lists closing celebrations through November 20 but a separate visiting period through November 23. The graphic alone does not identify which dates mean celebrations or visitor access; use the organizer’s surface that matches the user question."
   },
   "sources": [
     {
@@ -84,7 +85,8 @@
   "relatedIds": [
     "REF-SALT-GOSTERIM-SEQUENTIAL-FRAMES-WITH-PARENT-TYPE",
     "TEC-POSTER-OPENING-AND-LATE-JOIN-READ-STATES",
-    "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET"
+    "REF-ALMATY-FOOD-FEST-STAGE-VERSUS-STREET",
+    "PLB-EVENT-DATE-SEMANTICS-AND-ASSET-QA"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use original ink textures and a fictitious calendar. Prepare a poster and horizontal loop using the same two image roles. Animate only the decorative field during the date hold, then compare against a version where the date overlaps moving texture. Evaluate silent viewing and static contrast in worst sampled poses.",
@@ -95,5 +97,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }
