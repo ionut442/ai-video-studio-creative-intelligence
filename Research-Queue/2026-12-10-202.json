@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-202",
+  "queue": [
+    {
+      "id": "Q-20261210-202-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-BRAC-LEGACY-AND-UNICODE-TYPE-HANDOFF",
+        "PLB-LEGACY-TITLE-COPY-TO-ACCESSIBLE-MASTER"
+      ],
+      "reason": "Compare visible design and independently reviewed Unicode copy.",
+      "completionEvidence": "Approved language text, matching final frames and reopened captions/editorial project."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "PLB-LEGACY-TITLE-COPY-TO-ACCESSIBLE-MASTER",
+  "recordType": "playbook",
+  "title": "Rebuild a legacy title with separate language and picture acceptance checks",
+  "summary": "When an old layout looks right but its copied text is wrong or unknown, verify language independently from the design before shipping graphics, captions or metadata.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "title localization",
+    "asset migration",
+    "accessibility QC"
+  ],
+  "knowledge": {
+    "fixture": "Use a short owned Bangla graphic and simulated malformed text extraction kept as an explicitly invalid sample. Ask a fluent reader to approve a new Unicode source; preserve original and corrected versions separately.",
+    "steps": [
+      "Compare approved source with caption/metadata copy in plain text and include code points only if they help identify an ambiguous mark.",
+      "Compare the destination preview and final encoded frames with the visual reference at intended viewing size. Check joined forms, vowel marks, numerical runs, wraps and explicit font fallback.",
+      "If the flattened legacy asset must be retained for archival reasons, mark it as a picture-only asset and link the approved text separately rather than getting caption text from the pixels."
+    ],
+    "gate": "A reviewer must independently pass meaning/order/copy and visual fit/shape; a neat screenshot or captions passing import on its own is insufficient."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://explore.brac.net/brandhub/wp-content/uploads/2023/06/BRAC-Brandbook-Functional-Guideline.pdf#page=8",
+      "accessed": "2026-12-10",
+      "medium": "first-party brand manual, PDF page 8 (printed page 73)",
+      "notes": "The page explicitly distinguishes Bangla used with Bijoy from a Unicode recommendation and visually displays both, next to primary/default Latin."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/2024/DNOTE-beng-lreq-20240709/",
+      "accessed": "2026-12-10",
+      "medium": "W3C Bengali layout draft note",
+      "notes": "Grounds the planned checks for conjunct and vowel sign movement."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The BRAC document presents separate Bangla typography recommendations by workflow; the W3C draft describes script-specific grouping.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate picture and editable-text acceptance catches errors that either export alone may conceal.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BRAC-LEGACY-AND-UNICODE-TYPE-HANDOFF",
+    "PLB-CAPTION-TWO-DELIVERABLES",
+    "TEC-GRAPHEME-SAFE-STAGGER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Export one burned-in card and one editable title/sidecar. Reopen the title, inspect the rendered frame independently and verify the exact approved editable string. Save both approvals before release.",
+  "limitations": [
+    "Original fixture not performed. No legacy converter, keyboard or font is endorsed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

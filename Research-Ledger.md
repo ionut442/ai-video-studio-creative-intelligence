@@ -1223,3 +1223,9 @@
 - Added 1 candidate and improved 0. Library total: 440 unique records.
 - Added a documented open-font fixture and verified Bangla Type Foundry for research discovery, separating unrelated licensing and source evidence. No downloads or renders.
 - [Batch manifest](Manifests/2026-12-10-201.json) · [Local validation queue](Research-Queue/2026-12-10-201.json)
+
+## CI-20261210-202 · 2026-12-10 · BRAC typography: verify the rendered sample and editable Bangla separately
+
+- Added 2 candidates and improved 0. Library total: 442 unique records.
+- Inspected the first-party guide’s rendered page 8 and added a separate language/picture validation fixture. No rights or font compatibility presumed.
+- [Batch manifest](Manifests/2026-12-10-202.json) · [Local validation queue](Research-Queue/2026-12-10-202.json)

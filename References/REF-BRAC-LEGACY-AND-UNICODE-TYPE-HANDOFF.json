@@ -1,0 +1,73 @@
+{
+  "id": "REF-BRAC-LEGACY-AND-UNICODE-TYPE-HANDOFF",
+  "recordType": "reference",
+  "title": "BRAC functional guidelines: separate Bangla text provenance from visible style",
+  "summary": "BRAC’s specimen shows a legacy-associated Bangla route and a Unicode recommendation alongside Latin typography; a convincing-looking source page is not proof its extracted copy is usable.",
+  "categories": [
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "Bangla brand typography",
+    "encoding",
+    "specimen verification"
+  ],
+  "knowledge": {
+    "page": "The screenshot of PDF page 8 (printed 73) shows primary Latin, default Latin and Bangla specimen columns, with two independently labeled Bangla rows. The text describes the Bijoy-associated choice and a separate Unicode recommendation.",
+    "textVsPixels": "The first-party page looks legibly typeset, but the web extraction available for the upper Bangla specimen yields Latin-like characters. That output is not safe copy for a graphic, transcript or sidecar. It establishes a reason to compare extraction with an approved text source, not a diagnosis of the PDF font map.",
+    "principle": "Record source asset, intended encoding, approved Unicode transcript, pinned font and frame reference separately. Avoid silently preserving a visually plausible but semantically incorrect string."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://explore.brac.net/brandhub/wp-content/uploads/2023/06/BRAC-Brandbook-Functional-Guideline.pdf#page=8",
+      "accessed": "2026-12-10",
+      "medium": "first-party brand manual, PDF page 8 (printed page 73)",
+      "notes": "The page explicitly distinguishes Bangla used with Bijoy from a Unicode recommendation and visually displays both, next to primary/default Latin."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.brac.net/get-involved/press-resources/",
+      "accessed": "2026-12-10",
+      "medium": "BRAC press resources",
+      "notes": "Links to the public functional brand guideline."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The page 8 rendered image shows two labeled Bangla type specimens and separate primary/default Latin columns.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The functional guide lists different recommendations for the Bijoy-associated workflow and Unicode.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A two-proof handoff can prevent a screenshot or extracted copy from substituting for approved underlying language text.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-LEGACY-TITLE-COPY-TO-ACCESSIBLE-MASTER",
+    "RES-TIRO-BANGLA-TITLE-RENDER-PROOF",
+    "REF-ABISHKAR-BANGLA-LETTERFORM-TRIBUTE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Inspect the visual reference but build an original Unicode sample reviewed by a fluent reader. Keep the approved source copy and visible proof together; test accessibility and visible design separately.",
+  "limitations": [
+    "One published PDF page inspected visually. No client asset copied, no typeface tested, and no determination of BRAC’s current internal production workflow.",
+    "Extraction mismatch is not proof of the underlying PDF encoding, keyboard behavior or intended editable source."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
