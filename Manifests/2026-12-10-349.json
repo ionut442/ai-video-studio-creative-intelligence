@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-349",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-STUDIO-WOORK-HUT77-PARTNER-COUNT-AND-CANVAS",
+      "type": "reference",
+      "path": "References/REF-STUDIO-WOORK-HUT77-PARTNER-COUNT-AND-CANVAS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-349.json",
+  "schema": "Schemas/record.schema.json"
+}

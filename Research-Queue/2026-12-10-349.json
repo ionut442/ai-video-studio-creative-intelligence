@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-349",
+  "queue": [
+    {
+      "id": "Q-20261210-349-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-STUDIO-WOORK-HUT77-PARTNER-COUNT-AND-CANVAS",
+        "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT"
+      ],
+      "reason": "Verify real approved partner assets and long legal names in actual renderer, including hold and in-between poses.",
+      "completionEvidence": "Provide safe zone report by ratio and roster; visual checks for optical comparability, minimum size and readable hold."
+    }
+  ]
+}

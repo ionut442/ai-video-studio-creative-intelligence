@@ -2105,3 +2105,9 @@
 - Added 1 candidate and improved 1. Library total: 625 unique records.
 - Decoded three original mono PCM variants. Bed attenuation was identical; 3000 Hz focus marker remained unchanged with bed-only routing but fell 21.154 dB with a whole-mix filter. No listening outcome claimed.
 - [Batch manifest](Manifests/2026-12-10-348.json) · [Local validation queue](Research-Queue/2026-12-10-348.json)
+
+## CI-20261210-349 · 2026-12-10 · Reflow the partner roster before moving the graphic accent
+
+- Added 2 candidates and improved 0. Library total: 627 unique records.
+- Paired Studio Woork's written ratio and co-branding rules with an original 72-state raster fixture. Non-overlap alone passed even where the partner area was undersized; alternate row counts fixed that in the fixture.
+- [Batch manifest](Manifests/2026-12-10-349.json) · [Local validation queue](Research-Queue/2026-12-10-349.json)

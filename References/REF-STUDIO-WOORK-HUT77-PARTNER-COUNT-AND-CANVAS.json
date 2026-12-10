@@ -1,0 +1,75 @@
+{
+  "id": "REF-STUDIO-WOORK-HUT77-PARTNER-COUNT-AND-CANVAS",
+  "recordType": "reference",
+  "title": "Studio Woork HUT 77: co-branding is a layout state, not a crop",
+  "summary": "Studio Woork's Indonesian anniversary identity guide separates format families and assigns partner layouts for different organization counts, while permitting selected graphic elements to vary.",
+  "categories": [
+    "brand identity",
+    "typography",
+    "motion design reference"
+  ],
+  "dimensions": [
+    "format families",
+    "co-branding",
+    "content hierarchy",
+    "modular graphic vocabulary"
+  ],
+  "knowledge": {
+    "documented": "The guide enumerates horizontal 2:1, 3:1 and 5:1; paper and 4:6 portrait; vertical banner/social uses; and 1:1 square. Sections show differing partner-count scenarios including none, 1–3, and more than 3. The guide permits swapping graphic elements in multiple examples while providing specific proportion rules for the identity lockup.",
+    "invariant": "Treat the focal lockup, partner obligations and flexible accent as independently controlled roles. When a project's partner list grows or aspect ratio changes, choose a tested state instead of scaling all three roles in lockstep.",
+    "analysisBoundary": "This record studies the mechanics of published design documentation, not the event's political messaging, audience effect or any claim about historical animation."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://setda.kalteng.go.id/storage/app/media/HUT%20RI%2077_Pedoman%20Identitas%20Visual.pdf",
+      "accessed": "2026-12-10",
+      "medium": "studio-authored visual identity guide, publicly hosted",
+      "notes": "Studio Woork recommendations for horizontal, portrait, vertical and square applications. See sections starting at printed pp. 65, 74, 83 and 97; section text inspected."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.setneg.go.id/view/index/peringatan_hari_ulang_tahun_ke_77_kemerdekaan_republik_indonesia_tahun_2022",
+      "accessed": "2026-12-10",
+      "medium": "official owner announcement",
+      "notes": "State Secretariat resource page identifies the anniversary and its official visual guidance."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Published guide separates horizontal, portrait, vertical and square families and enumerates partner-count layout options.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Selected application examples allow swapping the graphic element while specifying relative position and size rules for the core identity.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A video identity can retain a readable core lockup and partner obligations while a separate role supplies motion or graphic variety.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
+    "TEC-ANCHORED-GRAPHIC-ACCENT",
+    "PLB-VERTICAL-CROP-REFRAME-RECUT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original nonpolitical event, choose three output ratios and record priority, count, minimum approved size and permitted alternatives for each partner. Establish reserved areas in held frames before animating optional graphics; choose distinct states for wide, square and tall rather than reproducing the project's actual artwork.",
+  "limitations": [
+    "Primary written guide and official page inspected. No direct independent render of original guide assets or motion playback.",
+    "Partner agreement, contract, marks and design tokens for the reference are not reusable by inclusion."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

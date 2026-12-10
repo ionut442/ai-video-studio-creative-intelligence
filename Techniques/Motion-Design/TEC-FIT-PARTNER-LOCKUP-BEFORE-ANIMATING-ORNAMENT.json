@@ -1,0 +1,76 @@
+{
+  "id": "TEC-FIT-PARTNER-LOCKUP-BEFORE-ANIMATING-ORNAMENT",
+  "recordType": "technique",
+  "title": "Fit partner lockups before animating the flexible accent",
+  "summary": "An original 72-frame mask test compares fixed five-column and adaptive partner strips across wide, square and tall end cards. All avoid mask collisions, but only adaptive layouts meet the fixture's reserved partner width on smaller canvases.",
+  "categories": [
+    "motion design",
+    "typography",
+    "delivery QC"
+  ],
+  "dimensions": [
+    "safe zones",
+    "partner roster",
+    "hold frame",
+    "framewise collision testing"
+  ],
+  "knowledge": {
+    "fixture": "Original rectangle stand-ins only: 600×200, 400×400 and 240×420; five partners, 16 px canvas margins, 8 px gap, 24 px box height, 75 px fixture minimum width; title mask reserved at top-left; moving 24 px decorative mask crosses the open lane for 12 positions per variant.",
+    "measurements": "Fixed five columns gave 107, 67, and 35 px respectively; adaptive 5/4/2 columns gave 107/86/100 px and required 1/2/3 rows; all 72 emitted mask states yielded no common pixels between the moving accent and protected geometry. The fixed narrow designs are negative examples for width even though the no-collision test passes.",
+    "procedure": "Compute usable width and partner rows before animation. Protect required contents and move the ornament first. If lockup still fails with flexible ornament disabled, switch to approved alternate/end cards rather than shrink below approved minima or substitute organization marks unilaterally.",
+    "measurementLimit": "Reserve exact padded ink bounds for real logo optical sizing rather than assuming equal boxes are equivalent. Measure adjusted scale, collapsed states, locale, motion and raster sampling; a fixture pixel floor is not a universal guideline."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://setda.kalteng.go.id/storage/app/media/HUT%20RI%2077_Pedoman%20Identitas%20Visual.pdf",
+      "accessed": "2026-12-10",
+      "medium": "studio-authored visual identity guide, publicly hosted",
+      "notes": "Studio Woork recommendations for horizontal, portrait, vertical and square applications. See sections starting at printed pp. 65, 74, 83 and 97; section text inspected."
+    },
+    {
+      "id": "S2",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageChops.html",
+      "accessed": "2026-12-10",
+      "medium": "renderer documentation",
+      "notes": "ImageChops multiply used for overlap in original masks; observed results are from the independent synthetic fixture."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The motivating guide documents alternate layouts by aspect ratio and number of participating institutions.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original Pillow masks checked 72 frame states. The static square/tall partner widths were 67/35 px, below the fixture's 75 px floor, whereas adaptive widths were 86/100 px. All variants passed the mask-collision check.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A spatial collision test alone cannot protect legibility; audit actual size independently.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-STUDIO-WOORK-HUT77-PARTNER-COUNT-AND-CANVAS",
+    "TEC-ANCHORED-GRAPHIC-ACCENT",
+    "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a legal and optical preflight for 0, 1, 3 and overflow partners. Log contracted minimum, row visual balance, motion/hold frame collisions and fallback state by ratio. Generate a PNG contact sheet of approved input logos at a phone-size render and time the held card to verify names can be read.",
+  "limitations": [
+    "Synthetic raster masks, not authentic or licensed names/logos or a user readability test; no original reference motion inspected.",
+    "Counts, sizes and margins are fixture dimensions, not universal placement rules."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}
