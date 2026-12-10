@@ -1,0 +1,72 @@
+{
+  "id": "TEC-WIDTH-EXPRESSION-MATRIX-WITH-UTILITY-LOCK",
+  "recordType": "technique",
+  "title": "Proof width and expression separately, then lock utility text",
+  "summary": "An expressive change should not accidentally be a fit correction. Treat width as a layout control and expression as an art-direction control, with a safe default for practical text.",
+  "categories": [
+    "kinetic typography",
+    "broadcast design",
+    "creative systems"
+  ],
+  "dimensions": [
+    "axes",
+    "type proof",
+    "fall back",
+    "information hierarchy"
+  ],
+  "knowledge": {
+    "matrix": "Build a 3×2 specimen: narrow/mid/wide times plain/expressive. Use an owned or licensed type system; if an expression axis is unavailable, compare two licensed styles with consistent alignment and avoid falsely implying interpolation.",
+    "action": [
+      "List allowed width and expression per role: identity, show title, action/date, accessibility fallback. Favor a static clean token for utility copy.",
+      "Test original short and long title names in 16:9 and 9:16. Include one dark and one busy backdrop; run first-read and clipping checks. For animated paths check midpoints as well as approved endpoints.",
+      "If preserving full copy requires an unreadable width, reflow before compressing; if visual character disappears, restore it in the mark or transition rather than deforming the schedule."
+    ],
+    "acceptance": "Reviewers read practical information correctly while recognizing that the low- and high-expression versions belong to one channel. Expected exports include a fallback not dependent on live runtime font-axis support."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tatil.com.br/cases/canal-brasil",
+      "accessed": "2026-12-10",
+      "medium": "primary studio case",
+      "notes": "Source names axis intentions."
+    },
+    {
+      "id": "S2",
+      "url": "https://player.vimeo.com/video/589058885",
+      "accessed": "2026-12-10",
+      "medium": "sampled official case reel",
+      "notes": "Observed distinct chart and promo roles at separately logged sample times."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "inferred",
+      "claim": "A system can give expressive type and critical content different range budgets even if they appear in the same card.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "One proof row per axis catches collisions that testing only the strongest combined endpoint may miss.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+    "TEC-WIDTH-BUDGET-TYPE",
+    "TEC-BRAND-GESTURE-TYPE-ROLE-TEST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a simple role table, six specimens and two actual target-format renders in the current editor. Log fonts/versions and identify precisely which type must remain stable when style changes.",
+  "limitations": [
+    "Original candidate not locally rendered; no claim that Canal Brasil used this QA matrix or that its bespoke font is reusable."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

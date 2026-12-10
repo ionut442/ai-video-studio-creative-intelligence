@@ -1,0 +1,91 @@
+{
+  "id": "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+  "recordType": "reference",
+  "title": "Canal Brasil: separate width from expression in a broadcast identity",
+  "summary": "Tátil and Plau describe an interchangeable identity and a display face with independent width and expression controls. Sampled case-reel frames distinguish the system diagram, expressive word forms and a separate scheduling role.",
+  "categories": [
+    "broadcast identity",
+    "motion typography",
+    "Brazil"
+  ],
+  "dimensions": [
+    "variable typography",
+    "editorial roles",
+    "wordmark continuity",
+    "timed visual samples"
+  ],
+  "knowledge": {
+    "contributors": "Tátil describes its creative direction and credits Plau for the typography; Plau publishes the custom type design case.",
+    "locator": "Canal Brasil — Videocase from Tátil Design, Vimeo embed ID 589058885 on the studio case. Times below are rounded brackets from the player time read immediately before and after each screenshot, not cut points.",
+    "comparison": "The specimen compares width horizontally and character across rows. The promo has a different information hierarchy, keeping title art and a separate smaller scheduling block. It is not proof every uses these same settings."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tatil.com.br/cases/canal-brasil",
+      "accessed": "2026-12-10",
+      "medium": "primary identity case text",
+      "notes": "Describes 14 logo variations, custom type and team."
+    },
+    {
+      "id": "S2",
+      "url": "https://plau.design/fontes-sob-medida/canal-brasil-custom-font",
+      "accessed": "2026-12-10",
+      "medium": "credited type designer’s primary custom-font case",
+      "notes": "Confirms two axes; no CSS tags, numerical limits or public font license inferred."
+    },
+    {
+      "id": "S3",
+      "url": "https://player.vimeo.com/video/589058885",
+      "accessed": "2026-12-10",
+      "medium": "direct sampled visuals of official embedded case playback",
+      "notes": "Sample ranges in seconds below; no audio assessed and no frame-by-frame pass."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "59.6–60.0 s: six white capital A forms arranged as two rows by three columns, with orange labels and dashed links. Top variants differ in width, lower variants also show visibly different stress and counters.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "69.5–70.0 s: giant black letterforms reach beyond the edge of a flat orange field; outlines in the readable part of the word visibly differ in character.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "74.8–75.3 s: a black promo card includes a large white two-line title with a bird image and a much smaller coral day/time block near the lower left.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The makers identify width and expression as separate axes and describe multiple interchangeable logos.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-WIDTH-EXPRESSION-MATRIX-WITH-UTILITY-LOCK",
+    "TEC-BRAND-GESTURE-TYPE-ROLE-TEST",
+    "STY-SELECTIVE-READING-IDENTITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Study the roles rather than the proprietary font. On an original channel design, prove one separate facing font or lockup for schedule and action labels while display instances change width or character.",
+  "limitations": [
+    "Discrete playback screenshots with some browser controls overlaying the samples; no uninterrupted visual review, audio, timings of moves or true font settings verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

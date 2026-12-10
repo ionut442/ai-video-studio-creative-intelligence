@@ -1031,3 +1031,9 @@
 - Added 2 candidates and improved 0. Library total: 391 unique records.
 - Used first-person production evidence and separate official credits, then queued an original room-threshold proof without implying anything was heard.
 - [Batch manifest](Manifests/2026-12-10-169.json) · [Local validation queue](Research-Queue/2026-12-10-169.json)
+
+## CI-20261210-170 · 2026-12-10 · Canal Brasil: separate width, expression and the audience’s reading job
+
+- Added 2 candidates and improved 0. Library total: 393 unique records.
+- Compared three time-bracketed visual samples and maker typography accounts; queued a role-based axis matrix. No audio or transition timing asserted.
+- [Batch manifest](Manifests/2026-12-10-170.json) · [Local validation queue](Research-Queue/2026-12-10-170.json)

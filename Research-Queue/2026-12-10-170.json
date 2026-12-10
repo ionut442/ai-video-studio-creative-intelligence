@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-170",
+  "queue": [
+    {
+      "id": "Q-20261210-170-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE"
+      ],
+      "reason": "Only discrete silent visual samples inspected.",
+      "completionEvidence": "Optional continuous authorized pass measuring transitions and stable holds separately."
+    },
+    {
+      "id": "Q-20261210-170-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-WIDTH-EXPRESSION-MATRIX-WITH-UTILITY-LOCK"
+      ],
+      "reason": "No original renderer or responsive text fixture used.",
+      "completionEvidence": "Six-axis proof matrix with readable wide/tall renders and fallback."
+    }
+  ]
+}

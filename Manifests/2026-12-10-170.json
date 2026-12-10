@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-170",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE",
+      "type": "reference",
+      "path": "References/REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-WIDTH-EXPRESSION-MATRIX-WITH-UTILITY-LOCK",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-WIDTH-EXPRESSION-MATRIX-WITH-UTILITY-LOCK.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-170.json",
+  "schema": "Schemas/record.schema.json"
+}
