@@ -1,0 +1,68 @@
+{
+  "id": "PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE",
+  "recordType": "playbook",
+  "title": "Turn a spatial observation into a testable motion rule",
+  "summary": "Move from a physical reference to an action a viewer can recognize: discover, move around, approach or read. Do not equate style similarity with a faithful spatial translation.",
+  "categories": [
+    "Playbooks"
+  ],
+  "dimensions": [
+    "spatial design",
+    "motion grammar",
+    "exhibition graphics"
+  ],
+  "knowledge": {
+    "variants": [
+      "Atmosphere copy: preserve a derived material look but use ordinary text timing.",
+      "Relationship translation: use neutral original materials but preserve order between approach, reveal and reading. Keep a reduced-motion state with the same information.",
+      "Utility test: duplicate the relationship in an installation-like canvas, a small crop and a static frame; avoid relying on parallax or simulated blur for necessary text."
+    ],
+    "review": "Ask what the viewer noticed first and where source/label information is, without naming the architecture. Aesthetic resemblance alone is not a pass."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.portorocha.com/masp",
+      "accessed": "2026-12-10",
+      "medium": "firsthand motion/identity studio case",
+      "notes": "Credits motion lead and describes easel inspiration, scale contrast and cross-surface grid."
+    },
+    {
+      "id": "S2",
+      "url": "https://masp.org.br/en/exhibitions/picture-gallery-in-transformation-2020",
+      "accessed": "2026-12-10",
+      "medium": "museum’s own exhibition page",
+      "notes": "Documents Bo Bardi’s easels, flexible visitor paths, and physical label placement."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The museum’s physical program is described separately from the design studio’s graphic system.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A controlled material-versus-relationship comparison can distinguish visual quotation from an experience useful across formats.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-MASP-GLASS-EASEL-TO-MODULAR-MOTION",
+    "TEC-REDUCED-MOTION-EXPORT",
+    "TEC-MATERIAL-CORRESPONDENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make two owned mock installations and one static/reduced layout. Fix the title, content order and format while changing only the form of transition; test what information remains recoverable from the audio-free static state.",
+  "limitations": [
+    "Proposed exercise not run. No representation of physical visitor experience or authorization to reuse art objects."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

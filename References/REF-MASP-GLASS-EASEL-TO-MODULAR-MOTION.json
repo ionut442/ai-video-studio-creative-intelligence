@@ -1,0 +1,73 @@
+{
+  "id": "REF-MASP-GLASS-EASEL-TO-MODULAR-MOTION",
+  "recordType": "reference",
+  "title": "MASP: turn a spatial exhibition principle into a motion identity",
+  "summary": "PORTO ROCHA describes linking a motion system to Lina Bo Bardi’s glass easels. The transferable lesson is to preserve a spatial relationship or access pattern, not merely mimic glass.",
+  "categories": [
+    "Motion-Design",
+    "Typography",
+    "References"
+  ],
+  "dimensions": [
+    "museum identity",
+    "architectural reference",
+    "modular layout"
+  ],
+  "knowledge": {
+    "distinction": "MASP’s exhibition page describes freestanding transparent supports, open routes and labels behind works. The studio case describes the set of motion, typography, two-building mark and modular layout, but does not state that the labels’ physical order was imported exactly into animations.",
+    "credits": "Thales Muniz is named in project motion design. The curated case presentation lists additional distinct motion and audio roles; do not assume the case reel sounds like deployed museum motion.",
+    "transfer": "Translate a measurable relationship, such as explaining what reveals the secondary layer and when it is readable, before choosing a visual material or effect."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.portorocha.com/masp",
+      "accessed": "2026-12-10",
+      "medium": "firsthand motion/identity studio case",
+      "notes": "Credits motion lead and describes easel inspiration, scale contrast and cross-surface grid."
+    },
+    {
+      "id": "S2",
+      "url": "https://masp.org.br/en/exhibitions/picture-gallery-in-transformation-2020",
+      "accessed": "2026-12-10",
+      "medium": "museum’s own exhibition page",
+      "notes": "Documents Bo Bardi’s easels, flexible visitor paths, and physical label placement."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "PORTO ROCHA describes applying scale contrast and fluid motion inspired by the easels.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "MASP describes alternate spectator routes and a first encounter with the works before label information on the reverse.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserving separate reveal and label states can translate a spatial principle without copying architectural visuals.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE",
+    "TEC-EVENT-IDENTITY-SIGNATURE-MOMENT-VS-UTILITY",
+    "REF-THE-SCENE-TRIANGLE-IDENTITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Devise an original exhibit graphic that moves between overview and one item, with a durable title or attribution state and a reduced-motion equivalent. Ask visitors where to look first and how to get the same information without motion.",
+  "limitations": [
+    "Written sources only; studio image delivery produced access/tool errors, and physical site, assets, motion and sound were not inspected. No quote of a case production mechanic not documented."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

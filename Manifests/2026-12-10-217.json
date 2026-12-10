@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-217",
+  "updated": "2026-12-10",
+  "counts": {
+    "reference": 1,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-MASP-GLASS-EASEL-TO-MODULAR-MOTION",
+      "type": "reference",
+      "path": "References/REF-MASP-GLASS-EASEL-TO-MODULAR-MOTION.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-10-217.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1313,3 +1313,9 @@
 - Added 1 candidate and improved 1. Library total: 464 unique records.
 - Added a standards-based implementation resource and improved the conform mini-timeline with planned-versus-defective media fixtures. No tools installed or executed.
 - [Batch manifest](Manifests/2026-12-10-216.json) · [Local validation queue](Research-Queue/2026-12-10-216.json)
+
+## CI-20261210-217 · 2026-12-10 · MASP: adapt a spatial relationship, not just a material texture
+
+- Added 2 candidates and improved 0. Library total: 466 unique records.
+- Read the studio and museum primary sources; separated physical exhibition and project motion credits, and queued an original accessibility and hierarchy comparison.
+- [Batch manifest](Manifests/2026-12-10-217.json) · [Local validation queue](Research-Queue/2026-12-10-217.json)

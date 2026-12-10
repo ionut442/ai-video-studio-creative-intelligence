@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-217",
+  "queue": [
+    {
+      "id": "Q-20261210-217-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-MASP-GLASS-EASEL-TO-MODULAR-MOTION",
+        "PLB-SPATIAL-OBSERVATION-TO-MOTION-RULE"
+      ],
+      "reason": "Check whether an original spatial reading order survives multiple screens and static output.",
+      "completionEvidence": "Three views, role-labelled states and cold reviewer notes."
+    }
+  ]
+}
