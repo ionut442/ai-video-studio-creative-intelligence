@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-344",
+  "queue": [
+    {
+      "id": "Q-20261210-344-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK",
+        "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+      ],
+      "reason": "Synthetic media range proof verified, not importer/host behavior.",
+      "completionEvidence": "Round-trip original controlled edit with adequate, short and unknown-handle relinks; record actual render strategy and verify approved editorial fallback."
+    }
+  ]
+}

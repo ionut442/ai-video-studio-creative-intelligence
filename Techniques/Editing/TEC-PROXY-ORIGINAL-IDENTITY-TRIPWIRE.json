@@ -24,7 +24,8 @@
       "source start timecode and frame rate",
       "selected frame range",
       "proxy association"
-    ]
+    ],
+    "transitionTripwire": "Confirm that head/tail media beyond the nominal source range is actually present where transitions or masks will expose it. Treat unavailable/unknown handles separately from identity and do not assume any host's fallback."
   },
   "sources": [
     {
@@ -59,7 +60,8 @@
   ],
   "relatedIds": [
     "RES-FFPROBE-CONFORM-REPORT",
-    "RES-PREMIERE-REFRAME-HANDLE-QA"
+    "RES-PREMIERE-REFRAME-HANDLE-QA",
+    "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Compare a locked editorial review export with a conformed copy at the high-risk edits. Document intentionally different effects separately.",
@@ -70,5 +72,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-10",
-  "version": 1
+  "version": 2
 }

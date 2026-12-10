@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261210-344",
+  "updated": "2026-12-10",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK",
+      "type": "resource",
+      "path": "Resources/RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+  ],
+  "queue": "Research-Queue/2026-12-10-344.json",
+  "schema": "Schemas/record.schema.json"
+}

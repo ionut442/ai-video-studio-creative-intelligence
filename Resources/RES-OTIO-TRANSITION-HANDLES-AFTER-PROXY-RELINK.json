@@ -1,0 +1,189 @@
+{
+  "id": "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK",
+  "recordType": "resource",
+  "title": "A proxy can pass hard cuts yet fail a transition after relink",
+  "summary": "Check the per-source head/tail handles actually required by visible transition overlap, not just nominal clip duration or total sequence length.",
+  "categories": [
+    "editing",
+    "timeline interchange",
+    "quality control"
+  ],
+  "dimensions": [
+    "trimmed versus visible media range",
+    "asymmetric handle budgets",
+    "explicit downstream fallback"
+  ],
+  "knowledge": {
+    "distinction": "For simple adjacent source clips in one track at one rate, the nominal edited spans stay put. A 4-frame in-offset needs four additional source frames before the incoming trim; a 5-frame out-offset needs five additional source frames after the outgoing trim. Parent transition range and each media range have different coordinate origins.",
+    "fixture": {
+      "rate": 24,
+      "sourceA": [
+        105,
+        128
+      ],
+      "sourceB": [
+        303,
+        335
+      ],
+      "requested": {
+        "inOffset": 4,
+        "outOffset": 5
+      },
+      "required": {
+        "a": [
+          105,
+          133
+        ],
+        "b": [
+          299,
+          335
+        ],
+        "parent": [
+          19,
+          28
+        ],
+        "totalParentLength": 55
+      },
+      "results": [
+        {
+          "media": "full",
+          "hardA": [
+            0,
+            0
+          ],
+          "hardB": [
+            0,
+            0
+          ],
+          "transitionA": [
+            0,
+            0
+          ],
+          "transitionB": [
+            0,
+            0
+          ]
+        },
+        {
+          "media": "trimmed-proxy",
+          "hardA": [
+            0,
+            0
+          ],
+          "hardB": [
+            0,
+            0
+          ],
+          "transitionA": [
+            0,
+            3
+          ],
+          "transitionB": [
+            2,
+            0
+          ]
+        },
+        {
+          "media": "unknown-b",
+          "hardA": [
+            0,
+            0
+          ],
+          "hardB": "unknown",
+          "transitionA": [
+            0,
+            0
+          ],
+          "transitionB": "unknown"
+        },
+        {
+          "media": "alternate-tail-only",
+          "hardA": [
+            0,
+            0
+          ],
+          "hardB": [
+            0,
+            0
+          ],
+          "transitionA": [
+            0,
+            0
+          ],
+          "transitionB": [
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    "mediaProof": "Original FFmpeg 7.1.6 FFV1, 24 fps, 20×16 frames. Flat RGB encodes source frame ID as R+256G. Each full or proxy source was encoded separately and decoded byte-read by ID: A full 40 frames, B full 50; A proxy 30, B proxy 39. Nominal ranges present in all four files; proxy gaps were outgoing A frames 130–132 and incoming B frames 299–300.",
+    "handling": "Log unknown availability as unknown. Do not silently clamp or add black, holds or invented frames. Shorten/substitute the transition or request media with handles only as an explicit editorial decision."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/docs/tutorials/otio-timeline-structure.md",
+      "accessed": "2026-12-10",
+      "medium": "official timeline-structure documentation",
+      "notes": "Defines transitions, asymmetric offsets and the possibility that referenced media does not satisfy requested frames."
+    },
+    {
+      "id": "S2",
+      "url": "https://opentimelineio.readthedocs.io/en/v0.18.1/tutorials/time-ranges.html",
+      "accessed": "2026-12-10",
+      "medium": "official versioned API tutorial",
+      "notes": "Distinguishes available, trimmed and visible range and clip versus parent coordinate spaces."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffprobe-all.html",
+      "accessed": "2026-12-10",
+      "medium": "official technical documentation",
+      "notes": "Decoder/frame inspection context; original ID readback is generated locally."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "OTIO distinguishes visible range from trimmed range and does not guarantee how downstream applications will handle insufficient media.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded four original frame-tagged media files contained every nominal frame requested. Both shorter versions still failed the separately calculated requested transition coverage, by 3 outgoing and 2 incoming frames.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check equivalent source identity and available visible range separately after switching representations; sequence duration alone misses both defects.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+    "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
+    "TEC-FRAME-ROUNDTRIP-CHANGE-IMPACT-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Report actual visible media-demand path after every relink and flag any short or unknown handle with lane, media ID, rate, source start and cut locator. On actual Studio delivery, test an approved shortened dissolve or relink to complete media, and compare the entire boundary render.",
+  "limitations": [
+    "Original interval calculation and encoded-media identity test only; OTIO Python was not installed or used, no interchange file rendered through Studio or another editor.",
+    "Formula applies only to a simple unretimed CF track. Nested scopes, rate conversions, dissolves involving gaps, effects or time remapping require explicit transform/implementation testing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "version": 1
+}

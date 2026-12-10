@@ -2075,3 +2075,9 @@
 - Added 2 candidates and improved 0. Library total: 618 unique records.
 - Compared two maker-documented scenic-display decisions and added a modest layer-only acceptance brief.
 - [Batch manifest](Manifests/2026-12-10-343.json) · [Local validation queue](Research-Queue/2026-12-10-343.json)
+
+## CI-20261210-344 · 2026-12-10 · Verify transition handles separately from proxy identity
+
+- Added 1 candidate and improved 1. Library total: 619 unique records.
+- Losslessly encoded and decoded four short tagged media sources and proved a nominal cut can pass while a dissolve requires unavailable source frames.
+- [Batch manifest](Manifests/2026-12-10-344.json) · [Local validation queue](Research-Queue/2026-12-10-344.json)
