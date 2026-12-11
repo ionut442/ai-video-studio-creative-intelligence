@@ -1,0 +1,137 @@
+{
+  "id": "TEC-VERIFY-ROTATION-WITH-ASYMMETRIC-ANCHOR",
+  "recordType": "technique",
+  "title": "Give a repeating rotation a unique marker so direction survives delivery",
+  "summary": "An equally spaced pattern can appear to reverse or stand still at a new frame rate even when the object travels forward. A unique visible marker separates intended motion from the nearest equivalent symmetrical position.",
+  "categories": [
+    "motion design",
+    "cinematography",
+    "delivery QA"
+  ],
+  "dimensions": [
+    "temporal sampling",
+    "rotation symmetry",
+    "motion blur"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Export the actual intended delivery cadence and isolate the movement that must read, such as a spinning selector, loading graphic or rotating stage mark.",
+      "Compare the unbroken repeated motif with an asymmetric cue such as one color, longer line or visible handle. Keep an unchanging placement reference in the frame.",
+      "Test both additional motion blur and speed/cadence changes separately. Confirm the final derivative does not simply decimate the tested higher-rate version.",
+      "If the effect is intentional, label it in the motion brief and make sure instructions or state indicators still have a clear fallback."
+    ],
+    "fixture": {
+      "scope": "Five 48-frame, 128×128 original simulations, encoded and decoded losslessly in FFmpeg 7.1.6.",
+      "design": "Draw eight equally spaced equal sectors at radii 34–48 px, with a unique red marker at radii 52–60. Compare 24/48 fps, 0.75/2.25/3 rotations per second, and one 180° simulated exposure integrated over 17 centered samples. Decode FFV1, compute median first angular harmonic of marker and eighth harmonic of repeat ring; wrapped phase gives each model’s closest step. A 45° sector's unique nearest step belongs in [−22.5°, +22.5°).",
+      "rows": [
+        {
+          "fps": 24,
+          "rps": 2.25,
+          "exposureDegrees": 0,
+          "trueTravel": 33.75,
+          "nearestSymmetricPhaseStep": -11.268,
+          "uniqueAnchorPhaseStep": 33.751,
+          "medianRingPhaseMagnitude": 54073.4
+        },
+        {
+          "fps": 24,
+          "rps": 2.25,
+          "exposureDegrees": 180,
+          "trueTravel": 33.75,
+          "nearestSymmetricPhaseStep": -11.269,
+          "uniqueAnchorPhaseStep": 33.752,
+          "medianRingPhaseMagnitude": 40845.9
+        },
+        {
+          "fps": 48,
+          "rps": 2.25,
+          "exposureDegrees": 0,
+          "trueTravel": 16.875,
+          "nearestSymmetricPhaseStep": 16.853,
+          "uniqueAnchorPhaseStep": 16.886,
+          "medianRingPhaseMagnitude": 54334.5
+        },
+        {
+          "fps": 24,
+          "rps": 3,
+          "exposureDegrees": 0,
+          "trueTravel": 45,
+          "nearestSymmetricPhaseStep": 0,
+          "uniqueAnchorPhaseStep": 45,
+          "medianRingPhaseMagnitude": 55890.7
+        },
+        {
+          "fps": 24,
+          "rps": 0.75,
+          "exposureDegrees": 0,
+          "trueTravel": 11.25,
+          "nearestSymmetricPhaseStep": 11.268,
+          "uniqueAnchorPhaseStep": 11.242,
+          "medianRingPhaseMagnitude": 54073.4
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://catdir.loc.gov/catdir/enhancements/fy0641/2005044104-s.html",
+      "accessed": "2026-12-11",
+      "medium": "filmmakers’ technical text excerpt published by Library of Congress",
+      "notes": "Explains rotating spokes and the sampling nature of photographed motion."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.arri.com/resource/blob/178016/ad23969317dafff402f0902d47bb4ab7/alexa-studio-electronic-and-mirror-shutter-white-paper-data.pdf#page=4",
+      "accessed": "2026-12-11",
+      "medium": "ARRI shutter white paper",
+      "notes": "Describes exposure fraction and distinguishes shutter interval from frame cadence."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#ffv1",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg codec documentation",
+      "notes": "Original geometry was decoded losslessly after encoding."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "At 24 fps and 2.25 rotations/s, repeat phase decoded at −11.268° per frame while unique marker phase decoded +33.751°. At 48 fps both gave a positive step close to 16.875°.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 24 fps and 3 revolutions/s the ring phase was stationary, while the unique marker moved +45° per frame. Simulated 180° exposure reduced ring harmonic magnitude at 2.25 rps while leaving its nearest decoded step negative.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A small invariant cue can carry rotation direction when symmetrical styling should remain prominent; evaluate meaning with an unbriefed viewer.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT",
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original matte fixtures and inspect frame direction at target cadence with and without a unique marker. Treat blur as contrast management and a creative cue, not as proof that direction has been re-established.",
+  "limitations": [
+    "Five numerical and decoded design fixtures only, not a human visual-perception test or real camera exposure. Delivery transcode, display refresh and motion interpolation untested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

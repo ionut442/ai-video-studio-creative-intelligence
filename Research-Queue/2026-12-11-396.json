@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-396",
+  "queue": [
+    {
+      "id": "Q-20261211-396-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VERIFY-ROTATION-WITH-ASYMMETRIC-ANCHOR"
+      ],
+      "reason": "Check vertical and widescreen delivered motion for correct direction; compare with reduced-motion treatment.",
+      "completionEvidence": "Frame-stepped derivatives plus independent direction readback at approved delivery cadence."
+    }
+  ]
+}

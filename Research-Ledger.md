@@ -2387,3 +2387,9 @@
 - Added 1 candidate and improved 0. Library total: 694 unique records.
 - Measured clean versus contaminated FFT noise profiles on an original signal, verifying residual alignment and weak-cue loss separately from loud body energy.
 - [Batch manifest](Manifests/2026-12-11-395.json) · [Local validation queue](Research-Queue/2026-12-11-395.json)
+
+## CI-20261211-396 · 2026-12-11 · Measure when symmetric rotations alias or freeze at delivery cadence
+
+- Added 1 candidate and improved 0. Library total: 695 unique records.
+- Decoded 240 generated frames, comparing nearest repeated-spoke phase with a distinct marker, cadence and controlled blur.
+- [Batch manifest](Manifests/2026-12-11-396.json) · [Local validation queue](Research-Queue/2026-12-11-396.json)
