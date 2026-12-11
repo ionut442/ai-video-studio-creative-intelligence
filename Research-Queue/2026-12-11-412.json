@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-412",
+  "queue": [
+    {
+      "id": "Q-20261211-412-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+        "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT"
+      ],
+      "reason": "Expand beyond static and paused studies into authorized continuous viewing and verify any purported broadcast exit or audible transition separately.",
+      "completionEvidence": "Version, available audio status and exact observed notes; no redistribution."
+    }
+  ]
+}

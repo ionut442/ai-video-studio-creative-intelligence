@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-412",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+      "type": "reference",
+      "path": "References/REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+      "type": "reference",
+      "path": "References/REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+    "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT"
+  ],
+  "queue": "Research-Queue/2026-12-11-412.json",
+  "schema": "Schemas/record.schema.json"
+}

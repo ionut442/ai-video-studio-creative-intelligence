@@ -15,7 +15,8 @@
   ],
   "knowledge": {
     "documentedPractice": "In the broadcaster’s account the channel mark is the central axis of camera travel across live-action, animated and CGI scenes. Optical Arts names its four scenes and describes individual treatments, including geometry revealing an industrial space in its fulfilment-centre loop.",
-    "transfer": "Specify repeatable camera/geometry relationships rather than demanding identical surface treatments from every contributing artist. To add broadcast interruption, commission it as a separate behavior. Repeat motifs alone do not prove black-frame, audio or arbitrary-trim safety."
+    "transfer": "Specify repeatable camera/geometry relationships rather than demanding identical surface treatments from every contributing artist. To add broadcast interruption, commission it as a separate behavior. Repeat motifs alone do not prove black-frame, audio or arbitrary-trim safety.",
+    "visualComparison": "Both promotional specimens retain a centered world-integrated geometry, but only the sea thumbnail independently adds interface-level identity. This highlights two separate controls for an original package: center anchor inside the scene and a placement-aware static badge for a promotional wrapper. Never infer broadcast graphics or archive branding from a marketed thumbnail."
   },
   "sources": [
     {
@@ -38,6 +39,20 @@
       "accessed": "2026-12-11",
       "medium": "broadcaster’s separate masterbrand launch note",
       "notes": "Shared identity across channel surfaces; not a per-frame design contract."
+    },
+    {
+      "id": "S4",
+      "url": "https://assets-corporate.channel4.com/_flysystem/s3/styles/16_9_ratio_large/s3/2023-06/CH4_IDENTS_STILLS_FRIDAY%20NIGHT%20.jpg?h=d1cb525d&itok=hAAgiSG4",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s direct publicity still",
+      "notes": "Friday Night still from original release, directly viewed."
+    },
+    {
+      "id": "S5",
+      "url": "https://assets-corporate.channel4.com/_flysystem/s3/styles/widescreen_cropped/s3/2023-06/Idents%20Full%20Film%20Thumb.jpeg?itok=7KkaHgc6",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s titled promotional thumbnail",
+      "notes": "Ocean background with geometric central brand figure plus overlaid thumbnail branding; not a clean film still."
     }
   ],
   "observations": [
@@ -62,6 +77,14 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The Friday Night image holds the mid-frame angular 4 as a pale solid-seeming figure inside a densely occupied night street, with people and street objects surrounding and overlapping parts of that placement. In the separate sea-themed marketing thumbnail, angular boundaries in the center coexist with spray obscuring their lower areas, and an independent corner icon and headline address thumbnail recognition.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
@@ -73,12 +96,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Give two artists an identical portal coordinate, motion direction and interface timing, but separate subject matter and surface palettes. Cross-append their exports and measure mismatches as seam faults separately from identity failures.",
   "limitations": [
-    "No published series frames moved or audibly played back here.",
-    "Endpoint tangents, phase continuity and arbitrary join permissions are unverified."
+    "Two promotional compositions inspected; neither independently establishes moving-camera choreography, cut or loop behavior.",
+    "The Channel 4 Full Film thumbnail contains its own added title and corner symbol; these are not claimed as broadcast ident elements."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

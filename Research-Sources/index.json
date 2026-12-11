@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 64,
+  "total": 65,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2308,6 +2308,42 @@
         "https://konstone.s-kon.net/modules/works/index.php?content_id=8",
         "https://konstone.s-kon.net/modules/interview/index.php?content_id=11",
         "https://konstone.s-kon.net/modules/interview/index.php?content_id=21"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "arte-official-design-brandbook",
+      "name": "ARTE official design brandbook",
+      "url": "https://design.arte/uses/broadcast_en",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "broadcast identity",
+        "motion design",
+        "channel music specifications",
+        "cross-platform layout"
+      ],
+      "contentCategories": "Written identity guidance, broadcast and social use cases, specimen imagery and embedded examples; not a complete broadcast library.",
+      "searchAndFilters": "Browse by medium or intended use. The broadcast page separates navigation, idents, stings, next-programme IDs and channel music. Record example order and displayed duration for paused observations.",
+      "productionCredits": "Use the credits and individual makers for authorship; corporate guidelines alone do not identify individual film or audio creators.",
+      "writtenEvidence": "Reviewed broadcast guide, visual-identity guide and official terms.",
+      "visualEvidence": "Three verified paused positions in the second embedded ident specimen. No reference screenshots redistributed.",
+      "audiovisualEvidence": "No audible review or uninterrupted playback claimed.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted search found documentation and kits, not verified public developer API documentation."
+      },
+      "access": "Referenced web pages and embedded example were available without sign-in. The full identity assets are not confirmed open.",
+      "licensing": "Official terms require express prior authorization for uses outside covered ARTE assignments or agreements. Use bibliographic linking and original analytical notes, not logo packs, music or copies of brand assets.",
+      "researchValue": "Provides rare first-party written separation of duration, interruption, repeat, format, and graphic functions. Study the contract alongside the displayed specimens without confusing these evidence types.",
+      "limitations": "Online previews do not show every official variant, operational playout or full sound mixes.",
+      "evidenceUrls": [
+        "https://design.arte/uses/broadcast_en#wrapper-9bc5a788-eff9-4797-9233-5b8908b0c011",
+        "https://design.arte/terms-of-use",
+        "https://design.arte/visual-identity"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

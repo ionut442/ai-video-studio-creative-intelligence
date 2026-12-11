@@ -2483,3 +2483,9 @@
 - Added 0 candidates and improved 2. Library total: 715 unique records.
 - Added direct inspection of three credited static images to two existing Satoshi Kon records, without inferring an intervening cut, chronology, performance or playback.
 - [Batch manifest](Manifests/2026-12-11-411.json) · [Local validation queue](Research-Queue/2026-12-11-411.json)
+
+## CI-20261211-412 · 2026-12-11 · Check what broadcast identity is visible before a cut
+
+- Added 0 candidates and improved 2. Library total: 715 unique records.
+- Compared three paused ARTE player states with two Channel 4 publicity compositions; registered ARTE’s official brandbook and verified reuse restrictions.
+- [Batch manifest](Manifests/2026-12-11-412.json) · [Local validation queue](Research-Queue/2026-12-11-412.json)
