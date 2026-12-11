@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-404",
+  "queue": [
+    {
+      "id": "Q-20261211-404-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
+        "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE"
+      ],
+      "reason": "Verify the order and hold in any independently permitted complete examples.",
+      "completionEvidence": "Named placements, exact observed motion states, and no inferred duration from stills."
+    },
+    {
+      "id": "Q-20261211-404-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER"
+      ],
+      "reason": "Compare movement carried by copy, imagery or background using original content.",
+      "completionEvidence": "Matched versions and unaided recall of both claim and movement."
+    }
+  ]
+}

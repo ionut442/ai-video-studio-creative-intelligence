@@ -1,0 +1,70 @@
+{
+  "id": "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER",
+  "recordType": "technique",
+  "title": "Give the signature motion to the layer that can afford it",
+  "summary": "Start by deciding whether movement is explaining a message or instantiating the brand’s behavior. Do not bend the only readable phrase merely to repeat a brand signature.",
+  "categories": [
+    "motion design",
+    "production QA"
+  ],
+  "dimensions": [
+    "message versus expression",
+    "motion role allocation",
+    "read-hold"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Tag each layer as essential read, illustrative action, carrier/background or brand attribution.",
+      "Write the signature movement using an action word; test carrying it via product, graphic field and type with identical copy.",
+      "Compare muted abbreviated playback and a static frame from the middle. Preserve a whole readable primary phrase even when optional display words split, turn or crop.",
+      "If multiple roles compete, delay attribution or shift the signature to a supporting element rather than shrinking the primary copy."
+    ],
+    "test": "Make 6–10-second original 16:9 and 9:16 blocks with uniform spoken text or silence. Ask viewers to restate the intended claim and describe the movement separately."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vucko.co/work/ibm-lets-create",
+      "accessed": "2026-12-11",
+      "medium": "motion studio case study",
+      "notes": "Vucko describes a typography-led language for communicating dense ideas, supported by icons and brand marks."
+    },
+    {
+      "id": "S2",
+      "url": "https://vucko.co/work/back-market",
+      "accessed": "2026-12-11",
+      "medium": "motion studio case study",
+      "notes": "Vucko describes a sweeping revolving behavior derived from circularity, then documented as modular practice."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two studio projects describe different starting priorities: information-led typography and a behavior-led brand signature.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Role separation and controlled versions are independent production exercises.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
+    "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE",
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use separate timeline groups for primary copy and expressive movement. Protect the text hold and define a simpler motion fallback without changing what the reader receives.",
+  "limitations": [
+    "Proposed test, no rendered variants or user readback for this record."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

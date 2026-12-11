@@ -1,0 +1,79 @@
+{
+  "id": "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE",
+  "recordType": "reference",
+  "title": "Back Market makes the product lifecycle a recognizable motion verb",
+  "summary": "The studio’s revolving behavior represents the brand promise. Public stills show expressive deformation can occupy a product or novelty region while the heading remains independently set.",
+  "categories": [
+    "motion design",
+    "brand identity",
+    "product"
+  ],
+  "dimensions": [
+    "signature behavior",
+    "revolving motifs",
+    "copy protection"
+  ],
+  "knowledge": {
+    "distinction": "Inspect revolving forms in documentation as a family choice, then give essential copy a separate stable expression for a read-dependent layout. A mirrored word shown in a style tile need not be task-critical copy."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vucko.co/work/back-market",
+      "accessed": "2026-12-11",
+      "medium": "motion studio case study",
+      "notes": "Vucko describes a sweeping revolving behavior derived from circularity, then documented as modular practice."
+    },
+    {
+      "id": "S2",
+      "url": "https://d3psd9tmbzljyp.cloudfront.net/_transform/002_Work/Backmarket/bm-web-bento-pjgtuopl/_1344xAUTO_crop_center-center_100_none_ns/4178/BM_Web_Bento.webp",
+      "accessed": "2026-12-11",
+      "medium": "maker case artwork displayed and directly inspected",
+      "notes": "Six colored tiles show type, objects, iconography and product artwork; one tile includes a mirrored or wrapped word fragment while another holds conventionally oriented claim text."
+    },
+    {
+      "id": "S3",
+      "url": "https://d3psd9tmbzljyp.cloudfront.net/_transform/002_Work/Backmarket/bm-web-edit-02-wulhgabi/_1344xAUTO_crop_center-center_100_none_ns/4182/BM_Web_Edit_02.webp",
+      "accessed": "2026-12-11",
+      "medium": "maker case artwork displayed and directly inspected",
+      "notes": "A left-side high-contrast large text block sits beside a product tile and angled patterned graphics on the right; body and logo are below the main heading."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Vucko describes a revolving signature extending into a modular system with typography, imagery, product and sequencing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Six colored tiles show type, objects, iconography and product artwork; one tile includes a mirrored or wrapped word fragment while another holds conventionally oriented claim text.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A left-side high-contrast large text block sits beside a product tile and angled patterned graphics on the right; body and logo are below the main heading.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
+    "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Test an original product reveal with copy locked in an untransformed region. Compare a product turn, a surrounding graphic turn and a text turn against the same message.",
+  "limitations": [
+    "Two portfolio stills inspected; no frame duration, exact material behavior, type legibility score or responsible packaging equivalence claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

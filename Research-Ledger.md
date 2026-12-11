@@ -2435,3 +2435,9 @@
 - Added 0 candidates and improved 1. Library total: 701 unique records.
 - Extended a loop technique with a scoped 96-frame numerical proof. The pose-only match hid a reversal in the local velocity at the master seam.
 - [Batch manifest](Manifests/2026-12-11-403.json) · [Local validation queue](Research-Queue/2026-12-11-403.json)
+
+## CI-20261211-404 · 2026-12-11 · Compare information-led type with a brand-led motion signature
+
+- Added 3 candidates and improved 0. Library total: 704 unique records.
+- Added two Vucko project references rooted in four directly observed portfolio stills and an original role-allocation technique.
+- [Batch manifest](Manifests/2026-12-11-404.json) · [Local validation queue](Research-Queue/2026-12-11-404.json)

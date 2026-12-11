@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-404",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
+      "type": "reference",
+      "path": "References/REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER.json",
+      "version": 1
+    },
+    {
+      "id": "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE",
+      "type": "reference",
+      "path": "References/REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-404.json",
+  "schema": "Schemas/record.schema.json"
+}

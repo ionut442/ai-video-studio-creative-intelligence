@@ -1,0 +1,81 @@
+{
+  "id": "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
+  "recordType": "reference",
+  "title": "IBM Let’s Create puts the message in the motion system’s lead role",
+  "summary": "Vucko documents a type-led approach where films could change story without changing how information builds. Still specimens contrast dense repeated copy with isolated brand attribution.",
+  "categories": [
+    "motion design",
+    "typography",
+    "information"
+  ],
+  "dimensions": [
+    "semantic staging",
+    "typographic dominance",
+    "support graphic priority"
+  ],
+  "knowledge": {
+    "distinction": "A repeated topic phrase can form a field while one highlighted, complete instance carries the required read. A device hero state can let a logo stand alone rather than attaching it to each phrase.",
+    "transfer": "Identify the one claim or verb that must read independently of movement or sound. Define its first stable view, then reduce supporting icon and logo prominence around that moment."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vucko.co/work/ibm-lets-create",
+      "accessed": "2026-12-11",
+      "medium": "motion studio case study",
+      "notes": "Vucko describes a typography-led language for communicating dense ideas, supported by icons and brand marks."
+    },
+    {
+      "id": "S2",
+      "url": "https://d3psd9tmbzljyp.cloudfront.net/_transform/002_Work/IBM/mockup-d-mckqmafv/_1344xAUTO_crop_center-center_100_none_ns/5244/casestudy_web_ibm_mockup_d_v1-0000217.webp",
+      "accessed": "2026-12-11",
+      "medium": "maker case artwork displayed and directly inspected",
+      "notes": "A white display on a dark laptop repeats a key phrase across rows; one middle instance is blue and the display framing crops peripheral letters."
+    },
+    {
+      "id": "S3",
+      "url": "https://d3psd9tmbzljyp.cloudfront.net/_transform/002_Work/IBM/split-b-unhtvegr/_1344xAUTO_crop_center-center_100_none_ns/5331/splitB-0000028.webp",
+      "accessed": "2026-12-11",
+      "medium": "maker case artwork displayed and directly inspected",
+      "notes": "A relatively empty white phone display isolates a small blue striped corporate mark, unlike the dense repeated type board."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Vucko describes applying the common type communication language across multiple films with other graphic assets supporting it.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A white display on a dark laptop repeats a key phrase across rows; one middle instance is blue and the display framing crops peripheral letters.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A relatively empty white phone display isolates a small blue striped corporate mark, unlike the dense repeated type board.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE",
+    "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER",
+    "REF-IBM-SONIC-KIT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Prototype a dense two-claim sequence with owned typography. Compare a repeat field plus one complete stable phrase against moving every phrase equally; hold identical timing and ask users to recall the key claim.",
+  "limitations": [
+    "Two case stills only. No timing, complete phrase order, brand guidelines or actual playback assessed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
