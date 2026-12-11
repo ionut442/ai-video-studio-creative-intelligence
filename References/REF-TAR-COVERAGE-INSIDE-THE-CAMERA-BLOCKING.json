@@ -1,0 +1,75 @@
+{
+  "id": "REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING",
+  "recordType": "reference",
+  "title": "TÁR: organize the intended coverage inside a take",
+  "summary": "Todd Field says that the Juilliard scene required camera blocking that could perform the functions of cuts without actually cutting, and he rehearsed performance blocking before adjusting it to the camera.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "performance"
+  ],
+  "dimensions": [
+    "actor-camera blocking",
+    "subject handoff",
+    "rehearsal process"
+  ],
+  "knowledge": {
+    "documentedPractice": "Field’s DGA conversation describes determining when to move with the conductor character and when to observe, minimizing camera angles and staging the major lecture beat as a continuous performance with internal viewpoint changes. He recounts rehearsing with Blanchett before incorporating the crew and adjusting the blocking to the camera. The distributor’s companion album description separates real recording-session fragments, fictional rehearsal excerpts, and finished music; album tracks cannot establish the film’s sound edit.",
+    "transfer": "A coverage need is a change in what the viewer can see or understand, not inherently a separate shot. Annotate each change of attention as movement, listener entry, depth, or stillness. Choose shot rhythm and captured audio behavior at rehearsal rather than assuming a smooth camera is a substitute for meaningful coverage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.dga.org/events/2022/december2022/tar_qna_1022",
+      "accessed": "2026-12-11",
+      "medium": "Directors Guild Q&A with filmmaker",
+      "notes": "Field's written excerpt on the Juilliard scene, blocking and selectivity of angles."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.focusfeatures.com/article/tar_deutsche-grammophon-concept-album-out-now",
+      "accessed": "2026-12-11",
+      "medium": "official distributor’s concept-album production announcement",
+      "notes": "Separates context/source types of its audio examples; not film sound analysis."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Field describes building coverage into camera and actor blocking for a continuous performance instead of relying on separate angles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The distributor identifies several contexts of audio on the companion album, including session documentation, fiction and completed performance.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A practice scene can retain continuity and still reassign attention without conventional coverage.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES",
+    "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Stage a short original lesson exchange. Mark where comprehension must transfer from speaker to listener to demonstration. Compare static wide coverage against a rehearsed moving take and a reaction-cut edit; compare attention handoffs, not shot duration.",
+  "limitations": [
+    "No actual release scene or uninterrupted shot viewed here; no shot length, sound perspective or audible content claimed from playback.",
+    "Album track listing cannot identify the release edit’s source, synchronization, or listening position."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

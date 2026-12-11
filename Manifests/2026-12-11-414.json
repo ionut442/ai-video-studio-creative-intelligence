@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-414",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES",
+      "type": "reference",
+      "path": "References/REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING",
+      "type": "reference",
+      "path": "References/REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-414.json",
+  "schema": "Schemas/record.schema.json"
+}

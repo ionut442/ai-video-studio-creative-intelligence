@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-414",
+  "queue": [
+    {
+      "id": "Q-20261211-414-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES",
+        "REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING"
+      ],
+      "reason": "Check practitioner and directorial claims against separately authorized release viewing without treating album cues as film sound.",
+      "completionEvidence": "Version, visible exact cue intervals, listening observations if heard, and uncertainty."
+    },
+    {
+      "id": "Q-20261211-414-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS"
+      ],
+      "reason": "Run a three-arm original performance-blocking comparison.",
+      "completionEvidence": "Timed cue sheet and unprimed answers from reviewers."
+    }
+  ]
+}

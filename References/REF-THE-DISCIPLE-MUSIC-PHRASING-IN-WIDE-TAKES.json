@@ -1,0 +1,85 @@
+{
+  "id": "REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES",
+  "recordType": "reference",
+  "title": "The Disciple: preserve experienced musicians inside the wide take",
+  "summary": "Chaitanya Tamhane describes casting musicians as first-time actors, structuring music with Aneesh Pradhan to fit dramatic tension, and building a wide-shot production schedule that leaves time to find complete takes.",
+  "categories": [
+    "editing",
+    "music performance",
+    "cinematography"
+  ],
+  "dimensions": [
+    "practitioner casting",
+    "performance phrasing",
+    "wide take dependency"
+  ],
+  "knowledge": {
+    "documentedPractice": "Tamhane is credited as editor and director. He describes limited back-and-forth coverage, which makes the ensemble timing and delivery dependent on whole-take performance. He also describes Pradhan adapting performed material for dramatic time while aiming not to misrepresent the Hindustani tradition. Credit the music design separately from sound and cut; no claim that the final music was recorded live, used wholesale, or unedited.",
+    "transfer": "Decide which part of the musical action must be recognizable as practice, then build dramatic compression with the musicians before the shoot. Schedule failure and rehearsal space accordingly. In editorial, compare full-take truth of physical technique with the smoothness of assembled reaction coverage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.labiennale.org/en/cinema/2020/venezia-77-competition/disciple",
+      "accessed": "2026-12-11",
+      "medium": "official festival programme and film credits",
+      "notes": "Credits Aneesh Pradhan for music; Anita Kushwaha and Naren Chandavarkar for sound; Tamhane for editing."
+    },
+    {
+      "id": "S2",
+      "url": "https://m.thewire.in/article/film/chaitanya-tamhane-court-alfonso-cuaron-disciple-venice-film-festival",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Section on musical customization with Pradhan and actors drawn from practitioners."
+    },
+    {
+      "id": "S3",
+      "url": "https://tollbit.forbes.com/sites/saramerican/2020/09/27/the-disciple-director-chaitanya-tamhane-on-independent-filmmaking-in-india---and-learning-from-alfonso-cuarn/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Editing question on wide shots, long takes and first-time actors."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Tamhane describes long, wide takes and scheduling enough time to let musicians find scripted performances rather than relying on substitute reaction cuts.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Tamhane says Pradhan and the musicians adapted traditional performance material for the dramatic and time constraints of scenes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Where practice has its own meaningful phrase structure, decide with practitioners what can shrink before selecting shorter visuals.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING",
+    "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS",
+    "REF-WHIPLASH-KEEP-RELATIONSHIP-BEATS-INSIDE-MUSIC"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original trial with consenting performers, capture a brief approved phrase as a single wide take. In a separate variant shorten the action with expert review. Compare breath/timing, relation to listeners and whether key practice details remain legible.",
+  "limitations": [
+    "Primary written interviews and credits only; no release images, sound or cue durations inspected.",
+    "Hindustani practice is not interchangeable with another tradition or a generic pacing template."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

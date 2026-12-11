@@ -1,0 +1,83 @@
+{
+  "id": "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS",
+  "recordType": "technique",
+  "title": "Rehearse focus changes inside an uncut practice scene",
+  "summary": "Map a single-take scene as successive comprehension beats, preserve expert practice where it matters, and keep a fallback for failed beats rather than relying on reaction resets.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "sound"
+  ],
+  "dimensions": [
+    "in-shot coverage",
+    "blocking",
+    "practitioner-led rehearsal"
+  ],
+  "knowledge": {
+    "build": [
+      "List the minimum comprehension duties: establish room, show the demonstration, see the learner interpret it, and hear the unbroken action. Label which matters at each beat.",
+      "First rehearse actor or practitioner interaction without camera. Set one sound continuity plan and mark where the viewer needs an unoccluded view of hands, face or instrument.",
+      "Add camera. Switch attention by subject entry, lateral exposure, eyelines, distance, or stillness, with no needless motion during detail. If a necessary beat cannot be seen, change blocking or record an honestly motivated cutaway.",
+      "With practice that has its own phrase structure, agree with practitioners what may be compressed or staged. Make any fictional reconstruction clear when publishing documentary material."
+    ],
+    "evaluation": "Give viewers either a static-wide, internal-coverage, or reaction-cut version. Keep dialogue, order and event sequence fixed in the baseline. Ask them to identify who changes their mind, the demonstrated action, and what the learner heard. Compare camera work and sound perspective separately from performer success."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://m.thewire.in/article/film/chaitanya-tamhane-court-alfonso-cuaron-disciple-venice-film-festival",
+      "accessed": "2026-12-11",
+      "medium": "firsthand interview with director",
+      "notes": "Practitioner collaboration and music prepared for dramatic time."
+    },
+    {
+      "id": "S2",
+      "url": "https://tollbit.forbes.com/sites/saramerican/2020/09/27/the-disciple-director-chaitanya-tamhane-on-independent-filmmaking-in-india---and-learning-from-alfonso-cuarn/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand interview with director/editor",
+      "notes": "Reduced coverage and ensemble timing dependencies."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.dga.org/events/2022/december2022/tar_qna_1022",
+      "accessed": "2026-12-11",
+      "medium": "filmmaker Q&A in Directors Guild archive",
+      "notes": "Rehearsed internal coverage design without cutting."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A wide take, an internally reblocked take and selected reaction coverage test three different ways to allocate viewer attention.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Time the craft phrase with a practitioner before staging the camera; do not make editorial compression the default solution to an unclear action.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-DISCIPLE-MUSIC-PHRASING-IN-WIDE-TAKES",
+    "REF-TAR-COVERAGE-INSIDE-THE-CAMERA-BLOCKING",
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "REF-TASTE-OF-THINGS-PARALLEL-STATE-BLOCKING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Produce an owned 25–45s teaching-demo fixture using two consenting people and a simple non-licensed skill demonstration. Include one intentionally hidden beat and one static version; preserve separate boom/body perspective if available and record actual sync only after review.",
+  "limitations": [
+    "Proposed research recipe, no viewer trial or local capture completed.",
+    "No claim that continuous performance inherently improves clarity or correctly represents the craft."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

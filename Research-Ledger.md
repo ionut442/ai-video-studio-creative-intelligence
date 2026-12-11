@@ -2495,3 +2495,9 @@
 - Added 2 candidates and improved 0. Library total: 717 unique records.
 - Inspected two static 29LT specimens and tested a code-point insertion control in two existing Noto fonts; authored font continuity remains queued.
 - [Batch manifest](Manifests/2026-12-11-413.json) · [Local validation queue](Research-Queue/2026-12-11-413.json)
+
+## CI-20261211-414 · 2026-12-11 · Rehearse performance coverage before choosing where to cut
+
+- Added 3 candidates and improved 0. Library total: 720 unique records.
+- Compared two maker-documented performance approaches and designed an original internal-coverage test; actual release playback remains queued.
+- [Batch manifest](Manifests/2026-12-11-414.json) · [Local validation queue](Research-Queue/2026-12-11-414.json)
