@@ -36,7 +36,8 @@
       }
     ],
     "contrast": "Golden Horse 59 develops planar-to-volume transformation; 58 uses focal selective sharpness and multiple differently coloured poster states. 60 uses a repeatable program identity layout. Do not assign each under the other’s terminology or treat event display as a continuous information card.",
-    "transfer": "Design high-energy macro passages separately from the format’s required readable intervals. For continuous event copy, use an always-sharp lane; for authored posters with transient removal, explicitly verify minimum hold and where audiences enter."
+    "transfer": "Design high-energy macro passages separately from the format’s required readable intervals. For continuous event copy, use an always-sharp lane; for authored posters with transient removal, explicitly verify minimum hold and where audiences enter.",
+    "auditoryScopeCorrection": "The Vimeo sample method was visual-only. Player audio/mute setting was not independently verified in this pass; the S2 wording does not establish that the upload is silent or that mute was engaged."
   },
   "sources": [
     {
@@ -99,6 +100,13 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "unknown_or_unverified",
+      "claim": "The paused video samples verify visible content only. Player mute state and audio content were not verified.",
+      "sourceIds": [
+        "S2"
+      ]
     }
   ],
   "relatedIds": [
@@ -109,11 +117,12 @@
   "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
   "implementation": "Use owned original shapes. Build an art-focus controller and an independent information group, then compare a cropped macro to a readable card at each required viewing size.",
   "limitations": [
-    "Four discrete paused positions, not consecutive frames or an uninterrupted survey. Audio not inspected. No per-shot durations, effects stack, typeface metrics, geometric measurements or endpoint rules are attributed to the maker."
+    "Four discrete paused positions, not consecutive frames or an uninterrupted survey. Audio not inspected. No per-shot durations, effects stack, typeface metrics, geometric measurements or endpoint rules are attributed to the maker.",
+    "Treat the original source-note wording about speaker mute as unverified. No waveform or listening evidence was obtained."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

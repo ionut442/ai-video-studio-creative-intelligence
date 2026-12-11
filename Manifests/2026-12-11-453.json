@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-453",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS",
+      "type": "reference",
+      "path": "References/REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS"
+  ],
+  "queue": "Research-Queue/2026-12-11-453.json",
+  "schema": "Schemas/record.schema.json"
+}

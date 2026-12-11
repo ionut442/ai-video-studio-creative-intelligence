@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-453",
+  "queue": [
+    {
+      "id": "Q-20261211-453-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS"
+      ],
+      "reason": "Inspect the creator upload’s audio separately if authorized, and distinguish stream mute state from actual soundtrack contents.",
+      "completionEvidence": "Verified player scope and directly reviewed audio notes alongside already logged visual samples."
+    }
+  ]
+}

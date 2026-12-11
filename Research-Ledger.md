@@ -2729,3 +2729,9 @@
 - Added 2 candidates and improved 0. Library total: 788 unique records.
 - Verified four discrete Vimeo frames and sixteen original blur renders at two sizes; the isolated art path preserved essential ink detail.
 - [Batch manifest](Manifests/2026-12-11-452.json) · [Local validation queue](Research-Queue/2026-12-11-452.json)
+
+## CI-20261211-453 · 2026-12-11 · Clarify audio evidence on the Golden Horse 58 samples
+
+- Added 0 candidates and improved 1. Library total: 788 unique records.
+- Preserved the paused visual observations and explicitly marked the player's mute setting and sound unverified.
+- [Batch manifest](Manifests/2026-12-11-453.json) · [Local validation queue](Research-Queue/2026-12-11-453.json)
