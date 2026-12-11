@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-446",
+  "queue": [
+    {
+      "id": "Q-20261211-446-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHECK-SHARED-ROOM-TONE-BEFORE-CHOOSING-CROSSFADE"
+      ],
+      "reason": "Compare two rights-cleared original room beds and a deliberate shifted double in the installed editor; listen in context with dialogue to matched outputs.",
+      "completionEvidence": "Playback notes, waveform alignment and both mono and intended-output checks."
+    }
+  ]
+}

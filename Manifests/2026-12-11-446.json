@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-446",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CHECK-SHARED-ROOM-TONE-BEFORE-CHOOSING-CROSSFADE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-CHECK-SHARED-ROOM-TONE-BEFORE-CHOOSING-CROSSFADE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-446.json",
+  "schema": "Schemas/record.schema.json"
+}

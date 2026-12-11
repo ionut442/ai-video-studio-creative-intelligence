@@ -2687,3 +2687,9 @@
 - Added 1 candidate and improved 1. Library total: 776 unique records.
 - Inspected two published still formats and discrete muted hero frames, then added a reusable static-versus-motion layout test.
 - [Batch manifest](Manifests/2026-12-11-445.json) · [Local validation queue](Research-Queue/2026-12-11-445.json)
+
+## CI-20261211-446 · 2026-12-11 · Measure how shared or shifted tone changes a dialogue crossfade
+
+- Added 1 candidate and improved 0. Library total: 777 unique records.
+- Decoded 384,000 original PCM samples; gain and power curves were compared with coherent, delayed and phase-shifted controls without claiming an audible review.
+- [Batch manifest](Manifests/2026-12-11-446.json) · [Local validation queue](Research-Queue/2026-12-11-446.json)

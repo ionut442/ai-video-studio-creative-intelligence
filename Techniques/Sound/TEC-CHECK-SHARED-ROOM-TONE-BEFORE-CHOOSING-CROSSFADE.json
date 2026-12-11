@@ -1,0 +1,160 @@
+{
+  "id": "TEC-CHECK-SHARED-ROOM-TONE-BEFORE-CHOOSING-CROSSFADE",
+  "recordType": "technique",
+  "title": "Check whether room tone is shared before choosing the crossfade",
+  "summary": "A crossfade between two distinct beds is not equivalent to overlapping the same recorded bed. An equal-power preset can lift coherent content; moving a duplicate by a few samples can make cancellation frequency-dependent that neither preset fixes.",
+  "categories": [
+    "sound",
+    "editing",
+    "dialogue editorial"
+  ],
+  "dimensions": [
+    "overlap-coherence",
+    "crossfade-curve",
+    "room-tone-continuity"
+  ],
+  "knowledge": {
+    "choose": [
+      "If the ambience exists as a continuous track, preserve that as one bed and crossfade only the edited material above it.",
+      "For coherent copies of the same signal, start with complementary gain fades after checking alignment. For separate decorrelated beds of similar level, compare equal-power and gain alternatives in context.",
+      "When midway overlap sounds hollow or coloured, solo the overlap in mono and audition the outgoing and incoming pieces individually. Do not repair cancellation by simply boosting overall gain or changing curve; align the shared source or replace one side with independently recorded room tone."
+    ],
+    "measuredFixture": {
+      "setup": "Eight one-second original mono PCM S16 WAVs at 48 kHz, containing 300 and 2400 Hz components each at 0.1 peak. Crossfade starts at sample 21600 and lasts 4800 samples. Gain uses linear complementary weights; power uses cos/sin ramps. Second signal is identical, delayed 10 samples, 90° shifted in both test tones, or polarity inverted. The phase controls are not claims about broadband ambience.",
+      "verification": "FFmpeg 7.1.6 decoded every file to PCM preserving frame count. Direct sinusoidal projection over center samples [23520,24480) gives dB relative to one unblended 0.1 peak tone; both ramp weights change within the 20 ms window. Peak is the decoded sample peak only, not true peak or perceptual loudness.",
+      "recorded": {
+        "samples": 48000,
+        "files": 8,
+        "totalDecodedSamples": 384000,
+        "sampleRate": 48000,
+        "matchWindowMs": 20,
+        "fadeMs": 100,
+        "rows": [
+          {
+            "overlap": "same",
+            "curve": "gain",
+            "dB_relative_to_single_tone_300": 0,
+            "dB_relative_to_single_tone_2400": 0,
+            "decodedPeak": 0.1981
+          },
+          {
+            "overlap": "same",
+            "curve": "power",
+            "dB_relative_to_single_tone_300": 2.97,
+            "dB_relative_to_single_tone_2400": 2.97,
+            "decodedPeak": 0.2801
+          },
+          {
+            "overlap": "10_samples_late",
+            "curve": "gain",
+            "dB_relative_to_single_tone_300": -0.16,
+            "dB_relative_to_single_tone_2400": -61.23,
+            "decodedPeak": 0.1981
+          },
+          {
+            "overlap": "10_samples_late",
+            "curve": "power",
+            "dB_relative_to_single_tone_300": 2.81,
+            "dB_relative_to_single_tone_2400": -60.28,
+            "decodedPeak": 0.1981
+          },
+          {
+            "overlap": "quadrature_two_bands",
+            "curve": "gain",
+            "dB_relative_to_single_tone_300": -3,
+            "dB_relative_to_single_tone_2400": -3.03,
+            "decodedPeak": 0.2
+          },
+          {
+            "overlap": "quadrature_two_bands",
+            "curve": "power",
+            "dB_relative_to_single_tone_300": -0.03,
+            "dB_relative_to_single_tone_2400": -0.05,
+            "decodedPeak": 0.2
+          },
+          {
+            "overlap": "opposite",
+            "curve": "gain",
+            "dB_relative_to_single_tone_300": -41.96,
+            "dB_relative_to_single_tone_2400": -70.24,
+            "decodedPeak": 0.1981
+          },
+          {
+            "overlap": "opposite",
+            "curve": "power",
+            "dB_relative_to_single_tone_300": -41.09,
+            "dB_relative_to_single_tone_2400": -69.35,
+            "decodedPeak": 0.1981
+          }
+        ]
+      }
+    },
+    "acceptance": "The edited pause retains comparable room character and level through the join, words and breaths remain intact, and no distracting tonal swell or hollow dip appears in a mono/site playback check."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.dafx.de/paper-archive/details/gUO-U6xEDk0Z_m4S-PivJQ",
+      "accessed": "2026-12-11",
+      "medium": "DAFx primary research",
+      "notes": "Fink, Holters and Zölzer analyze fade weighting with correlation; correlation and alignment assumptions matter."
+    },
+    {
+      "id": "S2",
+      "url": "https://manual.audacityteam.org/man/crossfade_tracks.html",
+      "accessed": "2026-12-11",
+      "medium": "official Audacity manual",
+      "notes": "Summarizes constant gain and alternative constant-power curve choices."
+    },
+    {
+      "id": "S3",
+      "url": "https://apps.avid.com/proToolsFirstHelp/version2021.6/enu/ed5.fades.28.10.html",
+      "accessed": "2026-12-11",
+      "medium": "official Pro Tools Help",
+      "notes": "Documents linked equal gain and equal power fade slope settings."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The cited paper derives fade weights with signal correlation in mind; editors expose alternative fade slopes.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "For coherent identical test tones, linear gain held both bands at 0 dB relative to the single tone, while sine/cosine power raised both by 2.97 dB across the sampled midpoint window.",
+      "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "After a 10-sample shift, the 2400 Hz tone fell more than 60 dB in the midpoint window of both faded variants; the 300 Hz tone was not canceled in the same way.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use time alignment or a genuinely separate bed to fix a shared-source problem; a curve change alone cannot be assumed to rescue tonal balance.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-TRANSOM-ROOM-TONE-HANDOFF",
+    "TEC-STEREO-WIDTH-MONO-STORY-CHECK",
+    "TEC-DENOISE-CHECK-WHAT-THE-REMOVED-TRACK-CONTAINS"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "In the existing editor, label tone sources as shared recording, separate take or unknown. Level match the ends, briefly overlap and audition the midpoint on both mono and the target stereo mix. Keep a continuous owned tone alternative track for the control.",
+  "limitations": [
+    "Synthetic tones, test curves and PCM/DFT verification only. No listening trial, recorded room tone, selected application implementation, codec performance or recommended fade duration is implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
