@@ -2345,3 +2345,9 @@
 - Added 1 candidate and improved 0. Library total: 687 unique records.
 - Compared four original normalized curves at 1,201 sample times per curve; added an interior-movement handoff check without claiming editor parity.
 - [Batch manifest](Manifests/2026-12-11-388.json) · [Local validation queue](Research-Queue/2026-12-11-388.json)
+
+## CI-20261211-389 · 2026-12-11 · Measure how direction grouping moves caption punctuation and numeric fields
+
+- Added 1 candidate and improved 0. Library total: 688 unique records.
+- Five original ICU/RAQM comparisons separate base direction, first-strong and field grouping; no target player behavior inferred.
+- [Batch manifest](Manifests/2026-12-11-389.json) · [Local validation queue](Research-Queue/2026-12-11-389.json)

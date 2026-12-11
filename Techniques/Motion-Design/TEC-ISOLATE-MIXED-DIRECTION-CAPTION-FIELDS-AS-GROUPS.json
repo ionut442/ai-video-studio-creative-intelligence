@@ -1,0 +1,437 @@
+{
+  "id": "TEC-ISOLATE-MIXED-DIRECTION-CAPTION-FIELDS-AS-GROUPS",
+  "recordType": "technique",
+  "title": "Group opposite-direction caption fields by meaning before isolating them",
+  "summary": "Directional isolation prevents neighboring text from attaching to the wrong field, but separate isolates can change order in an RTL paragraph when two items should remain an ordered unit. Auto direction can also follow an unrepresentative first Latin token.",
+  "categories": [
+    "typography",
+    "localization",
+    "caption QA"
+  ],
+  "dimensions": [
+    "bidirectional layout",
+    "punctuation",
+    "field grouping"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "ICU 76 reordered five original BMP-only string pairs; Pillow RAQM and DejaVu Sans at 46 pixels rendered reference masks on a 900×100 canvas.",
+      "procedure": "Set explicit paragraph LTR/RTL, compare ubidi_getVisualMap and ubidi_writeReordered, excluding isolate controls in visual output. Rows encode visual codepoints in physical left-to-right order before shaping, not language reading order. RAQM ink boxes and SHA-256 prefixes reflect shaping and raster, not reader scores.",
+      "rows": [
+        {
+          "title": "Hebrew performer and independent count",
+          "paragraph": "LTR",
+          "variants": [
+            {
+              "logicalLabel": "Take דוד 5 | 12:34",
+              "visualLeftToRightCodepoints": [
+                "U+0054",
+                "U+0061",
+                "U+006B",
+                "U+0065",
+                "U+0020",
+                "U+0031",
+                "U+0032",
+                "U+003A",
+                "U+0033",
+                "U+0034",
+                "U+0020",
+                "U+007C",
+                "U+0020",
+                "U+0035",
+                "U+0020",
+                "U+05D3",
+                "U+05D5",
+                "U+05D3"
+              ],
+              "inkBox": [
+                19,
+                30,
+                419,
+                76
+              ],
+              "rasterHashPrefix": "00b5d88014"
+            },
+            {
+              "logicalLabel": "Take {RLI}דוד{PDI} 5 | 12:34",
+              "visualLeftToRightCodepoints": [
+                "U+0054",
+                "U+0061",
+                "U+006B",
+                "U+0065",
+                "U+0020",
+                "U+05D3",
+                "U+05D5",
+                "U+05D3",
+                "U+0020",
+                "U+0035",
+                "U+0020",
+                "U+007C",
+                "U+0020",
+                "U+0031",
+                "U+0032",
+                "U+003A",
+                "U+0033",
+                "U+0034"
+              ],
+              "inkBox": [
+                19,
+                30,
+                418,
+                76
+              ],
+              "rasterHashPrefix": "2dcbc4e362"
+            }
+          ]
+        },
+        {
+          "title": "Arabic sentence with LTR kit name",
+          "paragraph": "RTL",
+          "variants": [
+            {
+              "logicalLabel": "المشهد C++ ID-123",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+002B",
+                "U+002B",
+                "U+0020",
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0644",
+                "U+0627"
+              ],
+              "inkBox": [
+                22,
+                30,
+                448,
+                77
+              ],
+              "rasterHashPrefix": "7c5da35d9a"
+            },
+            {
+              "logicalLabel": "المشهد {LRI}C++{PDI} {LRI}ID-123{PDI}",
+              "visualLeftToRightCodepoints": [
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0020",
+                "U+0043",
+                "U+002B",
+                "U+002B",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0644",
+                "U+0627"
+              ],
+              "inkBox": [
+                24,
+                30,
+                448,
+                77
+              ],
+              "rasterHashPrefix": "8970472725"
+            }
+          ]
+        },
+        {
+          "title": "Arabic line: treating a kit and ID as one LTR group",
+          "paragraph": "RTL",
+          "variants": [
+            {
+              "logicalLabel": "المشهد {LRI}C++{PDI} {LRI}ID-123{PDI}",
+              "visualLeftToRightCodepoints": [
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0020",
+                "U+0043",
+                "U+002B",
+                "U+002B",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0644",
+                "U+0627"
+              ],
+              "inkBox": [
+                24,
+                30,
+                448,
+                77
+              ],
+              "rasterHashPrefix": "8970472725"
+            },
+            {
+              "logicalLabel": "المشهد {LRI}C++ ID-123{PDI}",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+002B",
+                "U+002B",
+                "U+0020",
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0644",
+                "U+0627"
+              ],
+              "inkBox": [
+                22,
+                30,
+                448,
+                77
+              ],
+              "rasterHashPrefix": "7c5da35d9a"
+            }
+          ]
+        },
+        {
+          "title": "Arabic title begins with a Latin token",
+          "paragraph": "LTR",
+          "variants": [
+            {
+              "logicalLabel": "Card: {FSI}V2 مشهد!{PDI} — 05",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+0061",
+                "U+0072",
+                "U+0064",
+                "U+003A",
+                "U+0020",
+                "U+0056",
+                "U+0032",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0021",
+                "U+0020",
+                "U+2014",
+                "U+0020",
+                "U+0030",
+                "U+0035"
+              ],
+              "inkBox": [
+                22,
+                30,
+                493,
+                77
+              ],
+              "rasterHashPrefix": "2c1db0bb6d"
+            },
+            {
+              "logicalLabel": "Card: {RLI}V2 مشهد!{PDI} — 05",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+0061",
+                "U+0072",
+                "U+0064",
+                "U+003A",
+                "U+0020",
+                "U+0021",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0020",
+                "U+0056",
+                "U+0032",
+                "U+0020",
+                "U+2014",
+                "U+0020",
+                "U+0030",
+                "U+0035"
+              ],
+              "inkBox": [
+                22,
+                30,
+                493,
+                77
+              ],
+              "rasterHashPrefix": "a7842322ba"
+            }
+          ]
+        },
+        {
+          "title": "Numeric leading segment and Arabic scene title",
+          "paragraph": "LTR",
+          "variants": [
+            {
+              "logicalLabel": "Card: 12:34 مشهد (ID-123)",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+0061",
+                "U+0072",
+                "U+0064",
+                "U+003A",
+                "U+0020",
+                "U+0031",
+                "U+0032",
+                "U+003A",
+                "U+0033",
+                "U+0034",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0020",
+                "U+0028",
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0029"
+              ],
+              "inkBox": [
+                22,
+                30,
+                616,
+                77
+              ],
+              "rasterHashPrefix": "d40b610e18"
+            },
+            {
+              "logicalLabel": "Card: {LRI}12:34{PDI} {RLI}مشهد{PDI} {LRI}(ID-123){PDI}",
+              "visualLeftToRightCodepoints": [
+                "U+0043",
+                "U+0061",
+                "U+0072",
+                "U+0064",
+                "U+003A",
+                "U+0020",
+                "U+0031",
+                "U+0032",
+                "U+003A",
+                "U+0033",
+                "U+0034",
+                "U+0020",
+                "U+062F",
+                "U+0647",
+                "U+0634",
+                "U+0645",
+                "U+0020",
+                "U+0028",
+                "U+0049",
+                "U+0044",
+                "U+002D",
+                "U+0031",
+                "U+0032",
+                "U+0033",
+                "U+0029"
+              ],
+              "inkBox": [
+                22,
+                30,
+                616,
+                77
+              ],
+              "rasterHashPrefix": "d40b610e18"
+            }
+          ]
+        }
+      ]
+    },
+    "workflow": [
+      "Preserve logical text and field sequence in source data. Group a Latin product label and its attached ID together if their internal order matters; isolate independent fields separately.",
+      "Set a known base direction when editorial copy begins with a differently directed code. Use first-strong inference only when a representative strong character is expected.",
+      "Use appropriate HTML direction and isolation on browser-rendered fields; for plain text and caption delivery, verify actual format and player behavior rather than assuming controls survive conversion.",
+      "Check actual field order and punctuation in an early full-line preview, not just bounding box or direction metadata."
+    ],
+    "authority": "A language reviewer should confirm the intended punctuation and field grouping. A direction algorithm cannot decide the meaning of the field."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.unicode.org/reports/tr9/tr9-51.html",
+      "accessed": "2026-12-11",
+      "medium": "Unicode Bidirectional Algorithm, UAX #9",
+      "notes": "Directional isolates, explicit base direction, and first-strong detection; runtime here uses ICU 76."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/International/articles/strings-and-bidi/index.en.html",
+      "accessed": "2026-12-11",
+      "medium": "W3C internationalization examples",
+      "notes": "Demonstrates nearby digits, language runs and nested content where first-strong can be wrong."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/index",
+      "accessed": "2026-12-11",
+      "medium": "W3C HTML internationalization guidance",
+      "notes": "Distinguishes structural markup support from control characters where markup is unavailable."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Unicode defines first-strong and explicit isolates; W3C calls out first-strong failures with leading tokens of another direction.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In five synthetic pairs, four RAQM masks changed with different grouping or direction, one stayed identical. In the English slate, isolating the Hebrew name prevented the adjacent independent count and time readout from reversing their visual placement.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In the RTL example, individual Latin isolates displayed ID before kit name in physical left-to-right order, while one LTR group kept kit then ID. In the sample beginning V2, explicit RTL relocated the exclamation mark even though the bounding boxes matched.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-MIXED-SCRIPT-CHECK",
+    "TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY",
+    "TEC-CAPTION-SEMANTIC-GROUPING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In caption or title template tests, keep a plain equivalent derived from logical fields, then render the isolate-aware and baseline variants in intended export formats. Compare punctuation, number association, reading order, and actual visible width with a reviewer before automating this across translations.",
+  "limitations": [
+    "Original ICU and RAQM symptoms measured, not actual target player, screen reader, After Effects or native linguistic review. Visual codepoint maps are not full shaped glyph descriptions."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

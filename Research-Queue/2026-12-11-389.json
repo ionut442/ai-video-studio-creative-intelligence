@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-389",
+  "queue": [
+    {
+      "id": "Q-20261211-389-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ISOLATE-MIXED-DIRECTION-CAPTION-FIELDS-AS-GROUPS"
+      ],
+      "reason": "Check genuine mixed-direction slates and caption output at the renderer and target player.",
+      "completionEvidence": "Direction-labeled source fields, delivery readback screenshots, and language-review notes."
+    }
+  ]
+}
