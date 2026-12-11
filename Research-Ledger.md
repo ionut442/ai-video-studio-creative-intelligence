@@ -2381,3 +2381,9 @@
 - Added 1 candidate and improved 1. Library total: 693 unique records.
 - Added a documented Vogue Brasil type case with three direct specimens. Expanded the diacritic-safe playbook with 1,716 original font/offset comparisons.
 - [Batch manifest](Manifests/2026-12-11-394.json) · [Local validation queue](Research-Queue/2026-12-11-394.json)
+
+## CI-20261211-395 · 2026-12-11 · Measure lost quiet detail in a denoising residual
+
+- Added 1 candidate and improved 0. Library total: 694 unique records.
+- Measured clean versus contaminated FFT noise profiles on an original signal, verifying residual alignment and weak-cue loss separately from loud body energy.
+- [Batch manifest](Manifests/2026-12-11-395.json) · [Local validation queue](Research-Queue/2026-12-11-395.json)

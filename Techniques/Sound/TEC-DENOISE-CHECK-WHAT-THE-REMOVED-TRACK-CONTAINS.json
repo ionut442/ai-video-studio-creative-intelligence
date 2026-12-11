@@ -1,0 +1,140 @@
+{
+  "id": "TEC-DENOISE-CHECK-WHAT-THE-REMOVED-TRACK-CONTAINS",
+  "recordType": "technique",
+  "title": "Check whether your denoiser removed an editorial cue",
+  "summary": "Training on a stretch labeled ‘noise’ can capture part of a nearby effect or voiced event. Compare what went into the noise estimate and what leaves in the rejected signal, not only how quiet the result sounds.",
+  "categories": [
+    "sound",
+    "restoration QA",
+    "editing"
+  ],
+  "dimensions": [
+    "noise profiling",
+    "cue survival",
+    "residual monitoring and latency"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Identify story-critical weak details beforehand, such as a contact, breath or otherwise intelligible part of a sound.",
+      "Profile a stretch without the desired element and a deliberately imperfect profile as a comparative control if needed. Keep the final mix level and video cues fixed.",
+      "Save clean and removed modes independently. Align filtering delay before judging sample overlaps or sync. Listen for intelligible cue content in the removed track and do an automated gain check at its location.",
+      "Compare tonal stability, speech and location feel with bypass; if a profile fails, choose a verified source region, reduce intensity or automate processing across the actual dialog event."
+    ],
+    "fixture": {
+      "runtime": "Original FFmpeg 7.1.6 / NumPy, three seconds mono 48 kHz float32. NumPy standard normal multiplied by 0.004 (default_rng seed 11651). Added 2.7 kHz tones amplitude 0.04 at 0.07–0.42 s and 0.0015 at 1.48–1.82 s, and 720 Hz body amplitude 0.09 at 1.10–2.40 s.",
+      "process": "afftdn nr=20 nf=-45, run separately with removed and clean output. Profile clean window 0.56–0.96 s vs contaminated window 0.04–0.44 s. Detect latency by FFT cross-correlation of output-plus-residual against original. Compensate offset before measuring coherent tone magnitudes and noise RMS. For reconstruction error exclude 2,400 samples at each edge.",
+      "sampleWindowsSeconds": {
+        "noise": [
+          2.52,
+          2.81
+        ],
+        "weakTone": [
+          1.55,
+          1.75
+        ],
+        "bodyTone": [
+          1.23,
+          1.42
+        ]
+      },
+      "results": {
+        "cleanProfile": {
+          "sampleCounts": [
+            144000,
+            144000
+          ],
+          "maxInputRecompositionError": 7.450580596923828e-9,
+          "delaySamples": 1200,
+          "outputNoiseRmsDb": -18.387,
+          "cue": {
+            "outputRelativeDb": -1.586,
+            "removedRelativeDb": -15.55
+          },
+          "body": {
+            "outputRelativeDb": 0,
+            "removedRelativeDb": -91.438
+          }
+        },
+        "containsWeakCue": {
+          "sampleCounts": [
+            144000,
+            144000
+          ],
+          "maxInputRecompositionError": 7.450580596923828e-9,
+          "delaySamples": 1200,
+          "outputNoiseRmsDb": -16.022,
+          "cue": {
+            "outputRelativeDb": -4.6,
+            "removedRelativeDb": -7.719
+          },
+          "body": {
+            "outputRelativeDb": 0,
+            "removedRelativeDb": -94.089
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#afftdn",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg denoising documentation",
+      "notes": "Defines FFT denoising, profiling by commands, cleaned output and removed-noise mode. Measurements are original."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#sendcmd_002c-asendcmd",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg filter command documentation",
+      "notes": "Timing commands feed the profile to afftdn; not a claim about a different tool’s behavior."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents separate output modes and in-context profile commands.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The weak recurring tone lost 1.586 dB with the clean profile and 4.600 dB with the profile containing an earlier tone at the same frequency. A simulated body tone stayed within display precision of 0 dB gain in both cases.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "For this implementation, aligned clean plus removed waveforms matched the original interior to under 8e-9 absolute float error; before alignment the measured delay was 1200 samples (25 ms).",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean-dialogue pass should not ignore removed-signal content or output latency just because primary energy still measures normally.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DIALOGUE-RESCUE-PICKUP-WINDOW",
+    "TEC-NOISE-DENSITY-WITHOUT-LOUDNESS",
+    "TEC-DUCK-WITH-PHRASE-KEY-NOT-JUST-SLOWER-RELEASE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Port the test with owned production audio and known original cue landmarks, and audit compensation at round-trip. Keep both residual and bypass checks scoped to the tool actually used.",
+  "limitations": [
+    "Synthetic waveform measurements only. No human listening or actual speech/consonant evaluation. The 25 ms observation is test-specific; other configurations or plugins may differ."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

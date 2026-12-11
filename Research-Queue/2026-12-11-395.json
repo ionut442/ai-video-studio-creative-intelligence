@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-395",
+  "queue": [
+    {
+      "id": "Q-20261211-395-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DENOISE-CHECK-WHAT-THE-REMOVED-TRACK-CONTAINS"
+      ],
+      "reason": "Check protected breaths, actions and ambience in rights-cleared original dialogue.",
+      "completionEvidence": "Aligned cleaned/residual tracks, complementary listening notes and actual cue readback after export."
+    }
+  ]
+}
