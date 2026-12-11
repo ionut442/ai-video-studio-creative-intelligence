@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 65,
+  "total": 66,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2344,6 +2344,41 @@
         "https://design.arte/uses/broadcast_en#wrapper-9bc5a788-eff9-4797-9233-5b8908b0c011",
         "https://design.arte/terms-of-use",
         "https://design.arte/visual-identity"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "library-of-congress-silent-film-scores",
+      "name": "Library of Congress: Silent Film Scores and Arrangements",
+      "url": "https://guides.loc.gov/music-for-silent-film/scores",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "music editorial",
+        "archival accompaniment",
+        "score provenance"
+      ],
+      "contentCategories": "Music Division distinguishes films scores, cue sheets, photoplay albums and salon orchestra parts. Use guide and call number to identify material type before research.",
+      "searchAndFilters": "Start with LoC Music Division guide and follow call numbers and links to digital contents. Do not treat a catalog title as an audible accompaniment or publishing permission.",
+      "productionCredits": "Item credits may distinguish performer, composer, publisher and source collection; film/score associations require cross-checking.",
+      "writtenEvidence": "Music Division Film Scores guide reviewed; official metadata API endpoint docs inspected. Collection rights page returned search metadata but full page was unavailable in this run.",
+      "visualEvidence": "No artifact grid or notated score visually inspected.",
+      "audiovisualEvidence": "No audio performance or film playback used.",
+      "officialApi": {
+        "status": "documented",
+        "notes": "LoC officially documents JSON/YAML collection metadata via its collection endpoint. Collection-specific live response not verified; one request from research surface was inaccessible."
+      },
+      "access": "Guide and API documentation were publicly readable. Library materials still under copyright may require restricted Stacks access and are not assumed accessible.",
+      "licensing": "Use item-level rights and source credits; never treat public metadata or a historic score as permission to distribute pages, a modern arrangement or a recording.",
+      "researchValue": "Find firsthand scoring documents and stable catalog IDs for studying timing/provenance independently of whatever soundtrack is on a current restoration.",
+      "limitations": "A sheet of music cannot tell how specific venues played it. Do not substitute current recordings, or infer legal reuse, from metadata.",
+      "evidenceUrls": [
+        "https://guides.loc.gov/music-for-silent-film/scores",
+        "https://www.loc.gov/apis/json-and-yaml/requests/endpoints/",
+        "https://www.loc.gov/collections/silent-film-scores-and-arrangements/about-this-collection/rights-and-access/"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

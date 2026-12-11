@@ -1,0 +1,84 @@
+{
+  "id": "TEC-RECORD-SILENT-PICTURE-SPEED-AND-SCORE-AS-SEPARATE-VERSIONS",
+  "recordType": "technique",
+  "title": "Record silent-film picture, playback speed and score as separate versions",
+  "summary": "Before extracting timing examples from archival works, identify which images and accompaniment are in the accessed edition, and preserve uncertainty about historic speeds and live variants.",
+  "categories": [
+    "editing",
+    "restoration",
+    "sound"
+  ],
+  "dimensions": [
+    "historical source provenance",
+    "cue lineage",
+    "timebase compatibility"
+  ],
+  "knowledge": {
+    "card": [
+      "Picture ID: original or revised cut label, archive/reconstruction, date and source of image elements, edition and intertitle language.",
+      "Playback ID: documented projection/delivery rate, exact time reference, and whether frame steps include duplicates or interpolations. Mark capture rate as unknown unless separately evidenced.",
+      "Audio ID: composition, arrangement, orchestration/performers, narration and sound effects, recording date/format, stock score, live/modern affiliation or unknown.",
+      "Authority: cue sheet, score, archivist's notes, release specs, listening/observed data and rights statement for each asset."
+    ],
+    "rule": "Compare two cue positions by frame index only after picture identity is verified; otherwise establish independent visual anchors. Cue sheets list suggestions or specific cues, not all venues' realized arrangements. On an original own-footage example use reversible track mapping and prevent temp score from becoming silently embedded in exports.",
+    "fixture": "At constant frame index 220, 22 fps implies 10 seconds, 24 fps implies 9.1667 seconds, a difference of 0.8333 seconds. This is arithmetic only; it is not the measured drift of any Chaplin release."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/features/restoring-hitchcock-1-how-film-restoration-begins",
+      "accessed": "2026-12-11",
+      "medium": "film archive curator's primary description",
+      "notes": "Establish picture elements, versions and projection speed information separately."
+    },
+    {
+      "id": "S2",
+      "url": "https://guides.loc.gov/music-for-silent-film/scores",
+      "accessed": "2026-12-11",
+      "medium": "Library of Congress music research guide",
+      "notes": "Separates title-specific scores, publications, cue sheets and stock accompaniment."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/current/posts/4082-timothy-brock-on-restoring-charlie-chaplins-sound",
+      "accessed": "2026-12-11",
+      "medium": "conductor's primary interview",
+      "notes": "Case where presentation speed and arrangement decisions influenced one another."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Never infer music provenance from picture provenance or claim that period cue documentation equals playback evidence.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep separate IDs for otherwise shared master imagery and different tracks; avoid reusing wall-clock cues across unverified speed or edition changes.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHAPLIN-EDITIONS-PICTURE-AND-SCORE-PROVENANCE",
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "TEC-ARCHIVE-CLASSIFY-CADENCE-BEFORE-CONFORM"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a small rights-owned picture and two cues with versions at two explicit timebases. Verify frame-index anchoring versus wall-clock cue imports, list track and project sources, and tag which timing choices are artistic rather than restoration factual claims.",
+  "limitations": [
+    "No actual copy of cited films or scores corresponded frame-by-frame here.",
+    "Rights, speed or scoring history for any other archive asset must be established separately."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

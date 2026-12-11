@@ -2555,3 +2555,9 @@
 - Added 2 candidates and improved 1. Library total: 741 unique records.
 - Added a primary historical feature reference and preflight technique, and expanded Hollow Land with documented physical acting constraints.
 - [Batch manifest](Manifests/2026-12-11-423.json) · [Local validation queue](Research-Queue/2026-12-11-423.json)
+
+## CI-20261211-424 · 2026-12-11 · Separate silent-film picture provenance from accompaniment and projection speed
+
+- Added 2 candidates and improved 0. Library total: 743 unique records.
+- Added edition-specific sound research and registered the Library of Congress accompaniment guide, documenting metadata API evidence without claiming live collection access.
+- [Batch manifest](Manifests/2026-12-11-424.json) · [Local validation queue](Research-Queue/2026-12-11-424.json)

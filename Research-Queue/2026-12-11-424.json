@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-424",
+  "queue": [
+    {
+      "id": "Q-20261211-424-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CHAPLIN-EDITIONS-PICTURE-AND-SCORE-PROVENANCE"
+      ],
+      "reason": "Only compare authorized named editions and known audio tracks, distinguishing timed footage from recorded accompaniment.",
+      "completionEvidence": "Exact version, track, interval and frame-rate provenance."
+    },
+    {
+      "id": "Q-20261211-424-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-RECORD-SILENT-PICTURE-SPEED-AND-SCORE-AS-SEPARATE-VERSIONS"
+      ],
+      "reason": "Test source track switching and cue timing on owned image masters with known frame rates.",
+      "completionEvidence": "Comparison sheet, exported IDs and one verified cue transfer."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "REF-CHAPLIN-EDITIONS-PICTURE-AND-SCORE-PROVENANCE",
+  "recordType": "reference",
+  "title": "Chaplin editions: a silent picture version can carry a later adapted score",
+  "summary": "Criterion’s Chaplin editions and Timothy Brock’s first-person account distinguish the picture lineage, narration, score source, arrangement and chosen presentation speed.",
+  "categories": [
+    "editing",
+    "music editorial",
+    "restoration"
+  ],
+  "dimensions": [
+    "picture version",
+    "score credit",
+    "presentation frame rate"
+  ],
+  "knowledge": {
+    "documentedPractice": "The Gold Rush edition lists Chaplin’s narrated and rescored 1942 reissue alongside a reconstruction of the 1925 picture with a later performance of an adapted score. Brock recalls extending the 1942 music to fit the earlier picture reconstruction and discussing 22 versus 24 fps with the rights/reconstruction team. In contrast, A Woman of Paris lists the restored 1976 rerelease version with a Chaplin soundtrack and a separate alternate arrangement by Brock. These cases are a reminder that a picture lineage does not uniquely determine the audio treatment.",
+    "transfer": "Keep title, release edition, picture master and score arrangement as separate IDs when reviewing cut timing or rhythm. An alternate soundtrack does not mean alternate edit, and a year printed on the cover does not establish a soundtrack's date or the footage's capture cadence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.criterion.com/films/27565",
+      "accessed": "2026-12-11",
+      "medium": "official edition release specifications",
+      "notes": "Identifies restored 1925 silent edition and distinct 1942 narrated reissue."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.criterion.com/current/posts/4082-timothy-brock-on-restoring-charlie-chaplins-sound",
+      "accessed": "2026-12-11",
+      "medium": "conductor/arranger's firsthand interview",
+      "notes": "Adaptation of 1942 material to the silent picture and disputed projection-speed choices described by participant."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/films/27582-a-woman-of-paris",
+      "accessed": "2026-12-11",
+      "medium": "official edition release specifications",
+      "notes": "1976 rerelease restoration and alternate 2005 Timothy Brock score credit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Brock recalls extending the later Chaplin score to fit an earlier picture cut and working with 24 fps as a presentation choice.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The cited A Woman of Paris package describes an alternate soundtrack in addition to the score on its restored rerelease version.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Picture year, restored transfer edition, source composition year and current track performance year are independent provenance fields.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-RECORD-SILENT-PICTURE-SPEED-AND-SCORE-AS-SEPARATE-VERSIONS",
+    "REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Before citing a gag to an accent, record the exact program, track, presentation rate if verified, and the first visible frame convention. Compare other tracks against the same picture only when you can establish shared image lineage. Do not copy film or music.",
+  "limitations": [
+    "Official packaging and first-person recollection only; no edition playback compared or original intent adjudicated.",
+    "A presentation decision must not be relabeled original capture fps or the definitive score for all distribution versions."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
