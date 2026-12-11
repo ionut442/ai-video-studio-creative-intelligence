@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-439",
+  "queue": [
+    {
+      "id": "Q-20261211-439-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
+      ],
+      "reason": "Use fluent-approved Japanese mono and group-ruby examples in two widths and a vertical output; step through animation and test a long reading crossing the line edge.",
+      "completionEvidence": "Approved strings, association map, renderer version and reader-reviewed renders."
+    }
+  ]
+}

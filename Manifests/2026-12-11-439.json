@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-439",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
+  ],
+  "queue": "Research-Queue/2026-12-11-439.json",
+  "schema": "Schemas/record.schema.json"
+}

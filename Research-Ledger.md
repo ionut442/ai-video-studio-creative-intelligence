@@ -2645,3 +2645,9 @@
 - Added 2 candidates and improved 0. Library total: 767 unique records.
 - Added museum-backed production analysis and measured surface-versus-screen texture movement in a synthetic translation fixture.
 - [Batch manifest](Manifests/2026-12-11-438.json) · [Local validation queue](Research-Queue/2026-12-11-438.json)
+
+## CI-20261211-439 · 2026-12-11 · Budget the whole reading group before animating Japanese title wraps
+
+- Added 0 candidates and improved 1. Library total: 767 unique records.
+- Added group-ruby versus mono-ruby distinctions and a 27-case abstract width check against base-only fitting.
+- [Batch manifest](Manifests/2026-12-11-439.json) · [Local validation queue](Research-Queue/2026-12-11-439.json)

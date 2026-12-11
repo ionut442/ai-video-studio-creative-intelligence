@@ -29,7 +29,33 @@
       "A title with Latin letters or numerals",
       "A compact version without optional annotations, approved for comparison"
     ],
-    "acceptance": "A fluent reader identifies the exact base that the reading belongs to in every supported crop and any legible intermediate state."
+    "acceptance": "A fluent reader identifies the exact base that the reading belongs to in every supported crop and any legible intermediate state.",
+    "groupRuby": {
+      "motionConstraint": "If using one approved reading for a whole name/compound, animate the bounding envelope as one unit. Do not infer the reading for each character or split the reading stroke-by-stroke unless an editor authors a different valid structure.",
+      "layoutChoice": "For motion delivery, conservatively budget the union of base and reading with no overhang. This deliberate template policy is more restrictive than general typesetting, and should not be misrepresented as its standard.",
+      "measuredFixture": {
+        "model": "Start with fixed leading advance, then accept max(base width, annotation width) only if it fits. No glyph metrics or shaping. A second vertical-axis pass in the actual compositor is still required.",
+        "cases": 27,
+        "baseOnlyFalseFits": [
+          {
+            "width": 44,
+            "before": 23,
+            "base": 16,
+            "ann": 23,
+            "fits": false,
+            "baseFits": true
+          },
+          {
+            "width": 52,
+            "before": 23,
+            "base": 27,
+            "ann": 30,
+            "fits": false,
+            "baseFits": true
+          }
+        ]
+      }
+    }
   },
   "sources": [
     {
@@ -45,6 +71,20 @@
       "medium": "Adobe After Effects Japanese text-layer documentation",
       "notes": "Documents text-layer creation/editing. Not used to claim automatic ruby or complete kinsoku support.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/jlreq/#positioning_of_group_ruby_with_respect_to_base_characters",
+      "accessed": "2026-12-11",
+      "medium": "layout requirements section on group-ruby",
+      "notes": "Section 3.3.6 treats a group reading and base as one object and disallows internal line breaks and per-character spacing of that combined object during line adjustment."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.w3.org/TR/css-ruby-1/#line-breaks",
+      "accessed": "2026-12-11",
+      "medium": "CSS Working Draft text",
+      "notes": "Section 3.1 describes ruby break handling. A CSS working draft is not proof of support in a renderer."
     }
   ],
   "observations": [
@@ -59,22 +99,37 @@
       "classification": "proposed_interpretation",
       "claim": "Set the verified static layout first and use grouped visual reveals where separating annotations creates ambiguity.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "JLREQ treats group-ruby and its attached base as a single unit for line breaking, unlike breaking a list of independent mono-ruby units between eligible bases.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In an original 27-case rectangle-only title budget with no overhang, a base-only calculation falsely admitted 2 placements.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
     "TEC-MULTILINGUAL-TITLE-FIT",
     "TEC-GRAPHEME-SAFE-STAGGER",
-    "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE"
+    "REF-EDP-JAPAN-BROADCAST-GRAPHIC-LANGUAGE",
+    "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Build a two-line editable card and two narrow crops with approved Japanese strings. Compare default wrap, corrected layout and grouped reveal. Document app/version, typeface and fallback, and fluent-reader notes.",
   "limitations": [
     "JLREQ is a general layout reference, not a guarantee of tool behavior or a broadcast house style.",
-    "No local After Effects testing. Never assume a manual annotation layout will reflow automatically."
+    "No local After Effects testing. Never assume a manual annotation layout will reflow automatically.",
+    "The width test is abstract geometry only; no CSS engine, fluent-reader test, tool-specific font or subtitle receiver was checked."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }
