@@ -2699,3 +2699,9 @@
 - Added 3 candidates and improved 0. Library total: 780 unique records.
 - Compared two directors’ firsthand accounts and added a provenance and disclosure check tied to editorial and caption handoffs.
 - [Batch manifest](Manifests/2026-12-11-447.json) · [Local validation queue](Research-Queue/2026-12-11-447.json)
+
+## CI-20261211-448 · 2026-12-11 · Measure decimal drift separately from digit spacing
+
+- Added 1 candidate and improved 0. Library total: 781 unique records.
+- Measured 136 local numeric layout placements across two fonts; variable fractional precision still moved right-aligned tabular figures.
+- [Batch manifest](Manifests/2026-12-11-448.json) · [Local validation queue](Research-Queue/2026-12-11-448.json)

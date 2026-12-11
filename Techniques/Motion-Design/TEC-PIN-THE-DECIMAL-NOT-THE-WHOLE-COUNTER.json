@@ -1,0 +1,552 @@
+{
+  "id": "TEC-PIN-THE-DECIMAL-NOT-THE-WHOLE-COUNTER",
+  "recordType": "technique",
+  "title": "Pin the decimal register when animated values change width",
+  "summary": "Tabular glyphs can stabilise equal-count numbers, but formatting changes can still move a decimal or collide with the reserve for a unit. Treat the separator as a designed anchor when decimal precision varies.",
+  "categories": [
+    "motion-design",
+    "typography",
+    "data graphics"
+  ],
+  "dimensions": [
+    "tabular-figures",
+    "decimal-register",
+    "locale-formatting"
+  ],
+  "knowledge": {
+    "layout": [
+      "Format the true value first to a verified locale and unit; explicitly decide fixed or varying fractional precision, group separators and minus sign policy.",
+      "With a fixed fractional digit count and a verified tabular font, a right-aligned lane may already anchor the decimal. Still budget for sign, digit-count carries, separators and worst-case occupied width.",
+      "With variable fractional precision or changing suffix, anchor at a fixed decimal separator and reserve independent pre-decimal and post-decimal lanes, or use a locale-aware rendered equivalent that preserves text semantics.",
+      "When using separate positioned visual segments, expose the unbroken complete value in accessible output. Test actual shaping near punctuation and fallback; splitting can break kerning or direction-sensitive shaping, so do not simply split arbitrary localized strings.",
+      "Animate the design transition without introducing transient values that were never observed when the graphic depicts a real data event."
+    ],
+    "failureSignals": [
+      "The decimal slides even though the number's right edge is fixed.",
+      "9.99 to 10.00 overflows a width budget even though the decimal stayed anchored.",
+      "A grouping space or unit carries into a differently shaped layout after localization.",
+      "Digits look stable but the meaning changes because a token, negative sign or separator was cut off."
+    ],
+    "measuredFixture": {
+      "engine": {
+        "pillow": "13.0.0",
+        "raqm": "0.11.0",
+        "harfbuzz": "14.5.0",
+        "freetype": "2.14.3",
+        "sizePx": 34
+      },
+      "method": "Measured advances in a locally rendered original Latin-digit raster, toggling pnum/tnum and disabling kerning. Right-align whole label to x=400 and calculate separator position as the label start plus advance of pre-separator text. In a separate split layout the separator’s nominal origin is fixed at x=650. These are advance-based locations, not visible ink bounds.",
+      "placements": 136,
+      "rasterOutputs": 1,
+      "rows": [
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "pnum",
+          "group": "decimalFixed",
+          "separatorDriftPx": 10.063,
+          "examples": [
+            [
+              "8.08",
+              69.031,
+              351
+            ],
+            [
+              "1.11",
+              54.109,
+              360.891
+            ],
+            [
+              "9.99",
+              67.469,
+              351.984
+            ],
+            [
+              "10.00",
+              83.688,
+              351.172
+            ],
+            [
+              "-1.11",
+              65.062,
+              360.891
+            ],
+            [
+              "88.88",
+              89.234,
+              350.828
+            ]
+          ]
+        },
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "pnum",
+          "group": "groupFixed",
+          "separatorDriftPx": 9.719,
+          "examples": [
+            [
+              "888,11",
+              99.203,
+              360.891
+            ],
+            [
+              "1 111,11",
+              104.75,
+              360.891
+            ],
+            [
+              "9 999,89",
+              132.047,
+              351.406
+            ],
+            [
+              "10 000,00",
+              148.906,
+              351.172
+            ],
+            [
+              "-1 111,11",
+              115.703,
+              360.891
+            ]
+          ]
+        },
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "pnum",
+          "group": "decimalVariable",
+          "separatorDriftPx": 44.579,
+          "examples": [
+            [
+              "9.1",
+              43.562,
+              375.891
+            ],
+            [
+              "9.11",
+              58.562,
+              360.891
+            ],
+            [
+              "9.111",
+              73.562,
+              345.891
+            ],
+            [
+              "10.0",
+              63.828,
+              371.031
+            ],
+            [
+              "10.11",
+              73.969,
+              360.891
+            ],
+            [
+              "10.000",
+              103.547,
+              331.312
+            ]
+          ]
+        },
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "tnum",
+          "group": "decimalFixed",
+          "separatorDriftPx": 0,
+          "examples": [
+            [
+              "8.08",
+              67.469,
+              351.984
+            ],
+            [
+              "1.11",
+              67.469,
+              351.984
+            ],
+            [
+              "9.99",
+              67.469,
+              351.984
+            ],
+            [
+              "10.00",
+              86.922,
+              351.984
+            ],
+            [
+              "-1.11",
+              78.422,
+              351.984
+            ],
+            [
+              "88.88",
+              86.922,
+              351.984
+            ]
+          ]
+        },
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "tnum",
+          "group": "groupFixed",
+          "separatorDriftPx": 0,
+          "examples": [
+            [
+              "888,11",
+              106.375,
+              351.984
+            ],
+            [
+              "1 111,11",
+              131.469,
+              351.984
+            ],
+            [
+              "9 999,89",
+              131.469,
+              351.984
+            ],
+            [
+              "10 000,00",
+              150.922,
+              351.984
+            ],
+            [
+              "-1 111,11",
+              142.422,
+              351.984
+            ]
+          ]
+        },
+        {
+          "face": "Noto Sans Regular",
+          "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d",
+          "feature": "tnum",
+          "group": "decimalVariable",
+          "separatorDriftPx": 38.907,
+          "examples": [
+            [
+              "9.1",
+              48.016,
+              371.438
+            ],
+            [
+              "9.11",
+              67.469,
+              351.984
+            ],
+            [
+              "9.111",
+              86.922,
+              332.531
+            ],
+            [
+              "10.0",
+              67.469,
+              371.438
+            ],
+            [
+              "10.11",
+              86.922,
+              351.984
+            ],
+            [
+              "10.000",
+              106.375,
+              332.531
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "pnum",
+          "group": "decimalFixed",
+          "separatorDriftPx": 11.875,
+          "examples": [
+            [
+              "8.08",
+              67.359,
+              352.078
+            ],
+            [
+              "1.11",
+              49.547,
+              363.953
+            ],
+            [
+              "9.99",
+              67.359,
+              352.078
+            ],
+            [
+              "10.00",
+              80.859,
+              352.078
+            ],
+            [
+              "-1.11",
+              60.484,
+              363.953
+            ],
+            [
+              "88.88",
+              86.797,
+              352.078
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "pnum",
+          "group": "groupFixed",
+          "separatorDriftPx": 11.875,
+          "examples": [
+            [
+              "888,11",
+              93.641,
+              364.672
+            ],
+            [
+              "1 111,11",
+              93.734,
+              364.672
+            ],
+            [
+              "9 999,89",
+              129.359,
+              352.797
+            ],
+            [
+              "10 000,00",
+              142.859,
+              352.797
+            ],
+            [
+              "-1 111,11",
+              104.672,
+              364.672
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "pnum",
+          "group": "decimalVariable",
+          "separatorDriftPx": 44.812,
+          "examples": [
+            [
+              "9.1",
+              41.984,
+              377.453
+            ],
+            [
+              "9.11",
+              55.484,
+              363.953
+            ],
+            [
+              "9.111",
+              68.984,
+              350.453
+            ],
+            [
+              "10.0",
+              61.422,
+              371.516
+            ],
+            [
+              "10.11",
+              68.984,
+              363.953
+            ],
+            [
+              "10.000",
+              100.297,
+              332.641
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "tnum",
+          "group": "decimalFixed",
+          "separatorDriftPx": 0,
+          "examples": [
+            [
+              "8.08",
+              67.359,
+              352.078
+            ],
+            [
+              "1.11",
+              67.359,
+              352.078
+            ],
+            [
+              "9.99",
+              67.359,
+              352.078
+            ],
+            [
+              "10.00",
+              86.797,
+              352.078
+            ],
+            [
+              "-1.11",
+              78.297,
+              352.078
+            ],
+            [
+              "88.88",
+              86.797,
+              352.078
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "tnum",
+          "group": "groupFixed",
+          "separatorDriftPx": 0,
+          "examples": [
+            [
+              "888,11",
+              105.516,
+              352.797
+            ],
+            [
+              "1 111,11",
+              129.359,
+              352.797
+            ],
+            [
+              "9 999,89",
+              129.359,
+              352.797
+            ],
+            [
+              "10 000,00",
+              148.797,
+              352.797
+            ],
+            [
+              "-1 111,11",
+              140.297,
+              352.797
+            ]
+          ]
+        },
+        {
+          "face": "Open Sans Regular",
+          "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee",
+          "feature": "tnum",
+          "group": "decimalVariable",
+          "separatorDriftPx": 38.875,
+          "examples": [
+            [
+              "9.1",
+              47.922,
+              371.516
+            ],
+            [
+              "9.11",
+              67.359,
+              352.078
+            ],
+            [
+              "9.111",
+              86.797,
+              332.641
+            ],
+            [
+              "10.0",
+              67.359,
+              371.516
+            ],
+            [
+              "10.11",
+              86.797,
+              352.078
+            ],
+            [
+              "10.000",
+              106.234,
+              332.641
+            ]
+          ]
+        }
+      ]
+    },
+    "acceptance": "Actual data, separator, unit and sign remain legible across longest field, carry and narrowest delivery; if movement is used, it signals meaningful change rather than typesetting jitter."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-fonts-3/#font-variant-numeric-prop",
+      "accessed": "2026-12-11",
+      "medium": "W3C CSS Fonts level 3 Recommendation",
+      "notes": "Defines proportional and tabular numeric spacing and use when the font supports the features."
+    },
+    {
+      "id": "S2",
+      "url": "https://typography.com/fonts/digital-type-capsule/how-to-use",
+      "accessed": "2026-12-11",
+      "medium": "foundry feature documentation",
+      "notes": "Distinguishes figure styles from tabular columns; not the source of the measured test fonts."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "CSS Fonts distinguishes numeric spacing choices that activate the font's proportional or tabular number features.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "For the fixed two-decimal sample, proportional right-aligned layouts varied about 10.06 px in Noto Sans and 11.88 px in Open Sans; in these fonts both tabular settings showed zero advance-based drift in that control.",
+      "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "With varying precision, right-aligned tabular presets still moved about 38.91 px and 38.88 px in the two tested faces; a separately positioned separator retained the chosen nominal origin by construction.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a declared anchor and preflight locale tokens and lane widths before choosing easing for a changing value.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+    "REF-ISTANBUL-NOW-MASTER-CONTROL-SLOT-SYSTEM",
+    "TEC-MULTILINGUAL-TITLE-FIT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "A UI renderer can set font-variant-numeric to tabular-nums for consistent digit widths, then measure the actual typeface and formatter. In an NLE/compositor without OpenType control, align the intended separator in layout and reconfirm with actual rendered output and source-data QA.",
+  "limitations": [
+    "Two installed Latin typefaces and one authored raster/advance test. No NLE, browser final layout, audience test, non-Latin shaping or universal grouping/decimal convention claimed. No typeface or raster redistributed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

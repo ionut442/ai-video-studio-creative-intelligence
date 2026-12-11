@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-448",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-PIN-THE-DECIMAL-NOT-THE-WHOLE-COUNTER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PIN-THE-DECIMAL-NOT-THE-WHOLE-COUNTER.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-448.json",
+  "schema": "Schemas/record.schema.json"
+}

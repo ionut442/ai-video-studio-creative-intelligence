@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-448",
+  "queue": [
+    {
+      "id": "Q-20261211-448-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PIN-THE-DECIMAL-NOT-THE-WHOLE-COUNTER"
+      ],
+      "reason": "Verify adopted locale, actual app output and responsive export of a real animated metric with fixed and changing precision, signs, carry and unit changes.",
+      "completionEvidence": "Approved formatting, encoded crops, native text semantics and stable decimal/readability review."
+    }
+  ]
+}
