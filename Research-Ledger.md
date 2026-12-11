@@ -2597,3 +2597,9 @@
 - Added 2 candidates and improved 1. Library total: 757 unique records.
 - Compared firsthand accounts of workplace texture and offscreen place cues; expanded the residual-sound method without claiming a listening test.
 - [Batch manifest](Manifests/2026-12-11-430.json) · [Local validation queue](Research-Queue/2026-12-11-430.json)
+
+## CI-20261211-431 · 2026-12-11 · Keep expressive music cards separate from readable text access
+
+- Added 2 candidates and improved 0. Library total: 759 unique records.
+- Compared the documented original cue-card performance and 2022 contributed redesign; no lyrics or playback assertions added.
+- [Batch manifest](Manifests/2026-12-11-431.json) · [Local validation queue](Research-Queue/2026-12-11-431.json)

@@ -1,0 +1,79 @@
+{
+  "id": "TEC-LYRIC-CARD-CONTRACT-SEPARATE-ACCENT-AND-ACCESS",
+  "recordType": "technique",
+  "title": "Separate selective lyric-card emphasis from full text access",
+  "summary": "Author show text as curated, musically sensitive prompts while preserving a distinct accurate, rights-cleared transcript and readable support layer.",
+  "categories": [
+    "typography",
+    "motion design",
+    "music video"
+  ],
+  "dimensions": [
+    "information hierarchy",
+    "repeated cue-slot design",
+    "caption independence"
+  ],
+  "knowledge": {
+    "contract": "Assign each visual card one job: rhythm punctuation, phrase anchoring, visual metaphor or essential text. Choose whether it must read at 1× in silence. Store cue ID, legal origin and translation status, duration, stable read region and motion flexibility. Keep unavoidable information out of cards designed to fall away before being read. Where authorized, deliver actual approved lyrics as a separate transcript or subtitle track; never supply copyrighted text without authorization.",
+    "multiArtist": "Share approved cue boundaries, safe-region rule and required still read. Allow contributors to choose surface, font, layout and transition so long as transition footprint and timing satisfy the slot. A performance toss, a recut and a clean card replace the same role only if they sustain its target meaning.",
+    "acceptance": "Use three versions of the same original short sample: full neutral read, selective show text alone, and layered show text with an independent support track. Use muted and sound-on review; ask for what the headline stressed and what the speaker literally said."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/20193",
+      "accessed": "2026-12-11",
+      "medium": "film catalogue describing the original selective words",
+      "notes": "Selective cards are not a transcript."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bobdylan.com/news/bob-dylans-first-60-years-as-a-columbia-recording-artist-celebrated/",
+      "accessed": "2026-12-11",
+      "medium": "official announcement of contributed reinterpretation",
+      "notes": "Common card motif with heterogeneous execution."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.adobe.com/creativecloud/video/discover/how-to-make-a-lyric-video.html",
+      "accessed": "2026-12-11",
+      "medium": "software maker's editorial primer",
+      "notes": "Defines lyric presentation as music, words and designed imagery; no software behavior tested."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clip can keep timing of graphic events while letting creators vary typographic treatment; it cannot treat optional accents as a reliable transcript.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check exact words independently from felt emphasis; each has a different failure mode.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT",
+    "STY-PHRASE-RESPONSIVE-TYPE",
+    "TEC-CAPTION-SEMANTIC-GROUPING"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use your own 20-second script and original recorded voice or music. Confirm candidate designed card holds at the smallest placement, then re-run with large caption settings. Keep stems and cue file if a future placement has different language or audio conditions.",
+  "limitations": [
+    "No universal card dwell minimum; use representative languages, crops and unprompted readback.",
+    "This is not advice on acquiring or reusing rights-restricted lyrics."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

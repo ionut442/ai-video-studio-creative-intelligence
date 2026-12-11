@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-431",
+  "queue": [
+    {
+      "id": "Q-20261211-431-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT"
+      ],
+      "reason": "Compare authorized editions for tempo and actual card holds, recording which track and new/old pictures are examined.",
+      "completionEvidence": "Observed timed samples with no lyrics reproduced."
+    },
+    {
+      "id": "Q-20261211-431-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LYRIC-CARD-CONTRACT-SEPARATE-ACCENT-AND-ACCESS"
+      ],
+      "reason": "Build a rights-owned short and measure cue dwell, muted comprehension and layered access.",
+      "completionEvidence": "Show-text cues, separate text version and independent readback."
+    }
+  ]
+}

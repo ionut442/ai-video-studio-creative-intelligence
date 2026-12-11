@@ -1,0 +1,78 @@
+{
+  "id": "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT",
+  "recordType": "reference",
+  "title": "Subterranean Homesick Blues: the card remains a role across two decades of treatments",
+  "summary": "The original Pennebaker opening shows selected handwritten cue cards, while the artist’s 2022 project invited many contributors to reinterpret the card slot as a collage.",
+  "categories": [
+    "typography",
+    "motion design",
+    "music film"
+  ],
+  "dimensions": [
+    "selected words",
+    "analog performance",
+    "modular typography"
+  ],
+  "knowledge": {
+    "documentedPractice": "AFI records selected words/phrases presented on physical cue cards and dropped by Dylan; Criterion relays Pennebaker’s account of the format’s origin. The 2022 artist-site announcement credits Intro and Josh Cheuse, and many visual contributors interpreting the same card motif through different visual forms. It describes the original cards as selective, playful and intentionally not a verbatim transcription.",
+    "transfer": "Treat a card as a storytelling unit with stable timing duties, not required identical aesthetics. Choose a semantic job for each card: recognition, counterpoint or repetition. Leave intentional omissions and wordplay out of the separate accessibility transcript."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/20193",
+      "accessed": "2026-12-11",
+      "medium": "film institute’s original film catalogue",
+      "notes": "Opening text-card device and release history."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.criterion.com/current/posts/4078-d-a-pennebaker-on-getting-to-know-bob-dylan",
+      "accessed": "2026-12-11",
+      "medium": "publishing partner’s firsthand interview synopsis",
+      "notes": "Pennebaker discussion of the origin and framing of the cue-card idea; no clip played."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bobdylan.com/news/bob-dylans-first-60-years-as-a-columbia-recording-artist-celebrated/",
+      "accessed": "2026-12-11",
+      "medium": "artist’s official announcement and credits",
+      "notes": "2022 reinterpreted collage and original staged cue-card distinction. No text or imagery copied."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The original selected phrases were presented physically; the later project reused the organizing cue-card metaphor while assigning designs to different contributors.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A shared card slot can carry an ensemble of designs as long as timing and access duties remain explicit.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-LYRIC-CARD-CONTRACT-SEPARATE-ACCENT-AND-ACCESS",
+    "STY-PHRASE-RESPONSIVE-TYPE",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a licensed or fully original spoken piece. Prepare a physically handled card master and a stylized sequence with the same cue positions, changing only typographic voice. Benchmark desired emphasis separately from exact source text access.",
+  "limitations": [
+    "Musical recordings, cut positions and card words were not inspected via playback in this run.",
+    "No film stills, song lyrics, wordplay examples or rights-restricted artwork reproduced."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
