@@ -1,0 +1,87 @@
+{
+  "id": "TEC-REPLACE-THE-PERFORMANCE-CUE-IN-STATIC-BRAND-FORMATS",
+  "recordType": "technique",
+  "title": "Rethink the performance cue for static brand placements",
+  "summary": "A frame selected from a broadcast ident and a distant information placement may need different evidence of identity. Preserve the recognizable system, but change which element carries it.",
+  "categories": [
+    "motion-design",
+    "broadcast design",
+    "graphic layout"
+  ],
+  "dimensions": [
+    "static-translation",
+    "layout-priority",
+    "recognition-cue"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Choose the moving cue: visible stage mechanism, an edited reveal, the moment a repeated pose reaches maximum clarity, or a recurring line of action.",
+      "Build two static alternatives. Proof A selects the frame where a viewer can reconstruct the action without seeing the lead-in. Proof B re-composes the graphic around the placement’s reading task, replacing action with one static cue plus clearly readable programme or event copy.",
+      "Write down what moved from primary to secondary. If the ident expresses personality but the static piece must identify a programme, give the title separate ground and reserve a quieter place for the channel signature.",
+      "Check at intended stand-off/physical size and as a thumbnail; compare body legibility, content-title recognition and source-brand recognition separately."
+    ],
+    "failureModes": [
+      "Selecting the most energetic frame preserves storytelling but obscures title or crops a crucial expression.",
+      "Centering every token pushes the title, faces and channel mark into one fight.",
+      "Treating a motion package's static proofs as captured frames when they were separate compositions."
+    ],
+    "acceptance": "Without the motion context or audio, a reviewer identifies who/what the piece is for and recognizes the intended consistency cue; it need not be the same cue in each placement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://player.vimeo.com/video/184954035",
+      "accessed": "2026-12-11",
+      "medium": "sampled muted video frames from the Hero Ident embed",
+      "notes": "Entered from the maker's Project Profile. Discrete visually inspected frames only, one paused manually; frame timestamps, continuous playback, editorial order and sound not verified."
+    },
+    {
+      "id": "S2",
+      "url": "https://images.squarespace-cdn.com/content/v1/69fbe039ec41491ea33d5460/fc143b26-0531-4370-91c0-59252d3bb455/Screenshot+2026-05-20+at+2.31.03%E2%80%AFPM.png?format=500w",
+      "accessed": "2026-12-11",
+      "medium": "creator portfolio production still, directly inspected",
+      "notes": "Full-body posed dancer against pink paper, neutral floor, visible dark outer set edge on image right and channel mark nearby."
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/69fbe039ec41491ea33d5460/67e9bb71-6cbf-44d5-a91f-58c68e85c55f/tvnz2+brand+billboard?format=500w",
+      "accessed": "2026-12-11",
+      "medium": "creator portfolio billboard photograph, directly inspected",
+      "notes": "Roadside sign as photographed; title left, programme faces toward center, channel branding toward right. No exposure distance measured."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In the sampled portfolio, the dancer still retains scenic construction and the billboard gives clear independent space to programme and channel communication.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a composed alternative alongside a frame choice instead of assuming visual energy transfers by cropping.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+    "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION",
+    "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Use owned original visuals only. Compare a static ident frame and a recomposed billboard or programme card with the same intended brand, maintaining target minimum reading sizes and deliverable language.",
+  "limitations": [
+    "Visual proof-of-concept only. No motion rhythm, sound, physical media dimensions, campaign effectiveness or completed original layout comparison."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

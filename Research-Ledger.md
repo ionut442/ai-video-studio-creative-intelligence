@@ -2681,3 +2681,9 @@
 - Added 1 candidate and improved 1. Library total: 775 unique records.
 - Decoded 960 original H.264 frames across ten exports; early-card luma error depended on the preceding edit, and forced refresh did not reliably help.
 - [Batch manifest](Manifests/2026-12-11-444.json) · [Local validation queue](Research-Queue/2026-12-11-444.json)
+
+## CI-20261211-445 · 2026-12-11 · Compare an ident frame with composed static programme artwork
+
+- Added 1 candidate and improved 1. Library total: 776 unique records.
+- Inspected two published still formats and discrete muted hero frames, then added a reusable static-versus-motion layout test.
+- [Batch manifest](Manifests/2026-12-11-445.json) · [Local validation queue](Research-Queue/2026-12-11-445.json)

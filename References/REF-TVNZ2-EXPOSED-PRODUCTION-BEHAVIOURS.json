@@ -18,7 +18,9 @@
     "caseCredit": "Drew Pollock names his on-set creative direction/editing role and work with New Zealand Dance Company and Franklin Rd Studios.",
     "documentedSystem": "Polished staging shows its own construction through elements such as visible lights or cameras. Choreography, camerawork, sounds and wardrobe vary; production self-awareness stays as the rule.",
     "handoff": "Define one visible production verb and one resting composition. In moving forms the audience can witness the action; in print or static format show its result or the cue that implies it.",
-    "contrast": "Curated performance mechanics are expressive slots; in an information-first system such as API Events, the stable element is who or what can be read in the available slot."
+    "contrast": "Curated performance mechanics are expressive slots; in an information-first system such as API Events, the stable element is who or what can be read in the available slot.",
+    "inspectedContrast": "In the hero embed, one tilted performance close-up includes two conspicuous rectangular fixtures. A separately published dancer still widens to show floor and the paper edge, with the brand close to the right side. The billboard photo swaps the visible set behavior for explicit programme identification, using a distinct picture/title/brand layout. It is not a still extraction from the ident.",
+    "formatImplication": "Exposed production is a possible scenic identity cue. It does not have to appear literally in every endpoint. Where the destination is informational or seen briefly, dedicate the largest high-contrast field to recognition and make the brand cue compact."
   },
   "sources": [
     {
@@ -27,6 +29,27 @@
       "accessed": "2026-12-11",
       "medium": "credited creative director and editor case study",
       "notes": "Project notes, collaborator credits and text describing deliberately visible production for on-air and other brand deliverables."
+    },
+    {
+      "id": "S2",
+      "url": "https://player.vimeo.com/video/184954035",
+      "accessed": "2026-12-11",
+      "medium": "sampled muted video frames from the Hero Ident embed",
+      "notes": "Entered from the maker's Project Profile. Discrete visually inspected frames only, one paused manually; frame timestamps, continuous playback, editorial order and sound not verified."
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/69fbe039ec41491ea33d5460/fc143b26-0531-4370-91c0-59252d3bb455/Screenshot+2026-05-20+at+2.31.03%E2%80%AFPM.png?format=500w",
+      "accessed": "2026-12-11",
+      "medium": "creator portfolio production still, directly inspected",
+      "notes": "Full-body posed dancer against pink paper, neutral floor, visible dark outer set edge on image right and channel mark nearby."
+    },
+    {
+      "id": "S4",
+      "url": "https://images.squarespace-cdn.com/content/v1/69fbe039ec41491ea33d5460/67e9bb71-6cbf-44d5-a91f-58c68e85c55f/tvnz2+brand+billboard?format=500w",
+      "accessed": "2026-12-11",
+      "medium": "creator portfolio billboard photograph, directly inspected",
+      "notes": "Roadside sign as photographed; title left, programme faces toward center, channel branding toward right. No exposure distance measured."
     }
   ],
   "observations": [
@@ -43,21 +66,37 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One sampled muted hero-ident image sets the performer at a pronounced diagonal with rectangular lit fixtures occupying part of the frame. Elsewhere in the sampled embed, a warm red portrait has no equally prominent fixtures in its visible field.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The production still uses a full figure on pink with an exposed set edge and a channel mark on the right, whereas the billboard photograph presents a programme title to the left of the faces with the channel signature farther right.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION",
     "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
-    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES"
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES",
+    "TEC-REPLACE-THE-PERFORMANCE-CUE-IN-STATIC-BRAND-FORMATS"
   ],
   "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
   "implementation": "Produce two original idents with the same visible production rule but different casts or pacing. Export a deliberately composed still for each and compare what reads without sound, then restore the required brand information.",
   "limitations": [
-    "Case-study prose only. Linked images and embedded media are discovery locators; no visual comparison, playback, sonic analysis or audience recall measurement is asserted."
+    "Maker prose, two published still formats and discrete visual samples from one muted embed only. No timing, editorial causality, uninterrupted viewing, audio evidence or audience recall measurement is asserted. The display is not a colour calibration reference."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

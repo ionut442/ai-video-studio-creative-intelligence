@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-445",
+  "queue": [
+    {
+      "id": "Q-20261211-445-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS"
+      ],
+      "reason": "Review any available authorized full release with audio and log visible timecodes. Do not equate the separate billboard composition with a timecoded frame.",
+      "completionEvidence": "Player edition, true audio/visual locators and scope of uninterrupted playback."
+    },
+    {
+      "id": "Q-20261211-445-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REPLACE-THE-PERFORMANCE-CUE-IN-STATIC-BRAND-FORMATS"
+      ],
+      "reason": "Produce original moving and static variants; review recognition at phone and distance scales.",
+      "completionEvidence": "Frame-based still, authored layout and separately recorded recognition outcomes."
+    }
+  ]
+}
