@@ -2603,3 +2603,9 @@
 - Added 2 candidates and improved 0. Library total: 759 unique records.
 - Compared the documented original cue-card performance and 2022 contributed redesign; no lyrics or playback assertions added.
 - [Batch manifest](Manifests/2026-12-11-431.json) · [Local validation queue](Research-Queue/2026-12-11-431.json)
+
+## CI-20261211-432 · 2026-12-11 · Clarify release and treatment dates for the cue-card lineage
+
+- Added 0 candidates and improved 1. Library total: 759 unique records.
+- Separated the 1965 filmed performance, 1967 documentary release and 2022 new collage in the reference metadata.
+- [Batch manifest](Manifests/2026-12-11-432.json) · [Local validation queue](Research-Queue/2026-12-11-432.json)

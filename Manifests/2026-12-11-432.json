@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-432",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT",
+      "type": "reference",
+      "path": "References/REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT"
+  ],
+  "queue": "Research-Queue/2026-12-11-432.json",
+  "schema": "Schemas/record.schema.json"
+}

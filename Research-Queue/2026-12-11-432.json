@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-432",
+  "queue": [
+    {
+      "id": "Q-20261211-432-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SUBTERRANEAN-CUE-CARDS-SAME-ROLE-VARIABLE-TREATMENT"
+      ],
+      "reason": "Verify 1965 filming material, documentary release and 2022 collage as different source locators before comparing timing.",
+      "completionEvidence": "Identified edition, directly viewed excerpts and no song text redistributed."
+    }
+  ]
+}
