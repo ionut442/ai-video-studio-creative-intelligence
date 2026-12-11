@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-419",
+  "queue": [
+    {
+      "id": "Q-20261211-419-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE",
+        "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+        "TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT"
+      ],
+      "reason": "Check one original vertical title plus a separate approved subtitle in at least one target renderer, including numeral groups and orientation changes.",
+      "completionEvidence": "Pixel comparison, source copy, pass/fail for fallback and fluent Japanese readback."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-419",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "resource": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE",
+      "type": "reference",
+      "path": "References/REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+      "type": "resource",
+      "path": "Resources/RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-419.json",
+  "schema": "Schemas/record.schema.json"
+}

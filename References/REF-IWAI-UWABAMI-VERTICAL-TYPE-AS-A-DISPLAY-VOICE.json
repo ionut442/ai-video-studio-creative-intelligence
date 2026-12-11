@@ -1,0 +1,76 @@
+{
+  "id": "REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE",
+  "recordType": "reference",
+  "title": "Uwabami: vertical typography can be a specific display voice",
+  "summary": "Hisashi Iwai’s documented vertical-only design uses contextual forms and neighboring strokes that can overlap; that intentional texture is not a suitable default for required information.",
+  "categories": [
+    "typography",
+    "art direction",
+    "Japanese script"
+  ],
+  "dimensions": [
+    "vertical-only spatial flow",
+    "historical glyphs",
+    "expressive display"
+  ],
+  "knowledge": {
+    "documentedPractice": "The awarded design entry describes Hentaigana, proportional vertical measures, character shapes that can overlap, contextual substitutions and ligatures. The entry warns that much of its historical character repertoire is difficult for many contemporary readers. Keita Takemura’s case for Ishimura+Neichi documents the opposite engineering choice: a Japanese face selected for horizontal digital density, paired with a separate English face and manually balanced by their metrics. These are outcomes with different reading jobs, not arbitrarily interchangeable design preferences.",
+    "transfer": "Select a vertical-native display face only where the visual texture wants it; keep an independently approved version for factual information, supporting subtitles or formatting fallbacks. Avoid presenting a static expressive title as a timed-text accessibility solution."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tdc.org/winner/uwabami/",
+      "accessed": "2026-12-11",
+      "medium": "original designer submission in Type Directors Club archive",
+      "notes": "Vertical-only design description and Hisashi Iwai credit."
+    },
+    {
+      "id": "S2",
+      "url": "https://keitatakemura.com/projects/ishimura-neichi/",
+      "accessed": "2026-12-11",
+      "medium": "original designer case study",
+      "notes": "Horizontal digital working pair and context-specific sizing adjustments; no visuals used."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Uwabami's entry documents intentionally overlapping forms and historical kana in a vertical-only face.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Ishimura+Neichi used a horizontal-focused Japanese face and a separately scaled English partner, not shared proportions by default.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A feature chosen for expressive spatial voice can be a disqualifier for important rapidly read copy.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+    "TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT",
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original visual study, separate a decorative vertical chapter mark, a usable horizontal title, and an independently reviewable subtitle. Specify priority and prove readback before setting a reveal length.",
+  "limitations": [
+    "Written descriptions only; neither font was installed, licensed or rendered in this study.",
+    "No licensing, broad readership, or universal relative font-size parameter is inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

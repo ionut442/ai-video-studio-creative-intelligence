@@ -1,0 +1,72 @@
+{
+  "id": "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+  "recordType": "resource",
+  "title": "Japanese IMSC: verify vertical region and grouped numbers separately",
+  "summary": "Netflix’s Japanese timed-text specifications distinguish vertical column selection, grouped two-digit horizontal insets, stacking longer numeral strings, ruby placement and collision rules.",
+  "categories": [
+    "localization",
+    "subtitles",
+    "delivery"
+  ],
+  "dimensions": [
+    "receiver-specific profile",
+    "text combine",
+    "vertical regions",
+    "accessibility"
+  ],
+  "knowledge": {
+    "scope": "This is a receiver-specific Japanese IMSC guide. Its top-aligned side region, `tbrl` writing mode and semantically grouped two-digit insets are not defaults for other receivers. It describes `tts:textCombine=\"all\"` on the intended half-width two-digit unit, and full-width vertically set longer numbers rather than one arbitrary horizontal span. Horizontal, vertical and ruby positioning require their own platform review.",
+    "implementationCaution": "Keep IMSC/TTML source separate from an editorial motion-graphics overlay. A plain-text sidecar does not encode the same positioning/style hierarchy. Validate schema/profile and render in a target receiver or authorized proxy; neither schema acceptance nor a correct production still proves receiver display."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360034199033-Japanese-IMSC-1-1-Creation-Guide",
+      "accessed": "2026-12-11",
+      "medium": "official receiver authoring guide",
+      "notes": "I.4, I.4.2 and I.5; semantics of placement, number grouping and ruby positions."
+    },
+    {
+      "id": "S2",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide",
+      "accessed": "2026-12-11",
+      "medium": "official receiver requirements",
+      "notes": "Numbers, positioning, forced narratives and the specific delivery profile."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Netflix describes different numeral forms for one, two, and three or more digits in Japanese vertical events; two digits are explicitly handled as a grouped horizontal token.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Vertical positioning is used to avoid obstruction and the receiving profile sets distinct right and left placements.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE",
+    "TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT",
+    "RES-CAPTION-PLACEMENT-SIDECAR-PORTABILITY",
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "As a template test, build one original cue in Japanese with a vetted single digit, two-digit group and long numeral; attach a separately delivered source transcript and a render proof. Check two side positions using a legal destination spec, compare outgoing typography, and flag unroundtrippable style in lossy subtitle paths.",
+  "limitations": [
+    "Current published receiver text consulted; no Netflix delivery, validation or application rendering performed.",
+    "Do not apply receiver-specific counting, positioning, or numeric style to all Japanese media."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

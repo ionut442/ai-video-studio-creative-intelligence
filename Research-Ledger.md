@@ -2525,3 +2525,9 @@
 - Added 3 candidates and improved 0. Library total: 729 unique records.
 - Compared documented one- and two-axis spatial reading treatments and calculated alignment tolerance in fifteen original pinhole cases; source visuals remain unverified.
 - [Batch manifest](Manifests/2026-12-11-418.json) · [Local validation queue](Research-Queue/2026-12-11-418.json)
+
+## CI-20261211-419 · 2026-12-11 · Keep grouped Japanese numerals readable in vertical title and subtitle systems
+
+- Added 3 candidates and improved 0. Library total: 732 unique records.
+- Cross-checked creative vertical type, CSS/Unicode behavior and a receiving IMSC profile; tested raw shaping advances with two installed Japanese fonts.
+- [Batch manifest](Manifests/2026-12-11-419.json) · [Local validation queue](Research-Queue/2026-12-11-419.json)

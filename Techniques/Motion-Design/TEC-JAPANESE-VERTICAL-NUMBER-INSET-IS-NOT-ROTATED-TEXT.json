@@ -1,0 +1,148 @@
+{
+  "id": "TEC-JAPANESE-VERTICAL-NUMBER-INSET-IS-NOT-ROTATED-TEXT",
+  "recordType": "technique",
+  "title": "Compose a vertical Japanese number inset instead of rotating the line",
+  "summary": "Set writing mode, glyph orientation and compact insets separately; keep forced numeric grouping out of the picture-effects layer and proof the actual renderer.",
+  "categories": [
+    "typography",
+    "motion design",
+    "localization"
+  ],
+  "dimensions": [
+    "tate-chu-yoko",
+    "vertical glyphs",
+    "decoded readability"
+  ],
+  "knowledge": {
+    "workflow": "Preserve vertical column order and script while treating a short horizontal numeral group as an atomic layout unit. For HTML/CSS an authored vertical-rl run plus text-combine-upright: all on the checked token is an implementation path, while Japanese IMSC uses receiver-profile attributes. Test punctuation, ruby and Latin segments separately; never rotate a horizontal screenshot and expect script-appropriate glyphs and spacing. When native layout is unavailable, proof a baked graphical title plus an editable timed-text/accessible layer without guessing width or orienting longer numbers as insets.",
+    "measuredFixture": {
+      "purpose": "Negative control: raw vertical shaping is not equivalent to explicit horizontal token grouping.",
+      "params": "Pillow RAQM at 56 pixels, Japanese faces of installed Noto Sans and Serif CJK Regular TTCs, per-direction advance only.",
+      "data": {
+        "Sans": {
+          "JP_face_index": 0,
+          "raw_shape_advance_px": {
+            "12": {
+              "ltr": 62.156,
+              "ttb": 112
+            },
+            "123": {
+              "ltr": 93.234,
+              "ttb": 168
+            },
+            "１２": {
+              "ltr": 112,
+              "ttb": 112
+            },
+            "１２３": {
+              "ltr": 168,
+              "ttb": 168
+            },
+            "「12話」": {
+              "ltr": 230.156,
+              "ttb": 280
+            },
+            "［１２３］": {
+              "ltr": 280,
+              "ttb": 280
+            }
+          },
+          "idealized_group_slots_px": {
+            "author_2digit_unit": 56,
+            "3_fullwidth_unit": 168
+          }
+        },
+        "Serif": {
+          "JP_face_index": 0,
+          "raw_shape_advance_px": {
+            "12": {
+              "ltr": 57.625,
+              "ttb": 112
+            },
+            "123": {
+              "ltr": 88.812,
+              "ttb": 168
+            },
+            "１２": {
+              "ltr": 112,
+              "ttb": 112
+            },
+            "１２３": {
+              "ltr": 168,
+              "ttb": 168
+            },
+            "「12話」": {
+              "ltr": 225.625,
+              "ttb": 280
+            },
+            "［１２３］": {
+              "ltr": 280,
+              "ttb": 280
+            }
+          },
+          "idealized_group_slots_px": {
+            "author_2digit_unit": 56,
+            "3_fullwidth_unit": 168
+          }
+        }
+      },
+      "limits": "56 and 168 px are an illustrative em-cell model, not measured IMSC or CSS element boxes. No target renderer was exercised."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-writing-modes-4/",
+      "accessed": "2026-12-11",
+      "medium": "W3C CSS Writing Modes Level 4",
+      "notes": "Horizontal-in-vertical composition; not a specific player's rendering proof."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.unicode.org/reports/tr50/",
+      "accessed": "2026-12-11",
+      "medium": "Unicode UAX #50",
+      "notes": "Default orientation and vertical glyph behavior."
+    },
+    {
+      "id": "S3",
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360034199033-Japanese-IMSC-1-1-Creation-Guide",
+      "accessed": "2026-12-11",
+      "medium": "official receiver implementation guide",
+      "notes": "Specific Japanese subtitle region and tatechu-yoko at one receiver."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "CSS and IMSC can represent grouped horizontal text in otherwise vertical layout, with overlapping but distinct controls.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In two local Japanese Noto faces, ungrouped '12' advanced 112 px vertically at 56 px size, while its raw horizontal advance was 62.156 px in sans and 57.625 px in serif; an illustrated one-cell width of 56 px would need adjustment or native combining on both.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-IWAI-UWABAMI-VERTICAL-TYPE-AS-A-DISPLAY-VOICE",
+    "RES-JAPANESE-IMSC-VERTICAL-NUMBER-QA",
+    "TEC-JAPANESE-CARD-LINEBREAK-AND-RUBY",
+    "TEC-ISOLATE-MIXED-DIRECTION-CAPTION-FIELDS-AS-GROUPS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Treat a vertical line as a composited group for motion. Render a control with raw TTb numerals versus one properly grouped token and a style-guide-approved longer stack, then independently check native reader recall and sidecar behavior at smallest expected output.",
+  "limitations": [
+    "Pillow measurements are advance lengths, not ink containment, legibility, or native grouping geometry.",
+    "Target CSS, TTML, styled sidecar, platform ingest and visual native-review are unverified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
