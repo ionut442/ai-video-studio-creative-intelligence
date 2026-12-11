@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-423",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES",
+      "type": "reference",
+      "path": "References/REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PREFLIGHT-PHYSICAL-PUPPET-ACTION-BEFORE-LOCKING-CUES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PREFLIGHT-PHYSICAL-PUPPET-ACTION-BEFORE-LOCKING-CUES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+      "type": "reference",
+      "path": "References/REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE"
+  ],
+  "queue": "Research-Queue/2026-12-11-423.json",
+  "schema": "Schemas/record.schema.json"
+}

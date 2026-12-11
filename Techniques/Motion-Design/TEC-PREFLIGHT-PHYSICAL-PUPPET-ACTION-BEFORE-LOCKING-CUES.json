@@ -1,0 +1,85 @@
+{
+  "id": "TEC-PREFLIGHT-PHYSICAL-PUPPET-ACTION-BEFORE-LOCKING-CUES",
+  "recordType": "technique",
+  "title": "Preflight the puppet’s expressive action before locking a timed cue",
+  "summary": "In a frame-by-frame or under-camera workflow, verify what a puppet can visibly express at contact, settle and hold before making expensive capture depend on a fixed cue schedule.",
+  "categories": [
+    "motion design",
+    "animation",
+    "production workflow"
+  ],
+  "dimensions": [
+    "physical pose envelope",
+    "gesture redundancy",
+    "cue dependency"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Start with a single story action or emotion and reason for its cue: contact, look, turn, held hesitation or sound arrival. Write start, prominence and settle separately; use an event ID and editable frame targets.",
+      "Build a temporary simple rig. Test the actual hinge range and danger of losing a limb edge or orientation during a scheduled move, as opposed to previewing a drawn pose that the unit cannot perform.",
+      "Decide whether eyes are required or torso/arm geometry can carry the expression. Create a compensating gesture or alternate puppet pose if the mechanism fails, rather than relying on a resolving camera move to hide the lost beat.",
+      "Use separate actor, foreground depth and background plates if they can evolve independently. Shoot the whole transition before the final layer: make sure the insert or exposed hinge is not visible at the cue or under the intended backlight.",
+      "Lock only necessary accents; keep breathing spaces and optional movement free. Treat tempo, source track, live accompaniment and delivery version as separate fields."
+    ],
+    "acceptance": "The scripted pose can be physically or procedurally reached, silhouette reads at its cue, the intended emotional change survives sound-off, and the same contact aligns when the guide is restored. If timing is revised, recreate logs rather than resampling the finished master by default."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/scissors-make-films-lotte-reiniger-creating-her-magical-animations",
+      "accessed": "2026-12-11",
+      "medium": "firsthand historic craft essay",
+      "notes": "Prepared timing, photographed cutouts and concealed articulation."
+    },
+    {
+      "id": "S2",
+      "url": "https://bfidatadigipres.github.io/silent%20cinema/2026/08/23/adventures-of-prince-achmed/",
+      "accessed": "2026-12-11",
+      "medium": "primary recollection issued through BFI programme",
+      "notes": "Film-specific music-first preparation and variant score history."
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.nfb.ca/blog/2014/01/06/uri-and-michelle-kranot-hollow-land/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand maker interviews via producing institution",
+      "notes": "Clay range-of-movement failures and deliberate reliance on body gesture."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Proof the intersection of practical joint limits and narrative pose timing before capture, not just each individually.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A gesture can substitute for eye behavior if viewers still read it with the score muted, a test that cannot be inferred from the shape of the rig.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES",
+    "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+    "TEC-SILHOUETTE-POSE-NEGATIVE-SPACE-FIRST",
+    "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a rights-cleared five-second action with three puppet states and a short authored cue. Record intentionally failed narrow-angle and revised gesture versions. Guide samples should remain separate from image; collect rough frame sheet and small-screen muted read before final capture.",
+  "limitations": [
+    "No new puppet build, audience trial or actual sound synchronization measured.",
+    "Use safe materials and ordinary desktop lighting; historical analog techniques are evidence, not step-by-step fabrication advice."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

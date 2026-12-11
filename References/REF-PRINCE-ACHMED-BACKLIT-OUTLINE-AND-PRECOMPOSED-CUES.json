@@ -1,0 +1,84 @@
+{
+  "id": "REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES",
+  "recordType": "reference",
+  "title": "Prince Achmed: backlighting hides articulation, while music sets timing constraints",
+  "summary": "Lotte Reiniger explains how her articulated silhouettes were staged against translucent layers and how predetermined musical beats could inform the animation plan.",
+  "categories": [
+    "animation",
+    "sound",
+    "motion design"
+  ],
+  "dimensions": [
+    "articulation concealment",
+    "tone-separated plates",
+    "music-first blocking"
+  ],
+  "knowledge": {
+    "documentedPractice": "Reiniger’s 1936 account describes separately articulated silhouettes, scissors-cut transparent backgrounds, underlighting to suppress visible hinge details, and an overhead frame-by-frame camera. A separate Prince Achmed recollection names Carl Koch, Walter Ruttmann, Berthold Bartosch, Alexander Kardan, Walter Türck and composer Wolfgang Zeller, and describes planning some passages to synchronize with eventual orchestral accompaniment. The BFI notes also distinguish the later Freddie Phillips replacement music from the original Zeller collaboration.",
+    "transfer": "Design the visual readability of hinge joints, silhouette posed motion, and cue synchronization as separate acceptance checks. In a digital substitute, preserve the pose and shading of nonessential rig details without baking a replaceable soundtrack into the image."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/scissors-make-films-lotte-reiniger-creating-her-magical-animations",
+      "accessed": "2026-12-11",
+      "medium": "first-person historical essay by Lotte Reiniger",
+      "notes": "Technique paragraphs on articulation, underlight, sound track measurement and photography."
+    },
+    {
+      "id": "S2",
+      "url": "https://bfidatadigipres.github.io/silent%20cinema/2026/08/23/adventures-of-prince-achmed/",
+      "accessed": "2026-12-11",
+      "medium": "BFI programme with firsthand recollection from 1972",
+      "notes": "Project-specific collaborators, timing with Zeller, and subsequent revival music."
+    },
+    {
+      "id": "S3",
+      "url": "https://harvardfilmarchive.org/programs/the-adventures-of-lotte-reiniger/1",
+      "accessed": "2026-12-11",
+      "medium": "holding/curating archive notes",
+      "notes": "Independent institutional account of handcrafted silhouette animation and camera collaboration; no historical 'first' claim needed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Reiniger describes sub-lighting to suppress hinge visibility and emphasizes planning in relation to measured music or soundtrack before photographing action.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Prince Achmed recollection documents different music in the later revival, making soundtrack provenance necessary before timing comparisons.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Design the visible silhouette and target musical accents before committing a time-consuming frame-by-frame capture.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+    "TEC-PREFLIGHT-PHYSICAL-PUPPET-ACTION-BEFORE-LOCKING-CUES",
+    "TEC-SILHOUETTE-POSE-NEGATIVE-SPACE-FIRST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For a modern original exercise use safe card or digital shapes, not historical materials. Test a representative closed and open gesture before capturing the cue phrase; hide joining detail with shape and value first. Compare a labeled guide track against silence and keep editable cue locations.",
+  "limitations": [
+    "Historical craft descriptions only; no release version, source cels, available copy soundtrack or exact frame-alignment measured.",
+    "Do not conflate companion documentary footage, original music and subsequent scores."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

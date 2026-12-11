@@ -15,7 +15,8 @@
   ],
   "knowledge": {
     "documentedPractice": "In the producing institution's interview, Uri Kranot explains that his guide track went to sound designers Normand Roger and Pierre-Yves Drapeau. Roger proposed keeping the score idea; Kranot credits Roger with orchestration. The interview does not establish that the rough recording itself, all tempos, or exact cue entries survived.",
-    "transfer": "When a guide contains an original musical idea worth protecting, separate compositional authorship and motif approvals from arrangement, recording and mix. Approve an emotional cue function, not a guide-file clone."
+    "transfer": "When a guide contains an original musical idea worth protecting, separate compositional authorship and motif approvals from arrangement, recording and mix. Approve an emotional cue function, not a guide-file clone.",
+    "physicalMovement": "NFB attributes under-camera clay puppets over glass, composited collage backgrounds, and physical limitations around head/arm motion to the filmmakers' account. Michelle Kranot describes choosing body gesture rather than blinking or continuous gaze to communicate emotion. This is separate from Uri's retained musical guide."
   },
   "sources": [
     {
@@ -40,11 +41,20 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Kranots describe timing and spacing over smoothness, practical puppet articulation limits, and building expressive behavior into a gesture-first rather than gaze-first performance.",
+      "sourceIds": [
+        "S1"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY",
-    "REF-WAY-WAY-BACK-TEMP-TO-SCORE"
+    "REF-WAY-WAY-BACK-TEMP-TO-SCORE",
+    "REF-PRINCE-ACHMED-BACKLIT-OUTLINE-AND-PRECOMPOSED-CUES",
+    "TEC-PREFLIGHT-PHYSICAL-PUPPET-ACTION-BEFORE-LOCKING-CUES"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "For an original cue, share separate sketch audio, notation or motif map, desired dramatic landing, and flexible parameters. Compare two orchestrations against unscored and guide versions without assuming every edit needs a downbeat.",
@@ -56,5 +66,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }
