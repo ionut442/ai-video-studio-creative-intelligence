@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-433",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+      "type": "reference",
+      "path": "References/REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW.json",
+      "version": 1
+    },
+    {
+      "id": "REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING",
+      "type": "reference",
+      "path": "References/REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE",
+      "type": "technique",
+      "path": "Techniques/Cinematography/TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-433.json",
+  "schema": "Schemas/record.schema.json"
+}

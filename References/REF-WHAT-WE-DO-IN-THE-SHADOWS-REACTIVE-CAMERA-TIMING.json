@@ -1,0 +1,69 @@
+{
+  "id": "REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING",
+  "recordType": "reference",
+  "title": "What We Do in the Shadows: make the crew discover rather than predict",
+  "summary": "Cinematographer D.J. Stipsen describes directing the operators to react believably as if the action is new on each take.",
+  "categories": [
+    "cinematography",
+    "comedy",
+    "editing"
+  ],
+  "dimensions": [
+    "observer timing",
+    "reactive focus",
+    "fictional crew access"
+  ],
+  "knowledge": {
+    "documentedPractice": "Stipsen says the mock-documentary should feel as if the viewer and crew are finding an event for the first time. His specific account discusses pan/focus shifts and physical pursuit, and separately explains how zoom lenses support the show’s observational movement vocabulary. The exact delay in each shot is not a documented numeric formula.",
+    "transfer": "Pick one plausible stimulus before moving. Let a brief missed moment or a purposeful late reframe show discovery, not arbitrary wobble. Keep the event that must be understood visible long enough; if the operator would not know where to look yet, prefer a wider truthful camera angle or wait for surface evidence before punching in."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tmbroadcast.com/dj-stipsen-behind-cameras/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Take-to-take prevention of anticipatory camera coverage and choice of reactive lens use."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/article/dark-comedy-what-we-do-in-the-shadows/",
+      "accessed": "2026-12-11",
+      "medium": "ASC craft feature with crew interview",
+      "notes": "Television series documentary approach and camera operator context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Stipsen describes wanting pans, focus or physical moves to feel perceptibly reactive even after many takes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A reaction zoom should express the camera character’s decision, not merely track a composition that was known from script.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+    "TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE",
+    "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use consenting participants in a stationary safe setup. Keep the same aspect and actor action; prepare a preemptive punch-in, a reacted reframe and a locked wide. Ask viewers where the camera seemed to look and whether any necessary action was missed.",
+  "limitations": [
+    "No released shots, actual lens zoom duration or viewer behavior measured.",
+    "This is fiction-camera craft, not concealed capture or advice to misrepresent factual events."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

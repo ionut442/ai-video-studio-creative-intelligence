@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-433",
+  "queue": [
+    {
+      "id": "Q-20261211-433-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+        "REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING"
+      ],
+      "reason": "Identify observed reframe or reaction from authorized source excerpts without treating descriptive account as measured timing.",
+      "completionEvidence": "Version, position and exact visual cue, no extracted media."
+    },
+    {
+      "id": "Q-20261211-433-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE"
+      ],
+      "reason": "Test original paired views and camera discovery cue; separately compare source availability in mock-documentary format.",
+      "completionEvidence": "Controlled renders, independent scale readouts and unprompted comprehension."
+    }
+  ]
+}

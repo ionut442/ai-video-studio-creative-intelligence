@@ -1,0 +1,102 @@
+{
+  "id": "TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE",
+  "recordType": "technique",
+  "title": "Choose the camera’s field-of-view change after choosing what it knows",
+  "summary": "Separate what a scene reveals through a fixed-station reframe, what it reveals through moving perspective, and whether the camera operator appears to discover or anticipate it.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "camera access",
+    "scale versus parallax",
+    "reactive timing"
+  ],
+  "knowledge": {
+    "workflow": "Mark start, onset cue and settled view before choosing the zoom shape. Choose optical/digital field-of-view change for same-station emphasis, camera translation for spacing changes, or a cut when both time and perspective should reset. Protect legibility and finish the move if the revealed detail is necessary. In fiction with a crew vantage, let action or sound motivate the cue rather than faking cover from a position the crew could not reach.",
+    "measuredFixture": {
+      "setup": "Ideal pinhole camera; unoccluded near and background features centered on planes z=4 and z=10; initial focal scale 80 arbitrary pixel-units. Compare forward dolly at fixed focal scale with a stationary zoom that matches only near-feature scale.",
+      "result": [
+        {
+          "dollyTravel": 0,
+          "matchedStationaryFocalScale": 80,
+          "nearMagnification": 20,
+          "backgroundAtDolly": 8,
+          "backgroundAtZoom": 8
+        },
+        {
+          "dollyTravel": 1,
+          "matchedStationaryFocalScale": 106.66666666666667,
+          "nearMagnification": 26.666666666666668,
+          "backgroundAtDolly": 8.88888888888889,
+          "backgroundAtZoom": 10.666666666666668
+        },
+        {
+          "dollyTravel": 2,
+          "matchedStationaryFocalScale": 160,
+          "nearMagnification": 40,
+          "backgroundAtDolly": 10,
+          "backgroundAtZoom": 16
+        }
+      ],
+      "limits": "Pure math, no lens optics, optical distortion, stabilization, camera focus, or operator latency tested."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://staging.ascmag.com/articles/flashback-barry-lyndon",
+      "accessed": "2026-12-11",
+      "medium": "primary production interview",
+      "notes": "Purposeful zoom in one film, useful as aesthetic illustration."
+    },
+    {
+      "id": "S2",
+      "url": "https://tmbroadcast.com/dj-stipsen-behind-cameras/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Motivation and timing of reaction approaches."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/mystic-nic-praise-nicolas-roeg",
+      "accessed": "2026-12-11",
+      "medium": "practitioner interview",
+      "notes": "Qualitative differences in zoom and viewpoint translation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Match identical foreground size in two variants and compare depth cues independently of whether the approach feels reactive.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At near scale 40 in the original pinhole model, background scale was 10 under forward translation and 16 under stationary zoom; identical foreground extent did not imply identical deeper framing.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+    "REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING",
+    "TEC-MOCKUMENTARY-CAMERA-ACCESS-CHECK",
+    "TEC-CUT-ATTENTION-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a two-depth tabletop or digital set with an original stimulus. Keep identical settle duration and near marker size while comparing locked field-of-view, translated view and cut. Test a prompt versus delayed move and log what source prompted the frame shift.",
+  "limitations": [
+    "No technique settings for filmed sources implied.",
+    "Viewer interpretation and zoom realism remain untested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

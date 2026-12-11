@@ -1,0 +1,69 @@
+{
+  "id": "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+  "recordType": "reference",
+  "title": "Barry Lyndon: field of view as controlled disclosure, not physical approach",
+  "summary": "The primary production interview documents a custom zoom and selective use; viewpoint-preserving reframe and physically moving photography were independent decisions.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "camera grammar"
+  ],
+  "dimensions": [
+    "optical field of view",
+    "composition",
+    "information disclosure"
+  ],
+  "knowledge": {
+    "documentedPractice": "John Alcott describes use of zoom lenses for selected passages, in addition to genuine tracking work elsewhere. The ASC’s production record identifies a deliberate pullback in the closing river sequence and Ed DiGiulio’s lens work; it does not imply camera travel in every shot that widens. In a separate interview, cinematographer Anthony Dod Mantle comments on the emphatic use of zooms, contrasting it with track perspective. Treat the aesthetic comparison as practitioner interpretation, not as measured camera geometry on this source.",
+    "transfer": "To end on a tableau rather than a new physical viewpoint, design what enters the frame around the anchored subject. Write start and end compositional duties; if geometry or parallax is part of the meaning, use a genuinely translated view instead of deriving the whole move from a crop."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://staging.ascmag.com/articles/flashback-barry-lyndon",
+      "accessed": "2026-12-11",
+      "medium": "ASC production interview with John Alcott and production lens feature",
+      "notes": "Selected zoom use and controlled optical design; anchored close wider compositions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/mystic-nic-praise-nicolas-roeg",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer discussion hosted by BFI",
+      "notes": "Practitioner comparison of zoom and tracking for composition and emphasis."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Production interviews distinguish zoom use and physical tracking, and identify a deliberately slow reframe example.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A narrowing or widening field can disclose social or spatial context while retaining observer location.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WHAT-WE-DO-IN-THE-SHADOWS-REACTIVE-CAMERA-TIMING",
+    "TEC-TEST-OPTICAL-SCALE-AFTER-THE-ACTION-CUE",
+    "TEC-FOCUS-BREATHING-FRAMING-TEST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In a safe stationary original setup, draft a near start and contextual end with stable relative object sizes. Compare a wider optical/digital view against a physically moved camera at the same near-subject endpoint. Do not infer a specific historical lens or motion duration.",
+  "limitations": [
+    "Written production discussion only; no release frame, focal settings, or motion duration measured.",
+    "A zoom does not literally change viewpoint in the simple central-projection model, although real optics can add distortion/breathing."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

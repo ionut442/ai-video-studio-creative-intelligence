@@ -2609,3 +2609,9 @@
 - Added 0 candidates and improved 1. Library total: 759 unique records.
 - Separated the 1965 filmed performance, 1967 documentary release and 2022 new collage in the reference metadata.
 - [Batch manifest](Manifests/2026-12-11-432.json) · [Local validation queue](Research-Queue/2026-12-11-432.json)
+
+## CI-20261211-433 · 2026-12-11 · Separate deliberate optical disclosure from a camera's reaction
+
+- Added 3 candidates and improved 0. Library total: 762 unique records.
+- Added two cinematographer-documented shooting approaches and a simple near-size-matched projection fixture.
+- [Batch manifest](Manifests/2026-12-11-433.json) · [Local validation queue](Research-Queue/2026-12-11-433.json)
