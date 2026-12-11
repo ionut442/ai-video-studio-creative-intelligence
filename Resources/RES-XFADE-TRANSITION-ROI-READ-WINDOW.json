@@ -1,0 +1,216 @@
+{
+  "id": "RES-XFADE-TRANSITION-ROI-READ-WINDOW",
+  "recordType": "resource",
+  "title": "Count a title’s held frames from when its region fully resolves",
+  "summary": "A transition’s nominal duration, a title region’s first complete frame, and the first completely incoming frame need not coincide. Test the actual effect, direction and rate before promising a readable hold.",
+  "categories": [
+    "motion design",
+    "editing",
+    "delivery QA"
+  ],
+  "dimensions": [
+    "transition readiness",
+    "region of interest",
+    "frame-rate quantization"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "FFmpeg 7.1.6, 948 original decoded yuv444p frames across 12 renders",
+      "method": "Start with matched two-second 64×32 plates at 24, 25 and 30 fps. A is flat YUV 66/110/180. B is flat 160/140/90 with Y=208 inset regions x=4–19 and x=44–59, y=8–23. Apply xfade offset 1.0 s and duration 0.5 s, four named operators, encode FFV1, decode and compare every plane exactly. Use zero-based decoded frame indices. Compare each 16×16 region and the entire frame; confirm from first complete frame to last for full plate.",
+      "rows": [
+        {
+          "fps": 24,
+          "kind": "fade",
+          "numDecoded": 72,
+          "firstNotA": 25,
+          "firstAllB": 36,
+          "leftComplete": 36,
+          "rightComplete": 36,
+          "stableFullB": 36
+        },
+        {
+          "fps": 24,
+          "kind": "wipeleft",
+          "numDecoded": 72,
+          "firstNotA": 25,
+          "firstAllB": 38,
+          "leftComplete": 36,
+          "rightComplete": 28,
+          "stableFullB": 38
+        },
+        {
+          "fps": 24,
+          "kind": "wiperight",
+          "numDecoded": 72,
+          "firstNotA": 24,
+          "firstAllB": 36,
+          "leftComplete": 28,
+          "rightComplete": 36,
+          "stableFullB": 36
+        },
+        {
+          "fps": 24,
+          "kind": "fadeblack",
+          "numDecoded": 72,
+          "firstNotA": 25,
+          "firstAllB": 36,
+          "leftComplete": 36,
+          "rightComplete": 36,
+          "stableFullB": 36
+        },
+        {
+          "fps": 25,
+          "kind": "fade",
+          "numDecoded": 75,
+          "firstNotA": 26,
+          "firstAllB": 38,
+          "leftComplete": 38,
+          "rightComplete": 38,
+          "stableFullB": 38
+        },
+        {
+          "fps": 25,
+          "kind": "wipeleft",
+          "numDecoded": 75,
+          "firstNotA": 26,
+          "firstAllB": 40,
+          "leftComplete": 38,
+          "rightComplete": 30,
+          "stableFullB": 40
+        },
+        {
+          "fps": 25,
+          "kind": "wiperight",
+          "numDecoded": 75,
+          "firstNotA": 25,
+          "firstAllB": 38,
+          "leftComplete": 29,
+          "rightComplete": 37,
+          "stableFullB": 38
+        },
+        {
+          "fps": 25,
+          "kind": "fadeblack",
+          "numDecoded": 75,
+          "firstNotA": 26,
+          "firstAllB": 38,
+          "leftComplete": 38,
+          "rightComplete": 38,
+          "stableFullB": 38
+        },
+        {
+          "fps": 30,
+          "kind": "fade",
+          "numDecoded": 90,
+          "firstNotA": 31,
+          "firstAllB": 45,
+          "leftComplete": 45,
+          "rightComplete": 45,
+          "stableFullB": 45
+        },
+        {
+          "fps": 30,
+          "kind": "wipeleft",
+          "numDecoded": 90,
+          "firstNotA": 31,
+          "firstAllB": 47,
+          "leftComplete": 45,
+          "rightComplete": 35,
+          "stableFullB": 47
+        },
+        {
+          "fps": 30,
+          "kind": "wiperight",
+          "numDecoded": 90,
+          "firstNotA": 30,
+          "firstAllB": 45,
+          "leftComplete": 35,
+          "rightComplete": 44,
+          "stableFullB": 45
+        },
+        {
+          "fps": 30,
+          "kind": "fadeblack",
+          "numDecoded": 90,
+          "firstNotA": 31,
+          "firstAllB": 45,
+          "leftComplete": 45,
+          "rightComplete": 45,
+          "stableFullB": 45
+        }
+      ]
+    },
+    "handoff": [
+      "If a required title is part of the incoming shot, define the guarantee for its real bounding region rather than a generic transition end.",
+      "If timestamps or crop change, recheck both the first fully visible frame and how many fully available frames remain before the next wipe or cut.",
+      "On an authored template, consider keeping essential text above both image plates and cueing it only after the stable reading area becomes available."
+    ],
+    "distinction": "Exact incoming-plate equality is a conservative mechanical test, not a threshold for human reading."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#xfade",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg xfade documentation",
+      "notes": "Documents same dimensions, format, constant frame rate and timebase requirements plus transition, offset and duration."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/doxygen/trunk/vf__xfade_8c_source.html",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg source reference",
+      "notes": "Documents validation within xfade; fixture was independently run against local 7.1.6, not trunk."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#ffv1",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg codec documentation",
+      "notes": "Lossless FFV1 used for original test picture recovery."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "FFmpeg documents shared input stream and timing requirements; the named options do not specify a language or title readability window.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 24 fps the standard fade first matched all of B at output frame 36. With wipeleft, the right title region matched at 28, left at 36, and full B at 38. Wiperight reversed the early side in the fixture.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 25 fps the tested fade first matched all of B at 38; at 30 fps it first matched at 45. The wipeleft full match was two frames after the corresponding fade at all three tested rates.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS",
+    "RES-FFMPEG-CONCAT-STREAM-TAIL-SEAM-QA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Test a deliberately light reference plate to locate any leftover pixels and confirm the title region independently across all placements. Verify held frames on cropped and encoded output; set required hold by authored editorial or accessibility expectations, not by the numerical fixture.",
+  "limitations": [
+    "Original FFmpeg fixture only; no human read timing, real platform encode, AE/NLE equivalence, or all combinations of offset, duration and pixel format asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

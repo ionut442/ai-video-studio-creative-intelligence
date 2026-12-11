@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-401",
+  "queue": [
+    {
+      "id": "Q-20261211-401-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-XFADE-TRANSITION-ROI-READ-WINDOW"
+      ],
+      "reason": "Check approved title fixtures in each actual transition and delivery crop.",
+      "completionEvidence": "Frame-stepped final file, verified title region for both crop placements, and independent reader check."
+    }
+  ]
+}

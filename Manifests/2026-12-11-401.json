@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-401",
+  "updated": "2026-12-11",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-XFADE-TRANSITION-ROI-READ-WINDOW",
+      "type": "resource",
+      "path": "Resources/RES-XFADE-TRANSITION-ROI-READ-WINDOW.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-401.json",
+  "schema": "Schemas/record.schema.json"
+}

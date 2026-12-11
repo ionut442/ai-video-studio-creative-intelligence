@@ -2417,3 +2417,9 @@
 - Added 1 candidate and improved 1. Library total: 699 unique records.
 - Added two directly observed Cannes stills and a cross-linked contrast control, keeping visible image effects separate from restoration provenance.
 - [Batch manifest](Manifests/2026-12-11-400.json) · [Local validation queue](Research-Queue/2026-12-11-400.json)
+
+## CI-20261211-401 · 2026-12-11 · Measure when a transition fully exposes a title region
+
+- Added 1 candidate and improved 0. Library total: 700 unique records.
+- Decoded 948 original frames across four operators and three rates, separating first title-region match and first stable full incoming frame.
+- [Batch manifest](Manifests/2026-12-11-401.json) · [Local validation queue](Research-Queue/2026-12-11-401.json)
