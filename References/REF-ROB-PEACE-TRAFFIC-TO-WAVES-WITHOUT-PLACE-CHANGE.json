@@ -1,0 +1,62 @@
+{
+  "id": "REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE",
+  "recordType": "reference",
+  "title": "Rob Peace: move from traffic toward waves without requiring a new location",
+  "summary": "Sound editor Bob Hein and mixer Josh Berger describe an overlap in perceived source character: wet-road motion becomes suggestive of waves while the dramatic moment stays with the characters.",
+  "categories": [
+    "sound",
+    "editing",
+    "narrative"
+  ],
+  "dimensions": [
+    "environmental metaphor",
+    "point of audition",
+    "source transformation"
+  ],
+  "knowledge": {
+    "documentedPractice": "Harbor's written report attributes the creative sound design to Bob Hein and describes Josh Berger discussing a tree-side exchange. Vehicle movement through a puddle provided a believable splash whose temporal shape could evoke waves as the perspective became more subjective. Hein describes using related water sounds elsewhere to let the motif build.",
+    "transfer": "Start with a causally plausible sound already belonging to the scene and select a shared acoustic feature with a second material. Retain at least one place cue if the audience should not think the location has physically moved. Change sound identification without relying only on a louder, more intrusive transition."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harborpicturecompany.com/in-the-press/p/stylized-reality-telling-rob-peaces-story-in-color-sound/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand account from finishing studio, sound editor and mixer",
+      "notes": "Tree-side scene discussion and water motif, written account rather than direct listening."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The sound team describes an atmospheric change from cars over water toward waves and later recurrence of water-related sound.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat this as a change in felt scene perspective rather than a universal rule that every sound morph implies a change of place.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP",
+    "TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY",
+    "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For owned footage of someone listening, gradually reassign the character of one environmental layer while holding some room perspective and intelligible speech. Compare hard replacement, anchored transition and literal background only in a blind review.",
+  "limitations": [
+    "No actual sound heard; duration, SFX construction, automation curves and source audibility are unverified.",
+    "Contributor testimony supports intention and conceptual path, not isolated wave/traffic stems."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

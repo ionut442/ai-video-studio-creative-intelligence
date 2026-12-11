@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-417",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE",
+      "type": "reference",
+      "path": "References/REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP",
+      "type": "reference",
+      "path": "References/REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-417.json",
+  "schema": "Schemas/record.schema.json"
+}

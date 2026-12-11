@@ -1,0 +1,115 @@
+{
+  "id": "TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY",
+  "recordType": "technique",
+  "title": "Handoff a sound's perceived source and its level as separate tasks",
+  "summary": "Design how listeners learn or reinterpret a source first; then choose the crossfade by checking actual overlap, phase, dialogue and delivery conditions rather than trusting its name.",
+  "categories": [
+    "sound",
+    "editing",
+    "mixing"
+  ],
+  "dimensions": [
+    "source identification",
+    "fade-law selection",
+    "correlation",
+    "psychoacoustic gate"
+  ],
+  "knowledge": {
+    "storyStage": "Distinguish a future image revealing the same source from an existing scene’s sound becoming more metaphorical. Mark the first plausible recognition cue and whether ambiguity is desired. Preserve a location anchor or dialogue lane as needed. For the reveal arm, inspect whether the expected source is actually revealed. For the transform arm, retain one common feature such as attack or repetition to keep the substitution motivated.",
+    "mixStage": "At matched endpoints compare equal-amplitude and equal-power fades. Equal-power is not power-stable for copies of the same signal; equal-amplitude may dip on low-correlation handles. Misaligned or inverted copies can cancel in either. Test rendered overlap power, phase in mono, and listener experience separately from narration clarity. Set fade and trim to fit the actual sources, not a hardcoded duration.",
+    "measuredFixture": {
+      "purpose": "Numerical midpoint control, not a listening test or full fade contour",
+      "parameters": "Two deterministic 0.1s, 48 kHz, amplitude 0.25 sines at 220 and 470 Hz; test identical and polarity-inverted second sources too. Equal-amplitude midpoint gains (0.5,0.5); equal-power gains (1/√2,1/√2). Compare RMS to source; null dB means zero, mathematically minus infinity.",
+      "result": {
+        "base_rms": 0.1767766952966369,
+        "cases": {
+          "same": {
+            "correlation": 1,
+            "amplitude_midpoint_rms": 0.1767766952966369,
+            "power_midpoint_rms": 0.25,
+            "amplitude_midpoint_db": 0,
+            "power_midpoint_db": 3.0103
+          },
+          "independent_basis": {
+            "correlation": 0,
+            "amplitude_midpoint_rms": 0.125,
+            "power_midpoint_rms": 0.1767766952966369,
+            "amplitude_midpoint_db": -3.0103,
+            "power_midpoint_db": 0
+          },
+          "inverted": {
+            "correlation": -1,
+            "amplitude_midpoint_rms": 0,
+            "power_midpoint_rms": 0,
+            "amplitude_midpoint_db": null,
+            "power_midpoint_db": null
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harborpicturecompany.com/in-the-press/p/stylized-reality-telling-rob-peaces-story-in-color-sound/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand sound-team case",
+      "notes": "Environmental transformation without a necessary new visible place."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.filmsound.org/murch/interview-with-walter-murch.htm",
+      "accessed": "2026-12-11",
+      "medium": "firsthand editorial interview",
+      "notes": "Incoming picture identifies previously introduced sound."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.dafx.de/paper-archive/details/gUO-U6xEDk0Z_m4S-PivJQ",
+      "accessed": "2026-12-11",
+      "medium": "primary audio research paper",
+      "notes": "Fink, Holters and Zölzer derive the effect of overlap correlation on power-complementary fade behavior."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use either the same-source reveal or a subjective source transform, and test the sonic envelope separately from the story cue.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original equal-RMS midpoint control showed +3.01 dB for equal-power on identical legs; -3.01 dB for equal-amplitude on orthogonal sine legs; both canceled for inverted identical legs.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "DAFx research treats fade design as dependent on overlap correlation rather than a universal curve.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE",
+    "REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP",
+    "TEC-SOUND-BRIDGE",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make 3 versions with owned field recordings: no morph, obvious hard replacement, and an anchored overlap. Hold dialogue and downstream reveal fixed. Audition isolated effects, full mix and mono; collect open-ended identifications at before/after points and log RMS near overlap without equating it to perceived loudness.",
+  "limitations": [
+    "Synthetic midpoint arithmetic only; no reference scene audition, full fade render, or validation of a perceived loudness target.",
+    "Orthogonal sine basis in the fixture does not establish statistical independence of environmental sounds."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -2513,3 +2513,9 @@
 - Added 3 candidates and improved 0. Library total: 723 unique records.
 - Recorded two primary finishing cases and inspected three authorized-to-view published grading specimens; original cross-scene validation remains queued.
 - [Batch manifest](Manifests/2026-12-11-416.json) · [Local validation queue](Research-Queue/2026-12-11-416.json)
+
+## CI-20261211-417 · 2026-12-11 · Separate a sound's identity handoff from its crossfade law
+
+- Added 3 candidates and improved 0. Library total: 726 unique records.
+- Compared two maker-documented source transitions and reproduced three level/correlation controls using original sine inputs.
+- [Batch manifest](Manifests/2026-12-11-417.json) · [Local validation queue](Research-Queue/2026-12-11-417.json)

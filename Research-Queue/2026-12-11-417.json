@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-417",
+  "queue": [
+    {
+      "id": "Q-20261211-417-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE",
+        "REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP"
+      ],
+      "reason": "Use authorized release versions to compare reported cue sequence and audible ambiguity, with each Conversation edition named.",
+      "completionEvidence": "Actual version and times with listener note, clearly separated from practitioner story."
+    },
+    {
+      "id": "Q-20261211-417-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY"
+      ],
+      "reason": "Test source reclassification, mono phase and RMS behavior on original recordings and audible review.",
+      "completionEvidence": "Rendered mixes, measured overlap, and listening responses."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "REF-THE-CONVERSATION-REEL-CHANGE-TO-REVEALED-PRELAP",
+  "recordType": "reference",
+  "title": "The Conversation: use the next image to explain a pre-lapped sound",
+  "summary": "Walter Murch recalls changing the elevator-to-tape cut from an abrupt switch to a pre-lap in a later DVD revision when the original reel-change constraint no longer applied.",
+  "categories": [
+    "sound",
+    "editing",
+    "restoration"
+  ],
+  "dimensions": [
+    "source reveal",
+    "pre-lap",
+    "edition-specific contrast"
+  ],
+  "knowledge": {
+    "documentedPractice": "Murch distinguishes the original cinema changeover between film reels from his later DVD edit. In the later treatment, the tape-machine sound is heard before the picture identifies its source, while music carries over in the opposite direction and retains non-diegetic status. This is a shift in the listener’s understanding of the cue, not necessarily a change in the source material or the signal gained by morphing.",
+    "transfer": "When the incoming scene can reveal a plausible sound source, decide whether to preview it while still withholding its meaning, place it exactly on the cut, or reveal the sound only after the picture. Maintain release provenance before comparing editions."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmsound.org/murch/interview-with-walter-murch.htm",
+      "accessed": "2026-12-11",
+      "medium": "firsthand editor interview in FilmSound.org archive",
+      "notes": "Diegetic/non-diegetic transitions question; distinguishes 1974 reel boundary and DVD treatment."
+    },
+    {
+      "id": "S2",
+      "url": "https://transom.org/2005/walter-murch/",
+      "accessed": "2026-12-11",
+      "medium": "first-person sound essay by Murch",
+      "notes": "Broader framing for variable distance between perceived sound and its image, not independent documentation of this change."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Murch states that original projection constraints required a simultaneous switch there, and that he placed the tape sound earlier on the DVD while extending the score across the cut.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Sound provenance can remain constant while the viewer reclassifies what they just heard once an incoming image identifies it.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROB-PEACE-TRAFFIC-TO-WAVES-WITHOUT-PLACE-CHANGE",
+    "TEC-HANDOFF-SOUND-IDENTITY-AND-ACTUAL-POWER-SEPARATELY",
+    "REF-THE-CONVERSATION-ALTERNATE-LINE-READING",
+    "TEC-SOUND-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original outgoing character footage and an incoming shot of a mundane device. Prepare simultaneous versus pre-lap variants, keeping score unchanged first; then add a separate crossing-score arm. Ask when the source became identifiable.",
+  "limitations": [
+    "Neither 1974 nor DVD audio was played during this study.",
+    "Released edition variation is Murch’s account and not established for all later streaming or remastered variants."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
