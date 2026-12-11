@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-452",
+  "queue": [
+    {
+      "id": "Q-20261211-452-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS"
+      ],
+      "reason": "If supported, compare uninterrupted official motion poster and ceremony examples without assuming the same audio or timeline. Verify the status of the information layer in each.",
+      "completionEvidence": "Authorized edition and timed visual/auditory notes separated by artifact."
+    },
+    {
+      "id": "Q-20261211-452-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-KEEP-POSTER-INFORMATION-OUTSIDE-FOCAL-EFFECT"
+      ],
+      "reason": "Render a quiet hold and expressive macro in the installed app; verify minimum labelled dwell and destination bitrates with original artwork.",
+      "completionEvidence": "Matched-size controls, measured output and reader review."
+    }
+  ]
+}

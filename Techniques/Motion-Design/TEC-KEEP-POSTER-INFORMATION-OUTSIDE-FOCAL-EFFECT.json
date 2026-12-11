@@ -1,0 +1,211 @@
+{
+  "id": "TEC-KEEP-POSTER-INFORMATION-OUTSIDE-FOCAL-EFFECT",
+  "recordType": "technique",
+  "title": "Apply the focal effect to the artwork, not the information it frames",
+  "summary": "Route expressive softening to the hero shape. Keep typography out of the blur precomp unless a deliberate disappearance is part of the authored and safe reading schedule.",
+  "categories": [
+    "motion-design",
+    "typography",
+    "compositing"
+  ],
+  "dimensions": [
+    "isolated-focus",
+    "protected-copy",
+    "first-readable-state"
+  ],
+  "knowledge": {
+    "setup": [
+      "Create a distinct graphic-art group and tagged essential information group. Exclude both the text and its required contrast backplate from art-focus blur when information should remain continuously available.",
+      "At wide macro inserts, decide whether data disappears by design, is separately preserved, or has not yet been introduced. Mark onset and last valid read per set of required labels.",
+      "At the smallest crop, test the foreground pen width and neighbouring moving object, not just intact endpoint poses. If a heavily blurred hero darkens or brightens text ground, apply contrast backplate rather than sharpening the whole composition.",
+      "Before export check a motion-off proof, dynamic output, and a matte-only view. A central focus effect and camera/lens blur are different claims."
+    ],
+    "measuredFixture": {
+      "method": "Original 480×720 grayscale decorative marks and a separately positioned 29 px title. Applied Pillow GaussianBlur radii 0, 2, 6, 12 to either whole artwork after text or only the decorative plate before putting the text on top. Measured full and 50% outputs; strong ink pixels are those whose unblurred text mask ≥220 and remain at code ≥185. Edge measure is mean left-neighbor absolute step at selected mask boundaries. These diagnostic thresholds describe this specific raster, not viewer legibility.",
+      "results": [
+        {
+          "output": "full",
+          "r": 0,
+          "path": "global",
+          "ink": 1082,
+          "retained": 1082,
+          "edgeMean": 155.08
+        },
+        {
+          "output": "full",
+          "r": 0,
+          "path": "art_only",
+          "ink": 1082,
+          "retained": 1082,
+          "edgeMean": 155.08
+        },
+        {
+          "output": "full",
+          "r": 2,
+          "path": "global",
+          "ink": 1082,
+          "retained": 0,
+          "edgeMean": 16.12
+        },
+        {
+          "output": "full",
+          "r": 2,
+          "path": "art_only",
+          "ink": 1082,
+          "retained": 1082,
+          "edgeMean": 155.08
+        },
+        {
+          "output": "full",
+          "r": 6,
+          "path": "global",
+          "ink": 1082,
+          "retained": 0,
+          "edgeMean": 1.13
+        },
+        {
+          "output": "full",
+          "r": 6,
+          "path": "art_only",
+          "ink": 1082,
+          "retained": 1082,
+          "edgeMean": 155.08
+        },
+        {
+          "output": "full",
+          "r": 12,
+          "path": "global",
+          "ink": 1082,
+          "retained": 0,
+          "edgeMean": 0.37
+        },
+        {
+          "output": "full",
+          "r": 12,
+          "path": "art_only",
+          "ink": 1082,
+          "retained": 1082,
+          "edgeMean": 155.08
+        },
+        {
+          "output": "half",
+          "r": 0,
+          "path": "global",
+          "ink": 123,
+          "retained": 123,
+          "edgeMean": 148.53
+        },
+        {
+          "output": "half",
+          "r": 0,
+          "path": "art_only",
+          "ink": 123,
+          "retained": 123,
+          "edgeMean": 148.53
+        },
+        {
+          "output": "half",
+          "r": 2,
+          "path": "global",
+          "ink": 123,
+          "retained": 0,
+          "edgeMean": 26.34
+        },
+        {
+          "output": "half",
+          "r": 2,
+          "path": "art_only",
+          "ink": 123,
+          "retained": 123,
+          "edgeMean": 148.53
+        },
+        {
+          "output": "half",
+          "r": 6,
+          "path": "global",
+          "ink": 123,
+          "retained": 0,
+          "edgeMean": 2.77
+        },
+        {
+          "output": "half",
+          "r": 6,
+          "path": "art_only",
+          "ink": 123,
+          "retained": 123,
+          "edgeMean": 148.53
+        },
+        {
+          "output": "half",
+          "r": 12,
+          "path": "global",
+          "ink": 123,
+          "retained": 0,
+          "edgeMean": 0.88
+        },
+        {
+          "output": "half",
+          "r": 12,
+          "path": "art_only",
+          "ink": 123,
+          "retained": 123,
+          "edgeMean": 148.53
+        }
+      ]
+    },
+    "qa": "Inspect dynamic crops, hold/read calendar and independently authorized accessible information. If copy deliberately disappears, give it a stable alternative and verify the information is accessible in the placement."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://vimeo.com/577589793",
+      "accessed": "2026-12-11",
+      "medium": "sampled creator-published moving poster",
+      "notes": "Paused states around 3.35, 12.74, 23.54 and 32.12 s showed more than one layout state."
+    },
+    {
+      "id": "S2",
+      "url": "https://bito.tv/work/4/The-58th-Golden-Horse-Awards-Visual-Design",
+      "accessed": "2026-12-11",
+      "medium": "creator case text",
+      "notes": "Describes refocusing as brand expression; does not provide production settings used here."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_visually_observed",
+      "claim": "In three sampled complete-looking poster states the left date zone is separate from the softened central forms; an early macro sample does not retain the complete margin.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 50% in the authored diagnostic, blurring the composite at 2 px at source shrank the selected strong-ink count from 123 to 0; isolating the art pass preserved all 123. The mean adjacent edge step was 26.34 versus 148.53 code values.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An art effect should not consume the format’s budget for reading the copy.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS",
+    "TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION",
+    "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "In the existing motion editor, name the art focus precomp, keep essential typography and the contrast field above it, and define an explicit essential-information state. Check final output at smallest physical and pixel sizes under expected compression.",
+  "limitations": [
+    "Original static filter rendering and sampled reference observations, not OCR, viewing performance, codec result, authored after-effects implementation, or motion/flash assessment."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

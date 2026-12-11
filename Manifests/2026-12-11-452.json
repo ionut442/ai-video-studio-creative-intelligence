@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-452",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS",
+      "type": "reference",
+      "path": "References/REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-KEEP-POSTER-INFORMATION-OUTSIDE-FOCAL-EFFECT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-KEEP-POSTER-INFORMATION-OUTSIDE-FOCAL-EFFECT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-452.json",
+  "schema": "Schemas/record.schema.json"
+}

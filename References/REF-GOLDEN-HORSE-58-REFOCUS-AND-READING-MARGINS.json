@@ -1,0 +1,119 @@
+{
+  "id": "REF-GOLDEN-HORSE-58-REFOCUS-AND-READING-MARGINS",
+  "recordType": "reference",
+  "title": "Golden Horse 58: focus effects and a separate poster reading margin",
+  "summary": "Bito’s 2021 festival visual turns changes of focus into expressive typography and sculptural forms. In several verified poster states the reading margin remains distinct; a close-up sample fills the canvas and is not a continuous information display.",
+  "categories": [
+    "motion-design",
+    "typography",
+    "festival branding"
+  ],
+  "dimensions": [
+    "focus-as-theme",
+    "information-margin",
+    "macro-to-poster"
+  ],
+  "knowledge": {
+    "work": "2021 Taipei Golden Horse Film Festival Moving Poster, 58th festival",
+    "edition": "Bito’s public Vimeo upload titled Moving Poster. Browser showed duration 36.83 s with an adaptive rendition; timings rounded from confirmed paused displayed currentTime, not master frame timecodes.",
+    "makerAccount": "Bito describes simulating camera movement and refocusing, with three graphic objects for the festival name, award and edition. The ceremony package is documented separately and is not assumed to be the same cut.",
+    "samples": [
+      {
+        "seconds": 3.35,
+        "observation": "Yellow field and cropped dark cylindrical/rounded forms. A sharply edged oval is visible on one form; complete poster metadata does not appear within the visible area."
+      },
+      {
+        "seconds": 12.74,
+        "observation": "Light field with bronze-coloured connected rounded forms; dates run beside the left edge, with a small emblem top-right and horizontally set festival line toward bottom."
+      },
+      {
+        "seconds": 23.54,
+        "observation": "Blue field with dark roughly numeral-shaped central forms, one round edge comparatively distinct; date text remains separately legible in the left margin, icon on upper right."
+      },
+      {
+        "seconds": 32.12,
+        "observation": "Settled yellow large-graphic state with dark blurred and sharp forms, small date text left and a separate festival line below. Player controls partly cover the low edge."
+      }
+    ],
+    "contrast": "Golden Horse 59 develops planar-to-volume transformation; 58 uses focal selective sharpness and multiple differently coloured poster states. 60 uses a repeatable program identity layout. Do not assign each under the other’s terminology or treat event display as a continuous information card.",
+    "transfer": "Design high-energy macro passages separately from the format’s required readable intervals. For continuous event copy, use an always-sharp lane; for authored posters with transient removal, explicitly verify minimum hold and where audiences enter."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bito.tv/work/4/The-58th-Golden-Horse-Awards-Visual-Design",
+      "accessed": "2026-12-11",
+      "medium": "maker case study text",
+      "notes": "Concept, typography and visual description."
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/577589793",
+      "accessed": "2026-12-11",
+      "medium": "direct visual inspection of four paused Vimeo states",
+      "notes": "Verified public maker upload, actual discrete speaker-muted/visual-only samples; no audio conclusions."
+    },
+    {
+      "id": "S3",
+      "url": "https://goldenhorse.org.tw/news/detail/1573",
+      "accessed": "2026-12-11",
+      "medium": "official festival release text",
+      "notes": "Announces campaign theme and distinguishes the 58th visual."
+    },
+    {
+      "id": "S4",
+      "url": "https://bito.tv/work/5/The-58th-Golden-Horse-Awards-Ceremony-Design",
+      "accessed": "2026-12-11",
+      "medium": "maker separate ceremony case text",
+      "notes": "Lists lower thirds and other ceremony formats; distinct artifact, not sampled."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio associates simulated focus changes with the key-visual story; it separately lists extensions to ceremony outputs.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Paused images around 12.74, 23.54 and 32.12 show differently coloured and shaped central fields with visually independent date and event typographic zones.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The 3.35 s macro sample places the abstract detail across the panel without the complete visible reading margin.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Protect essential labels separately except in explicitly timed, nonessential expression windows.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-KEEP-POSTER-INFORMATION-OUTSIDE-FOCAL-EFFECT",
+    "REF-GOLDEN-HORSE-59-NUMERAL-TO-SCENIC-VOLUME",
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Use owned original shapes. Build an art-focus controller and an independent information group, then compare a cropped macro to a readable card at each required viewing size.",
+  "limitations": [
+    "Four discrete paused positions, not consecutive frames or an uninterrupted survey. Audio not inspected. No per-shot durations, effects stack, typeface metrics, geometric measurements or endpoint rules are attributed to the maker."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

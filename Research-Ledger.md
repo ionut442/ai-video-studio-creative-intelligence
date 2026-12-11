@@ -2723,3 +2723,9 @@
 - Added 1 candidate and improved 1. Library total: 786 unique records.
 - Added a standards-linked check for graphics ownership and a 25-case synthetic transform-order demonstration.
 - [Batch manifest](Manifests/2026-12-11-451.json) · [Local validation queue](Research-Queue/2026-12-11-451.json)
+
+## CI-20261211-452 · 2026-12-11 · Separate a motion poster’s focus effect from its reading margin
+
+- Added 2 candidates and improved 0. Library total: 788 unique records.
+- Verified four discrete Vimeo frames and sixteen original blur renders at two sizes; the isolated art path preserved essential ink detail.
+- [Batch manifest](Manifests/2026-12-11-452.json) · [Local validation queue](Research-Queue/2026-12-11-452.json)
