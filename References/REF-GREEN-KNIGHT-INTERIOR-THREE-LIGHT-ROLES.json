@@ -1,0 +1,62 @@
+{
+  "id": "REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES",
+  "recordType": "reference",
+  "title": "The Green Knight: keep distinct roles for window, flame and face",
+  "summary": "Andrew Droz Palermo describes letting warmer fire/candlelight and cooler daylight coexist, with softly lit faces between the two regions rather than forced into either source family.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "production design"
+  ],
+  "dimensions": [
+    "mixed-temperature",
+    "motivated-light",
+    "face-legibility"
+  ],
+  "knowledge": {
+    "film": "The Green Knight",
+    "practitioners": "Cinematographer Andrew Droz Palermo; final grade with Alastor Arnold as reported in the cited profile",
+    "documentedApproach": "For interiors he favored one motivated direction where possible, then used fill as needed. His account differentiates the cool daylight, warm fire or candlelight and soft illumination for faces.",
+    "comparison": "In Pariah the hue that reaches the person intentionally moves with social context. In this example distinct source roles coexist in the same scene; verify continuity by checking roles, not by matching every object to one white point.",
+    "transfer": "Keep the direction of the dominant source continuous across coverage. Design the secondary light specifically for expression, then grade with one monitoring transform."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.cinematography.world/american-cinematographer-andrew-droz-palermo-shoots-the-green-knight/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer interview text",
+      "notes": "Lighting passages describe mixed temperatures, directional motivation and restrained fill; separate paragraph notes the final grade collaboration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Droz Palermo describes cool daylight, warm candle/fire sources and separately considered soft face lighting.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A practical comparative test can reserve a distinct face key instead of correcting both environments into one neutral.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "For a small test, put a subject between two differently motivated zones, capture a baseline and repeat wide/reverse. Compare environmental casts preserved versus full-frame correction and evaluate continuity by assigned light role.",
+  "limitations": [
+    "No film playback, captured spectra, measured fixture levels or direct observation of source colour in a shot. The referenced approach is not a universal Kelvin recipe."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

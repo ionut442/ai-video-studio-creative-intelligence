@@ -35,7 +35,12 @@
       "A global grade makes secondary practicals look interchangeable.",
       "Temperature correction alone leaves a distracting green cast."
     ],
-    "twoSpatialScales": "In the wide setup mark a near subject reference and a cooler depth plane; in a close shot, mark the subject-reference and a directly adjacent contrasting background plane. Compare them on a shared monitor before deciding whether differences are deliberate. Do not copy the numeric colors of public stills."
+    "twoSpatialScales": "In the wide setup mark a near subject reference and a cooler depth plane; in a close shot, mark the subject-reference and a directly adjacent contrasting background plane. Compare them on a shared monitor before deciding whether differences are deliberate. Do not copy the numeric colors of public stills.",
+    "intentBranch": {
+      "castMovesSubject": "Log the beat when the intended environmental cast should take over. Cover the action so the light change reads as part of the subject’s movement; maintain expression and readable volume, not identical skin hue.",
+      "faceIndependentOfField": "Keep the face source direction and rendering sufficiently stable across angles while warm/cool cues stay independently apparent.",
+      "control": "A neutral-card diagnostic under each source is evidence about the capture; it does not prescribe the treatment."
+    }
   },
   "sources": [
     {
@@ -72,6 +77,20 @@
       "accessed": "2026-12-11",
       "medium": "Batalha official still example, directly inspected",
       "notes": "Close framing of a face and forearms in strong blue light against a yellow-orange area and blue structural edges."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.filmlinc.org/daily/ten-burning-questions-for-the-director-of-nd-nf-selection-pariah/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview at exhibiting institution",
+      "notes": "Question three describes Alike's lighting as responsive to context."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.cinematography.world/american-cinematographer-andrew-droz-palermo-shoots-the-green-knight/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Droz Palermo describes separate source roles inside mixed-light interiors."
     }
   ],
   "observations": [
@@ -94,12 +113,22 @@
         "S4",
         "S5"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose before grading whether the face belongs to each environment’s hue or maintains a separate source role.",
+      "sourceIds": [
+        "S6",
+        "S7"
+      ]
     }
   ],
   "relatedIds": [
     "REF-BALLARD-COLLATERAL-MIXED-PRACTICALS",
     "REF-PAST-LIVES-COLOUR",
-    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR"
+    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+    "REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION",
+    "REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Shoot two simple light zones and repeat a subject crossing. Compare reference-only, full neutralization and source-selective variants across a wide and a reverse; log observed spill changes and whether the sequence holds together.",
@@ -111,5 +140,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-11",
-  "version": 2
+  "version": 3
 }

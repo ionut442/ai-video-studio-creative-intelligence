@@ -2657,3 +2657,9 @@
 - Added 2 candidates and improved 0. Library total: 769 unique records.
 - Compared firsthand accounts of cue timing and offscreen location construction, then derived a sound handoff and listening test.
 - [Batch manifest](Manifests/2026-12-11-440.json) · [Local validation queue](Research-Queue/2026-12-11-440.json)
+
+## CI-20261211-441 · 2026-12-11 · Separate a character's colour change from a stable face-light role
+
+- Added 2 candidates and improved 1. Library total: 771 unique records.
+- Compared director and cinematographer accounts and added a coverage decision test without asserting sequence colour or spectra.
+- [Batch manifest](Manifests/2026-12-11-441.json) · [Local validation queue](Research-Queue/2026-12-11-441.json)

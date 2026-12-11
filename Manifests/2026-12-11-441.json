@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-441",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION",
+      "type": "reference",
+      "path": "References/REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES",
+      "type": "reference",
+      "path": "References/REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "queue": "Research-Queue/2026-12-11-441.json",
+  "schema": "Schemas/record.schema.json"
+}

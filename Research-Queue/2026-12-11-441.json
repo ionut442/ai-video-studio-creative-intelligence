@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-441",
+  "queue": [
+    {
+      "id": "Q-20261211-441-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION",
+        "REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES"
+      ],
+      "reason": "Inspect authorized editions and compare documented scenes while noting display transform and edition only when established.",
+      "completionEvidence": "Shot locators, visual observations and clear limits."
+    },
+    {
+      "id": "Q-20261211-441-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+      ],
+      "reason": "Shoot two release-safe variations of a subject crossing a motivated light boundary; compare wide/reverse under matched monitoring.",
+      "completionEvidence": "Grey reference captures, original test exports and notes about face readability and narrative change."
+    }
+  ]
+}

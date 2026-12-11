@@ -1,0 +1,70 @@
+{
+  "id": "REF-PARIAH-COLOUR-AS-SOCIAL-ADAPTATION",
+  "recordType": "reference",
+  "title": "Pariah: let the environment recolour the changing character",
+  "summary": "Dee Rees describes her collaboration with cinematographer Bradford Young as mapping different contexts onto Alike’s lighting, then changing the amount of visible tint and light near the end.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "character"
+  ],
+  "dimensions": [
+    "social-state",
+    "lighting-as-narrative",
+    "subject-continuity"
+  ],
+  "knowledge": {
+    "film": "Pariah (feature)",
+    "collaborators": "Dee Rees and Bradford Young",
+    "documentedExample": "Rees contrasts purple in the club and green on the bus, describing those environments as colouring the character; she also relates more frontal angles and more natural light to the distinct confidence of Laura.",
+    "testableTransfer": "Plan a continuity spine other than literal colour (a protected expression, repeated framing, or a recurring wardrobe shape), so a shift in colour can register as a change in social environment instead of cast continuity drift.",
+    "doNotCopy": "Do not translate a specific hue into a general allegory. Establish what the environment does to this person and when the change becomes readable."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.filmlinc.org/daily/ten-burning-questions-for-the-director-of-nd-nf-selection-pariah/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview from exhibiting institution",
+      "notes": "Question three addresses the character-specific palette and photographic approach."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.interviewmagazine.com/film/dee-rees-pariah",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview text",
+      "notes": "Rees names intermediate hue families and describes changing environments."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Rees reports intentionally mapping cast light to the surroundings and contrasting Alike’s camera/light treatment with Laura’s.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep one repeated performance or geometric landmark when transferring this approach into a short scene.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-GREEN-KNIGHT-INTERIOR-THREE-LIGHT-ROLES",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Shoot one neutral diagnostic and two intentional colour states for one short original action; avoid correcting the documented narrative cast out of the final setup.",
+  "limitations": [
+    "No film playback or still pixels assessed; audience interpretation and actual lighting recipe remain unverified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
