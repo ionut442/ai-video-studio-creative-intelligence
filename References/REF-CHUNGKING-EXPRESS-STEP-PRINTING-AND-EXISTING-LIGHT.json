@@ -1,0 +1,61 @@
+{
+  "id": "REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT",
+  "recordType": "reference",
+  "title": "Chungking Express: existing-light constraints informed the step-printed look",
+  "summary": "In a museum interview, Wong Kar-wai recalls lowering capture cadence from 24 to 12 in available light, allowing longer capture exposure, and explains how step printing evolved into an intentional style.",
+  "categories": [
+    "cinematography",
+    "editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "temporal sampling",
+    "available light",
+    "time texture"
+  ],
+  "knowledge": {
+    "documentedPractice": "The interview follows a description of a rapid and mobile filming approach. Wong relates a slower frame cadence to longer exposure while working with existing light, then describes its later use as a style. This separates initial exposure opportunity from repeated print frames; capture rate alone does not establish exposure angle or the duration of a released shot.",
+    "transfer": "When studying an owned approximation, vary how much action a captured pose integrates and how long it persists at delivery as separate settings. Clear held silhouettes, authored smeared poses and synthetic interpolated frames are aesthetically different; don't use software's smoothness slider as the design target."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.movingimagesource.us/files/dialogues/3/27640_programs_transcript_pdf_303.pdf#page=6",
+      "accessed": "2026-12-11",
+      "medium": "museum-hosted firsthand filmmaker transcript",
+      "notes": "Museum of the Moving Image Pinewood Dialogue, PDF page 6, existing light and low-cadence discussion."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Wong describes going from 24 to 12 frames per second to gain exposure time in existing-light work and related step printing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Holding or repeating a frame later does not itself produce the within-frame blur of a longer integrated exposure.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original low-risk exercise, compare matching duration outputs from a normal short-exposure set, a longer-exposure set under equivalent exposure, and a deliberately repeated-cadence composite. Keep exposure budget, physical action and viewing rate separate in the notes.",
+  "limitations": [
+    "Firsthand retrospective discussion, not film frame measurement. No exact scene, film printer settings or preserved export cadence independently observed.",
+    "Do not assume the numeric recollection is a prescription for every sequence or restoration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

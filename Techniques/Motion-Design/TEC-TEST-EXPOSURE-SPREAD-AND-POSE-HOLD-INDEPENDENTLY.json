@@ -1,0 +1,179 @@
+{
+  "id": "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY",
+  "recordType": "technique",
+  "title": "Test exposure spread and held-pose cadence as independent axes",
+  "summary": "A repeated graphic pose can be crisp or smeared; within-frame exposure span and between-frame update frequency are different checks.",
+  "categories": [
+    "editing",
+    "motion design",
+    "cinematography"
+  ],
+  "dimensions": [
+    "within-frame integration",
+    "between-frame cadence",
+    "conform resilience"
+  ],
+  "knowledge": {
+    "method": "Build two independent controls before the final grade or texture: the continuous trajectory averaged within each output pose, and the timing at which that pose gets refreshed. Compare crisp and spread-out exposures against one- and two-frame updates, with the same screen speed and delivery duration. If blur obscures tiny details, use a local shaped trail or shorter integration; if temporal judder is the issue, consider pose timing, not just larger blur. Inspect delivery on frame-step and as motion.",
+    "pipeline": "Do not confuse a sampler that repeats frames with blending adjacent frames or generating motion-interpolated ones. Automated conversion can undermine a purposeful image cadence; log which stage owns pose sampling, camera, contact and blur, and lock the timeline output to the intended frame rate.",
+    "measuredFixture": {
+      "purpose": "Original decoded two-axis control, not a reconstruction of either film.",
+      "parameters": "20 output frames each at 24 fps, grayscale FFV1 lossless, 256x48. 10 px moving rectangular mask at eight pixels per output time unit; average 128 substeps across 0.25 or 1.5 output-frame units, then hold each integrated pose for one or two output frames. A 1.5-frame virtual window is a simulation, not a claim that a real 24 fps shutter can stay open that long.",
+      "decoded": {
+        "1/0.25": {
+          "unique": 20,
+          "repeat_edges": 0,
+          "nontrivial_mask_span": 12,
+          "sample_x": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        "1/1.5": {
+          "unique": 20,
+          "repeat_edges": 0,
+          "nontrivial_mask_span": 20,
+          "sample_x": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        },
+        "2/0.25": {
+          "unique": 10,
+          "repeat_edges": 10,
+          "nontrivial_mask_span": 12,
+          "sample_x": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        "2/1.5": {
+          "unique": 10,
+          "repeat_edges": 10,
+          "nontrivial_mask_span": 20,
+          "sample_x": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        }
+      },
+      "metric": "Count unique decoded frames, consecutive byte-identical edges, and contiguous centerline pixels above luma 12; independently verified an exact decode."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.movingimagesource.us/files/dialogues/3/27640_programs_transcript_pdf_303.pdf#page=6",
+      "accessed": "2026-12-11",
+      "medium": "film director’s primary interview",
+      "notes": "Existing-light integration and early step-printing context."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.imageworks.com/node/1371",
+      "accessed": "2026-12-11",
+      "medium": "production studio technical case",
+      "notes": "Stepped animation and design response to traditional motion blur without equating live action to authored poses."
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/change-clip-speed-using-the-speedduration-option.html",
+      "accessed": "2026-12-11",
+      "medium": "Adobe software documentation",
+      "notes": "Distinguishes time interpolation methods; Premiere was not exercised."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Decoded original 20-frame controls gave 20 unique frames for one-frame updates and 10 for two-frame updates with both exposure windows. The centerline mask span increased from 12 to 20 px in the longer window with either update rate.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Place a hold or strobing correction in the correct stage; texture alone should not conceal a failed read or contact cue.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT",
+    "REF-SPIDER-VERSE-ILLUSTRATION",
+    "TEC-SELECTIVE-POSE-CADENCE",
+    "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Render the four-way control first, then include an all-flat hold and a live-camera layer as controls. Check raw and release encode cadence, moving foreground silhouette, and background cadence independently. Compare production speed and record any interpolation settings in the handoff.",
+  "limitations": [
+    "Lossless, deterministic one-axis masks only. No human judder/pleasantness, motion vectors, temporal aliasing, final encoder or camera shutter sensor tested.",
+    "Real change in rate can alter exposure, optics and acting speed; the simulation intentionally holds those complications out."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

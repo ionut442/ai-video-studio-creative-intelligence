@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-420",
+  "queue": [
+    {
+      "id": "Q-20261211-420-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT",
+        "REF-SPIDER-VERSE-ILLUSTRATION"
+      ],
+      "reason": "Inspect authorized editions and compare pose update, blur and camera motion as different evidence.",
+      "completionEvidence": "Exact versions and sampled sequences; no validated claims from isolated stills."
+    },
+    {
+      "id": "Q-20261211-420-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY"
+      ],
+      "reason": "Repeat on original graded multi-layer assets using production shutter/motion systems and the delivery encoder.",
+      "completionEvidence": "Decoded frame cadence, optical response and unprimed movement/legibility review."
+    }
+  ]
+}

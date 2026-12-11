@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-420",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT",
+      "type": "reference",
+      "path": "References/REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY.json",
+      "version": 1
+    },
+    {
+      "id": "REF-SPIDER-VERSE-ILLUSTRATION",
+      "type": "reference",
+      "path": "References/REF-SPIDER-VERSE-ILLUSTRATION.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "REF-SPIDER-VERSE-ILLUSTRATION"
+  ],
+  "queue": "Research-Queue/2026-12-11-420.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -15,7 +15,8 @@
   "knowledge": {
     "study": "Separate performance cadence, graphic line behavior and print-inspired surface treatment.",
     "localReview": "On authorized playback, sample a continuous segment in frame order, log whether object, camera and overlays hold together, and report only measured cadences.",
-    "cadenceProof": "Use the linked original transform fixture to distinguish a scene-space hold from holding composited positions. Do not equate that fixture with their production implementation."
+    "cadenceProof": "Use the linked original transform fixture to distinguish a scene-space hold from holding composited positions. Do not equate that fixture with their production implementation.",
+    "crossReference": "The original two-axis fixture linked here compares the within-pose integration span with update cadence. Imageworks describes seeking crisp graphic choices and changing its pipeline; this is a contrasting rationale to Wong's available-light integration, not evidence that the films share parameters."
   },
   "sources": [
     {
@@ -57,7 +58,9 @@
   "relatedIds": [
     "TEC-SELECTIVE-POSE-CADENCE",
     "TEC-ANCHORED-GRAPHIC-ACCENT",
-    "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM"
+    "TEC-HOLD-SCENE-POSE-DO-NOT-HOLD-SCREEN-TRANSFORM",
+    "REF-CHUNGKING-EXPRESS-STEP-PRINTING-AND-EXISTING-LIGHT",
+    "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY"
   ],
   "licensing": "Public links and independently written methods only. Verify media, font, software and asset rights before any implementation or reuse.",
   "implementation": "Use illustrated poses and selected line overlays to clarify expression rather than copying a comic-book surface treatment.",
@@ -67,6 +70,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

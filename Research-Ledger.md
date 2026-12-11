@@ -2531,3 +2531,9 @@
 - Added 3 candidates and improved 0. Library total: 732 unique records.
 - Cross-checked creative vertical type, CSS/Unicode behavior and a receiving IMSC profile; tested raw shaping advances with two installed Japanese fonts.
 - [Batch manifest](Manifests/2026-12-11-419.json) · [Local validation queue](Research-Queue/2026-12-11-419.json)
+
+## CI-20261211-420 · 2026-12-11 · Separate motion’s exposure spread from the frame hold
+
+- Added 2 candidates and improved 1. Library total: 734 unique records.
+- Compared documented step printing with authored animation poses and verified four original lossless encode/decode controls, 80 frames total.
+- [Batch manifest](Manifests/2026-12-11-420.json) · [Local validation queue](Research-Queue/2026-12-11-420.json)
