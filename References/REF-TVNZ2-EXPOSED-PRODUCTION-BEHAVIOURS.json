@@ -1,0 +1,63 @@
+{
+  "id": "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+  "recordType": "reference",
+  "title": "TVNZ 2: production behavior as a portable channel identity",
+  "summary": "Creative director and editor Drew Pollock describes exposing the mechanics of making television and writing recognisable behaviors for movement, camera and sound that travel across formats.",
+  "categories": [
+    "motion-design",
+    "broadcast-design",
+    "creative direction"
+  ],
+  "dimensions": [
+    "production-as-identity",
+    "choreography",
+    "cross-media"
+  ],
+  "knowledge": {
+    "organization": "TVNZ",
+    "caseCredit": "Drew Pollock names his on-set creative direction/editing role and work with New Zealand Dance Company and Franklin Rd Studios.",
+    "documentedSystem": "Polished staging shows its own construction through elements such as visible lights or cameras. Choreography, camerawork, sounds and wardrobe vary; production self-awareness stays as the rule.",
+    "handoff": "Define one visible production verb and one resting composition. In moving forms the audience can witness the action; in print or static format show its result or the cue that implies it.",
+    "contrast": "Curated performance mechanics are expressive slots; in an information-first system such as API Events, the stable element is who or what can be read in the available slot."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.drewpollock.com/work/tvnz2-rebrand",
+      "accessed": "2026-12-11",
+      "medium": "credited creative director and editor case study",
+      "notes": "Project notes, collaborator credits and text describing deliberately visible production for on-air and other brand deliverables."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Pollock documents making lights, cameras and transitions part of the finished channel expression and adapting it beyond on-air idents.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A no-logo still test can check whether the production rule survived even when its motion and sound do not.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION",
+    "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Produce two original idents with the same visible production rule but different casts or pacing. Export a deliberately composed still for each and compare what reads without sound, then restore the required brand information.",
+  "limitations": [
+    "Case-study prose only. Linked images and embedded media are discovery locators; no visual comparison, playback, sonic analysis or audience recall measurement is asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

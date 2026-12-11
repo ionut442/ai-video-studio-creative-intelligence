@@ -2663,3 +2663,9 @@
 - Added 2 candidates and improved 1. Library total: 771 unique records.
 - Compared director and cinematographer accounts and added a coverage decision test without asserting sequence colour or spectra.
 - [Batch manifest](Manifests/2026-12-11-441.json) · [Local validation queue](Research-Queue/2026-12-11-441.json)
+
+## CI-20261211-442 · 2026-12-11 · Compare performance-led idents with information-led event systems
+
+- Added 2 candidates and improved 0. Library total: 773 unique records.
+- Added maker-documented cases from New Zealand and South Africa with distinct format-transfer tests; playback remains queued.
+- [Batch manifest](Manifests/2026-12-11-442.json) · [Local validation queue](Research-Queue/2026-12-11-442.json)

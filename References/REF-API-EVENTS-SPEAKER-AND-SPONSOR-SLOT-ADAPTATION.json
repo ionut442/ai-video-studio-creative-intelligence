@@ -1,0 +1,74 @@
+{
+  "id": "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION",
+  "recordType": "reference",
+  "title": "API Events: use independent information slots for people and sponsors",
+  "summary": "Unbreakable Media’s case study distinguishes portrait-led and logo-led awards content inside one system and reports promotional, event-screen, virtual and cross-platform outputs.",
+  "categories": [
+    "motion-design",
+    "event graphics",
+    "production workflow"
+  ],
+  "dimensions": [
+    "variable-content",
+    "picture-and-logo-lanes",
+    "placement-specific"
+  ],
+  "knowledge": {
+    "caseCredit": "Unbreakable Media for API Events; case study by Marlie van Oudtshoorn.",
+    "documentedVariants": [
+      "The Women in African Real Estate awards category required individual portrait treatment.",
+      "Best Real Estate Bank relied on corporate marks instead of portraits.",
+      "A 15-second adaptation for a Nairobi digital billboard is described separately from event-screen playback and other placements."
+    ],
+    "transfer": "Declare which asset tells you whose turn it is and which assets only support it. Portrait crop and logo clear space are separate constraints, not simultaneously solved by scaling them to the same box.",
+    "archivalNote": "Treat any statistics shown in older campaign material as historical, not reusable claims."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://unbreakablemedia.co.za/case-studies/api-events-motion-graphics.html",
+      "accessed": "2026-12-11",
+      "medium": "credited supplier case-study text",
+      "notes": "Overview, format adaptation and awards videos sections document categories, supplied materials and delivery placements."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio reports portrait-led and logo-led versions with different imagery requirements within one awards look.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio reports a separately adapted short roadside billboard version in Nairobi.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use declared type hierarchy and flexible asset slots rather than copying the same layout into a new aspect ratio.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+    "REF-SYNCHRONIZE-2022-VERNACULAR-ASSETS-ACROSS-SURFACES",
+    "TEC-MULTILINGUAL-TITLE-FIT",
+    "TEC-MODULAR-DENSITY-STATE"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Test with original stand-in headshots, deliberately wide fictional logos and short/long category labels. Save a clean readable hero state before adding adaptive animation; compare remote-distance and phone crops.",
+  "limitations": [
+    "Accounts from the producing studio, not measured staffing, timing across the campaign, exposure or audience impact. No reference still comparison or video playback claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

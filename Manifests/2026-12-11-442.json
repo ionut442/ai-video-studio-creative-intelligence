@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-442",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+      "type": "reference",
+      "path": "References/REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION",
+      "type": "reference",
+      "path": "References/REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-442.json",
+  "schema": "Schemas/record.schema.json"
+}

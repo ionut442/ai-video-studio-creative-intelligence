@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-442",
+  "queue": [
+    {
+      "id": "Q-20261211-442-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+        "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION"
+      ],
+      "reason": "Inspect one authorized original ident and one rights-cleared portfolio format variant for each case where available; separate still evidence from playback and mark delivery placement.",
+      "completionEvidence": "Exact links, edition and locators with documented versus observed behavior."
+    },
+    {
+      "id": "Q-20261211-442-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+        "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION"
+      ],
+      "reason": "Prototype brand behavior and flexible content slots with owned original samples; review as a still and a muting-safe animation.",
+      "completionEvidence": "Two aspect ratios and practical type/recognition comparison without external recordings."
+    }
+  ]
+}
