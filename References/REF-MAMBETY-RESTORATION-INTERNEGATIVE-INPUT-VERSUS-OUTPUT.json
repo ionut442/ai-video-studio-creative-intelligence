@@ -1,0 +1,95 @@
+{
+  "id": "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT",
+  "recordType": "reference",
+  "title": "A Mambéty restoration used an internegative; another produced one",
+  "summary": "Contras’ City and Touki Bouki show why an archival element name is not a workflow role: an internegative can be a restoration input in one release and a preservation output in another.",
+  "categories": [
+    "restoration",
+    "colour",
+    "production archival QA"
+  ],
+  "dimensions": [
+    "picture provenance",
+    "grade reference",
+    "preservation lineage"
+  ],
+  "knowledge": {
+    "cases": [
+      {
+        "work": "Contras’ City (1968; 2020 restoration)",
+        "pictureInput": "internegative",
+        "soundInput": "original sound negative",
+        "colorReference": "separate vintage print",
+        "digitalRestoration": "4K as documented"
+      },
+      {
+        "work": "Touki Bouki (1973; 2008 restoration)",
+        "pictureInput": "original 35 mm camera negative",
+        "soundInput": "original sound negative",
+        "output": "new 35 mm internegative following a 2K digital restoration"
+      }
+    ],
+    "rule": "Record element role independently of generation label and resolution. A print used for palette is not necessarily a shot source; scan or restoration resolution is not an acquisition format."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.film-foundation.org/world-cinema?page=5&sortBy=country&sortOrder=1",
+      "accessed": "2026-12-11",
+      "medium": "first-party World Cinema Project catalogue",
+      "notes": "The same page separately records Contras’ City and Touki Bouki preservation elements: internegative, sound negatives, color-reference print and new internegative as applicable."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.film-foundation.org/contents/reports/2020/2020.pdf#page=16",
+      "accessed": "2026-12-11",
+      "medium": "The Film Foundation annual report",
+      "notes": "African Film Heritage Project restoration narrative for Contras’ City; originally photographed on 16 mm."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/2008/cannes-classics-le-voyage-de-la-hyene-by-djibril-diop-mambety/",
+      "accessed": "2026-12-11",
+      "medium": "official 2008 Cannes Classics screening note",
+      "notes": "Confirms its Touki Bouki restored presentation; not the source of the intermediate element detail."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "For Contras’ City the catalogued 4K restoration used an internegative and original sound negative; a vintage print served separately as color reference.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Touki Bouki is documented as restored in 2K from original negatives, with a new 35 mm internegative created afterward.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Saving a separate picture lineage, sound lineage and grading reference allows future reviewers to verify sources even when final palettes appear consistent.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+    "REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give every element both a technical identity and explicit per-stage roles. If available, inspect matched scenes in authorized, labeled versions on one viewing path. Establish separately whether differences reflect source, grade interpretation or reproduction.",
+  "limitations": [
+    "First-party restoration documentation reviewed; none of those film elements played, compared or measured. Exact finishing color spaces, grading values and restoration transformations are unknown."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-393",
+  "queue": [
+    {
+      "id": "Q-20261211-393-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT"
+      ],
+      "reason": "Compare clearly versioned authorized prints only if available, without reversing element roles based on appearance.",
+      "completionEvidence": "Release identifiers and sourced picture/sound/grade lineage notes."
+    },
+    {
+      "id": "Q-20261211-393-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG"
+      ],
+      "reason": "Test preservation of source interval identifiers through Studio proxy, grade and delivery.",
+      "completionEvidence": "Source map, chosen lossy-aware QA and readback after a cutdown."
+    }
+  ]
+}

@@ -18,7 +18,18 @@
       "Build a review proof for the frames around the transition and compare under one display rendering without pretending different sources share identical texture."
     ],
     "gate": "Do not remove a temporal or narrative discontinuity only because a cosmetic tool can interpolate it. Keep an untreated reference and label any synthetic repair separately.",
-    "review": "Review picture substitution without music or added texture first; review sound separately to verify sync/identity and that a visual repair did not justify a source swap."
+    "review": "Review picture substitution without music or added texture first; review sound separately to verify sync/identity and that a visual repair did not justify a source swap.",
+    "originalFixture": {
+      "procedure": "Make 24 RGB source frames A and B at 64×64. Same colored moving rectangle, same patch values, but shift the 2×2 marker from x=52 to x=55 in B. Independently generate C with altered patch/field colors as comparison-only grade reference. Edit B into half-open interval [8,12), A elsewhere, use lossless FFV1 at 24 fps and decode RGB. Compare per-frame RGB histograms and byte identity against inputs.",
+      "result": {
+        "frames": 24,
+        "sameHistogramsAcrossPictureInputs": 24,
+        "histogramMatchesAInEditedMaster": 24,
+        "exactSourceRecovered": "AAAAAAAABBBBAAAAAAAAAAAA",
+        "gradeReferenceAsPicture": 0,
+        "bytesMatch": true
+      }
+    }
   },
   "sources": [
     {
@@ -41,6 +52,20 @@
       "accessed": "2026-12-10",
       "medium": "restoration festival/lab partner film page",
       "notes": "Records institutional restoration credit and describes element handling."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.film-foundation.org/world-cinema?page=5&sortBy=country&sortOrder=1",
+      "accessed": "2026-12-11",
+      "medium": "first-party World Cinema Project catalogue",
+      "notes": "Catalogues use of internegative as restoration input and as a separate restoration output in different projects."
+    },
+    {
+      "id": "S5",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#ffv1",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg codec documentation",
+      "notes": "Original fixture employed lossless FFV1 picture encoding and raw RGB decoding."
     }
   ],
   "observations": [
@@ -57,21 +82,30 @@
       "classification": "proposed_interpretation",
       "claim": "An interval-level source map preserves restoration intent even when the final grade masks an obvious boundary.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "All 24 edited-master histograms matched source A even though four decoded frames were exactly B; bytewise comparison recovered the intended source role in all 24, with zero picture use of reference C.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
     "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
     "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
-    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN"
+    "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
+    "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Make a harmless synthetic two-source example. Replace a visibly broken interval with a legitimate matched export and save a separate color reference; verify exact frame IDs and that source authorship survives cutdown.",
   "limitations": [
-    "Exercise not run and not advice to alter historical source artefacts. Do not copy film images or recordings."
+    "Not advice to alter historical source artefacts. Do not copy film images or recordings.",
+    "Original RGB/FFV1 fixture only. Lossy encodes, color transforms and genuine restoration sources need an external source map and a transform-appropriate comparison; exact equality is not generally expected."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

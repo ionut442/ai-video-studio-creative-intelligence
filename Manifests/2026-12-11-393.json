@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-393",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT",
+      "type": "reference",
+      "path": "References/REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+      "type": "playbook",
+      "path": "Playbooks/PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG"
+  ],
+  "queue": "Research-Queue/2026-12-11-393.json",
+  "schema": "Schemas/record.schema.json"
+}

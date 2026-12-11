@@ -2369,3 +2369,9 @@
 - Added 1 candidate and improved 1. Library total: 691 unique records.
 - Directly sampled two Cannes extracts at eight offsets, separately from first-hand location-test and grading accounts; updated the creator profile.
 - [Batch manifest](Manifests/2026-12-11-392.json) · [Local validation queue](Research-Queue/2026-12-11-392.json)
+
+## CI-20261211-393 · 2026-12-11 · Separate a restoration input, color reference and preservation output
+
+- Added 1 candidate and improved 1. Library total: 692 unique records.
+- Added documented Mambéty restoration lineage and ran a 24-frame original FFV1 provenance fixture; palette histograms alone missed four substitute frames.
+- [Batch manifest](Manifests/2026-12-11-393.json) · [Local validation queue](Research-Queue/2026-12-11-393.json)
