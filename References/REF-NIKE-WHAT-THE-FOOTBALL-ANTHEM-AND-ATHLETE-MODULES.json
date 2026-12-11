@@ -1,0 +1,70 @@
+{
+  "id": "REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES",
+  "recordType": "reference",
+  "title": "What the Football: give each athlete a genre, then build a separate anthem",
+  "summary": "Wieden+Kennedy describes a campaign where individual spots were conceived around players’ personalities and style of play, using distinct genre frames, then unified by a separate anthem deliverable.",
+  "categories": [
+    "editing",
+    "commercial",
+    "campaign structure"
+  ],
+  "dimensions": [
+    "modular-genre",
+    "campaign-anthem",
+    "athlete-specific-proof"
+  ],
+  "knowledge": {
+    "work": "Nike: What the Football (2023)",
+    "reportedStructure": "Agency describes individualized spots and a distinct campaign anthem. Listed genre ranges include animation and commercial spoof. A similar sport does not imply the same aesthetic or editorial grammar.",
+    "transfer": "Design each module so it can state a concrete skill, characteristic or point of view without viewing the others. Then cut the anthem for its collective idea separately; do not make a short module an arbitrary excerpt of the long cut.",
+    "guardrail": "Agency intent and positioning are documented, not measured consumer perception; verify specific editor/cinematographer credits per film, not per campaign."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.wk.com/work/nike-what-the-football/",
+      "accessed": "2026-12-11",
+      "medium": "responsible agency campaign account",
+      "notes": "Agency describes individualized genre treatments and a separate anthem."
+    },
+    {
+      "id": "S2",
+      "url": "https://wkams.com/work/what-the-football/",
+      "accessed": "2026-12-11",
+      "medium": "agency office project page",
+      "notes": "Documents collaboration across offices and component/anthem delivery."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Individual pieces were developed around specific playing styles; the producer agency describes a separate connecting anthem.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check proof of each athlete’s action survives its genre framing and any entry at the short-form title card.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL",
+    "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF",
+    "TEC-SPORTS-COMPLETE-ACTION"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Use owned original athletes or staged safe skills, write a specific visual evidence moment per vignette, and test which genre elements carry the actual premise rather than merely decorating.",
+  "limitations": [
+    "Source prose only: no film playback, per-spot aesthetics, audio, audience results or internal shot counts claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

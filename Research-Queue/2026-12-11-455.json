@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-455",
+  "queue": [
+    {
+      "id": "Q-20261211-455-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL",
+        "REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES"
+      ],
+      "reason": "Review licensed public editions and discrete module titles; log actual sound, identified action and credited role only when directly verified.",
+      "completionEvidence": "Exact platform/edition, timeline locators and scope-aware notes."
+    },
+    {
+      "id": "Q-20261211-455-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF"
+      ],
+      "reason": "Produce original prototype modules and one anthology cut; ask viewers what action and campaign idea they understood without setup.",
+      "completionEvidence": "Individual exports, protected proof-marker comparisons and scope-specific reviewer feedback."
+    }
+  ]
+}

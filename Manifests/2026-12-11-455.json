@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-455",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL",
+      "type": "reference",
+      "path": "References/REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL.json",
+      "version": 1
+    },
+    {
+      "id": "REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES",
+      "type": "reference",
+      "path": "References/REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF",
+      "type": "playbook",
+      "path": "Playbooks/PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-455.json",
+  "schema": "Schemas/record.schema.json"
+}

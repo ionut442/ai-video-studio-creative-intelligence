@@ -1,0 +1,94 @@
+{
+  "id": "REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL",
+  "recordType": "reference",
+  "title": "What Will They Say About You?: one question across different athletes",
+  "summary": "The 2017 Nike Middle East film uses, according to its agency, a common rhetorical question and one named narrator to link women from several sports. Paused samples show that small bodily details and a subtitled intense close-up can carry distinct editorial jobs.",
+  "categories": [
+    "editing",
+    "commercial",
+    "sound"
+  ],
+  "dimensions": [
+    "shared-voice",
+    "regional-campaign",
+    "proof-versus-feeling"
+  ],
+  "knowledge": {
+    "work": "Nike Middle East, What Will They Say About You? (2017)",
+    "reportedCredits": "Agency Wieden+Kennedy Amsterdam; director Fleur Fortuné; DP Natasha Braier; editor Paul Hardcastle (Trim); sound design/mix Raja Sehgal, as documented by credited sound company. Agency names Fatima Al-Banawi for narration.",
+    "sampleMethod": "Grand Central public Vimeo upload (player duration 72.04 s). Paused visual samples only with mute confirmed. Browser positions rounded to hundredths of seconds, not frame-accurate or consecutive.",
+    "samples": [
+      {
+        "seconds": 6.92,
+        "observation": "Green shoes against a substantially motion-blurred ground detail; identification of athlete and complete action are not available in this still."
+      },
+      {
+        "seconds": 28.17,
+        "observation": "Very close face and shoulder framed diagonally, with white English subtitle visibly present; subject context is not inferable from that one frame."
+      }
+    ],
+    "transfer": "Use the shared narrator or question for cross-subject cohesion; mark athlete-specific footage separately to preserve identity, agency and understandable skill even if a close detail remains ambiguous alone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wkams.com/work/what-will-they-say-about-you/",
+      "accessed": "2026-12-11",
+      "medium": "first-party agency campaign account",
+      "notes": "Creative brief, cast and regional narrator credit; agency story is not a sociology claim."
+    },
+    {
+      "id": "S2",
+      "url": "https://vimeo.com/206596792",
+      "accessed": "2026-12-11",
+      "medium": "first-party sound company upload credits and two timestamped muted visual samples",
+      "notes": "Exact public presentation, contributor credits and evidence of frame composition only."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The agency describes a common question and one named narrator linking several people and sports.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The sound-company page identifies the film’s sound mix, editing, directing and cinematography credits.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "At 6.92 s the frame shows green footwear and blurred ground; at 28.17 s it shows an angled portrait detail with a visible white English subtitle.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Let a shared voice connect scenes without asking every detail insert to prove who is acting or what happened.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES",
+    "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF",
+    "PLB-SPORTS-PROOF-EDIT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "For an original campaign, make a proof-first module and a close sensory insert for each contributor; hold voice permissions, local wording and exact identity independently from visual inspiration.",
+  "limitations": [
+    "Two discrete frames and credit text. No original sound heard, timed dialogue transcribed, matched transition or uninterrupted film described."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

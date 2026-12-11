@@ -1,0 +1,81 @@
+{
+  "id": "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF",
+  "recordType": "playbook",
+  "title": "Edit the campaign anthem and standalone athlete stories as different deliverables",
+  "summary": "Shared campaign meaning can come from one rhetorical voice or from a repeatable skill premise behind distinct styles. Give every standalone cut enough action and identity before selecting montage highlights.",
+  "categories": [
+    "editing",
+    "commercial",
+    "campaign production"
+  ],
+  "dimensions": [
+    "narration-spine",
+    "modular-cut",
+    "rights-and-credits"
+  ],
+  "knowledge": {
+    "planning": [
+      "For each contributor note identity, consent, action or skill to prove, setup frame, outcome frame, usable scene/detail inserts, script phrase and smallest format.",
+      "Choose whether glue is semantic (one narrated question or phrase), visual (one camera rule), or structural (same placement of skill proof across genres). Don't assume you must use all three.",
+      "Make the short athlete module before trimming it into the anthem so required setup/action/outcome survives. Use the same own-footage source across both cuts but preserve separate boundaries, credits, permitted regional language and music rights.",
+      "Check each module alone, the anthem with and without voice, and a late-entry crop. Record whether a viewer can distinguish the sport, the action the person actually took and the shared campaign claim."
+    ],
+    "failureSignals": [
+      "Anonymous detail insert unintentionally takes over a contributor’s credited action.",
+      "Genre novelty replaces the skill or experience the spot promised.",
+      "One tagline translates well but captions cover the proof on the smallest export.",
+      "Assuming one audio or recognizable performance license extends to every cut, channel or region."
+    ],
+    "acceptance": "Without campaign context a viewer can identify who/what the module is about and understand the key action. The full anthem remains cohesive without reducing different participants to interchangeable filler."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://wkams.com/work/what-will-they-say-about-you/",
+      "accessed": "2026-12-11",
+      "medium": "first-party campaign account",
+      "notes": "Common narrated proposition across multiple participants."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.wk.com/work/nike-what-the-football/",
+      "accessed": "2026-12-11",
+      "medium": "first-party campaign account",
+      "notes": "Distinct player treatments tied together through a separate anthem."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "These agency cases distinguish one unifying rhetorical device from tailored component pieces plus an anthology cut.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Choose the role of each passage before deciding which motion match or music sync to add.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-NIKE-WHAT-WILL-THEY-SAY-VOICE-AND-BODILY-DETAIL",
+    "REF-NIKE-WHAT-THE-FOOTBALL-ANTHEM-AND-ATHLETE-MODULES",
+    "PLB-SPORTS-PROOF-EDIT",
+    "TEC-SPORTS-DIRECTION-RESET"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Create three consented short skills with combinations of proof and sensory imagery. Use timeline role markers to protect the outcome, then cut 3 standalone modules and one anthem instead of auto-cropping the anthem.",
+  "limitations": [
+    "Original framework, no audience testing, reusable music, reference shots, campaign performance or permission implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
