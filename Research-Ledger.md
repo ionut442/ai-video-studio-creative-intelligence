@@ -2471,3 +2471,9 @@
 - Added 3 candidates and improved 0. Library total: 715 unique records.
 - Compared two official broadcast identity contracts, documenting repeat-safe and interruption-safe acceptance gates separately.
 - [Batch manifest](Manifests/2026-12-11-409.json) · [Local validation queue](Research-Queue/2026-12-11-409.json)
+
+## CI-20261211-410 · 2026-12-11 · Decode an early-read ident and measure two different audio exits
+
+- Added 0 candidates and improved 1. Library total: 715 unique records.
+- Verified 16 original short/nominal H.264 and PCM exports; early glyph-safe dwell, interrupt-to-silence and full-length loop are distinct tests.
+- [Batch manifest](Manifests/2026-12-11-410.json) · [Local validation queue](Research-Queue/2026-12-11-410.json)

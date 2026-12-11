@@ -20,7 +20,161 @@
       "Test early, middle, late and nominal exits with actual downstream programme frames and audio.",
       "Make a reverse test: cut incoming content early and see whether the ident becomes unintelligible or repetitive over consecutive replays.",
       "Separate visual IDs, dialogue, beat bed, and resolve tails so each destination can retain what it needs."
-    ]
+    ],
+    "measuredFixture": {
+      "domain": "Original geometry and 997-Hz mono tone; FFmpeg H.264 / PCM Matroska, 160×90, 24 fps and 48 kHz; no borrowed assets.",
+      "inputs": {
+        "signatureFramesInclusive": {
+          "early": [
+            6,
+            29
+          ],
+          "late": [
+            107,
+            130
+          ]
+        },
+        "cutsExclusive": [
+          18,
+          48,
+          96,
+          144
+        ],
+        "audio": "997 Hz sine, amplitude 18000 signed 16-bit, phase 0.6 rad; matched fades are linear to zero over the final 240 samples of each trim."
+      },
+      "detector": "Count longest run of luma >180 at fixed marker pixel (76,15) after decoding. The 12-frame dwell threshold is a fixture check, not a human-recognition specification.",
+      "observed": {
+        "early_144_faded": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 144,
+          "samples": 288000
+        },
+        "early_144_plain": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 144,
+          "samples": 288000
+        },
+        "early_18_faded": {
+          "dwell": 12,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 18,
+          "samples": 36000
+        },
+        "early_18_plain": {
+          "dwell": 12,
+          "first": 10164,
+          "last": -16052,
+          "maxAdjacent": 2348,
+          "n": 18,
+          "samples": 36000
+        },
+        "early_48_faded": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 48,
+          "samples": 96000
+        },
+        "early_48_plain": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 48,
+          "samples": 96000
+        },
+        "early_96_faded": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 96,
+          "samples": 192000
+        },
+        "early_96_plain": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 96,
+          "samples": 192000
+        },
+        "late_144_faded": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 144,
+          "samples": 288000
+        },
+        "late_144_plain": {
+          "dwell": 24,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 144,
+          "samples": 288000
+        },
+        "late_18_faded": {
+          "dwell": 0,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 18,
+          "samples": 36000
+        },
+        "late_18_plain": {
+          "dwell": 0,
+          "first": 10164,
+          "last": -16052,
+          "maxAdjacent": 2348,
+          "n": 18,
+          "samples": 36000
+        },
+        "late_48_faded": {
+          "dwell": 0,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 48,
+          "samples": 96000
+        },
+        "late_48_plain": {
+          "dwell": 0,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 48,
+          "samples": 96000
+        },
+        "late_96_faded": {
+          "dwell": 0,
+          "first": 10164,
+          "last": 0,
+          "maxAdjacent": 2348,
+          "n": 96,
+          "samples": 192000
+        },
+        "late_96_plain": {
+          "dwell": 0,
+          "first": 10164,
+          "last": 8144,
+          "maxAdjacent": 2348,
+          "n": 96,
+          "samples": 192000
+        }
+      },
+      "interpretation": "Early version meets the authored dwell threshold at each exit; late version only at nominal length. Full plain repeat joins tone sample 8144 to 10164, a 2020-count step within this tone's maximum adjacent step (2348). Plain outputs join silence with steps of 16052 at the shortest trim and 8144 at the others. All faded trims end at zero, but using this fade for repeat creates a different seam (0 to 10164), so keep separate audio variants. No non-silent incoming item was tested."
+    }
   },
   "sources": [
     {
@@ -53,6 +207,11 @@
       "sourceIds": [
         "S1"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Across 16 original encode/decode variants, early marker dwell was 12, 24, 24 and 24 frames at the four cut lengths; late marker dwell was 0, 0, 0 and 24. A 5 ms final fade made the PCM endpoint zero for all hard-out specimens but was not continuous with the first sample of the loop.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
@@ -65,11 +224,12 @@
   "implementation": "Build a six-second branded-free bumper. First render an endpoint-only signature; duplicate and add a distinct fixed early anchor and a music bed plus optional resolve. Prepare four handoff cuts and a two-cycle same-destination repeat; review every variant muted, then with decoded audio and one actual incoming clip.",
   "limitations": [
     "No general readiness thresholds or operator playbook for either network are claimed.",
-    "A muted brand read, edit seam, and sound handoff must be evaluated independently."
+    "A muted brand read, edit seam, and sound handoff must be evaluated independently.",
+    "The decoded marker test establishes presence, not identity comprehension. Synthetic PCM endpoint steps do not demonstrate audibility or painless joins into non-silent program material."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

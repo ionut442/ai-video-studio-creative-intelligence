@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-410",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT"
+  ],
+  "queue": "Research-Queue/2026-12-11-410.json",
+  "schema": "Schemas/record.schema.json"
+}
