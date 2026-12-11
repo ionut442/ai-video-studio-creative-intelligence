@@ -2321,3 +2321,9 @@
 - Added 1 candidate and improved 1. Library total: 681 unique records.
 - Decoded 128 original frames. One-pixel steps changed some edge profiles and, at 2 px width, the chroma peak, while luma remained fixed. Added cross-link to stationary title chroma QA.
 - [Batch manifest](Manifests/2026-12-11-384.json) · [Local validation queue](Research-Queue/2026-12-11-384.json)
+
+## CI-20261211-385 · 2026-12-11 · Separate a show ident’s fixed seam from its material character
+
+- Added 2 candidates and improved 0. Library total: 683 unique records.
+- Added Mainframe/BBC Two comparison, three directly observed maker WIP stills, a seam QA technique and the institutional archive as a rights-limited discovery aid.
+- [Batch manifest](Manifests/2026-12-11-385.json) · [Local validation queue](Research-Queue/2026-12-11-385.json)

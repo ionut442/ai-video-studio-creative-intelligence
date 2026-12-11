@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-385",
+  "queue": [
+    {
+      "id": "Q-20261211-385-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL"
+      ],
+      "reason": "If an independently permitted official maker version is available, check scene seams and compare motion using named deliverables. Do not use archive media unless permissions are independently satisfied.",
+      "completionEvidence": "Named authorized version and observed states; no audio or final shot inferred from WIP."
+    },
+    {
+      "id": "Q-20261211-385-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR"
+      ],
+      "reason": "Compare splice fixtures built from original shapes and sound.",
+      "completionEvidence": "Two decoded variants joined to identical destination clip and distinct mute mood checks."
+    }
+  ]
+}

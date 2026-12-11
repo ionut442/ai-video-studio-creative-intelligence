@@ -1,0 +1,73 @@
+{
+  "id": "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR",
+  "recordType": "technique",
+  "title": "Lock the ident seam before varying the material mood",
+  "summary": "Make deliberately contrasting animations share a replaceable timing and placement contract, then judge the variation away from those locked points.",
+  "categories": [
+    "motion design",
+    "production QA"
+  ],
+  "dimensions": [
+    "broadcast handoff",
+    "material behavior",
+    "version interchange"
+  ],
+  "knowledge": {
+    "contracts": [
+      "Entry and exit frame numbers and target mark position/size",
+      "Permitted derivative aspect ratios and their separate anchors",
+      "Time windows where the body of the ident may vary, and separate audio stems where required"
+    ],
+    "test": [
+      "Render two originals with the same seam. Version A uses high-frequency local material response with little spatial compression; version B changes the aperture around substantially the same anchor.",
+      "Append the same next clip to both exports. Compare the seam pixel and timing tests separately from a muted mood identification test.",
+      "Also check marker readability at small size; do not make high-frequency strands the only cue."
+    ],
+    "failureMode": "Matching the logo artwork alone can hide a geometry, time, or texture jump as one variation replaces another."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.mainframe.co.uk/work/bbc-two",
+      "accessed": "2026-12-11",
+      "medium": "credited animation studio case study",
+      "notes": "Defines the common curve, fixed broadcast timing and logo placement, two mood briefs, and muted mood checks."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/adcawards/-award/32181/bbc-two-rebrand/",
+      "accessed": "2026-12-11",
+      "medium": "award submission with production credits",
+      "notes": "Documents Superunion/BBC Creative model and campaign curve; lists sound/composer Alex Baranowski."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker case documents the fixed seam properties and the muted mood distinction.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The contract and two independent downstream tests are proposed original production QA.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL",
+    "TEC-CHECK-MOVING-CHROMA-EDGE-PHASE",
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Treat the anchor and edit points as shared data rather than copying keyframes. Render a transition splice fixture and check matching end-state masks and versioned frame durations; then screen two variants without or with the same normalized audio.",
+  "limitations": [
+    "No published BBC artwork, logo or audio is reused; actual renderer, program join and reception not tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

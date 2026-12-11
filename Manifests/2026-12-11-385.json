@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-385",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL",
+      "type": "reference",
+      "path": "References/REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-385.json",
+  "schema": "Schemas/record.schema.json"
+}

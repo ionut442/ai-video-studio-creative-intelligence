@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 60,
+  "total": 61,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2156,6 +2156,44 @@
         "https://www.stevefanagan.com/",
         "https://www.stevefanagan.com/filmcredits",
         "https://www.stevefanagan.com/blog/2023/1/10/an-cailn-ciin-the-quiet-girl-mpse"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "ravensbourne-bbc-motion-graphics-archive",
+      "name": "Ravensbourne BBC Motion Graphics Archive",
+      "url": "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive",
+      "groups": [
+        "curated",
+        "techniques",
+        "craft"
+      ],
+      "disciplines": [
+        "broadcast identities",
+        "title sequences",
+        "stings",
+        "motion design history"
+      ],
+      "contentCategories": "Filterable institutional inventory of BBC titles, stings, promotional graphics, programme content and channel idents; some entries include technique and credit descriptions.",
+      "searchAndFilters": "Browse by keyword, category, channel or decade in the archived search. Trace credits to independent maker pages before studying visual examples.",
+      "productionCredits": "Individual record descriptions include credited designers and commissioners. Treat institutional historical descriptions separately from maker case studies.",
+      "writtenEvidence": "Reviewed official home, archive search, a selected ident record, and the BBC content licence.",
+      "visualEvidence": "No licensed Ravensbourne archive image inspected; three separate maker-published Mainframe WIP stills inspected for a companion record.",
+      "audiovisualEvidence": "No Ravensbourne or maker video was played or downloaded.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted site-restricted search surfaced human-facing archive interfaces and no verified documented public API."
+      },
+      "access": "Catalogue pages and licence wording are publicly readable; no fee or sign-in used for text. Public presentation is not unrestricted rights to use the media.",
+      "licensing": "Use this as a link and credits discovery aid only. The licence describes limited personal formal-education use in the UK, bars uploads to other websites and requires additional permission for other uses; third-party rights may apply. Do not fetch restricted media or embed in the Studio.",
+      "researchValue": "Find credited broadcast motion roles, varied material treatments and historical device categories, then follow to independently public maker sources for lawful evidence.",
+      "limitations": "Metadata and descriptions are not viewing rights, audio evidence or permission to train or republish.",
+      "evidenceUrls": [
+        "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive",
+        "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-archive-search",
+        "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-content-usage-licence",
+        "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-two-curve-visceral-ident-2018"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

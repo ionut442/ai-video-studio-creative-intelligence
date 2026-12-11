@@ -1,0 +1,117 @@
+{
+  "id": "REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL",
+  "recordType": "reference",
+  "title": "BBC Two idents lock broadcast seams while varying material mood",
+  "summary": "Mainframe documents fixed timing and logo placement in a package that used different material and composition treatments for different moods.",
+  "categories": [
+    "motion design",
+    "ident",
+    "broadcast"
+  ],
+  "dimensions": [
+    "seam continuity",
+    "material language",
+    "mood variation"
+  ],
+  "knowledge": {
+    "makers": "BBC Creative and Superunion, with Mainframe as animation collaborator",
+    "contrast": "Contrast local soft/hard/translucent material across a silhouette with a tight spatial opening or a lower-definition luminous field. The latter is a WIP specimen, not assigned to a final ident.",
+    "documentedInvariant": [
+      "curve motif",
+      "broadcast timing and logo placement for the two documented briefs"
+    ],
+    "documentedVariations": [
+      "Offbeat: strange/heterogeneous material treatment",
+      "Gripping: tighten the composition"
+    ],
+    "transfer": "Separate the scheduled seam and brand legibility from the behavior used to communicate mood."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.mainframe.co.uk/work/bbc-two",
+      "accessed": "2026-12-11",
+      "medium": "credited animation studio case study",
+      "notes": "Defines the common curve, fixed broadcast timing and logo placement, two mood briefs, and muted mood checks."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.oneclub.org/awards/adcawards/-award/32181/bbc-two-rebrand/",
+      "accessed": "2026-12-11",
+      "medium": "award submission with production credits",
+      "notes": "Documents Superunion/BBC Creative model and campaign curve; lists sound/composer Alex Baranowski."
+    },
+    {
+      "id": "S3",
+      "url": "https://framerusercontent.com/images/E6I0A8qFa4cNap7YDtRyFHrC8.jpg?height=900&width=1600",
+      "accessed": "2026-12-11",
+      "medium": "maker-published WIP still, directly inspected",
+      "notes": "Orange fur carries smooth translucent violet forms against a pink field."
+    },
+    {
+      "id": "S4",
+      "url": "https://framerusercontent.com/images/66tqjo8vjez02j4hLL0MsNjkxps.jpg?height=900&width=1600",
+      "accessed": "2026-12-11",
+      "medium": "maker-published WIP still, directly inspected",
+      "notes": "Red linear surfaces and projecting red fibers frame a narrow curved blue opening."
+    },
+    {
+      "id": "S5",
+      "url": "https://framerusercontent.com/images/o8L7twO9XsztB2Cm9hI8nVoml3E.jpg?height=900&width=1600",
+      "accessed": "2026-12-11",
+      "medium": "maker-published WIP still, directly inspected",
+      "notes": "Curved green and blue luminous bands sit against a dark speckled field."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mainframe describes the two briefs, fixed frame timing and placement, and testing mood without sound.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The submitted credits identify the participating agencies and Alex Baranowski’s sound/music role.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Orange fur carries smooth translucent violet forms against a pink field.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Red linear surfaces and projecting red fibers frame a narrow curved blue opening.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Curved green and blue luminous bands sit against a dark speckled field.",
+      "sourceIds": [
+        "S5"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR",
+    "REF-ELO-TV-INVARIANT-SUBMARK-AND-FOOTAGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Study the maker’s case and reconstruct the constraint as original non-brand geometry: fixed opening and closing masks; one elastic soft/hard system and one progressively tightened composition. Compare mute and restored sound.",
+  "limitations": [
+    "The three assets are labeled WIP and not ordered as consecutive frames or mapped to named final idents. No playback, timing values, materials engineering or audience results verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
