@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-387",
+  "queue": [
+    {
+      "id": "Q-20261211-387-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP"
+      ],
+      "reason": "Check scene context and credited presentation using a permitted projection or copy and appropriate language review.",
+      "completionEvidence": "Actual source version and timecoded scene observations with language and translation marked separately."
+    },
+    {
+      "id": "Q-20261211-387-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY"
+      ],
+      "reason": "Test source attribution using original consented material with a quoted voice.",
+      "completionEvidence": "Picture/audio/subtitle states and unprompted attribution responses."
+    }
+  ]
+}

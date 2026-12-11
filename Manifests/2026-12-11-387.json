@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-387",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP",
+      "type": "reference",
+      "path": "References/REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-387.json",
+  "schema": "Schemas/record.schema.json"
+}

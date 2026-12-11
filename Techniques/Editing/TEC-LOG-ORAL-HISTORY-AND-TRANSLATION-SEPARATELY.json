@@ -1,0 +1,86 @@
+{
+  "id": "TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY",
+  "recordType": "technique",
+  "title": "Log an oral-history speaker separately from translator and visible listener",
+  "summary": "A subtitle carries words across languages, but it does not prove which visible person said them, or whether the cutaway is synchronized.",
+  "categories": [
+    "documentary",
+    "editing",
+    "localization"
+  ],
+  "dimensions": [
+    "speaker attribution",
+    "translation",
+    "cutaway continuity"
+  ],
+  "knowledge": {
+    "logFields": [
+      "version and time interval",
+      "verified original speaker and language or unknown",
+      "quotation within speech if relevant",
+      "translator/interpreter or supplied text credit",
+      "subtitle or overdub language",
+      "visible person role and actual recording continuity"
+    ],
+    "workflow": [
+      "Tag language and speaker from authorized audio and review them with a qualified language reviewer when needed.",
+      "Keep two lines distinct: what the original audio says and what the translation delivers. Annotate any quoted voice or paraphrase explicitly.",
+      "Treat a cutaway as contextual until continuity is verified, especially when it shows a face with no matching on-screen speech.",
+      "Listen without picture and read subtitles without audio. Ask who speaks, who is quoted, and whose reaction is truly associated with the utterance."
+    ],
+    "test": "Record a consented, original two-speaker interview with one reported quotation. Assemble synced and illustrative cutaways; compare speaker attributions before and after the subtitles and opening disclosure."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2018/safi-faye-recounts-fadjal/",
+      "accessed": "2026-12-11",
+      "medium": "direct filmmaker interview published by festival",
+      "notes": "Faye describes oral transmission and contrasts it with written history taught at school."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/fadjal/",
+      "accessed": "2026-12-11",
+      "medium": "official Cannes Classics catalogue",
+      "notes": "Provides 1979 production metadata, synopsis and gallery credits. Its synopsis specifies roles for French and Wolof in described contexts."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.moma.org/calendar/events/5054",
+      "accessed": "2026-12-11",
+      "medium": "official museum presentation record",
+      "notes": "Credits the CNC digital preservation from the original 16 mm negative in collaboration with Safi Faye; labels the screening Serer with English subtitles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two institutional records do not describe language in the same scope: one describes scene settings, the other labels a screening and subtitle version.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The version log and attribution test are original recommendations, not a reconstruction of Faye’s production.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP",
+    "TEC-VERIFY-LANGUAGE-AND-ACCESSIBILITY-TRACK-ROLES",
+    "TEC-PAIR-ARCHIVE-VIEWPOINTS-WITHOUT-IMPLYING-SYNC"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use per-cue metadata separate from the on-screen translation. Keep source language as unknown when not verified; record recuts that move a listenership image or change quotation boundaries.",
+  "limitations": [
+    "No linguistic attribution or editorial testing performed on the film. Original language exercise and audience testing remain queued."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

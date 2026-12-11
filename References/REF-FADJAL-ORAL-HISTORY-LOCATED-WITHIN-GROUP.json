@@ -1,0 +1,123 @@
+{
+  "id": "REF-FADJAL-ORAL-HISTORY-LOCATED-WITHIN-GROUP",
+  "recordType": "reference",
+  "title": "Fad’jal frames oral history as a relationship, not just a voice track",
+  "summary": "Faye describes intergenerational transmission as central to the film. Three public gallery stills offer separate visual examples of group, partial observer and seated configuration but do not establish utterances or scene continuity.",
+  "categories": [
+    "documentary",
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "oral history",
+    "listening geometry",
+    "source provenance"
+  ],
+  "knowledge": {
+    "film": "Fad,Jal / Fad’jal (1979)",
+    "director": "Safi Faye",
+    "version": "Cannes presented the restoration in 2018; MoMA identifies CNC digital preservation with Faye from original 16 mm negative.",
+    "editorialPrompt": "Observe who occupies the frame and who appears to receive the story, then verify the speech role and the room/context in actual playback before making a claim.",
+    "languageNote": "Cannes describes French in school and Wolof in the oral storytelling synopsis; MoMA labels its presentation Serer with English subtitles. These are differently scoped statements, not enough to assign any pictured person a language."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/2018/safi-faye-recounts-fadjal/",
+      "accessed": "2026-12-11",
+      "medium": "direct filmmaker interview published by festival",
+      "notes": "Faye describes oral transmission and contrasts it with written history taught at school."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/f/fadjal/",
+      "accessed": "2026-12-11",
+      "medium": "official Cannes Classics catalogue",
+      "notes": "Provides 1979 production metadata, synopsis and gallery credits. Its synopsis specifies roles for French and Wolof in described contexts."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.moma.org/calendar/events/5054",
+      "accessed": "2026-12-11",
+      "medium": "official museum presentation record",
+      "notes": "Credits the CNC digital preservation from the original 16 mm negative in collaboration with Safi Faye; labels the screening Serer with English subtitles."
+    },
+    {
+      "id": "S4",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTc0OC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEzNjAsImZpdCI6ImNvdmVyIn19fQ==",
+      "accessed": "2026-12-11",
+      "medium": "Cannes gallery still credited Safi Faye / CNC restoration, visually inspected",
+      "notes": "Layered group portrait with two patterned headwraps and several overlapping figures or faces, including a foreground figure below them."
+    },
+    {
+      "id": "S5",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTc0Ny5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEzNjAsImZpdCI6ImNvdmVyIn19fQ==",
+      "accessed": "2026-12-11",
+      "medium": "Cannes gallery still credited Safi Faye / CNC restoration, visually inspected",
+      "notes": "Profile of a younger person with hands behind the head; nearer heads partially occlude the bottom of the composition against a dense reed-like background."
+    },
+    {
+      "id": "S6",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC81OTc0Ni5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEzNjAsImZpdCI6ImNvdmVyIn19fQ==",
+      "accessed": "2026-12-11",
+      "medium": "Cannes gallery still credited Safi Faye / CNC restoration, visually inspected",
+      "notes": "Two seated adults in conical hats and a younger seated figure within a common frame against a cracked wall."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Faye contrasts transmission through the village elder with written school history.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "MoMA identifies the original 16 mm negative as the source for CNC digital preservation with Faye.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Layered group portrait with two patterned headwraps and several overlapping figures or faces, including a foreground figure below them.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Profile of a younger person with hands behind the head; nearer heads partially occlude the bottom of the composition against a dense reed-like background.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two seated adults in conical hats and a younger seated figure within a common frame against a cracked wall.",
+      "sourceIds": [
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Comparing group and partial-observer framing is a useful editorial test of whether listening presence survives without taking over the source voice.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOG-ORAL-HISTORY-AND-TRANSLATION-SEPARATELY",
+    "PLB-DOCUMENTARY-LISTENER-CUT-WITH-VERIFIED-CONTINUITY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On a permitted version, map speaker, possible listener and verified continuity separately. Note the screened version, source language per verified cue, subtitle language, and whether the translation contains a change of speaker or reported speech.",
+  "limitations": [
+    "No motion or speech played. Gallery images are separately presented stills, not consecutive frames; they do not prove that anyone is speaking, listening or addressing a particular person. Exact excerpt languages remain unverified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
