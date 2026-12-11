@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-456",
+  "queue": [
+    {
+      "id": "Q-20261211-456-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REMEASURE-EVERY-CUTDOWN-LOUDNESS-WINDOW",
+        "RES-EBU-SHORT-FORM-LOUDNESS-CHECK"
+      ],
+      "reason": "Meter approved rights-cleared 6/15/30 versions from one original edit through the target codec and layout. Confirm listening, accepted compliance criteria and complete-window handling.",
+      "completionEvidence": "Per-output short-term location, integrated/peak results, target spec and listening notes."
+    }
+  ]
+}

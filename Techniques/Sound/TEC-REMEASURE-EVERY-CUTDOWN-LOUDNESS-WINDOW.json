@@ -1,0 +1,151 @@
+{
+  "id": "TEC-REMEASURE-EVERY-CUTDOWN-LOUDNESS-WINDOW",
+  "recordType": "technique",
+  "title": "Remeasure local loudness after every cutdown",
+  "summary": "A cutdown inherits samples, not the parent file’s integrated measurement or loudest-window location. Measure final deliveries separately and compare short-term and peak results even when integrated readings agree.",
+  "categories": [
+    "sound",
+    "editing",
+    "finishing"
+  ],
+  "dimensions": [
+    "cutdown-scope",
+    "three-second-window",
+    "audio-QC"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Render each deliverable including intended start, fade/black/end boundaries and its own output audio setup. Measure the decoded final file, not just the timeline or full-length parent.",
+      "Log programme-integrated loudness, maximum short-term with time location and meter true peak under the actual receiving spec. Keep the receiver tolerance and meter/version explicit and compare the loudest section alone before listening across the cut.",
+      "Where only one voiced passage or music accent exceeds the local constraint, try a narrower adjustment or alternate cue; recheck breath and intelligibility rather than flattening every output to fix one peak.",
+      "For material shorter than the meter window, use the receiver's documented behavior and verify that the intended metre reports a valid measure. Do not silently use startup placeholder values or assume a full-length roll window."
+    ],
+    "measuredFixture": {
+      "setup": "FFmpeg 7.1.6 ebur128=peak=true:framelog=verbose. Two original 18-second 48 kHz stereo float PCM tone sequences with left 400 Hz and right 750 Hz. Steady amplitudes 0.1; alternate 0.06 with a 0.23 segment at 6.0–9.2 s. Linear gains were selected from each original integrated readout to bring both to the same diagnostic -23 LUFS; no peak correction. Two exact 6-second extracts from 0.0 and 4.5 s of the normalized burst file were separately measured with no new gain.",
+      "metric": "Retain rows at t≥2.999 s for complete 3-second windows. Meter time is near window end, not first frame of offending sound. Rounded readings and summary unit label as reported by this FFmpeg configuration. No certification inferred.",
+      "results": [
+        {
+          "source": "steady",
+          "linearGainDB": -2.4,
+          "sourceMeasurement": {
+            "integratedLUFS": -20.6,
+            "maxValidShortTermLUFS": -20.6,
+            "maxShortTermTimestampNearEndOfWindow": 3,
+            "meterTruePeakSummaryDB": -20
+          },
+          "targetedMeasurement": {
+            "integratedLUFS": -23,
+            "maxValidShortTermLUFS": -23,
+            "maxShortTermTimestampNearEndOfWindow": 3,
+            "meterTruePeakSummaryDB": -22.4
+          }
+        },
+        {
+          "source": "burst",
+          "linearGainDB": -3.4,
+          "sourceMeasurement": {
+            "integratedLUFS": -19.6,
+            "maxValidShortTermLUFS": -13.3,
+            "maxShortTermTimestampNearEndOfWindow": 9,
+            "meterTruePeakSummaryDB": -12.8
+          },
+          "targetedMeasurement": {
+            "integratedLUFS": -23,
+            "maxValidShortTermLUFS": -16.7,
+            "maxShortTermTimestampNearEndOfWindow": 9,
+            "meterTruePeakSummaryDB": -16.2
+          }
+        },
+        {
+          "source": "quiet",
+          "cutFromParentSeconds": 0,
+          "length": 6,
+          "measurement": {
+            "integratedLUFS": -28.4,
+            "maxValidShortTermLUFS": -28.4,
+            "maxShortTermTimestampNearEndOfWindow": 3,
+            "meterTruePeakSummaryDB": -27.8
+          }
+        },
+        {
+          "source": "around-burst",
+          "cutFromParentSeconds": 4.5,
+          "length": 6,
+          "measurement": {
+            "integratedLUFS": -19,
+            "maxValidShortTermLUFS": -16.7,
+            "maxShortTermTimestampNearEndOfWindow": 4.5,
+            "meterTruePeakSummaryDB": -16.2
+          }
+        }
+      ]
+    },
+    "acceptance": "Independent metering and listening reconcile actual short variants, with no transfer of assumed compliance from parent file or an alternate channel layout."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://tech.ebu.ch/publications/r128s1",
+      "accessed": "2026-12-11",
+      "medium": "EBU publication scope",
+      "notes": "Current short-form supplement listing."
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/files/live/sites/tech/files/shared/r/r128s1.pdf",
+      "accessed": "2026-12-11",
+      "medium": "EBU short-form loudness recommendation",
+      "notes": "Version 3.0 Short-form QC scope includes programme, short-term and true peak values; receiving requirements and tolerances govern actual delivery."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#ebur128",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg ebur128 filter documentation",
+      "notes": "Short-term meter and peak option documentation."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The EBU short-form supplement uses distinct programme, maximum short-term and true-peak parameters; these are not one measurement.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Two original PCM test files measured -23.0 LUFS integrated, with maximum complete short-term windows of -23.0 and -16.7 LUFS respectively.",
+      "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Both exact 6-second extractions came from the normalized burst parent but integrated at -28.4 and -19.0 LUFS; the hot extract had its maximum short-term timestamp around 4.5 seconds in the derivative rather than 9.0 seconds in the parent.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Re-run all measures before applying corrective audibility or dynamics processing, and find the offending window relative to each edit.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
+    "PLB-ANTHEM-AND-ATHLETE-MODULES-WITH-PROOF",
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Measure and log the delivered file independently for every 6/15/30 or platform variant. If needed, use a CLI meter as a preflight in the existing pipeline and a receiver-approved meter for acceptance. Listen before declaring the result intelligible.",
+  "limitations": [
+    "Tone test, no listening or human programme, AAC/delivery encode, studio monitor, certification or actual broadcaster approval. Example numbers are not universal distribution requirements."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

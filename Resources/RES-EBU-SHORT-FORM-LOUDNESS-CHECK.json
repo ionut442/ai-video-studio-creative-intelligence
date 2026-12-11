@@ -24,7 +24,8 @@
       "receiver’s own tolerances",
       "actual final file and full duration",
       "meter and channel layout"
-    ]
+    ],
+    "independentCutdown": "A derivative can change both integrated loudness and the location of a problematic short-term window. Re-measure it as a new programme and retain scope and configuration. Separate actual delivered true peak from any intermediate PCM preview."
   },
   "sources": [
     {
@@ -65,22 +66,31 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A parent programme reading does not provide compliance evidence for any differently bounded derivative; recheck decoded delivery and use exact receiver terms.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
     "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
     "RES-FFMPEG-SOUND-QA",
-    "RES-EBU-CINEMATIC-PROGRAMME-DIALOGUE-DIFFERENCE"
+    "RES-EBU-CINEMATIC-PROGRAMME-DIALOGUE-DIFFERENCE",
+    "TEC-REMEASURE-EVERY-CUTDOWN-LOUDNESS-WINDOW"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use the official publication to select the applicable check and log actual measured outputs; do not use the test as a proxy for understanding speech.",
   "limitations": [
-    "No delivery specification selected and no loudness measurement run."
+    "No actual receiver specification selected, certification verified or real programme measured. A separately linked technique contains an original synthetic PCM test."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

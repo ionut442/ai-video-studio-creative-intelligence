@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-456",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-REMEASURE-EVERY-CUTDOWN-LOUDNESS-WINDOW",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-REMEASURE-EVERY-CUTDOWN-LOUDNESS-WINDOW.json",
+      "version": 1
+    },
+    {
+      "id": "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
+      "type": "resource",
+      "path": "Resources/RES-EBU-SHORT-FORM-LOUDNESS-CHECK.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "RES-EBU-SHORT-FORM-LOUDNESS-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-11-456.json",
+  "schema": "Schemas/record.schema.json"
+}

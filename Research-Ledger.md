@@ -2747,3 +2747,9 @@
 - Added 3 candidates and improved 0. Library total: 792 unique records.
 - Added two agency-documented sports-campaign structures, two paused visual samples, and a practical module-versus-anthem method.
 - [Batch manifest](Manifests/2026-12-11-455.json) · [Local validation queue](Research-Queue/2026-12-11-455.json)
+
+## CI-20261211-456 · 2026-12-11 · Measure short-form loudness independently after cutting the same audio
+
+- Added 1 candidate and improved 1. Library total: 793 unique records.
+- Bench-tested two same-integrated-loudness original mixes and two extracts, and linked the measured comparison to EBU delivery guidance.
+- [Batch manifest](Manifests/2026-12-11-456.json) · [Local validation queue](Research-Queue/2026-12-11-456.json)
