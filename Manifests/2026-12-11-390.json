@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-390",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-PIXELATL-CINEMINUTO-TO-ANNUAL-KEY-ART",
+      "type": "reference",
+      "path": "References/REF-PIXELATL-CINEMINUTO-TO-ANNUAL-KEY-ART.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART",
+      "type": "playbook",
+      "path": "Playbooks/PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART"
+  ],
+  "queue": "Research-Queue/2026-12-11-390.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-390",
+  "queue": [
+    {
+      "id": "Q-20261211-390-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PIXELATL-CINEMINUTO-TO-ANNUAL-KEY-ART"
+      ],
+      "reason": "Check permitted official shorts for a traceable counterpart to the inspected poster treatment.",
+      "completionEvidence": "Versioned notes separating an actual film shot from derived artwork and boards."
+    },
+    {
+      "id": "Q-20261211-390-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART"
+      ],
+      "reason": "Compare same-brief artwork with overlay and dedicated-information arrangements on original work.",
+      "completionEvidence": "Wide and portrait exports with readback results for necessary text and recognizable story elements."
+    }
+  ]
+}

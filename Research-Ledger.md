@@ -2351,3 +2351,9 @@
 - Added 1 candidate and improved 0. Library total: 688 unique records.
 - Five original ICU/RAQM comparisons separate base direction, first-strong and field grouping; no target player behavior inferred.
 - [Batch manifest](Manifests/2026-12-11-389.json) · [Local validation queue](Research-Queue/2026-12-11-389.json)
+
+## CI-20261211-390 · 2026-12-11 · Compare Pixelatl’s film-derived posters and character art across editions
+
+- Added 1 candidate and improved 1. Library total: 689 unique records.
+- Added a comparative reference with three directly viewed official assets, improved the capture playbook, and documented Pixelatl as a rights-limited discovery source.
+- [Batch manifest](Manifests/2026-12-11-390.json) · [Local validation queue](Research-Queue/2026-12-11-390.json)

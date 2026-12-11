@@ -1,0 +1,119 @@
+{
+  "id": "REF-PIXELATL-CINEMINUTO-TO-ANNUAL-KEY-ART",
+  "recordType": "reference",
+  "title": "Pixelatl turns an annual animated short into two different key-art systems",
+  "summary": "The 2024 and 2026 editions share a workflow from annual brief to promotional short to festival graphics, but their published compositions distribute narrative artwork and event information differently.",
+  "categories": [
+    "motion design",
+    "animation",
+    "campaign architecture"
+  ],
+  "dimensions": [
+    "film-to-identity handoff",
+    "placed typography",
+    "annual variation"
+  ],
+  "knowledge": {
+    "editions": [
+      {
+        "year": 2024,
+        "creativePartner": "Hobby Creative Studio",
+        "treatment": "Dimensional location underlaid with overlaid event typography and a small edition motif."
+      },
+      {
+        "year": 2026,
+        "creativePartner": "Mr. Machín",
+        "treatment": "Illustrated character group and open information field placed side by side; separate development sheet tests clothing/silhouette variation."
+      }
+    ],
+    "transfer": "Treat public recognition, story world and mandatory event information as separate jobs. Keep one stable brand anchor but design both over-image and adjacent-information options from the shot or illustration planning stage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.pixelatl.com/es-MX/contenidos/db5e0349-46f3-4fc0-9e7c-6b6ae616f5b5",
+      "accessed": "2026-12-11",
+      "medium": "official 2024 film announcement",
+      "notes": "Credits Hobby, writer/director Humberto Cervera Baron, Ronin art/design and Bakemono music; explains anthology relationship to the manifesto."
+    },
+    {
+      "id": "S2",
+      "url": "https://elfestival.mx/en/2026/post/2026-edition/partner2026",
+      "accessed": "2026-12-11",
+      "medium": "official 2026 festival maker announcement",
+      "notes": "Credits Mr. Machín and explains that visual identity is derived from the animated production."
+    },
+    {
+      "id": "S3",
+      "url": "https://pixelatlstoragelrs1.blob.core.windows.net/pixelatl/223382ab9b0d42baa6999914d3c187ba.jpg",
+      "accessed": "2026-12-11",
+      "medium": "official 2024 campaign art, directly inspected",
+      "notes": "Volumetric plaza art fills a wide banner; the large multicolor headline and smaller heart accent are centered over the location, with date and motto separated below."
+    },
+    {
+      "id": "S4",
+      "url": "https://pixelatlstoragelrs1.blob.core.windows.net/pixelatl/c0382a1489c2477ca0aff110347b4141.jpg",
+      "accessed": "2026-12-11",
+      "medium": "official 2026 campaign art, directly inspected",
+      "notes": "Illustrated characters cluster left on a stack of objects; the graphic headline and small venue-date line sit right in open blue sky."
+    },
+    {
+      "id": "S5",
+      "url": "https://pixelatlstoragelrs1.blob.core.windows.net/pixelatl/c2e63785430a468982bead2c1cf971fd.jpg",
+      "accessed": "2026-12-11",
+      "medium": "official 2026 character development sheet, directly inspected",
+      "notes": "Several uncolored standing silhouette/costume variants and a colored assembly appear alongside alternate head views."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Pixelatl describes animated promotional work as the source for each edition's visual identity and names the different creative partners.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Volumetric plaza art fills a wide banner; the large multicolor headline and smaller heart accent are centered over the location, with date and motto separated below.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Illustrated characters cluster left on a stack of objects; the graphic headline and small venue-date line sit right in open blue sky.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Several uncolored standing silhouette/costume variants and a colored assembly appear alongside alternate head views.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Wide layout decisions change depending on whether the world render offers a readable blank field, not just on the particular animated production technique.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-PRODUCTION-CAPTURE-FOR-MOTION-AND-KEY-ART",
+    "PLB-SEASONAL-REFRESH-COMPATIBILITY-TEST",
+    "REF-POFF30-FOLK-ENSEMBLE-AND-STABLE-FESTIVAL-INFO"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "From an original fictional festival short, prepare two key-art cards: on-location overlay and dedicated information region. Keep edition and venue text constant. Compare vertical and wide re-layouts at occupied display size rather than cropping both automatically.",
+  "limitations": [
+    "Directly observed stills are posters/boards, not verified frames from a played short; animation, soundtrack, dates of shots, performance and permissions to reuse assets are not inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

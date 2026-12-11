@@ -21,7 +21,11 @@
       "Mark where required title or date sits in wide and tall versions. Request alternate eyeline or object position only if it solves a crop or hierarchy problem.",
       "Schedule one short planned opportunity with named producer/editor ownership; save default artwork if a take cannot be repeated."
     ],
-    "acceptance": "The editor can make vertical, wide and small-thumbnail tests without covering the only readable visual fact or expanding the asset’s approved rights."
+    "acceptance": "The editor can make vertical, wide and small-thumbnail tests without covering the only readable visual fact or expanding the asset’s approved rights.",
+    "informationAlternatives": [
+      "Capture/plan for type over image with independent plate and crop.",
+      "Also prepare a left/right or top/bottom information region with original art distinct from required details. Choose per placement by lowest acceptable readable field, not by whether the first hero image contains space."
+    ]
   },
   "sources": [
     {
@@ -30,6 +34,13 @@
       "accessed": "2026-12-10",
       "medium": "firsthand studio workflow",
       "notes": "Case motivates planning and testing; checklist and roles are original."
+    },
+    {
+      "id": "S2",
+      "url": "https://elfestival.mx/en/2026/post/2026-edition/partner2026",
+      "accessed": "2026-12-11",
+      "medium": "official 2026 festival maker announcement",
+      "notes": "Example of a short driving annual visual identity; derived composition treatments are a proposed exercise."
     }
   ],
   "observations": [
@@ -42,7 +53,8 @@
   "relatedIds": [
     "REF-TOKUNBO-CAMPAIGN-SCAMP-AND-SET-PHOTOGRAPHY",
     "PLB-PICKUP-BRIEF-WITH-ADJACENT-CUTS",
-    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS"
+    "TEC-STORY-FRAME-AND-DELIVERY-CANVAS",
+    "REF-PIXELATL-CINEMINUTO-TO-ANNUAL-KEY-ART"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use a short handoff with four columns: version, capture direction, candidate crops, rights/use. Keep the final reference and no-effect artwork independently usable.",
@@ -52,6 +64,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

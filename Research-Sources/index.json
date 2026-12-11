@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 61,
+  "total": 62,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2194,6 +2194,46 @@
         "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-archive-search",
         "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-content-usage-licence",
         "https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/bbc-two-curve-visceral-ident-2018"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "pixelatl-annual-shorts-and-production-credits",
+      "name": "Pixelatl official previous editions and creative short archive",
+      "url": "https://www.elfestival.mx/en/post/basics/previous-editions",
+      "groups": [
+        "curated",
+        "craft",
+        "stills"
+      ],
+      "disciplines": [
+        "Mexican and Ibero-American animation",
+        "festival motion identities",
+        "stop motion",
+        "art direction",
+        "production credits"
+      ],
+      "contentCategories": "Older edition listings, manifestos, cineminutos, partner announcements, poster art, catalogues and press pages.",
+      "searchAndFilters": "Browse by edition, official short, creative partner and press link. Look up both Spanish and English pages because older coverage and media availability differ.",
+      "productionCredits": "Partner and premiere announcements can identify directors, art direction, production, sound and individual collaborators, but are not necessarily full credits.",
+      "writtenEvidence": "Reviewed official editions, 2024 film announcement, 2026 partner and press pages, and the Pixelatl terms about access and data collection.",
+      "visualEvidence": "Three public official artworks directly inspected: 2024 banner, 2026 banner and 2026 development sheet.",
+      "audiovisualEvidence": "No version played in this entry; an official 2024 public video listing was located separately.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted search did not verify a documented official public API."
+      },
+      "access": "Referenced edition pages and selected artwork publicly readable; some unrelated events, accounts, materials or links can require access or fee. Several 2024 shortlinks did not resolve to usable assets.",
+      "licensing": "No reuse grant verified for artwork or film. Press listing is not blanket permission for Studio use; publish only links and original analysis.",
+      "researchValue": "Compare annual launch films, partner studio methods and adaptations to posters, without treating one year's source files as a shared library.",
+      "limitations": "Not a comprehensive industry database; press folders and older links may change; verify assets by dated edition.",
+      "evidenceUrls": [
+        "https://www.elfestival.mx/en/post/basics/previous-editions",
+        "https://www.pixelatl.com/es-MX/contenidos/db5e0349-46f3-4fc0-9e7c-6b6ae616f5b5",
+        "https://elfestival.mx/en/2026/post/2026-edition/partner2026",
+        "https://elfestival.mx/en/2026/post/2026-edition/press2026",
+        "https://pixelatl.com/es-Mx/Home/Privacity"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"
