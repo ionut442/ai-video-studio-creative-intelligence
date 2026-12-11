@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-400",
+  "queue": [
+    {
+      "id": "Q-20261211-400-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DOUBLE-LIFE-VERONIQUE-DOUBLING-WITH-GLASS-OR-OBJECT"
+      ],
+      "reason": "Check permitted version for actual image order and how the opposing mechanisms develop.",
+      "completionEvidence": "Version-specific notes on visible direct/reflected and separately staged image roles."
+    },
+    {
+      "id": "Q-20261211-400-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES"
+      ],
+      "reason": "Compare an original reflection-and-model pair through one viewing path.",
+      "completionEvidence": "Controlled contrast exports and independent dependency versus separate-object readback."
+    }
+  ]
+}

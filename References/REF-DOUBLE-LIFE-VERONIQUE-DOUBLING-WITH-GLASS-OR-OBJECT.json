@@ -1,0 +1,104 @@
+{
+  "id": "REF-DOUBLE-LIFE-VERONIQUE-DOUBLING-WITH-GLASS-OR-OBJECT",
+  "recordType": "reference",
+  "title": "Véronique uses a glass double and an object double with different visual cues",
+  "summary": "Two Cannes programme stills offer separate constructions of doubling: a reflected profile shares a real environment; a puppet is a separate physical counterpart with its own gaze, material and color strength.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "production design"
+  ],
+  "dimensions": [
+    "doubling",
+    "face visibility",
+    "reflected-layer separation"
+  ],
+  "knowledge": {
+    "film": "La Double Vie de Véronique (1991), Krzysztof Kieślowski; DP Sławomir Idziak, editor Jacques Witta",
+    "visualComparison": "One sample locates a dependent image beside the directly visible head and allows background structures to coexist with it. The other gives the model a solid face, distinct viewing orientation and different hue/brightness strength against a dark background.",
+    "versionGuard": "The 2021 programme notes an Idziak-supervised 4K original-negative restoration; hosting on that programme page does not certify the still came directly from that master. Record delivery and viewing version independently before numerical color comparisons.",
+    "transfer": "Decide whether an echo should feel dependent on the original subject or like a separate actor before shaping both with the grade."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/f/la-double-vie-de-veronique-2/",
+      "accessed": "2026-12-11",
+      "medium": "original Cannes programme",
+      "notes": "Credits Krzysztof Kieślowski, Sławomir Idziak and editor Jacques Witta."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.festival-cannes.com/en/press/press-releases/the-2021-cannes-classics-selection/",
+      "accessed": "2026-12-11",
+      "medium": "presentation and restoration announcement",
+      "notes": "States original-negative 4K restoration by Hiventy supervised by Idziak; does not identify online still source element."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/films/214-the-double-life-of-v-ronique",
+      "accessed": "2026-12-11",
+      "medium": "distributor catalogue and release notes",
+      "notes": "Documents screen roles and identifies reflection, color and movement as recurring aspects of the story; no video watched."
+    },
+    {
+      "id": "S4",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xMjEyODEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-11",
+      "medium": "directly inspected still on Cannes Classics film page",
+      "notes": "A human profile in subdued amber shares a dark frame with a brighter yellow-green puppet face looking frontward; the human and puppet have distinct gaze and finish."
+    },
+    {
+      "id": "S5",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xMjEyNzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-11",
+      "medium": "directly inspected still on Cannes Classics film page",
+      "notes": "Two near-facing profiles appear across glass; the translucent-looking image shares space with underlying rectangular objects while the directly visible head remains more defined."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cannes credits the cinematographer and editor and records the 2021 restoration provenance; Criterion frames reflection as part of the film’s depiction of the doubles.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A human profile in subdued amber shares a dark frame with a brighter yellow-green puppet face looking frontward; the human and puppet have distinct gaze and finish.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two near-facing profiles appear across glass; the translucent-looking image shares space with underlying rectangular objects while the directly visible head remains more defined.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two apparent doubles do not need matching optical weight: continuity of profile can sell a reflection; distinct pose and material can sell a separate counterpart.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES",
+    "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Photograph an original subject and its reflected image or original model counterpart. Test shared brightness against clear dependent-vs-independent hierarchy using gaze, local contrast and edge texture; compare under a single approved transform.",
+  "limitations": [
+    "Two individually viewed stills only. No temporal continuity, actual optical setup, calibrated color or timeline source inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

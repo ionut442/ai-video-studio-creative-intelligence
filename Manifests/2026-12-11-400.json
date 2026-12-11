@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-400",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-DOUBLE-LIFE-VERONIQUE-DOUBLING-WITH-GLASS-OR-OBJECT",
+      "type": "reference",
+      "path": "References/REF-DOUBLE-LIFE-VERONIQUE-DOUBLING-WITH-GLASS-OR-OBJECT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-COMPARE-CONTRAST-IN-REFLECTED-AND-DIRECT-PLANES"
+  ],
+  "queue": "Research-Queue/2026-12-11-400.json",
+  "schema": "Schemas/record.schema.json"
+}

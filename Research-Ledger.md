@@ -2411,3 +2411,9 @@
 - Added 1 candidate and improved 1. Library total: 698 unique records.
 - Added a documented sculpture reference with two direct maker photographs and a steady-light, original gesture-anchored application.
 - [Batch manifest](Manifests/2026-12-11-399.json) · [Local validation queue](Research-Queue/2026-12-11-399.json)
+
+## CI-20261211-400 · 2026-12-11 · Compare a reflected double with a separately staged object double
+
+- Added 1 candidate and improved 1. Library total: 699 unique records.
+- Added two directly observed Cannes stills and a cross-linked contrast control, keeping visible image effects separate from restoration provenance.
+- [Batch manifest](Manifests/2026-12-11-400.json) · [Local validation queue](Research-Queue/2026-12-11-400.json)

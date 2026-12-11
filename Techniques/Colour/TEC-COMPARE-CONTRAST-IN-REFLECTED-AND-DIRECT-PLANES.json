@@ -65,7 +65,8 @@
         }
       ],
       "read": "An apparent improvement in figure/room contrast hid complete loss of the secondary points in the designed control."
-    }
+    },
+    "doublingControl": "If the creative job is showing a dependent reflection, compare a weaker partially layered image against a matching-contrast version. If the second item is meant to be independent, give it a distinct pose, direction or object surface rather than using brightness alone."
   },
   "sources": [
     {
@@ -95,6 +96,13 @@
       "accessed": "2026-12-10",
       "medium": "official encoder documentation and original fixture context",
       "notes": "Technical background; code-level measurements are from original generated frames decoded locally."
+    },
+    {
+      "id": "S5",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xMjEyNzkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMzYwLCJmaXQiOiJjb3ZlciJ9fX0=",
+      "accessed": "2026-12-11",
+      "medium": "directly inspected still on Cannes Classics film page",
+      "notes": "One visual example of intentionally lower definition in a reflected counterpart."
     }
   ],
   "observations": [
@@ -126,7 +134,8 @@
   "relatedIds": [
     "REF-YI-YI-REFLECTION-AS-SECOND-SPACE-AND-TRANSFER-QA",
     "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
-    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+    "REF-DOUBLE-LIFE-VERONIQUE-DOUBLING-WITH-GLASS-OR-OBJECT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use two original non-identifying art panels or a synthetic screen composite. Place a known large figure around the window and small points in a darker patch. Compare an intermediate reference and intentionally constrained-output exports side by side, and ask which layer each point appears to occupy.",
@@ -137,6 +146,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }
