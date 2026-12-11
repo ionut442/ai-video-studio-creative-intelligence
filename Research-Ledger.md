@@ -2501,3 +2501,9 @@
 - Added 3 candidates and improved 0. Library total: 720 unique records.
 - Compared two maker-documented performance approaches and designed an original internal-coverage test; actual release playback remains queued.
 - [Batch manifest](Manifests/2026-12-11-414.json) · [Local validation queue](Research-Queue/2026-12-11-414.json)
+
+## CI-20261211-415 · 2026-12-11 · Measure whether internal coverage arrives before the action
+
+- Added 0 candidates and improved 1. Library total: 720 unique records.
+- Compared five original static or moving framings across 240 cue-window checks; geometry validation, not a viewer or lens test.
+- [Batch manifest](Manifests/2026-12-11-415.json) · [Local validation queue](Research-Queue/2026-12-11-415.json)

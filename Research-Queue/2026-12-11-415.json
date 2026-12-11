@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-415",
+  "queue": [
+    {
+      "id": "Q-20261211-415-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS"
+      ],
+      "reason": "Replace rectangular targets with owned live performance, props and usable sound; assess risks of a move arriving early and gaining unwanted emphasis.",
+      "completionEvidence": "Actual movement/dwell evidence plus audience comprehension, comfort and sound review."
+    }
+  ]
+}

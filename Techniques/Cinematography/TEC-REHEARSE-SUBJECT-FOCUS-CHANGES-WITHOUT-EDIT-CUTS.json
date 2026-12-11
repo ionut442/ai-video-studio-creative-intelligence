@@ -20,7 +20,101 @@
       "Add camera. Switch attention by subject entry, lateral exposure, eyelines, distance, or stillness, with no needless motion during detail. If a necessary beat cannot be seen, change blocking or record an honestly motivated cutaway.",
       "With practice that has its own phrase structure, agree with practitioners what may be compressed or staged. Make any fictional reconstruction clear when publishing documentary material."
     ],
-    "evaluation": "Give viewers either a static-wide, internal-coverage, or reaction-cut version. Keep dialogue, order and event sequence fixed in the baseline. Ask them to identify who changes their mind, the demonstrated action, and what the learner heard. Compare camera work and sound perspective separately from performer success."
+    "evaluation": "Give viewers either a static-wide, internal-coverage, or reaction-cut version. Keep dialogue, order and event sequence fixed in the baseline. Ask them to identify who changes their mind, the demonstrated action, and what the learner heard. Compare camera work and sound perspective separately from performer success.",
+    "measuredFixture": {
+      "domain": "Original 2D framing proxy; rendered contact sheet and measured projected boxes, not real lens optics, sound, audience or source footage.",
+      "setup": {
+        "world": [
+          1200,
+          675
+        ],
+        "screen": [
+          400,
+          225
+        ],
+        "fixedNarrowFov": [
+          540,
+          303.75
+        ],
+        "logicalTargets": "Presenter center (174,96), 44x52; Controls center (820,292), 42x26; Listener center (511,107), 48x44",
+        "timebase": "Three 48-frame beats at 24 fps; checked frames 9–24 inclusive relative to each beat, 48 conditions per arm.",
+        "threshold": "Whole target inside frame and projected width/height at least 30 by 18 output pixels, authored for this fixture only.",
+        "tracks": "Both moving pan-and-tilt variants interpolate from the previous anchor with cubic smoothstep; early starts at frame 0 resolves by 12, late starts at 16 resolves by 36. Pan-only matches early horizontal timing but fixes the vertical center at y=125."
+      },
+      "result": {
+        "static wide": [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            0
+          ]
+        ],
+        "static tight": [
+          [
+            0,
+            0
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "early pan only": [
+          [
+            16,
+            16
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "late pan + tilt": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "early pan + tilt": [
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            16
+          ]
+        ]
+      },
+      "interpretation": "Wide preserves all targets in frame but none at required proxy size; tight sees only controls at required size. Pan-only misses the lower detail even though it sees both people. Late pan-and-tilt misses the required windows, while early pan-and-tilt passes all. Align the inspection window to the story event before tuning smoothness; if independent movement is impossible, redesign the demo height, use a larger instrument or supply a motivated insert."
+    }
   },
   "sources": [
     {
@@ -61,6 +155,11 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Across 240 original projected frame/condition checks, static wide passed containment 48/48 but the combined size/crop gate 0/48. Static tight passed 16/48; early horizontal pan 32/48; late pan-and-tilt 0/48; early pan-and-tilt 48/48. The result is a synthetic geometry-only test.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
@@ -73,11 +172,12 @@
   "implementation": "Produce an owned 25–45s teaching-demo fixture using two consenting people and a simple non-licensed skill demonstration. Include one intentionally hidden beat and one static version; preserve separate boom/body perspective if available and record actual sync only after review.",
   "limitations": [
     "Proposed research recipe, no viewer trial or local capture completed.",
-    "No claim that continuous performance inherently improves clarity or correctly represents the craft."
+    "No claim that continuous performance inherently improves clarity or correctly represents the craft.",
+    "No live performance, motion comfort, visual timing perception, lens limits, or audio continuity was tested; the pixel dimensions are not a delivery standard."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }
