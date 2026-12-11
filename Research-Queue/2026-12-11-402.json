@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-402",
+  "queue": [
+    {
+      "id": "Q-20261211-402-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ELIO-COMMUNIVERSE-LOCAL-SHADING-TIME-AND-DIRECTION"
+      ],
+      "reason": "Check permitted examples for relative background time only where an authorized motion source is available.",
+      "completionEvidence": "Versioned observations distinguishing camera, surface direction and background details."
+    },
+    {
+      "id": "Q-20261211-402-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-ELIO-COMMUNIVERSE-LOCAL-SHADING-TIME-AND-DIRECTION"
+      ],
+      "reason": "Compare original synchronized, phase-shifted and static background treatments underneath locked hero motion.",
+      "completionEvidence": "Matched timing and independent attention/seam checks."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "REF-ELIO-COMMUNIVERSE-LOCAL-SHADING-TIME-AND-DIRECTION",
+  "recordType": "reference",
+  "title": "Elio varies the time and direction of environment detail before adding more geometry",
+  "summary": "Pixar’s authors describe procedural motion signals on repeated architecture and selective depth approximations for a living environment. This complements a separate scene-level or editorial clock rather than replacing it.",
+  "categories": [
+    "motion design",
+    "animation",
+    "look development"
+  ],
+  "dimensions": [
+    "environment variation",
+    "instance phase",
+    "surface motion versus geometry"
+  ],
+  "knowledge": {
+    "paper": "Burrows et al., Bringing Life to the Communiverse: Procedural Look Development in Pixar’s Elio (2025).",
+    "distinctions": [
+      "Use local phase or speed to avoid a whole field breathing in sync.",
+      "Use a separate direction treatment so a texture follows or contrasts with the intended surface flow.",
+      "Allocate more exact motion to the local focus; approximate background volume when the cue survives without modeling/manipulating everything."
+    ],
+    "testPrompt": "On an original 2D plate with five background modules, compare synchronized oscillation, deterministic per-module phase and static fallbacks. Keep the hero motion and camera/transition unchanged; review whether incidental changes compete with the hero."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://research.pixar.com/docs/2025.BringingLifeToTheCommuniverseProceduralLookDevelopmentInPixarsElio.pdf#page=1",
+      "accessed": "2026-12-11",
+      "medium": "first-party Pixar production paper page 1 and directly observed figures",
+      "notes": "Figure 1 presents three colored environment views; Figure 2 pairs a colored form with a pale contribution/control view. Text describes time variation per instance."
+    },
+    {
+      "id": "S2",
+      "url": "https://research.pixar.com/docs/2025.BringingLifeToTheCommuniverseProceduralLookDevelopmentInPixarsElio.pdf#page=2",
+      "accessed": "2026-12-11",
+      "medium": "first-party Pixar production paper page 2 and directly observed Figure 3",
+      "notes": "Three circular component/composite images vary gray and multicolor structure; text discusses offsetting directions, efficient depth cues and moving background detail."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The production authors describe offset and remapped time per geometry instance, a different control for the direction of projected patterns, and depth impressions from separate shader treatments.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Figure 1 shows a series of three colorful environment views and Figure 2 visibly pairs one dark shaded form with a lighter treatment. The page 2 comparison stacks pale, multicolored and combined circular examples.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A small 2D or 2.5D workflow can carry these distinctions through inexpensive layer offsets, controlled direction and selective attenuation rather than reproducing house tools.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+    "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS",
+    "TEC-VERIFY-ROTATION-WITH-ASYMMETRIC-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give every instance a stable phase seed and keep separate controls for artistic direction and speed. If a render must loop, constrain end-state seam independently; do not assume seeded offsets make an arbitrary loop exact.",
+  "limitations": [
+    "Two PDF pages and figure panels only. No timing values, footage playback, software implementation or performance benchmark reproduced."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

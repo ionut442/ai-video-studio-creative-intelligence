@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-402",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ELIO-COMMUNIVERSE-LOCAL-SHADING-TIME-AND-DIRECTION",
+      "type": "reference",
+      "path": "References/REF-ELIO-COMMUNIVERSE-LOCAL-SHADING-TIME-AND-DIRECTION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-402.json",
+  "schema": "Schemas/record.schema.json"
+}

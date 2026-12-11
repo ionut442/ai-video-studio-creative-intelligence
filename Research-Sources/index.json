@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 62,
+  "total": 63,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2234,6 +2234,42 @@
         "https://elfestival.mx/en/2026/post/2026-edition/partner2026",
         "https://elfestival.mx/en/2026/post/2026-edition/press2026",
         "https://pixelatl.com/es-Mx/Home/Privacity"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "pixar-research-production-papers",
+      "name": "Pixar Research Library: production-specific techniques",
+      "url": "https://research.pixar.com/",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "procedural environment look development",
+        "character shading",
+        "animation tools",
+        "layered compositing"
+      ],
+      "contentCategories": "Show-specific research, SIGGRAPH production talks, papers and credited technical breakdowns; many entries have direct document links.",
+      "searchAndFilters": "Browse by show or publication. Read individual papers rather than treating library metadata as technique evidence; maintain exact figure and page identifiers.",
+      "productionCredits": "Paper authors identify project team members and credited case responsibilities, not a complete film crew list.",
+      "writtenEvidence": "Reviewed host listing and primary Elio and Toy Story 5 production papers.",
+      "visualEvidence": "Directly inspected selected figure panels in both official PDFs, not moving images.",
+      "audiovisualEvidence": "No playback used; static technical figures are not release-frame cadence evidence.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted site-restricted search found no verified official public API documentation."
+      },
+      "access": "Referenced official papers and public listing read without fee or sign-in. Some publisher items or associated productions may have their own access requirements.",
+      "licensing": "Check each item. The 2026 pastel paper marks CC BY-NC-ND; that does not license commercial reuse, derivative redistribution of the paper, production imagery, motion footage or proprietary code. Link and write original analysis only.",
+      "researchValue": "Find primary craft authors and differentiated responsibilities; select the simplest transferable decision rather than attempting to replicate feature film infrastructure.",
+      "limitations": "Case-specific methods and controlled figure representations cannot establish film playback, studio-required tool versions or production costs.",
+      "evidenceUrls": [
+        "https://research.pixar.com/",
+        "https://research.pixar.com/docs/2025.BringingLifeToTheCommuniverseProceduralLookDevelopmentInPixarsElio.pdf",
+        "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

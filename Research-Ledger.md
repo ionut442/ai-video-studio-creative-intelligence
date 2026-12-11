@@ -2423,3 +2423,9 @@
 - Added 1 candidate and improved 0. Library total: 700 unique records.
 - Decoded 948 original frames across four operators and three rates, separating first title-region match and first stable full incoming frame.
 - [Batch manifest](Manifests/2026-12-11-401.json) · [Local validation queue](Research-Queue/2026-12-11-401.json)
+
+## CI-20261211-402 · 2026-12-11 · Separate local environment motion from the overall camera and edit
+
+- Added 1 candidate and improved 0. Library total: 701 unique records.
+- Added one directly inspected Elio production-paper reference and Pixar Research Library as a usage-scoped source.
+- [Batch manifest](Manifests/2026-12-11-402.json) · [Local validation queue](Research-Queue/2026-12-11-402.json)
