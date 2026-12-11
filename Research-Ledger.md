@@ -2507,3 +2507,9 @@
 - Added 0 candidates and improved 1. Library total: 720 unique records.
 - Compared five original static or moving framings across 240 cue-window checks; geometry validation, not a viewer or lens test.
 - [Batch manifest](Manifests/2026-12-11-415.json) · [Local validation queue](Research-Queue/2026-12-11-415.json)
+
+## CI-20261211-416 · 2026-12-11 · Test a shared finishing look without erasing mixed-light zones
+
+- Added 3 candidates and improved 0. Library total: 723 unique records.
+- Recorded two primary finishing cases and inspected three authorized-to-view published grading specimens; original cross-scene validation remains queued.
+- [Batch manifest](Manifests/2026-12-11-416.json) · [Local validation queue](Research-Queue/2026-12-11-416.json)

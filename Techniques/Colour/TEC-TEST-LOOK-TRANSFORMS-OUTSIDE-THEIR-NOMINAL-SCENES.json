@@ -1,0 +1,72 @@
+{
+  "id": "TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES",
+  "recordType": "technique",
+  "title": "Audition look transforms outside their named lighting conditions",
+  "summary": "Treat day, night and other dailies labels as hypotheses, and decide the shared finishing base by testing several scene types in cut order.",
+  "categories": [
+    "colour",
+    "look development",
+    "post-production"
+  ],
+  "dimensions": [
+    "LUT portability",
+    "dailies versus master",
+    "local exceptions"
+  ],
+  "knowledge": {
+    "method": "Hold input interpretation and display output fixed. Use group-level exposure normalization consistently. Keep input transforms, show look and output transform separate. Compare the default mapping, each look across all scene types, and the original split assignment on the same exposure-normalized cut. Inspect retakes, a practical transition, a neutral reference and essential colours. Rather than copying the winner to every shot blindly, protect its shared contrast/hue tendencies using local corrections when scene function demands.",
+    "comparison": "A shared base addresses cross-scene behavior; distinct in-scene light pools preserve spatial meaning. Compare these two axes independently. Note what is clipped or made hard to see, and distinguish daylight exposure judgment in dailies from the final story grade.",
+    "fallback": "If the named creative transform also includes a display or camera conversion, use properly managed equivalents; do not stack display LUTs or reuse a vendor LUT in another colour domain just because the name seems close."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harborpicturecompany.com/in-the-press/p/stylized-reality-telling-rob-peaces-story-in-color-sound/",
+      "accessed": "2026-12-11",
+      "medium": "finishing-studio case interview",
+      "notes": "Nighttime finishing base chosen after review."
+    },
+    {
+      "id": "S2",
+      "url": "https://theasc.com/post/the-film-book/grain-ghost-frames2-uncut-gems-with-darius-khondji-asc-afc/",
+      "accessed": "2026-12-11",
+      "medium": "ASC practitioner case",
+      "notes": "Darius Khondji and colorist on local zone design and purposeful tone-dependent hue."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Cross-test scene-specific dailies transforms on other scene types to decide on a finishing base, then preserve required local exceptions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Score whether the cut still preserves intentional light-source, wardrobe and practical distinctions rather than asking whether everything looks the same.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+    "REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a 4-shot cut that changes interior/exterior and key fill ratio. Put transforms on a named timeline group and compare neutral, tagged split, and re-used single start looks under identical display conditions. Log exceptions by shot and rationale, not just appearance.",
+  "limitations": [
+    "Suggested test has not been run on production footage.",
+    "A robust look may not transfer between SDR/HDR, cameras, or scene illuminants without additional review."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

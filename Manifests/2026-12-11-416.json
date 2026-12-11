@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-416",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+      "type": "reference",
+      "path": "References/REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES",
+      "type": "reference",
+      "path": "References/REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-416.json",
+  "schema": "Schemas/record.schema.json"
+}

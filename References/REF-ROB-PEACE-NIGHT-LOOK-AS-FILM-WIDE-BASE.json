@@ -1,0 +1,94 @@
+{
+  "id": "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+  "recordType": "reference",
+  "title": "Rob Peace: the nighttime dailies option became the finishing base",
+  "summary": "Harbor colorist Roman Hankewycz describes separate daytime and sodium-inspired nighttime looks in prep, then favoring the nighttime transform as the shared DI base.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "finishing"
+  ],
+  "dimensions": [
+    "dailies versus DI",
+    "global look intent",
+    "local scene contrast"
+  ],
+  "knowledge": {
+    "documentedPractice": "The colorist says a cleaner daytime transform was useful in surveillance of capture but the grittier nighttime option fit the feature better at finishing. Harbor separately states the film was still shaped scene by scene. The idea is a shared look ancestry without identical scene outcomes, not simply pushing all scenes towards orange.",
+    "directImageComparison": "Three Harbor published images include a low-contrast warm two-shot, a street exterior with a golden layer against conspicuously cooler darks, and an interior with dense orange ambience plus distinctly dark garments and an available light-shaped background highlight. These static appearances show variety; the source does not identify a LUT or colour correction history for each image."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://harborpicturecompany.com/in-the-press/p/stylized-reality-telling-rob-peaces-story-in-color-sound/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand account from finishing studio and colorist",
+      "notes": "Dailies look development, choice in DI, and distinct treatment by scene."
+    },
+    {
+      "id": "S2",
+      "url": "https://api.harborpicturecompany.com/wp-content/uploads/2024/06/rob_peace_04_03_19_26_v01.jpeg",
+      "accessed": "2026-12-11",
+      "medium": "published finishing-studio specimen",
+      "notes": "Directly viewed Harbor case-study image 1 of three inspected; filename numeric groups are not playback timecodes."
+    },
+    {
+      "id": "S3",
+      "url": "https://api.harborpicturecompany.com/wp-content/uploads/2024/06/rob_peace_06_16_43_15_v01.jpeg",
+      "accessed": "2026-12-11",
+      "medium": "published finishing-studio specimen",
+      "notes": "Directly viewed Harbor case-study image 2 of three inspected; filename numeric groups are not playback timecodes."
+    },
+    {
+      "id": "S4",
+      "url": "https://api.harborpicturecompany.com/wp-content/uploads/2024/06/rob_peace_06_06_03_15_v01.jpeg",
+      "accessed": "2026-12-11",
+      "medium": "published finishing-studio specimen",
+      "notes": "Directly viewed Harbor case-study image 3 of three inspected; filename numeric groups are not playback timecodes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hankewycz says the daytime look served dailies, but the nighttime option became the basis for the DI across the feature.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The warm two-shot, cooler exterior with gold hoodie, and deep amber interior retain distinct relative hue and luminance hierarchies despite sharing the same project credit.",
+      "sourceIds": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Look family continuity can coexist with scene-specific palette and localized attention design.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES",
+    "TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an owned mixed sequence, compare day and night starting looks as both split preview and shared finishing candidates. Keep adjustments reversible and judge adjacent scenes, facial detail, essential practicals and design colors separately.",
+  "limitations": [
+    "Three static published files plus practitioner testimony; no raw capture, original LUT, release playback or isolated channel values studied.",
+    "A palette appearance cannot establish exact on-set source spectra or final transform strength."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

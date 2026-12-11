@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-416",
+  "queue": [
+    {
+      "id": "Q-20261211-416-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+        "REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES"
+      ],
+      "reason": "Use authorized releases to verify whether tonal separation persists through adjacent shots and changes in framing.",
+      "completionEvidence": "Version, observed locations and written notes without redistributing images."
+    },
+    {
+      "id": "Q-20261211-416-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES"
+      ],
+      "reason": "Test four coverage blocks in a color-managed project using owned footage and a neutral reference.",
+      "completionEvidence": "Matched stills plus continuous cut review, scopes, and prerelease footage checks."
+    }
+  ]
+}

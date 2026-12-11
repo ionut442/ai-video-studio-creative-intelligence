@@ -1,0 +1,76 @@
+{
+  "id": "REF-UNCUT-GEMS-LOCAL-NIGHT-COLOUR-ZONES",
+  "recordType": "reference",
+  "title": "Uncut Gems: preserve complementary night-light zones instead of one global blue",
+  "summary": "Darius Khondji and Damien Van Der Cruyssen describe matching exterior LEDs to location streetlights, keeping warm building practicals separate, and giving shadows a different hue bias from cyan mids/highlights.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "night exterior"
+  ],
+  "dimensions": [
+    "mixed-source lighting",
+    "tonal hue separation",
+    "practical locality"
+  ],
+  "knowledge": {
+    "documentedPractice": "In the ASC breakdown’s Night Exterior – Suburb section, gaffer Andy Day names spatial zones, Khondji says he tuned controllable fixtures to the parking lot’s existing mercury-vapor appearance, and Van Der Cruyssen describes balancing silver/cyan, greens and warm building lights rather than eliminating them. His comments distinguish region-based lighting choices from hue's change as tone drops into shadows.",
+    "transfer": "Build a baseline around the motivated scene light, then protect one temperature exception or isolated depth plane. Test shallow shift across hue or tonal range against over-broad conditioning. Local grading cannot replace a missing reflection or pronounced separation in the capture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://theasc.com/post/the-film-book/grain-ghost-frames2-uncut-gems-with-darius-khondji-asc-afc/",
+      "accessed": "2026-12-11",
+      "medium": "ASC first-person practitioner breakdown",
+      "notes": "Night Exterior – Suburb section, Darius Khondji, Andy Day and Damien Van Der Cruyssen; only written comments used."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.kodak.com/en/motion/blog-post/safdie-brothers-uncut-gems/",
+      "accessed": "2026-12-11",
+      "medium": "manufacturer interview with credited cinematographer",
+      "notes": "Stock and DI continuity context; no claims about exact camera per shot."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The crew describes matching LED additions to streetlight color and designing distinct light and dark zones.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The colorist describes shifting cyan/green toward deeper blue in darker portions while retaining warm practicals and separately supporting green grass.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "In a night look with expressive mixed practicals, neutralizing the whole set to one hue can remove useful distinctions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ROB-PEACE-NIGHT-LOOK-AS-FILM-WIDE-BASE",
+    "TEC-TEST-LOOK-TRANSFORMS-OUTSIDE-THEIR-NOMINAL-SCENES",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Capture an original hallway or sidewalk with two safe ordinary motivated light pools. Compare one globally cooled pass to maintaining foreground cool, warm distant practical, and lower-count chroma in the darkest zone. Judge intended exception visibility and matching across reverses.",
+  "limitations": [
+    "No source footage or exact hue ranges verified; no grain settings or fixture prescriptions derived.",
+    "Suggested grading labels do not imply a tungsten, mercury, or sodium prescription."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
