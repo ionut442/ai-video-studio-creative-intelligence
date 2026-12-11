@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-378",
+  "queue": [
+    {
+      "id": "Q-20261211-378-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID",
+        "REF-RISD-MUSEUM-SCREEN-ROLES"
+      ],
+      "reason": "Inspect authorized digital examples for actual persistent regions and role changes; do not assign motion where there is only static signage.",
+      "completionEvidence": "Official example locators and per-page or per-state notes."
+    },
+    {
+      "id": "Q-20261211-378-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+      ],
+      "reason": "Test route answer while entering animated information at different times.",
+      "completionEvidence": "Rendered role-based variants and viewer direction/destination error count."
+    }
+  ]
+}

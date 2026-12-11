@@ -1,0 +1,61 @@
+{
+  "id": "REF-RISD-MUSEUM-SCREEN-ROLES",
+  "recordType": "reference",
+  "title": "RISD Museum: motion screen roles before animation rules",
+  "summary": "Saachi Mehta describes a motion system that translates static wayfinding into different types of museum screen, rather than assuming every screen has the same job.",
+  "categories": [
+    "motion design",
+    "information design"
+  ],
+  "dimensions": [
+    "screen purpose",
+    "wayfinding",
+    "content priority"
+  ],
+  "knowledge": {
+    "maker": "Saachi Mehta",
+    "documentedUses": [
+      "admission price and general information",
+      "works from the collection",
+      "live directions"
+    ],
+    "transfer": "Separate the navigation display's glance requirement from the collection display's editorial sequencing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://saachimehta.work/risd-museum-wayfinding",
+      "accessed": "2026-12-11",
+      "medium": "lead motion designer’s case study",
+      "notes": "Mehta distinguishes the printed guide from the in-museum screen system and describes different screen purposes."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mehta designed both a printed guide and a motion system across four screen types, with distinct uses including pricing, collection and live wayfinding.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Draft motion permissions by the screen’s job: route away from a decision point can tolerate less content ambiguity than an editorial collection screen.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID",
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Assign a single primary decision to each destination display. Compare a static direction layer plus animated supplementary information with a mixed carousel, starting observation mid-loop.",
+  "limitations": [
+    "Project text inspected; actual pause, easing, direction-hold and loop measurements not claimed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

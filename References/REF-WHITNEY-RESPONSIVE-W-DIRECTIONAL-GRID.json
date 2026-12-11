@@ -1,0 +1,74 @@
+{
+  "id": "REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID",
+  "recordType": "reference",
+  "title": "Whitney Museum: a brand grid that actually carries direction",
+  "summary": "Entro's case shows how identity geometry can support directional information rather than merely decorating its container.",
+  "categories": [
+    "motion design",
+    "identity",
+    "wayfinding"
+  ],
+  "dimensions": [
+    "directional hierarchy",
+    "identity geometry",
+    "layout grid"
+  ],
+  "knowledge": {
+    "client": "Whitney Museum of American Art",
+    "maker": "Entro",
+    "fixed": "Functional arrow and destination pairing",
+    "variable": "Graphic container, available substrate, and information reflow",
+    "comparison": "Unlike choosing different display roles, this system documents consistency through a shared grid and directional grammar."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://entro.com/projects/whitney-museum-of-american-art/",
+      "accessed": "2026-12-11",
+      "medium": "designer’s case study",
+      "notes": "Entro documents its flexible typography grid, identity-derived arrows, and navigational role."
+    },
+    {
+      "id": "S2",
+      "url": "https://segd.org/projects/whitney-museum-american-art-wayfinding/",
+      "accessed": "2026-12-11",
+      "medium": "professional award case study with credited team",
+      "notes": "Documents vertical display orientation and directional information container."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Entro derived a flexible typographic grid and directional arrows from the Responsive W identity.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The project summary describes consistent vertical digital displays so information and art could be exchanged.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A motion template can preserve arrow, destination and grouping even when the identity geometry changes. This is not a claim that the Whitney animated its arrows.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-RISD-MUSEUM-SCREEN-ROLES",
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Design a new arrow silhouette and minimum destination gap. Hold the pair stationary through transitions; compare how it survives a portrait screen and a widescreen crop.",
+  "limitations": [
+    "Case documentation inspected; no still, playback, readability distance or visitor outcome verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

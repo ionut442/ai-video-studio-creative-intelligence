@@ -1,0 +1,83 @@
+{
+  "id": "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS",
+  "recordType": "technique",
+  "title": "Preserve orientation through an animated information transition",
+  "summary": "Keep the token that answers the viewer's question available independently of animation that changes secondary information.",
+  "categories": [
+    "motion design",
+    "information design",
+    "accessibility"
+  ],
+  "dimensions": [
+    "glanceability",
+    "persistent anchors",
+    "screen loop"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Separate orientation (destination and arrow, active chapter or current location) from secondary content (description, artwork or rotating detail).",
+      "Define which layer is persistent for the entire loop. If the route changes, update arrow and destination together at an explicit state boundary.",
+      "Use a change in opacity or drape of background material only if the contrast and arrow-body grouping remain intelligible through the composite.",
+      "Test entry at every interval, including during transition and loop wrap, at actual placement size. Ask first-time readers for action and destination, not aesthetic preference."
+    ],
+    "variants": [
+      "Persistent route strip above visual loop.",
+      "Distinct route screen and editorial screen where physical placement permits.",
+      "Static fallback with same active arrow and destination."
+    ],
+    "failureMode": "An outgoing arrow can briefly imply the new destination if the two update on independent transition clocks."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://entro.com/projects/whitney-museum-of-american-art/",
+      "accessed": "2026-12-11",
+      "medium": "designer’s case study",
+      "notes": "Entro documents its flexible typography grid, identity-derived arrows, and navigational role."
+    },
+    {
+      "id": "S2",
+      "url": "https://saachimehta.work/risd-museum-wayfinding",
+      "accessed": "2026-12-11",
+      "medium": "lead motion designer’s case study",
+      "notes": "Mehta distinguishes the printed guide from the in-museum screen system and describes different screen purposes."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide",
+      "accessed": "2026-12-11",
+      "medium": "web accessibility standard explanation",
+      "notes": "In-scope web auto-moving and auto-updating content has different conditions; this is not physical sign certification."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "References document a directional grid and a distinct screen-role system, respectively.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The persistent orientation pair and atomic switch are original design recommendations.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID",
+    "REF-RISD-MUSEUM-SCREEN-ROLES",
+    "TEC-REDUCED-MOTION-EXPORT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Split route and editorial components in the composition. Change activeRoute as one state object and swap atomically. For in-scope web deployments, separately check applicable controls for moving and auto-updating content; do not infer compliance from the static fallback alone.",
+  "limitations": [
+    "Reader outcomes, site viewing, and actual render not yet tested. Not a substitute for emergency signage guidance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

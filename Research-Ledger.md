@@ -2279,3 +2279,9 @@
 - Added 2 candidates and improved 0. Library total: 669 unique records.
 - Added a documented film reference and an original provenance-first archival pairing technique. No film playback, still comparison or practical test claimed.
 - [Batch manifest](Manifests/2026-12-10-377.json) · [Local validation queue](Research-Queue/2026-12-10-377.json)
+
+## CI-20261211-378 · 2026-12-11 · Separate directional information from screen animation
+
+- Added 3 candidates and improved 0. Library total: 672 unique records.
+- Compared responsive orientation geometry with distinct display jobs, and queued a mid-loop entry test. No visual or visitor outcome claimed.
+- [Batch manifest](Manifests/2026-12-11-378.json) · [Local validation queue](Research-Queue/2026-12-11-378.json)

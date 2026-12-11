@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-378",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID",
+      "type": "reference",
+      "path": "References/REF-WHITNEY-RESPONSIVE-W-DIRECTIONAL-GRID.json",
+      "version": 1
+    },
+    {
+      "id": "REF-RISD-MUSEUM-SCREEN-ROLES",
+      "type": "reference",
+      "path": "References/REF-RISD-MUSEUM-SCREEN-ROLES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-378.json",
+  "schema": "Schemas/record.schema.json"
+}
