@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-386",
+  "updated": "2026-12-11",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-FFMPEG-CONCAT-STREAM-TAIL-SEAM-QA",
+      "type": "resource",
+      "path": "Resources/RES-FFMPEG-CONCAT-STREAM-TAIL-SEAM-QA.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-386.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-386",
+  "queue": [
+    {
+      "id": "Q-20261211-386-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FFMPEG-CONCAT-STREAM-TAIL-SEAM-QA"
+      ],
+      "reason": "Check real Studio intro/outro pairs with and without intentionally carried audio tails.",
+      "completionEvidence": "Expected authored seam and readback frames/PTS for final copies plus listening confirmation."
+    }
+  ]
+}

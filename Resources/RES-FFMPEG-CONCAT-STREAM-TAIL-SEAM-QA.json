@@ -1,0 +1,139 @@
+{
+  "id": "RES-FFMPEG-CONCAT-STREAM-TAIL-SEAM-QA",
+  "recordType": "resource",
+  "title": "Verify that a segment’s audio tail does not move its picture seam",
+  "summary": "File-wise joins can honor the longest duration rather than the intended picture cut. A constant-frame-rate conversion may fill the symptom without restoring the authored seam.",
+  "categories": [
+    "delivery QA",
+    "editing",
+    "sound"
+  ],
+  "dimensions": [
+    "file concatenation",
+    "per-stream tail",
+    "cut timing"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "FFmpeg/ffprobe 7.1.6; synthetic 32×32 frames, 24 fps, FFV1; 48 kHz mono PCM; Matroska",
+      "variables": "First segment one second red picture, with a continuous 440 Hz tone lasting 0.75 s, 1.00 s or 1.25 s. Second segment one second blue picture and 880 Hz tone. Both streams were supplied with zero starting timestamps.",
+      "procedure": "Use concat demuxer and stream copy, then test an additional fps=24 video encode for the long-audio version. Decode one RGB frame per picture PTS, classify red/blue, and compare audio packet timestamps and indicated durations. Matroska PTS here report milliseconds.",
+      "results": {
+        "long": {
+          "pictureFrames": {
+            "red": 24,
+            "blue": 24
+          },
+          "lastRed": 0.958,
+          "firstBlue": 1.25,
+          "biggestFrameGap": 0.292,
+          "audioGaps": []
+        },
+        "longThen24fps": {
+          "pictureFrames": {
+            "red": 30,
+            "blue": 24
+          },
+          "lastRed": 1.208,
+          "firstBlue": 1.25,
+          "biggestFrameGap": 0.042,
+          "audioGaps": []
+        },
+        "short": {
+          "pictureFrames": {
+            "red": 24,
+            "blue": 24
+          },
+          "lastRed": 0.958,
+          "firstBlue": 1,
+          "biggestFrameGap": 0.042,
+          "audioGaps": [
+            [
+              0.75,
+              1
+            ]
+          ]
+        },
+        "good": {
+          "pictureFrames": {
+            "red": 24,
+            "blue": 24
+          },
+          "lastRed": 0.958,
+          "firstBlue": 1,
+          "biggestFrameGap": 0.042,
+          "audioGaps": []
+        }
+      }
+    },
+    "decision": [
+      "Set the intended picture cut independently of the segment container length.",
+      "If a tail is creative, carry it into the new picture in an authored mix or master rather than shortening it blindly. If a tail is dead material, trim it explicitly. If a short stream needs silence, add it knowingly in the intended pipeline.",
+      "Inspect packet timing, decoded frame identity and the final A/V result. A file duration and frame rate alone do not prove the cut survived."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html#concat",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg concat demuxer documentation",
+      "notes": "Global file duration determines next start and can create gaps when stream lengths differ."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#fps",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg fps filter documentation",
+      "notes": "The conversion to constant frame rate can duplicate/drop frames; it is not an edit-boundary correction."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#ffv1",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg codec documentation",
+      "notes": "Lossless FFV1 for synthetic picture used with PCM audio."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The concat demuxer uses global segment duration and can introduce gaps with unequal stream endpoints.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The 1.25 s audio tail shifted the first blue picture to 1.250 s and left a 0.292 s picture PTS step after the final red timestamp. Applying fps=24 reduced the largest step to 0.042 s by adding six red frames; the blue start remained 1.250 s.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The 0.75 s audio fixture preserved the blue frame at 1.000 s but left an audio packet timing gap from about 0.750 to 1.000 s. The matched 1.00 s audio/picture fixture preserved the 1.000 s blue start without a reported packet gap.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR",
+    "TEC-SNAP-SHARED-CUE-BOUNDARIES-ONCE-AT-DELIVERY-RATE",
+    "RES-AAC-PRIMING-PROBE-DECODED-CUE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Before assembling independently rendered bumper or chapter files, write each authored visual boundary in output-frame units, inspect picture and audio endpoints, and verify one decoded frame on either side of the final join. Preserve planned overlap as a deliberate track-level edit, not unintentional container overhang.",
+  "limitations": [
+    "Controlled concat-demuxer fixture only; the concat filter, AAC, actual NLE exports, playback behavior at an audio packet gap, and display timing outside this test were not validated."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

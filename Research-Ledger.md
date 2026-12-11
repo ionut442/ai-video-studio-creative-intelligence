@@ -2327,3 +2327,9 @@
 - Added 2 candidates and improved 0. Library total: 683 unique records.
 - Added Mainframe/BBC Two comparison, three directly observed maker WIP stills, a seam QA technique and the institutional archive as a rights-limited discovery aid.
 - [Batch manifest](Manifests/2026-12-11-385.json) · [Local validation queue](Research-Queue/2026-12-11-385.json)
+
+## CI-20261211-386 · 2026-12-11 · Measure how a sound tail shifts a concatenated picture cut
+
+- Added 1 candidate and improved 0. Library total: 684 unique records.
+- Compared three original per-stream lengths and a constant-rate follow-up. Decoded picture identities showed that filling a gap did not move the cut back.
+- [Batch manifest](Manifests/2026-12-11-386.json) · [Local validation queue](Research-Queue/2026-12-11-386.json)
