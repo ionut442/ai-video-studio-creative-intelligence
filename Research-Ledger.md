@@ -2315,3 +2315,9 @@
 - Added 0 candidates and improved 2. Library total: 680 unique records.
 - Directly compared three official Batalha stills; revised the reference and mixed-light QA without claiming playback, scene continuity or lighting facts.
 - [Batch manifest](Manifests/2026-12-11-383.json) · [Local validation queue](Research-Queue/2026-12-11-383.json)
+
+## CI-20261211-384 · 2026-12-11 · Measure 4:2:0 phase changes on a moving colored edge
+
+- Added 1 candidate and improved 1. Library total: 681 unique records.
+- Decoded 128 original frames. One-pixel steps changed some edge profiles and, at 2 px width, the chroma peak, while luma remained fixed. Added cross-link to stationary title chroma QA.
+- [Batch manifest](Manifests/2026-12-11-384.json) · [Local validation queue](Research-Queue/2026-12-11-384.json)

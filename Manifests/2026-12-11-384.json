@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-384",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CHECK-MOVING-CHROMA-EDGE-PHASE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CHECK-MOVING-CHROMA-EDGE-PHASE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-TYPE-CHROMA-SUBSAMPLING-CHECK.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-11-384.json",
+  "schema": "Schemas/record.schema.json"
+}

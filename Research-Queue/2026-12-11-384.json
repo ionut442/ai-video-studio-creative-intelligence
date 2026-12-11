@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-384",
+  "queue": [
+    {
+      "id": "Q-20261211-384-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHECK-MOVING-CHROMA-EDGE-PHASE",
+        "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK"
+      ],
+      "reason": "Check emitted video and human readability in the actual delivery path.",
+      "completionEvidence": "Phase-indexed pixel checks and playback/readback for colored vs neutral-accent variants."
+    }
+  ]
+}

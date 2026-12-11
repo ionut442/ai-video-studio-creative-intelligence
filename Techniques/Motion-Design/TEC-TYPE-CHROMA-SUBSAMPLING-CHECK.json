@@ -152,7 +152,8 @@
           ]
         }
       ]
-    }
+    },
+    "motionControl": "A first sampled still need not reveal phase changes. Move the same owned contour 1 px per frame, compare local profiles after compensating translation, and preserve the finished text hold independent of this diagnostic."
   },
   "sources": [
     {
@@ -175,6 +176,13 @@
       "accessed": "2026-12-10",
       "medium": "official FFmpeg pixel-format documentation",
       "notes": "Defines chroma sample rate of the two test formats."
+    },
+    {
+      "id": "S4",
+      "url": "https://ffmpeg.org/ffmpeg-scaler.html",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg scaler documentation",
+      "notes": "Scaler model supporting the phase-sensitive extension."
     }
   ],
   "observations": [
@@ -202,7 +210,8 @@
     "TEC-GRAIN-MASTER-ENCODE-PAIR",
     "RES-AE-GLYPH-STROKE-ORDER",
     "TEC-CAPTION-GRAPHIC-COLLISION-BY-SHOT",
-    "STY-SEPARATION-BY-FIELD-LIGHT-OR-CONTOUR"
+    "STY-SEPARATION-BY-FIELD-LIGHT-OR-CONTOUR",
+    "TEC-CHECK-MOVING-CHROMA-EDGE-PHASE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Render original title fixtures with tight and generous strokes over dark and similar-luma background cards. Encode controlled comparisons with source and delivered chroma recorded; freeze on repeated frame locators and test normal-speed reading.",
@@ -212,6 +221,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }
