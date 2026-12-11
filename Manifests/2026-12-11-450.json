@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-450",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT",
+      "type": "reference",
+      "path": "References/REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT.json",
+      "version": 1
+    },
+    {
+      "id": "REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE",
+      "type": "reference",
+      "path": "References/REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-450.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 68,
+  "total": 70,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2451,6 +2451,80 @@
         "https://undznd.com/works",
         "https://undznd.com/about",
         "https://undznd.com/reel"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "bito-taipei-motion-branding-portfolio",
+      "name": "Bito: Taipei motion identity portfolio",
+      "url": "https://bito.tv/",
+      "groups": [
+        "curated",
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "dynamic visual identity",
+        "event typographic systems",
+        "regional motion design",
+        "bilingual branding"
+      ],
+      "contentCategories": "Creator case studies spanning production clips, design construction diagrams, event applications and credits.",
+      "searchAndFilters": "Browse the Work portfolio and exact titled case pages. Record the award year and artifact role independently when a project has separate event visual, title and awards nomination packages.",
+      "productionCredits": "Individual pages name creative, type, animation and development roles when supplied. Compare to the commissioning body for gaps.",
+      "writtenEvidence": "Reviewed Work, About, the FOCASA project case and other Golden Horse case descriptions.",
+      "visualEvidence": "Directly inspected FOCASA construction artwork, festival tent photograph and a displayed design state from the audience-letter example. No color calibration or exact animation timing.",
+      "audiovisualEvidence": "No full case-film or sound track listened to for this inventory entry.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No documented studio public catalogue API established; public Work navigation is the supported discovery method used."
+      },
+      "access": "Case prose and several FOCASA images accessible. Embeds and interactive tool functions were not verified and may vary individually.",
+      "licensing": "No reuse grant verified for logos, fonts, embedded video or graphic images. Use public links and original analysis.",
+      "researchValue": "Find a readable construction state, a flexible motion state and a real format application from the same maker.",
+      "limitations": "Case text documents intent, not independent outcome or exact renders. Verify animation intervals and rights separately.",
+      "evidenceUrls": [
+        "https://bito.tv/",
+        "https://bito.tv/about/",
+        "https://bito.tv/work/210/FOCASA-Rebranding"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "golden-pin-design-award-communication-archive",
+      "name": "Golden Pin Design Award: communication design winners",
+      "url": "https://www.goldenpin.org.tw/goldenpin/en/winners/",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "east Asian design case discovery",
+        "communication design",
+        "motion identity credits",
+        "typography"
+      ],
+      "contentCategories": "Official award catalogue of product, communication, spatial and integration design, including selected event identities, brand films and production stills.",
+      "searchAndFilters": "Start in the public winners catalogue, then search within Communication Design by title, applicant or commissioned client. Distinguish award families and use exact entry pages.",
+      "productionCredits": "Project entries may identify the applicant, design team and client; winner labels do not imply sole authorship or footage ownership.",
+      "writtenEvidence": "Inspected public index/search excerpts, selected project descriptions for TFAI and Write Up, and official registration guidelines.",
+      "visualEvidence": "Not visually inspected in this check. A legacy gallery navigation in the cloud browser returned a protocol error; do not infer service-wide unavailability.",
+      "audiovisualEvidence": "No hosted or embedded media played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "No creator- or organizer-documented archive API established; public entry lookups only."
+      },
+      "access": "Public project metadata is indexed; full page and playback availability vary and were not broadly verified. Entry registration has separate requirements and must not be initiated.",
+      "licensing": "Registration terms describe organizers’ and winners’ uses, not blanket permission for third parties to reproduce entries, footage, music or award marks.",
+      "researchValue": "Discover Taiwanese and other regional creators through exact artifact and role, and cross-check entry by maker and publisher.",
+      "limitations": "Award placement is not evidence that a technique performs well in another context. Translation and credits may vary across listings.",
+      "evidenceUrls": [
+        "https://www.goldenpin.org.tw/goldenpin/en/winners/",
+        "https://www.goldenpin.org.tw/goldenpin/en/winners/377",
+        "https://www.goldenpin.org.tw/goldenpin/en/winners/2028",
+        "https://goldenpin.org.tw/goldenpin/en/participate/golden-pin-design-award"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

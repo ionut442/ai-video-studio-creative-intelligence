@@ -1,0 +1,106 @@
+{
+  "id": "REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT",
+  "recordType": "reference",
+  "title": "FOCASA: give letter performers one shared stage and a stable name",
+  "summary": "Bito describes treating letters as performers inside a circus-tent system. The studio shows a quiet construction wordmark and a more expressive repeat-letter graphic without making the two artifacts equivalent.",
+  "categories": [
+    "motion-design",
+    "typography",
+    "event identity"
+  ],
+  "dimensions": [
+    "letter-as-performer",
+    "invariant-carrier",
+    "input-variation"
+  ],
+  "knowledge": {
+    "work": "FOCASA Rebranding (2025), Bito for FOCASA Circus",
+    "credits": "Bito lists Keng Ming Liu (creative direction), Wei Yun Kan (logotype), Johnny Yang (animation) and Wei Wen Chen (generator development).",
+    "documentedPractice": "The body of letterforms is drawn as character; two styles of a represent the relation of performer and audience; the studio reports text or sound input in an interactive tool.",
+    "inspectedProofs": [
+      "The construction panels align the wordmark under a tent-outline top and show a custom F on a grid.",
+      "A discrete GIF display snapshot shows repeated white letters constrained by a tent outline, with different treatment for the final letter of the outlined word.",
+      "The event photo shows the brand as conventional legible red lettering on a white raised banner; this is a physical sign, not a sampled animation."
+    ],
+    "transfer": "Keep the brand reading as a non-negotiable output and choose a separate range for gesture amplitude, noise or responsiveness inside the carrier. Compare signal-driven behaviors to an input-off fallback."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://bito.tv/work/210/FOCASA-Rebranding",
+      "accessed": "2026-12-11",
+      "medium": "maker’s case text and specimen context",
+      "notes": "Credits, design logic and interactive tool claim."
+    },
+    {
+      "id": "S2",
+      "url": "https://cms.bito.tv/storage/works/210/mSOBAm9Upi8NDRT4CuN1EebkdhltwsxjdGL1kZ8D.jpg?20251007082550",
+      "accessed": "2026-12-11",
+      "medium": "maker construction still visually inspected",
+      "notes": "Gray tent-form and wordmark aligned to construction guides."
+    },
+    {
+      "id": "S3",
+      "url": "https://cms.bito.tv/storage/works/210/wh15utt6orHyWThdHCTn9lNyU09QVgURNiLzrdh5.gif?20251007082602",
+      "accessed": "2026-12-11",
+      "medium": "maker graphic sampled during browser display",
+      "notes": "Red/white repeated-letter display state; not a consecutive frame sample or timed study."
+    },
+    {
+      "id": "S4",
+      "url": "https://cms.bito.tv/storage/works/210/Kcc8uxmcxVd1gE5dpqNDfMZyq8CzngkZsTwEoQDT.jpg?20251007082417",
+      "accessed": "2026-12-11",
+      "medium": "maker’s event photograph visually inspected",
+      "notes": "Physical circus and raised readable wordmark banner."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio associates letters with performer actions and documents an interactive text or sound tool.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The construction still contains one stable tent/wordmark lockup; the red display state uses a set of repeated letters under a corresponding roof line.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The event photograph presents a short readable red brand lockup on a separate white physical banner.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep primary reading independent of input-responsive movement, and reserve transformation for the context that needs it.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE",
+    "REF-TVNZ2-EXPOSED-PRODUCTION-BEHAVIOURS",
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Sketch an original carrier outline and two different letter activities, test muted and with original input cues, and retain an independent printed/still lockup.",
+  "limitations": [
+    "Visual samples and maker description only. No generator use, playback timing, continuous motion analysis, sound responsiveness measurement or user research."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -2711,3 +2711,9 @@
 - Added 2 candidates and improved 1. Library total: 783 unique records.
 - Compared three published film stills and two practitioners’ accounts, then added a 15-case crop geometry control.
 - [Batch manifest](Manifests/2026-12-11-449.json) · [Local validation queue](Research-Queue/2026-12-11-449.json)
+
+## CI-20261211-450 · 2026-12-11 · Compare letter performers with a segmented institutional identity
+
+- Added 2 candidates and improved 0. Library total: 785 unique records.
+- Added two Taiwanese maker cases, three discrete FOCASA specimen observations, and two verified discovery-catalogue entries.
+- [Batch manifest](Manifests/2026-12-11-450.json) · [Local validation queue](Research-Queue/2026-12-11-450.json)

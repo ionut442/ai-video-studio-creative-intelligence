@@ -1,0 +1,85 @@
+{
+  "id": "REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE",
+  "recordType": "reference",
+  "title": "TFAI: turn architectural segmentation into a timeline identity",
+  "summary": "Whitelight Motion describes using building segments as the basis of a streaming-timeline mark representing how the institution collects and edits time-based media.",
+  "categories": [
+    "motion-design",
+    "institutional identity",
+    "graphic design"
+  ],
+  "dimensions": [
+    "editing-metaphor",
+    "segmented-carrier",
+    "place-to-system"
+  ],
+  "knowledge": {
+    "work": "Taiwan Film and Audiovisual Institute visual identity",
+    "credits": "Design by Whitelight Motion; client recognition records the new corporate identity.",
+    "documentedPractice": "The maker ties the segmented logomark to the building and to film, television and radio as time-based carriers. The segments are a representational abstraction, not a literal edit interface.",
+    "contrast": "FOCASA uses a stage to retain legibility while actors/letters vary. In this example the segmentation itself carries the recognizable identity, so motion can borrow from joining or sequencing without inventing separate glyph characters.",
+    "proposal": "Design three permitted joins for an original segmented mark, define which silhouette must survive in small packaging, and preserve the required name in any standalone information application."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.behance.net/gallery/136052919/Taiwan-Film-and-Audiovisual-Institute-",
+      "accessed": "2026-12-11",
+      "medium": "credited studio case text via maker portfolio",
+      "notes": "Studio describes timeline and montage concept tied to architecture."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.goldenpin.org.tw/goldenpin/en/winners/377",
+      "accessed": "2026-12-11",
+      "medium": "indexed official design award entry",
+      "notes": "Project artwork labels and design team credits; no direct gallery image claim."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.tfai.org.tw/en/about/history?year=2023",
+      "accessed": "2026-12-11",
+      "medium": "official client history text",
+      "notes": "Client credits Whitelight Motion for identity in its history and names continuity/innovation concept."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker describes building segments, timeline and editing as related sources for the mark.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Award entry and institutional history associate the design with Whitelight Motion.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A segment can carry identity without every animation behaving like a sequence of fully legible words.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT",
+    "REF-GOLDEN-HORSE-60-STAMP-AND-BILINGUAL-GRID",
+    "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Compare two original segmented lockups for role stability: when splitting segments, preserve an identifier held long enough to read; when presenting as signage, favor the compact mark with the organization’s name.",
+  "limitations": [
+    "Documented description only. The legacy archive page failed to load live in this run; no published pixels, exact motion, audio or treatment timing asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

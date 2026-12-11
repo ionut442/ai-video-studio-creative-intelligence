@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-450",
+  "queue": [
+    {
+      "id": "Q-20261211-450-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT",
+        "REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE"
+      ],
+      "reason": "Study available authorized embed editions and the archive images; record exact artifact roles and what is visible versus reported. Test an interactive generator only if publicly available and lawful.",
+      "completionEvidence": "Artifact-specific locators, verified discrete states and exact times only when observed."
+    },
+    {
+      "id": "Q-20261211-450-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-FOCASA-GLYPH-PERFORMERS-IN-A-SHARED-TENT",
+        "REF-TFAI-MONTAGE-TIMELINE-FROM-ARCHITECTURE"
+      ],
+      "reason": "Create two original role-based identity treatments and test static, muted, low-input and smallest caption-bearing output.",
+      "completionEvidence": "Comparable exports and narrative/legibility review without copying original design assets."
+    }
+  ]
+}
