@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-409",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+      "type": "reference",
+      "path": "References/REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK.json",
+      "version": 1
+    },
+    {
+      "id": "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+      "type": "reference",
+      "path": "References/REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-409.json",
+  "schema": "Schemas/record.schema.json"
+}

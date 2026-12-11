@@ -2465,3 +2465,9 @@
 - Added 2 candidates and improved 1. Library total: 712 unique records.
 - Added two cinematography references and augmented monochrome separation with an original linear-channel fixture; actual footage and look validation are queued.
 - [Batch manifest](Manifests/2026-12-11-408.json) · [Local validation queue](Research-Queue/2026-12-11-408.json)
+
+## CI-20261211-409 · 2026-12-11 · Separate a repeatable ident seam from a broadcast hard out
+
+- Added 3 candidates and improved 0. Library total: 715 unique records.
+- Compared two official broadcast identity contracts, documenting repeat-safe and interruption-safe acceptance gates separately.
+- [Batch manifest](Manifests/2026-12-11-409.json) · [Local validation queue](Research-Queue/2026-12-11-409.json)

@@ -1,0 +1,75 @@
+{
+  "id": "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT",
+  "recordType": "technique",
+  "title": "Test an ident's loop seam separately from a hard out",
+  "summary": "A transition can repeat perfectly yet clip its only brand-read or its resolving sound when scheduling cuts it short.",
+  "categories": [
+    "motion design",
+    "delivery",
+    "broadcast"
+  ],
+  "dimensions": [
+    "seam continuity",
+    "schedule hard-out",
+    "recognition arc"
+  ],
+  "knowledge": {
+    "contract": "Write two explicit acceptance conditions. A loop must preserve position/scale plus apparent velocity, phase and audio continuity when wrapping. A hard-out-safe edit must already have delivered required identity, allow a clean cut to the next item, and avoid hanging cadence or abruptly truncated speech. Define legal trim instants, early-read information and separate sound-tail behavior. If arbitrary clipping is needed, never rely on a terminal wordmark or stinger as the sole recognition cue.",
+    "checklist": [
+      "Compare the last few frames plus start, not last-to-first still alone.",
+      "Test early, middle, late and nominal exits with actual downstream programme frames and audio.",
+      "Make a reverse test: cut incoming content early and see whether the ident becomes unintelligible or repetitive over consecutive replays.",
+      "Separate visual IDs, dialogue, beat bed, and resolve tails so each destination can retain what it needs."
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://design.arte/uses/broadcast_en",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s brandbook",
+      "notes": "Distinguishes splittable idents from both splittable and loopable music."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.channel4.com/press/news/channel-4-unveils-ground-breaking-new-series-idents-reflect-modern-britain",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s production announcement",
+      "notes": "Common camera axis with continuous loop grammar; no hard-out spec."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Loop-safe and interruption-safe require different proofs. Record both at the sequence, typographic and sound layers.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "When cuts are not controlled, choose an early identifying cue or provide a separate fallback when the slot is shorter than the minimum recognition time.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+    "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+    "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR",
+    "TEC-BROADCAST-PROMO-COMPREHENSION-UNDER-OVERLAY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build a six-second branded-free bumper. First render an endpoint-only signature; duplicate and add a distinct fixed early anchor and a music bed plus optional resolve. Prepare four handoff cuts and a two-cycle same-destination repeat; review every variant muted, then with decoded audio and one actual incoming clip.",
+  "limitations": [
+    "No general readiness thresholds or operator playbook for either network are claimed.",
+    "A muted brand read, edit seam, and sound handoff must be evaluated independently."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

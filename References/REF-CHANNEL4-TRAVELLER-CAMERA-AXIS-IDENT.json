@@ -1,0 +1,84 @@
+{
+  "id": "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+  "recordType": "reference",
+  "title": "Channel 4: a shared camera axis carries heterogeneous loop scenes",
+  "summary": "Channel 4 describes a recurring camera move, cube motif and logo as the system connecting 25 differently made scenes.",
+  "categories": [
+    "broadcast",
+    "motion design",
+    "identity"
+  ],
+  "dimensions": [
+    "loop boundary",
+    "camera grammar",
+    "multi-author package"
+  ],
+  "knowledge": {
+    "documentedPractice": "In the broadcaster’s account the channel mark is the central axis of camera travel across live-action, animated and CGI scenes. Optical Arts names its four scenes and describes individual treatments, including geometry revealing an industrial space in its fulfilment-centre loop.",
+    "transfer": "Specify repeatable camera/geometry relationships rather than demanding identical surface treatments from every contributing artist. To add broadcast interruption, commission it as a separate behavior. Repeat motifs alone do not prove black-frame, audio or arbitrary-trim safety."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.channel4.com/press/news/channel-4-unveils-ground-breaking-new-series-idents-reflect-modern-britain",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s production announcement",
+      "notes": "Production partners, loop count, continuity through consistent camera move/cube/logo; promo imagery not inspected."
+    },
+    {
+      "id": "S2",
+      "url": "https://opticalarts.studio/work/channel-4-idents",
+      "accessed": "2026-12-11",
+      "medium": "contributing studio’s production case",
+      "notes": "Specific loop credits and intended variation."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.channel4.com/press/news/channel-4-brings-iconic-blocks-back-together-single-brand-streaming-future",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s separate masterbrand launch note",
+      "notes": "Shared identity across channel surfaces; not a per-frame design contract."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Channel 4 describes 25 looping scenes under a simplified continuity grammar: common camera movement, logo and cube motif.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Optical Arts describes a different use of the travelling camera in its industrial scene: beginning with abstract geometry and exposing the warehouse perspective.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Shared camera geometry can simplify author collaboration without standardizing local scene content.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+    "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT",
+    "REF-BBC-TWO-MAINFRAME-FIXED-TIMING-VARIABLE-MATERIAL",
+    "TEC-LOCK-IDENT-SEAM-THEN-VARY-MATERIAL-BEHAVIOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give two artists an identical portal coordinate, motion direction and interface timing, but separate subject matter and surface palettes. Cross-append their exports and measure mismatches as seam faults separately from identity failures.",
+  "limitations": [
+    "No published series frames moved or audibly played back here.",
+    "Endpoint tangents, phase continuity and arbitrary join permissions are unverified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

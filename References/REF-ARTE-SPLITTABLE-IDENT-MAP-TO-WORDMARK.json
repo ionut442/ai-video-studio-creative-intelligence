@@ -1,0 +1,76 @@
+{
+  "id": "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+  "recordType": "reference",
+  "title": "ARTE: an ident can be interrupted before its full transformation",
+  "summary": "ARTE documents programme-break idents as broadcast timing tools, with a repeatable opening geography and a transformation that can be split to meet the schedule.",
+  "categories": [
+    "broadcast",
+    "motion design",
+    "identity"
+  ],
+  "dimensions": [
+    "hard-out flexibility",
+    "start state",
+    "graphic identification"
+  ],
+  "knowledge": {
+    "documentedPractice": "The brandbook describes programme-break idents lasting 12 to 30 seconds and splittable for broadcast scheduling to a one-second target. A whole map is specified at the outset and the map becomes the letters. The same document separately defines five-second stings and labels channel music both splittable and loopable.",
+    "transfer": "Design interruption and repeat as separate capabilities. A complete initial state can orient the viewer; a later reveal need not be the only identification cue if station timing can truncate it. Early recognition must still be tested; the brandbook does not say the intermediate poses show a readable wordmark."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://design.arte/uses/broadcast_en",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s written brandbook",
+      "notes": "Programme breaks: Idents and Channel music headings; published spec, not audition."
+    },
+    {
+      "id": "S2",
+      "url": "https://design.arte/visual-identity",
+      "accessed": "2026-12-11",
+      "medium": "broadcaster’s written visual guidelines",
+      "notes": "Opener is separately described as an audiovisual signature with context-specific variants."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ARTE describes an ident class that opens on a complete map, transforms to the letters, and can be split to hit programme timing.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The station distinguishes its idents, stings, on-air navigation and music functions.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A clean drop into the next item and a perfect return to start are distinct requirements.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT",
+    "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT",
+    "TEC-BROADCAST-PACKAGE-OWNER-VERSUS-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original map-to-mark bumper, protect an opening anchor; trim the same master at three intermediate phases and append the same next item. Test recognizability and abruptness on each hard out. Do not copy ARTE's artwork or sonic mark.",
+  "limitations": [
+    "Official durations and intent are documented but no individual ARTE cut point was measured or listened to.",
+    "The full asset family was not accessed; there is no license inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

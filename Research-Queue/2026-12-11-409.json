@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-409",
+  "queue": [
+    {
+      "id": "Q-20261211-409-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ARTE-SPLITTABLE-IDENT-MAP-TO-WORDMARK",
+        "REF-CHANNEL4-TRAVELLER-CAMERA-AXIS-IDENT"
+      ],
+      "reason": "Review authorized published assets, not inferred loops; log the variant viewed and approximate endpoints only as observed.",
+      "completionEvidence": "Exact version and locator, direct motion and audible notes with no media reposting."
+    },
+    {
+      "id": "Q-20261211-409-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DISTINGUISH-IDENT-LOOP-SEAM-FROM-BROADCAST-HARD-OUT"
+      ],
+      "reason": "Test positive and negative controls for looping versus early interruption.",
+      "completionEvidence": "Three hard-out trims plus nominal delivery, loop render, asset recognition responses and headphones review."
+    }
+  ]
+}
