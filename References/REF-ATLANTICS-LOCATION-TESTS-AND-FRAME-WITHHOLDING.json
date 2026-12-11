@@ -1,0 +1,111 @@
+{
+  "id": "REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING",
+  "recordType": "reference",
+  "title": "Atlantics discovers the look on location while framing partial views",
+  "summary": "Mathon describes location footage and viewing tests as the start of the look. Separately, two official excerpts show contrasting degrees of facial and spatial access: ocean field with occluded close portraits, and window-backed views with alternating foreground coverage.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "editing"
+  ],
+  "dimensions": [
+    "location tests",
+    "frame withholding",
+    "light zones"
+  ],
+  "knowledge": {
+    "film": "Atlantique / Atlantics (2019), director Mati Diop, cinematography Claire Mathon, edit Aël Dallier Vega",
+    "locationTests": "Mathon describes testing daylight, night, textile, frame proportions and the relation between documentary speed and pictorial planning; some tests made it into the edit. Treat that production narrative distinctly from selected frames.",
+    "extract1": "0.01 and 11.79 s show breaking waves across a pale field; 29.34 s shows arms and hair occluding much of two close figures; 55.08 s isolates one visible eye, partly screened by an arm, against a pale distant field.",
+    "extract2": "6.52 s shows a dark foreground torso partly hiding the seated figure by the window. 16.58 and 36.56 s display that other face against glass and exterior, with differently sized foreground encroachment; at 61.29 s the facing participant is visible with foreground on the left.",
+    "transfer": "Log separately what the location test reveals about palette and what blocking reveals about amount of facial information."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://cinecimes.fr/portrait-de-la-jeune-fille-en-feu-et-atlantique-entretiens-avec-claire-mathon-directrice-de-la-photographie/",
+      "accessed": "2026-12-11",
+      "medium": "AFC cinematographer interview reproduced by Ciné Cimes",
+      "notes": "Mathon identifies locations, materials, color and frame reserve developed in tests; some trial footage used in edit; rushes coordinated with Gilles Granier."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.troiscouleurs.fr/cinema/entretien-avec-la-realisatrice-mati-diop-pour-le-film-atlantique/",
+      "accessed": "2026-12-11",
+      "medium": "direct interview with Mati Diop",
+      "notes": "Describes Dakar’s night texture and photographer collaboration; not verification of settings for any sampled shot."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/f/atlantique/",
+      "accessed": "2026-12-11",
+      "medium": "official Cannes programme",
+      "notes": "Credits director, photographer and editorial departments and labels two published extracts."
+    },
+    {
+      "id": "S4",
+      "url": "https://cdn-media.festival-cannes.com/media_video_encoded/direct_encoded/2019/Trailers/COMPETITION/ATLANTIQUE_Mati_DIOP_E1VOSTEN.mp4",
+      "accessed": "2026-12-11",
+      "medium": "official Cannes Extract 1 VOSTEN, paused browser frames",
+      "notes": "Declared browser duration 72.305567 s. Sampled at 0.01, 11.79, 29.34 and 55.08 s. Not a feature timecode."
+    },
+    {
+      "id": "S5",
+      "url": "https://cdn-media.festival-cannes.com/media_video_encoded/direct_encoded/2019/Trailers/COMPETITION/ATLANTIQUE_Mati_DIOP_E2VOSTEN.mp4",
+      "accessed": "2026-12-11",
+      "medium": "official Cannes Extract 2 VOSTEN, paused browser frames",
+      "notes": "Declared browser duration 78.3783 s. Confirmed paused at 6.52, 16.58, 36.56 and 61.29 s. Not a feature timecode."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Mathon describes some test footage entering the film and discusses retained frame margin, location color and rushes reviewed with the colorist.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Diop describes night as a place-specific visual and sonic transformation rather than a neutral recipe.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The first Cannes extract samples depict a broad pale coastal field and two closely framed, partly obscured figures at separate offsets.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The second extract's paused samples depict foreground occlusion and reciprocal views by a bright window; amount and side of visible foreground differ at the recorded offsets.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "When the location establishes strong visual texture, a tighter angle can withhold information without removing all geographic or light context.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS",
+    "REF-ATLANTICS-SCORE-PROTOTYPE-AND-PROLOGUE-BOUNDARY",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original scene, capture a location-light reference, a clean face and an occluded alternate with common light context. At review record first recognizable eye/gesture, available depth plane, retained complexion detail and amount of framing reserve.",
+  "limitations": [
+    "Eight isolated paused pictures only; no continuous playback assessment, soundtrack claim, chroma readout, exact feature timeline, measured dailies or assignment of visible frames to production tests. Neither sampled excerpt establishes the reported night techniques."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -2363,3 +2363,9 @@
 - Added 1 candidate and improved 1. Library total: 690 unique records.
 - Three repeated synthetic FFmpeg runs quantified intra-phrase rebound and residual tail vs independent phrase-key timing. Updated the linked voice/music review.
 - [Batch manifest](Manifests/2026-12-11-391.json) · [Local validation queue](Research-Queue/2026-12-11-391.json)
+
+## CI-20261211-392 · 2026-12-11 · Compare Atlantics’ location tests with eight paused excerpt observations
+
+- Added 1 candidate and improved 1. Library total: 691 unique records.
+- Directly sampled two Cannes extracts at eight offsets, separately from first-hand location-test and grading accounts; updated the creator profile.
+- [Batch manifest](Manifests/2026-12-11-392.json) · [Local validation queue](Research-Queue/2026-12-11-392.json)

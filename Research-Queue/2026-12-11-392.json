@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-392",
+  "queue": [
+    {
+      "id": "Q-20261211-392-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING"
+      ],
+      "reason": "Verify the exact feature version and full shots and compare audio only under authorized playback.",
+      "completionEvidence": "Versioned notes separating pauses, full shots, utterances and source documents."
+    },
+    {
+      "id": "Q-20261211-392-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS"
+      ],
+      "reason": "Create paired footage with common location light and alternate framing obstruction.",
+      "completionEvidence": "Approved original A/B capture with frame notes and final viewing transform."
+    }
+  ]
+}

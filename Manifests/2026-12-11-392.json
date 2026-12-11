@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-392",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING",
+      "type": "reference",
+      "path": "References/REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING.json",
+      "version": 1
+    },
+    {
+      "id": "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS",
+      "type": "creator",
+      "path": "Creators/CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "CRE-CLAIRE-MATHON-LOOK-FROM-PREPRO-MATERIALS"
+  ],
+  "queue": "Research-Queue/2026-12-11-392.json",
+  "schema": "Schemas/record.schema.json"
+}

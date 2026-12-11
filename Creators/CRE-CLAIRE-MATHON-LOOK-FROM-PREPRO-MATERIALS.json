@@ -22,9 +22,13 @@
       {
         "id": "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
         "decision": "Test joint camera, texture and color choices against costume and set; do not let the warm wood ambition erase the needed green."
+      },
+      {
+        "id": "REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING",
+        "decision": "Take scout footage seriously as possible editorial material, but track whether it is technical, creative reference or approved production footage. Establish the look with site-specific materials and verified viewing."
       }
     ],
-    "comparison": "In one case naturalistic continuity permits time ambiguity. In the other, strong palette ambition needs an explicit protected counter-colour. These are choices for separate briefs, not universal signatures.",
+    "comparison": "In one case naturalistic continuity permits time ambiguity. In the other, strong palette ambition needs an explicit protected counter-colour. These are choices for separate briefs, not universal signatures. Atlantics adds a third route: observe location conditions as production inputs, including texture and reflected light, rather than deciding every aspect from a controlled studio reference.",
     "handoffFields": [
       "scene intent",
       "nonnegotiable material/complexion detail",
@@ -54,6 +58,13 @@
       "accessed": "2026-12-10",
       "medium": "official festival program",
       "notes": "Independently confirms Petite Maman roles."
+    },
+    {
+      "id": "S4",
+      "url": "https://cinecimes.fr/portrait-de-la-jeune-fille-en-feu-et-atlantique-entretiens-avec-claire-mathon-directrice-de-la-photographie/",
+      "accessed": "2026-12-11",
+      "medium": "AFC cinematographer interview reproduced by Ciné Cimes",
+      "notes": "Third comparison case: scout tests and the fate of selected photographed material."
     }
   ],
   "observations": [
@@ -73,12 +84,20 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Mathon says some filming conducted during the Dakar visual search was later cut into the feature.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-PETITE-MAMAN-LIGHT-CONTINUITY-OVER-ERA-CUES",
     "REF-SAINT-OMER-WARM-PALETTE-AND-PROTECTED-GREENS",
-    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "REF-ATLANTICS-LOCATION-TESTS-AND-FRAME-WITHHOLDING"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Bring a pair of safe original test shots to a look meeting. Review on a common view path, with ungraded capture nearby. Keep a note of protected material, skin detail and context before a show look is signed off.",
@@ -89,6 +108,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }
