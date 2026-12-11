@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-406",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+      "type": "reference",
+      "path": "References/REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP.json",
+      "version": 1
+    },
+    {
+      "id": "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY",
+      "type": "reference",
+      "path": "References/REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-406.json",
+  "schema": "Schemas/record.schema.json"
+}

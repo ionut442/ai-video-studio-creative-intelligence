@@ -1,0 +1,76 @@
+{
+  "id": "TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS",
+  "recordType": "technique",
+  "title": "Board a reprise and a jump as different edits",
+  "summary": "Treat recognition of a recurring setup and recognition of a new context as two distinct editorial objectives, then test both without explanatory captions.",
+  "categories": [
+    "editing",
+    "motion design",
+    "storyboarding"
+  ],
+  "dimensions": [
+    "matching anchors",
+    "context change",
+    "visual attention"
+  ],
+  "knowledge": {
+    "workingProcedure": "First assign the cut one job. For a reprise, hold camera geometry, anchor placement and overall rhythm steady; replace one attention-worthy object or action and avoid competing changes. For an associative jump, hold just one viewer-traceable anchor (action direction, contour, or question) and shift one meaningful context channel such as time, scale or role. If it is read as accidental discontinuity, strengthen the surviving cue; if it is read as the same setup, clarify the new context. For a narrative chain with several jumps, check the following cut as well as the current one: the outgoing context change becomes the next shot's starting condition."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.markslutsky.com/archive/something-good-28-revisited-satoshi-kon-the-lost/",
+      "accessed": "2026-12-11",
+      "medium": "director’s published interview",
+      "notes": "Repetition versus degree of association in storyboards."
+    },
+    {
+      "id": "S2",
+      "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=11",
+      "accessed": "2026-12-11",
+      "medium": "firsthand Japanese-language interview composite",
+      "notes": "Difficulty of linking recurring episodes after a change to one join."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.cyclone-graphics.com/works/paprika/",
+      "accessed": "2026-12-11",
+      "medium": "maker case note",
+      "notes": "A distinct layer of visual continuity through compatible material treatment."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use consistent geometry to make one visible difference dominant for a reprise; change one contextual axis while retaining one link when a jump should register.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Lock texture/noise/edge treatment across experiment arms so a compositing mismatch does not answer the context question on its own.",
+      "sourceIds": [
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+    "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY",
+    "TEC-CUT-ATTENTION-HANDOFF",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an NLE or original frame-based animatic, duplicate one four-beat setup. Export reprise, one-anchor jump and unlinked control with equal lengths and no score. Show in randomized order without priming. Ask what remained, what changed, and whether the viewer believed the setting changed; preserve mismatches rather than correcting participants. Proposed small-pilot target: at least four of five viewers correctly report the intended change without confusing context continuity. Run a second pass in sequence so prior shots can change interpretation.",
+  "limitations": [
+    "Qualitative decision rule; pilot target is proposed and not a measured threshold.",
+    "Do not equate exact pixel similarity with recognition; the repeated feature must be relevant and legible."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,83 @@
+{
+  "id": "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY",
+  "recordType": "reference",
+  "title": "Millennium Actress: let the interviewer enter the memory",
+  "summary": "Satoshi Kon says the interviewer's presence within Chiyoko's journey was already part of the rough plot, while finding joins between recurring episodes was the harder collaborative writing problem.",
+  "categories": [
+    "animation",
+    "editing",
+    "narrative"
+  ],
+  "dimensions": [
+    "subjective time",
+    "interview framing",
+    "recurring action"
+  ],
+  "knowledge": {
+    "narrativeMechanism": "Kon's archive distinguishes the initial interview frame, listener-as-traveller premise, and the later selection of periods and in-story film episodes with co-writer Sadayuki Murai. His separate interview identifies the protagonist's sustained desire as the continuity underneath the changing period and setting. For an original fictional portrait, try carrying the listener or their question across multiple layers so the scene does not depend on identical framing or explicit date cards at every bend. Protect documentary sourcing with explicit labels; a fiction device is not permission to blur evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=11",
+      "accessed": "2026-12-11",
+      "medium": "firsthand Japanese-language interview composite",
+      "notes": "Interview 10, collaboration question and answer; first-person description of premise, recurring episodes and their joins."
+    },
+    {
+      "id": "S2",
+      "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=15",
+      "accessed": "2026-12-11",
+      "medium": "firsthand Japanese-language magazine interview archive",
+      "notes": "Interview 14, opening two answers, separates the trompe-l’œil device from Chiyoko's persistent pursuit."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.cinematheque.fr/film/millennium-actress-88722",
+      "accessed": "2026-12-11",
+      "medium": "archive screening programme",
+      "notes": "La Cinémathèque française synopsis documents life interview, memories and film-scene layers; credit disagreements not adjudicated here."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kon says the listening interviewer joined the time journey in the early outline, and connecting recurring episodes rather than inventing the episodes proved difficult.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Kon distinguishes the device of mixing fiction and reality from the continuing pursuit that drives the character.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A continuing listener and a recognizable objective can provide continuity even when location, costume and role change.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+    "TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS",
+    "TEC-RECONTEXTUALIZED-MOTIF-EDITORIAL-MAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a fictional interview, one repeatable action and three clearly indicated contexts. Compare removing the listener, leaving only their voice, and allowing the listener to appear in the remembered scene. Hold the spoken objective fixed to isolate the listener device.",
+  "limitations": [
+    "No release-cut timing, scene sample or performance was viewed or measured.",
+    "The proposal is for original dramatization; it is not a procedure for hiding when or how real evidence was gathered."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

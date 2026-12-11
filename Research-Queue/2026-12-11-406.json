@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-406",
+  "queue": [
+    {
+      "id": "Q-20261211-406-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+        "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY"
+      ],
+      "reason": "Check documented intentions against separately authorized release viewing; identify edits that support or complicate each claim.",
+      "completionEvidence": "Version, frame/time evidence and alternative readings, with no reposted clips."
+    },
+    {
+      "id": "Q-20261211-406-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS"
+      ],
+      "reason": "Test noticeability versus comprehension in a controlled original edit.",
+      "completionEvidence": "Three exports, unprimed answers, and one adjustment based on mistaken joins."
+    }
+  ]
+}

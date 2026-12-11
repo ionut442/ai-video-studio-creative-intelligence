@@ -1,0 +1,90 @@
+{
+  "id": "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+  "recordType": "reference",
+  "title": "Paprika: two different kinds of resemblance",
+  "summary": "Satoshi Kon uses similarity to foreground an altered detail in a reprise, but avoids too much similarity between adjacent associative images when the audience should notice the jump.",
+  "categories": [
+    "animation",
+    "editing",
+    "storyboarding"
+  ],
+  "dimensions": [
+    "visual motif",
+    "transition legibility",
+    "material continuity"
+  ],
+  "knowledge": {
+    "editorialChoices": "Decide whether the edit should foreground a change within the same recurring setup, or register a change of visual context. In the first case, close repetition is an advantage; in the second, preserve only sufficient association and leave a noticeable difference. Cyclone Graphics pursued material continuity between digital work and hand-drawn art even where the story or setting shifts. Treat that as a separate variable: production texture need not jump merely because narrative context does."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.markslutsky.com/archive/something-good-28-revisited-satoshi-kon-the-lost/",
+      "accessed": "2026-12-11",
+      "medium": "interviewer’s published firsthand interview",
+      "notes": "English edition of the Montreal Mirror interview; repetition and final storyboard association answer."
+    },
+    {
+      "id": "S2",
+      "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=21",
+      "accessed": "2026-12-11",
+      "medium": "director’s archive, Japanese written interview",
+      "notes": "Interview 19, same Montreal Mirror exchange; language cross-check, not an independent witness."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.cyclone-graphics.com/works/paprika/",
+      "accessed": "2026-12-11",
+      "medium": "contributing studio's Japanese/English production note",
+      "notes": "Credits Michiya Kato and Cyclone; Japanese paragraph under パプリカ explains integration with drawn animation and background art. Gallery photos not used as evidence."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.sonyclassics.com/paprika/data/filmmakers.html",
+      "accessed": "2026-12-11",
+      "medium": "official distributor credit sheet",
+      "notes": "Credits Takeshi Seyama for editing and identifies other production roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kon describes making a small, conspicuous change within otherwise closely related returning pictures, and requiring both a noticeable jump and a connection during associative storyboard edits.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Cyclone describes suppressing conspicuously digital cues so composites and CG blend with hand-drawn animation and painted background texture.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "A story-world cut can be visible even when the rendering treatment across the cut remains coherent.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY",
+    "TEC-BOARD-A-REPRISE-AND-A-JUMP-AS-DIFFERENT-EDITS",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Board three versions of one join: closely matched, matched on one anchor only, and deliberately unrelated. Keep compositing treatment the same. Ask reviewers to describe what changed and why B belongs after A; report those as separate results.",
+  "limitations": [
+    "Firsthand testimony and credit text, not playback or shot measurements.",
+    "No actual film cut timing, specific compositing settings, or audience response has been established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

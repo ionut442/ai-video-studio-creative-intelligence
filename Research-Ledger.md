@@ -2447,3 +2447,9 @@
 - Added 0 candidates and improved 1. Library total: 704 unique records.
 - Tested 864 original mask/placement combinations, separating loss during travel, width failure while pinned, and near-invisible crop failure after a planned wrap.
 - [Batch manifest](Manifests/2026-12-11-405.json) · [Local validation queue](Research-Queue/2026-12-11-405.json)
+
+## CI-20261211-406 · 2026-12-11 · Separate a recurring picture from a jump in context
+
+- Added 3 candidates and improved 0. Library total: 707 unique records.
+- Compared two director-documented Japanese animation approaches to repetition, and registered the director's public archive. Release viewing and original viewer tests are queued.
+- [Batch manifest](Manifests/2026-12-11-406.json) · [Local validation queue](Research-Queue/2026-12-11-406.json)

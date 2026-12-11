@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 63,
+  "total": 64,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2270,6 +2270,44 @@
         "https://research.pixar.com/",
         "https://research.pixar.com/docs/2025.BringingLifeToTheCommuniverseProceduralLookDevelopmentInPixarsElio.pdf",
         "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "kons-tone-satoshi-kon",
+      "name": "KON'S TONE: Satoshi Kon interviews and production journals",
+      "url": "https://konstone.s-kon.net/modules/interview/index.php?content_id=1",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "animation direction",
+        "storyboarding",
+        "editing",
+        "compositing",
+        "sound postproduction"
+      ],
+      "contentCategories": "Creator's Japanese interview transcripts and written production journals; works, gallery and shop are separate sections.",
+      "searchAndFilters": "Browse film-specific numbered interview entries or the production journal sections. Cite original title and interview number. Treat translated versions of the same exchange as one source family.",
+      "productionCredits": "Creator discusses collaborators and responsibilities. For definitive credit fields, cross-check a distributor or production company's official credit list.",
+      "writtenEvidence": "Read the interview index, about page, and selected Millennium Actress and Paprika interviews. The about page identifies Kon as the author of its first-person copy.",
+      "visualEvidence": "No artworks or storyboard panels visually evaluated at time of registration.",
+      "audiovisualEvidence": "No film playback was used.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted site-restricted search surfaced public pages and an RSS listing but no official public API documentation was verified."
+      },
+      "access": "Referenced interview and about pages were readable without signing in. The public header includes account controls and a separate shop; other areas were not checked.",
+      "licensing": "About page displays a copyright notice. No republication or commercial-use rights verified. Link and paraphrase; do not copy articles, drawings or linked media.",
+      "researchValue": "Firsthand decisions on audience orientation, recurring narrative setup, design boundaries, compositing and occasionally concrete cut numbers. Follow specific statements to crew credits and the authorized work.",
+      "limitations": "Retrospective capture and translated/edited interviews do not establish release-cut chronology, timing, complete credits or licensing rights.",
+      "evidenceUrls": [
+        "https://konstone.s-kon.net/modules/interview/index.php?content_id=1",
+        "https://konstone.s-kon.net/modules/works/index.php?content_id=8",
+        "https://konstone.s-kon.net/modules/interview/index.php?content_id=11",
+        "https://konstone.s-kon.net/modules/interview/index.php?content_id=21"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"
