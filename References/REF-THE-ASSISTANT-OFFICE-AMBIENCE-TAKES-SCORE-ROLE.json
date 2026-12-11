@@ -1,0 +1,69 @@
+{
+  "id": "REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE",
+  "recordType": "reference",
+  "title": "The Assistant: give repetitive work its own sound language",
+  "summary": "Kitty Green describes intentionally making office buzzes and hums carry tension instead of continuing the non-diegetic music used at the boundaries of the workday.",
+  "categories": [
+    "sound",
+    "editing",
+    "fiction"
+  ],
+  "dimensions": [
+    "ambience as structure",
+    "score boundary",
+    "routine cue hierarchy"
+  ],
+  "knowledge": {
+    "documentedPractice": "Green says the team recorded actual office apparatus noises and drew musical qualities out of those textures. She distinguishes office scenes without a conventional score from music bookending the film’s travel and credits, and credits composer Tamar-kali for the subtle music cue. A second piece identifies Leslie Shatz as her principal sound collaborator, and discusses leaving the distant voice partly unintelligible in some exchanges. This is a specific viewpoint and mixing rule, not a film with no sound or music.",
+    "transfer": "Choose real workplace mechanisms that imply distance, repetition or changes of power without making every sound large. At the boundary between locations, make the music/no-music rule reversible for testing. Provide non-speech caption information when essential to comprehension rather than presenting a sparse track as permission to omit access."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.slashfilm.com/572297/the-assistant-director-interview/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Office recordings, musical use of noise, and score entering/exiting at non-office boundaries."
+    },
+    {
+      "id": "S2",
+      "url": "https://seventh-row.com/2020/05/07/the-assistant-sound/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview with collaboration context",
+      "notes": "Office ambience spotting, Leslie Shatz collaboration and selective distant speech."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Green distinguishes the office ambience approach from the film’s non-office score and explains selecting real hums and buzzes creatively.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A scene can feel rhythmically controlled without either explicit score or digital silence.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record original harmless HVAC-like and work-surface sounds. Compare a scene with a score bed, spot foreground office cues, and a sparse neutral base at equal speech level. Protect intelligibility of required dialogue and record ambiguities viewers name.",
+  "limitations": [
+    "Practitioner testimony only; no release scene heard, gain automation measured, or appliance timbres extracted.",
+    "No claim that the film has no score overall or that any sound is physically present in a particular take."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

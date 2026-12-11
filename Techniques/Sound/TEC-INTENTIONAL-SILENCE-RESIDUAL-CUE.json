@@ -40,7 +40,8 @@
           "residualRms": 0.003529160190956997
         }
       ]
-    }
+    },
+    "twoExperiments": "Compare two uses of an audible residual layer. A repeated workplace bed with sparse non-diegetic accompaniment can hold social tension through routine; restrained offscreen punctuation can describe a place without becoming constant. Test an actual silent/sparse control as well as scored and cue-led arms. Leave speaker locations legible, and label sounds when they are access-critical."
   },
   "sources": [
     {
@@ -63,6 +64,20 @@
       "accessed": "2026-12-10",
       "medium": "official Adobe audio editing documentation",
       "notes": "Discusses the click risk of waveform edits away from zero crossings; synthetic values independently computed."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.slashfilm.com/572297/the-assistant-director-interview/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Office appliance ambience carries structural tension; score used at other boundaries."
+    },
+    {
+      "id": "S5",
+      "url": "https://mubi.com/en/notebook/posts/navigating-through-bermuda-a-conversation-with-jim-jarmusch",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Recorded location sound used as a meaningful offscreen detail."
     }
   ],
   "observations": [
@@ -84,12 +99,22 @@
       "sourceIds": [
         "S3"
       ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Quiet continuous texture and one selected offscreen punctuating cue give different narrative uses to the same residual-audio category.",
+      "sourceIds": [
+        "S4",
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-INTERVIEW-PAUSE-MEANING-CHECK",
     "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
-    "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE"
+    "REF-WE-LIVE-HERE-NATURAL-BED-AND-DESIGNED-PRESENCE",
+    "REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE",
+    "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Keep dialogue and picture fixed; listen to music-out plus existing atmosphere, one isolated cue, and no bed. Ask what changed in the story and whether sound seemed broken. Try the winner on stereo speakers, phone and headphones without normalizing away the intended contrast.",
@@ -99,6 +124,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-430",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE",
+      "type": "reference",
+      "path": "References/REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE",
+      "type": "reference",
+      "path": "References/REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+  ],
+  "queue": "Research-Queue/2026-12-11-430.json",
+  "schema": "Schemas/record.schema.json"
+}

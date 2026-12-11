@@ -2591,3 +2591,9 @@
 - Added 3 candidates and improved 0. Library total: 755 unique records.
 - Compared firsthand accounts of documentary-linked illustration and performance-led rotoscoping, with a separate motion-register proof plan.
 - [Batch manifest](Manifests/2026-12-11-429.json) · [Local validation queue](Research-Queue/2026-12-11-429.json)
+
+## CI-20261211-430 · 2026-12-11 · Use quiet ambience to shape a scene without an automatic score
+
+- Added 2 candidates and improved 1. Library total: 757 unique records.
+- Compared firsthand accounts of workplace texture and offscreen place cues; expanded the residual-sound method without claiming a listening test.
+- [Batch manifest](Manifests/2026-12-11-430.json) · [Local validation queue](Research-Queue/2026-12-11-430.json)

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-430",
+  "queue": [
+    {
+      "id": "Q-20261211-430-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE",
+        "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE"
+      ],
+      "reason": "Confirm the stated sound families in authorized clips and distinguish testimony from audible observation.",
+      "completionEvidence": "Release version and actually heard cues; no extracted assets."
+    },
+    {
+      "id": "Q-20261211-430-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE"
+      ],
+      "reason": "Test world ambience and quiet cue alternatives against matched speech and target playback.",
+      "completionEvidence": "Matched scene cuts and unprimed location/attention note."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE",
+  "recordType": "reference",
+  "title": "Paterson: let a credible outside sound end a quiet phrase",
+  "summary": "Jim Jarmusch describes Bob Hein taking details from location experience, such as a distant train whistle, and thoughtfully assigning them within a quieter scene.",
+  "categories": [
+    "sound",
+    "editing",
+    "fiction"
+  ],
+  "dimensions": [
+    "offscreen geography",
+    "residual ambience",
+    "dialogue-free punctuation"
+  ],
+  "knowledge": {
+    "documentedPractice": "Jarmusch discusses asking sound recordist Drew Kunin for feedback on dialogue and leaving room for pauses, then describes Bob Hein considering appropriate insect density at dusk and choosing to reintroduce a passing train sound. The observations describe a production approach, not timing or isolated tracks verified by listening.",
+    "transfer": "An external sound can make offscreen geography and texture felt without cutting away to it. Carry the bed across a pause at a plausible distance, and use one detail as punctuation if it supports the understood location. A no-dialogue interval isn't a void that needs automatic fill."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mubi.com/en/notebook/posts/navigating-through-bermuda-a-conversation-with-jim-jarmusch",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "On-set discussion of quieter takes, distant train and local density; no observed source audio."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Jarmusch describes collaborating on a take with reduced dialogue and pause, and Hein selecting a distant train cue and insect density from local context.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A quiet phrase can end using an offscreen source rather than a cut or score hit.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-ASSISTANT-OFFICE-AMBIENCE-TAKES-SCORE-ROLE",
+    "TEC-INTENTIONAL-SILENCE-RESIDUAL-CUE",
+    "TEC-POINT-OF-AUDITION",
+    "RES-TRANSOM-ROOM-TONE-HANDOFF"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record one owned scene with a short pause. Compare no punctuation, a believable distant environmental sound, and an obvious musical accent while keeping picture fixed. Ask listeners where the action occurs and how close nearby sounds feel.",
+  "limitations": [
+    "No film mix directly heard; no claimed exact placement, acoustic level or transfer settings.",
+    "Firsthand general production recollection is not timing evidence."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
