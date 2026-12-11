@@ -1,0 +1,68 @@
+{
+  "id": "REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE",
+  "recordType": "reference",
+  "title": "Mukudzei: build story scale around specific material relationships",
+  "summary": "Art director Sunny Shah describes working with Zimbabwean directors to make material history, character surface and futuristic scale deliberate parts of the design.",
+  "categories": [
+    "art direction",
+    "animation",
+    "colour"
+  ],
+  "dimensions": [
+    "locally grounded design",
+    "surface and scale",
+    "color script"
+  ],
+  "knowledge": {
+    "documentedPractice": "Shah names directors Pious Nyenyewa and Tafadzwa Hove and his production collaborators at Triggerfish and Saturday Animation. The case describes discussion of local geography, material, practices and mythology before early concepts, then a stylistic look pitch that used the relationship between believable skin/stone texture and deliberately amplified environment scale. Those concepts are documented production stages, not proof that any tile matches the finished grade.",
+    "transfer": "Specify which material qualities carry a specific age, place or use, then permit unrelated artistic changes in scale or lighting. Preserve local collaborator authorship in the handoff. To avoid reproducing a decorative stereotype, state how each selected material earns its place in action or composition."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sunny-shah.com/work/kizazi-moto-generation-fire-mukudzei",
+      "accessed": "2026-12-11",
+      "medium": "credited art director’s primary portfolio case",
+      "notes": "Research and Visual Development and Pitch the Look sections."
+    },
+    {
+      "id": "S2",
+      "url": "https://press.disneyplus.com/news/disney-plus-animated-kizazi-moto-generation-fire-releases-2022",
+      "accessed": "2026-12-11",
+      "medium": "commissioning platform’s press announcement",
+      "notes": "Anthology, lead animation studio and creator geography context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Shah describes developing visual aims after conversations with Nyenyewa and Hove about Zimbabwe, and specifically identifies believable material textures against large futuristic scale.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A grounded material constraint can make invented scale feel deliberate without copying one literal period asset.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+    "TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS",
+    "REF-KIZAZI-MOTO-TITLE-FAMILY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original invented place, start with one authorized cultural/historical reference and one material location from your own context. Make two design proofs with same framing and story role but varying scale. Ask the credited design collaborator to judge where historical grounding survives.",
+  "limitations": [
+    "Art director's descriptions and production credits only; no feature image, scale reading or motion playback measured.",
+    "Specific design sources are linked, not licensed for use or a basis for generic cultural style instructions."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

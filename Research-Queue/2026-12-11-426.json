@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-426",
+  "queue": [
+    {
+      "id": "Q-20261211-426-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+        "REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE"
+      ],
+      "reason": "If lawful copies are already accessible, compare exact motion/register states against production documentation without reusing their materials.",
+      "completionEvidence": "Verified versions and direct observations with exact contexts and source credit."
+    },
+    {
+      "id": "Q-20261211-426-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS"
+      ],
+      "reason": "Run an owned contrast exercise and collaborator/readback check where appropriate.",
+      "completionEvidence": "Source-to-purpose map and documented interpretation/crop checks."
+    }
+  ]
+}

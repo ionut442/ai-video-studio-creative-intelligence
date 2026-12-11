@@ -1,0 +1,77 @@
+{
+  "id": "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+  "recordType": "reference",
+  "title": "Moremi: change animation grammar to show who imagines the story",
+  "summary": "Lucan Studio explains shifting from a hybrid character/background world to a fully two-dimensional interlude situated in Luo’s understanding of Moremi’s story.",
+  "categories": [
+    "animation",
+    "motion design",
+    "editing"
+  ],
+  "dimensions": [
+    "change of narrative viewpoint",
+    "2D insertion",
+    "reference-to-design mapping"
+  ],
+  "knowledge": {
+    "documentedPractice": "Lucan documents 3D characters integrated into 2D backgrounds and a separate full 2D mid-film telling, inspired by printmaking, through Luo's imagined view of the story. Coker names specific research sources for different visual worlds, including ancient Ife and Benin, and collaboration with production designer Yinfaowei Harrison. The studio assigns rhythm references to spirit movement and print/sculpture influences to particular design layers. No motif is treated as an interchangeable marker for a whole region.",
+    "transfer": "Before switching rendering register, decide which viewpoint or information status changed. Retain a character, question, or action cue so viewers recognize the storyteller and story even when visual material changes completely."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lucan.tv/case-studies/moremi-kizazi-moto",
+      "accessed": "2026-12-11",
+      "medium": "co-producing animation studio’s project documentation",
+      "notes": "Hybrid production, mapped practices, story-within-story and official credits."
+    },
+    {
+      "id": "S2",
+      "url": "https://shockng.com/kizazi-moto-shofela-coker-on-directing-disney-anthology-project-moremi-exclusive/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Project-specific sources and design collaboration with Yinfaowei Harrison."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lucan describes a full 2D interlude as a printmaking-inspired retelling through Luo’s viewpoint, distinguished from the hybrid 3D/2D story world.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Coker discusses research tied to specific places and artists as well as his collaboration with Harrison.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A register change gains narrative meaning when the holder of the view changes, not solely because the palette changes.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE",
+    "TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS",
+    "REF-KIZAZI-MOTO-TITLE-FAMILY",
+    "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original fiction scene change one rendering register at a spoken retelling. Use a repeated local character action or silhouette across the anchor, leave a confident return cue, and compare when independent viewers first identify the change of narrator.",
+  "limitations": [
+    "Written firsthand documentation only; no sequence frames or timings inspected.",
+    "Do not import existing designs or culturally restricted performance materials."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

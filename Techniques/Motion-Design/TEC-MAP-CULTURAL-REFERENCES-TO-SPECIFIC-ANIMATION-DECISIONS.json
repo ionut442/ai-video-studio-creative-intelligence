@@ -1,0 +1,83 @@
+{
+  "id": "TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS",
+  "recordType": "technique",
+  "title": "Map cultural research to a specific animation decision",
+  "summary": "Give each source a named creative job, carry its context and contributor credit through visual development, and use narrative rather than novelty to decide when to change media.",
+  "categories": [
+    "art direction",
+    "animation",
+    "research"
+  ],
+  "dimensions": [
+    "reference provenance",
+    "material roles",
+    "register change"
+  ],
+  "knowledge": {
+    "cardFields": [
+      "Source title, maker/community and verified context; visible or written evidence; any limits on use.",
+      "Creative purpose: spatial hierarchy, authored gesture, palette role, surface structure, editorial point of view or a specific negative constraint.",
+      "Transfer: original asset, how it changes, credit/approval route, and what must never be reproduced.",
+      "Review: target viewer comprehension and collaborator confirmation, before fine-scale surface QA."
+    ],
+    "decision": "Pair materials with functions rather than treating culture as a palette pack. For a medium change, choose one anchoring performer, information cue or relation so the new register describes a change in point of view. If unfamiliar source is sensitive or insufficiently understood, find public contextual facts or use wholly original design rather than tracing."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.lucan.tv/case-studies/moremi-kizazi-moto",
+      "accessed": "2026-12-11",
+      "medium": "co-producing studio’s documented layer-specific practice",
+      "notes": "Print-informed background and full 2D narrational insertion."
+    },
+    {
+      "id": "S2",
+      "url": "https://shockng.com/kizazi-moto-shofela-coker-on-directing-disney-anthology-project-moremi-exclusive/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director Q&A",
+      "notes": "Local art, architectural sources and named collaboration."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sunny-shah.com/work/kizazi-moto-generation-fire-mukudzei",
+      "accessed": "2026-12-11",
+      "medium": "credited art director’s project case",
+      "notes": "Working across location and teams on material, geography and scale."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Track source-to-design-purpose explicitly and independently assess whether the narrative survives removing the ornamental layer.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "At a medium change, stable question or action can carry the storyteller while the chosen material can signal a new narrative layer.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+    "REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE",
+    "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE",
+    "REF-KIZAZI-MOTO-TITLE-FAMILY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a four-card original treatment: named context, contribution, transformation, acceptance. Produce two story-register variants with identical words and action; compare a plain baseline before investing in textures. Obtain consent/credit appropriately for collaborators without copying existing resources.",
+  "limitations": [
+    "Procedure proposed; no audience or cultural feedback was solicited.",
+    "Research permission and permission to reuse source assets are different; use a licensed or wholly original path."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -2567,3 +2567,9 @@
 - Added 2 candidates and improved 1. Library total: 745 unique records.
 - Verified two first-party production approaches and a primary imaging paper; added a five-bin toy calculation to explain a real-material holdout.
 - [Batch manifest](Manifests/2026-12-11-425.json) · [Local validation queue](Research-Queue/2026-12-11-425.json)
+
+## CI-20261211-426 · 2026-12-11 · Tie worldbuilding references to material and viewpoint choices
+
+- Added 3 candidates and improved 0. Library total: 748 unique records.
+- Compared primary Moremi and Mukudzei production accounts and built a source-to-decision workflow, without unverified visuals or cultural asset reuse.
+- [Batch manifest](Manifests/2026-12-11-426.json) · [Local validation queue](Research-Queue/2026-12-11-426.json)

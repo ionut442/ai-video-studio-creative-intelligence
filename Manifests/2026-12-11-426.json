@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-426",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+      "type": "reference",
+      "path": "References/REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE",
+      "type": "reference",
+      "path": "References/REF-MUKUDZEI-TEXTURE-BRIEF-AND-STORY-SCALE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MAP-CULTURAL-REFERENCES-TO-SPECIFIC-ANIMATION-DECISIONS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-426.json",
+  "schema": "Schemas/record.schema.json"
+}
