@@ -1,0 +1,88 @@
+{
+  "id": "TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION",
+  "recordType": "technique",
+  "title": "Use repeated sound to show a choice or a changed boundary",
+  "summary": "Repeated scene structure can change meaning through one new sonic fact: what the character chooses, or what reaches them from the world.",
+  "categories": [
+    "sound",
+    "editing",
+    "narrative"
+  ],
+  "dimensions": [
+    "source attribution",
+    "sound permeability",
+    "routine variation"
+  ],
+  "knowledge": {
+    "procedure": [
+      "Write the repeated picture action and define its invariant duration before building the test.",
+      "Build a choice variant using a visible control with alternate original cues. Build a permeability variant with unchanged source performance but different audibility inside the space.",
+      "Build a neutral baseline and an exception using identical timing. Compensate for broad loudness differences in a second pass so obvious volume does not predetermine the answer.",
+      "Ask listeners what changed: the object/source, the character's choice, the barrier/listening position, or only the intensity. Note mixed answers."
+    ],
+    "failureMode": "Changing source, distance and level at once obscures which creative change reads.",
+    "example": "Use a workshop routine with a tabletop player and a courtyard sound; film an open and closed window while preserving the same original exterior recording."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://uncaged.asia/interview-wim-wenders-koji-yakusho-on-the-poetic-minimalism-of-perfect-days/",
+      "accessed": "2026-12-11",
+      "medium": "director and actor interview",
+      "notes": "Wenders describes writing songs into the script, the importance of routine and filming some unrehearsed solo actions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.eyeforfilm.co.uk/feature/2024-01-18-wim-wenders-in-conversation-on-perfect-days-anselm-kiefer-paul-celan-and-fairy-tales-feature-story-by-anne-katrin-titze",
+      "accessed": "2026-12-11",
+      "medium": "director interview and editorial scene description",
+      "notes": "The introduction describes cassette choice on the commute; separate the interviewer’s scene description from the director’s statements."
+    },
+    {
+      "id": "S3",
+      "url": "https://moveablefest.com/colm-bairead-quiet-girl/",
+      "accessed": "2026-12-11",
+      "medium": "director interview",
+      "notes": "Bairéad contrasts the permeability of the two home soundscapes. Use the Berlinale and maker credits for Fanagan's name."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.stevefanagan.com/blog/2023/1/10/an-cailn-ciin-the-quiet-girl-mpse",
+      "accessed": "2026-12-11",
+      "medium": "department lead credit note",
+      "notes": "Distinguishes sound design, dialogue, ADR, Foley and the production and re-recording roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The sources support a music-selection routine in one film and contrasting interior/exterior sound intrusion in the other.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The controlled variants and listener questions are original production exercises, not a reconstruction.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE",
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION",
+    "TEC-RECURRING-PLACE-CUE-CHANGES-MEDIUM",
+    "TEC-ENVIRONMENT-BED-ANCHOR-OR-RESET"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Keep picture locked. Name independent buses chosen_source, outside_shared and interior_sustained. Export comparison versions with controlled cue gain and onset; retain a separate playback level note and test mono intelligibility.",
+  "limitations": [
+    "Original render and listening panel pending; no preset or loudness target implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

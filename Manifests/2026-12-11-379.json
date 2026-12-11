@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-379",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE",
+      "type": "reference",
+      "path": "References/REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-379.json",
+  "schema": "Schemas/record.schema.json"
+}

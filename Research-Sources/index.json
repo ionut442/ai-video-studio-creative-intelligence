@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "updated": "2026-12-10",
-  "total": 59,
+  "updated": "2026-12-11",
+  "total": 60,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2123,6 +2123,41 @@
         "https://anagatatype.com/eula"
       ],
       "verifiedOn": "2026-12-10",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "steve-fanagan-role-specific-sound-credits",
+      "name": "Steve Fanagan: selected work and detailed sound credits",
+      "url": "https://www.stevefanagan.com/filmcredits",
+      "groups": [
+        "craft"
+      ],
+      "disciplines": [
+        "sound design",
+        "supervising sound editing",
+        "dialogue and Foley editorial roles",
+        "re-recording"
+      ],
+      "contentCategories": "Public work list by year, title, type and role; selected projects and individual craft credit notes.",
+      "searchAndFilters": "Browse by year, title and stated role; compare a project entry with the detailed project post and official release/festival credits.",
+      "productionCredits": "Detailed Quiet Girl note separates design, editing, ADR, Foley and mix roles; selected-work summary can describe premix rather than final re-recording.",
+      "writtenEvidence": "Reviewed selected work, chronological credits and the Quiet Girl department breakdown.",
+      "visualEvidence": "No corresponding project picture inspected.",
+      "audiovisualEvidence": "No host or linked trailer played.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted site-restricted search found no verified official public API documentation; not permission to extract."
+      },
+      "access": "Referenced credit and project pages are publicly readable; no sign-in or fee used. Linked media may have independent restrictions.",
+      "licensing": "No reuse grant verified; cite credit facts and link, do not reproduce the archive, images or linked media.",
+      "researchValue": "Find a mixed slate of sound projects and distinguish editorial responsibility from premix and final re-recording.",
+      "limitations": "A self-reported credit index is not a full collaborative filmography; confirm role detail with published release and department breakdown.",
+      "evidenceUrls": [
+        "https://www.stevefanagan.com/",
+        "https://www.stevefanagan.com/filmcredits",
+        "https://www.stevefanagan.com/blog/2023/1/10/an-cailn-ciin-the-quiet-girl-mpse"
+      ],
+      "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"
     }
   ]

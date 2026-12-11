@@ -1,0 +1,89 @@
+{
+  "id": "REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE",
+  "recordType": "reference",
+  "title": "Perfect Days: a character selects the music within a routine",
+  "summary": "Wenders describes putting most of the songs into the script. The commute's documented cassette choice gives editorial sound a character action rather than leaving it as an unspecified overlay.",
+  "categories": [
+    "editing",
+    "sound",
+    "cinema"
+  ],
+  "dimensions": [
+    "character action",
+    "recurring ritual",
+    "source music"
+  ],
+  "knowledge": {
+    "film": "Perfect Days (2023)",
+    "director": "Wim Wenders",
+    "editor": "Toni Froschhammer",
+    "pictureQuestion": "Which action first establishes the source, and does each later use need another visible cue?",
+    "soundQuestion": "Does a change in the character’s selection carry the scene before narration or added depiction?",
+    "comparison": "This listener-controlled music variant differs from The Quiet Girl's director-described change in what passes into an interior from the surrounding world."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://uncaged.asia/interview-wim-wenders-koji-yakusho-on-the-poetic-minimalism-of-perfect-days/",
+      "accessed": "2026-12-11",
+      "medium": "director and actor interview",
+      "notes": "Wenders describes writing songs into the script, the importance of routine and filming some unrehearsed solo actions."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.eyeforfilm.co.uk/feature/2024-01-18-wim-wenders-in-conversation-on-perfect-days-anselm-kiefer-paul-celan-and-fairy-tales-feature-story-by-anne-katrin-titze",
+      "accessed": "2026-12-11",
+      "medium": "director interview and editorial scene description",
+      "notes": "The introduction describes cassette choice on the commute; separate the interviewer’s scene description from the director’s statements."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.criterion.com/films/34274-perfect-days",
+      "accessed": "2026-12-11",
+      "medium": "official release credits",
+      "notes": "Credits and 2023 film metadata; no release was played."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Wenders describes scripting most of the songs before production.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The interview introduction describes the morning routine including cassette selection for the commute; this is reported, not an observed entry timing.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The release credits Toni Froschhammer as editor.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat the selection gesture as a reusable setup for subsequent source cues; do not assume every repeated cue has the same trigger.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION",
+    "REF-THE-QUIET-GIRL-HEIGHT-AND-OMISSION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Log source-visible actions separately from music entries on an authorized screen copy. Make a neutral exercise with two original music cues and two versions of an identical routine.",
+  "limitations": [
+    "No sequence playback, mix position, cut timing or rights to film music verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

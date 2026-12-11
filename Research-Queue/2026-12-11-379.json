@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-379",
+  "queue": [
+    {
+      "id": "Q-20261211-379-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE"
+      ],
+      "reason": "Verify locations of the selection gesture and music entry using authorized film playback.",
+      "completionEvidence": "Timecoded entry list with source evidence and counterpart recurrence."
+    },
+    {
+      "id": "Q-20261211-379-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION"
+      ],
+      "reason": "Compare character choice with altered acoustic permeability on an original exercise.",
+      "completionEvidence": "Level notes and separate listener responses for source identity, choice, barrier and intensity."
+    }
+  ]
+}

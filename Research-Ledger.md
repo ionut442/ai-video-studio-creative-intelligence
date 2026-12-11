@@ -2285,3 +2285,9 @@
 - Added 3 candidates and improved 0. Library total: 672 unique records.
 - Compared responsive orientation geometry with distinct display jobs, and queued a mid-loop entry test. No visual or visitor outcome claimed.
 - [Batch manifest](Manifests/2026-12-11-378.json) · [Local validation queue](Research-Queue/2026-12-11-378.json)
+
+## CI-20261211-379 · 2026-12-11 · Compare chosen source music with a changing sound boundary
+
+- Added 2 candidates and improved 0. Library total: 674 unique records.
+- Added a documented film reference, original sound comparison exercise, and a role-specific sound credits discovery source. No listening verification claimed.
+- [Batch manifest](Manifests/2026-12-11-379.json) · [Local validation queue](Research-Queue/2026-12-11-379.json)
