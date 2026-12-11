@@ -2375,3 +2375,9 @@
 - Added 1 candidate and improved 1. Library total: 692 unique records.
 - Added documented Mambéty restoration lineage and ran a 24-frame original FFV1 provenance fixture; palette histograms alone missed four substitute frames.
 - [Batch manifest](Manifests/2026-12-11-393.json) · [Local validation queue](Research-Queue/2026-12-11-393.json)
+
+## CI-20261211-394 · 2026-12-11 · Test tight leading against real accented headline masks
+
+- Added 1 candidate and improved 1. Library total: 693 unique records.
+- Added a documented Vogue Brasil type case with three direct specimens. Expanded the diacritic-safe playbook with 1,716 original font/offset comparisons.
+- [Batch manifest](Manifests/2026-12-11-394.json) · [Local validation queue](Research-Queue/2026-12-11-394.json)

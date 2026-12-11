@@ -1,0 +1,104 @@
+{
+  "id": "REF-VOGUE-BRASIL-CAP-HEIGHT-DIACRITIC-ALTERNATES",
+  "recordType": "reference",
+  "title": "Vogue Brasil’s cap-height alternates address a real lettering constraint",
+  "summary": "Studio DRAMA documents typographic alternates in two type styles for tight headlines. Their presence is proof of design intent, not permission to move or erase arbitrary marks in the editor.",
+  "categories": [
+    "kinetic typography",
+    "type design",
+    "localization"
+  ],
+  "dimensions": [
+    "headline leading",
+    "diacritic alternates",
+    "type hierarchy"
+  ],
+  "knowledge": {
+    "decision": "The project includes separate Sans and Serif styles and a set of accent alternates designed to fit the capital band.",
+    "application": "Consider an approved font feature or more baseline space before shrinking, translating or deleting accent shapes from a live title. Visual logic is separate from target script approval.",
+    "comparativeReference": "Canal Brasil varies expression and width to carry broadcast voices; this case addresses a structural constraint of tightly stacked large text.",
+    "evidenceBoundary": "The three observed boards show headline, core set and geometry, but do not identify the exact alternate feature or each alternate glyph."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://studio-drama.com/projects/vogue-brasil",
+      "accessed": "2026-12-11",
+      "medium": "commissioned type studio project page",
+      "notes": "Documents both Sans and Serif families and optional cap-height variants to support tightly spaced headlines."
+    },
+    {
+      "id": "S2",
+      "url": "https://tokyotypedirectorsclub.org/en/award/2024_type/",
+      "accessed": "2026-12-11",
+      "medium": "official Tokyo TDC type design award",
+      "notes": "Documents alternate forms and the intended tight-setting purpose, with project gallery specimens."
+    },
+    {
+      "id": "S3",
+      "url": "https://i0.wp.com/tokyotypedirectorsclub.org/wp-content/uploads/2024/02/03_F094_01_a1.jpg?fit=2000,1414&ssl=1",
+      "accessed": "2026-12-11",
+      "medium": "TDC portfolio board, directly inspected",
+      "notes": "Condensed white headline in two closely stacked all-cap rows on black, with mixed silhouettes and distinctive curved ampersand."
+    },
+    {
+      "id": "S4",
+      "url": "https://i0.wp.com/tokyotypedirectorsclub.org/wp-content/uploads/2024/02/03_F094_01_a2.jpg?fit=2000,1414&ssl=1",
+      "accessed": "2026-12-11",
+      "medium": "TDC serif character-set board, directly inspected",
+      "notes": "Core character board groups accented capitals, unmarked capitals, figures and punctuation, including visible marks above or below the letter bodies."
+    },
+    {
+      "id": "S5",
+      "url": "https://i0.wp.com/tokyotypedirectorsclub.org/wp-content/uploads/2024/02/03_F094_01_a3.jpg?fit=2000,1414&ssl=1",
+      "accessed": "2026-12-11",
+      "medium": "TDC form-comparison board, directly inspected",
+      "notes": "Two separately annotated headline treatments use guides to compare wedge serifs and slimmer details with more open sans contours."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Both case documentation and award entry describe dedicated cap-height alternate marks for tightly spaced display text.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Condensed white headline in two closely stacked all-cap rows on black, with mixed silhouettes and distinctive curved ampersand.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Core character board groups accented capitals, unmarked capitals, figures and punctuation, including visible marks above or below the letter bodies.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Two separately annotated headline treatments use guides to compare wedge serifs and slimmer details with more open sans contours.",
+      "sourceIds": [
+        "S5"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+    "REF-CANAL-BRASIL-TWO-AXIS-BROADCAST-TYPE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "With an authorized font and approved original words, compare default layout, typographer-approved alternates if explicitly released, and increased leading. Keep text editable and run geometry checks at entry, midpoint and settled pose.",
+  "limitations": [
+    "No proprietary fonts fetched, no optional feature inferred beyond published documentation, no specimen playback or measured native readability."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

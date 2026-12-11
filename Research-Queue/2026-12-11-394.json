@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-394",
+  "queue": [
+    {
+      "id": "Q-20261211-394-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-VOGUE-BRASIL-CAP-HEIGHT-DIACRITIC-ALTERNATES"
+      ],
+      "reason": "Review authorized animated type specimens if available without obtaining unlicensed font files.",
+      "completionEvidence": "Evidence keyed to viewed version and approved feature descriptions."
+    },
+    {
+      "id": "Q-20261211-394-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES"
+      ],
+      "reason": "Check actual target renderer using final copy, authorized font features and wide/tall output.",
+      "completionEvidence": "Ink collision evidence across the movement and native readback before release."
+    }
+  ]
+}

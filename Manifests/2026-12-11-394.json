@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-394",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-VOGUE-BRASIL-CAP-HEIGHT-DIACRITIC-ALTERNATES",
+      "type": "reference",
+      "path": "References/REF-VOGUE-BRASIL-CAP-HEIGHT-DIACRITIC-ALTERNATES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-DIACRITIC-SAFE-DISPLAY-TYPE-STATES"
+  ],
+  "queue": "Research-Queue/2026-12-11-394.json",
+  "schema": "Schemas/record.schema.json"
+}

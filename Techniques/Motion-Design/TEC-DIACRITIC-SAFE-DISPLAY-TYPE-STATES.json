@@ -23,7 +23,476 @@
     ],
     "variant": "Compare full-word silhouette deformation with motion confined to the backdrop or extrusion. Preserve the same font size, center and copy so the test isolates the effect.",
     "acceptance": "Two outputs for wide and tall placements, independently legible essential copy, no missing mark through the read interval and no overlay collision.",
-    "maskHeadroom": "Pin the font and use original marked and unmarked baseline fixtures to detect clipping. Compare NFC/NFD separately from mask geometry. The linked Māori fixture demonstrates measurable clipping even when both Unicode forms render identically."
+    "maskHeadroom": "Pin the font and use original marked and unmarked baseline fixtures to detect clipping. Compare NFC/NFD separately from mask geometry. The linked Māori fixture demonstrates measurable clipping even when both Unicode forms render identically.",
+    "lineCollisionFixture": {
+      "method": "Pillow 13, RAQM, DejaVu Sans Bold 80 px. Independently render both rows on 820×350 at left-baseline anchor. Upper anchor x=120,y=110. Lower baseline steps 52 to 100 px in 4 px increments and shifts −64 to 64 px in 4 px increments. Binarize at alpha 128 and count coincident pixels. Unmarked string is a geometry control, not acceptable replacement copy. An exact-sample pass is not approval for untested positions or frames; vertical bound is sufficient but can be conservative.",
+      "results": [
+        {
+          "test": "Portuguese, marked bottom and top",
+          "lines": [
+            "PRODUÇÃO",
+            "É AQUI",
+            "E AQUI"
+          ],
+          "boxesAtSameBaseline": [
+            [
+              127,
+              35,
+              624,
+              126
+            ],
+            [
+              127,
+              36,
+              419,
+              122
+            ]
+          ],
+          "verticalBoundRequired": 90,
+          "sweep": [
+            {
+              "leading": 52,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 584,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 558
+            },
+            {
+              "leading": 56,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 285,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 254
+            },
+            {
+              "leading": 60,
+              "overlapPositions": 18,
+              "maxInkOverlapPixels": 146,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 126
+            },
+            {
+              "leading": 64,
+              "overlapPositions": 18,
+              "maxInkOverlapPixels": 113,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 102
+            },
+            {
+              "leading": 68,
+              "overlapPositions": 18,
+              "maxInkOverlapPixels": 80,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 80
+            },
+            {
+              "leading": 72,
+              "overlapPositions": 17,
+              "maxInkOverlapPixels": 24,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 24
+            },
+            {
+              "leading": 76,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 80,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 84,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 88,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 92,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 96,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 100,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            }
+          ]
+        },
+        {
+          "test": "Portuguese, two marked lines",
+          "lines": [
+            "ALCANÇAR",
+            "AÇÕES",
+            "ACOES"
+          ],
+          "boxesAtSameBaseline": [
+            [
+              121,
+              51,
+              601,
+              126
+            ],
+            [
+              121,
+              35,
+              415,
+              126
+            ]
+          ],
+          "verticalBoundRequired": 91,
+          "sweep": [
+            {
+              "leading": 52,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 890,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 734
+            },
+            {
+              "leading": 56,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 453,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 275
+            },
+            {
+              "leading": 60,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 239,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 103
+            },
+            {
+              "leading": 64,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 237,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 125
+            },
+            {
+              "leading": 68,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 164,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 98
+            },
+            {
+              "leading": 72,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 58,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 39
+            },
+            {
+              "leading": 76,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 80,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 84,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 88,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 92,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 96,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 100,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            }
+          ]
+        },
+        {
+          "test": "Portuguese, unmarked lower control",
+          "lines": [
+            "PRODUÇÃO",
+            "E AQUI",
+            "E AQUI"
+          ],
+          "boxesAtSameBaseline": [
+            [
+              127,
+              35,
+              624,
+              126
+            ],
+            [
+              127,
+              51,
+              419,
+              122
+            ]
+          ],
+          "verticalBoundRequired": 75,
+          "sweep": [
+            {
+              "leading": 52,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 558,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 558
+            },
+            {
+              "leading": 56,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 254,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 254
+            },
+            {
+              "leading": 60,
+              "overlapPositions": 5,
+              "maxInkOverlapPixels": 126,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 126
+            },
+            {
+              "leading": 64,
+              "overlapPositions": 5,
+              "maxInkOverlapPixels": 102,
+              "peakOffset": 64,
+              "maxPlainOverlapPixels": 102
+            },
+            {
+              "leading": 68,
+              "overlapPositions": 5,
+              "maxInkOverlapPixels": 80,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 80
+            },
+            {
+              "leading": 72,
+              "overlapPositions": 5,
+              "maxInkOverlapPixels": 24,
+              "peakOffset": 60,
+              "maxPlainOverlapPixels": 24
+            },
+            {
+              "leading": 76,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 80,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 84,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 88,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 92,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 96,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 100,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            }
+          ]
+        },
+        {
+          "test": "Vietnamese, stacked lower marks",
+          "lines": [
+            "TIẾNG VIỆT",
+            "NGƯỜI Ở",
+            "NGUOI O"
+          ],
+          "boxesAtSameBaseline": [
+            [
+              120,
+              26,
+              620,
+              127
+            ],
+            [
+              127,
+              28,
+              515,
+              111
+            ]
+          ],
+          "verticalBoundRequired": 99,
+          "sweep": [
+            {
+              "leading": 52,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 1000,
+              "peakOffset": 44,
+              "maxPlainOverlapPixels": 797
+            },
+            {
+              "leading": 56,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 530,
+              "peakOffset": 44,
+              "maxPlainOverlapPixels": 344
+            },
+            {
+              "leading": 60,
+              "overlapPositions": 33,
+              "maxInkOverlapPixels": 323,
+              "peakOffset": 40,
+              "maxPlainOverlapPixels": 143
+            },
+            {
+              "leading": 64,
+              "overlapPositions": 32,
+              "maxInkOverlapPixels": 288,
+              "peakOffset": 44,
+              "maxPlainOverlapPixels": 147
+            },
+            {
+              "leading": 68,
+              "overlapPositions": 32,
+              "maxInkOverlapPixels": 229,
+              "peakOffset": 48,
+              "maxPlainOverlapPixels": 111
+            },
+            {
+              "leading": 72,
+              "overlapPositions": 29,
+              "maxInkOverlapPixels": 180,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 55
+            },
+            {
+              "leading": 76,
+              "overlapPositions": 27,
+              "maxInkOverlapPixels": 128,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 80,
+              "overlapPositions": 25,
+              "maxInkOverlapPixels": 100,
+              "peakOffset": 52,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 84,
+              "overlapPositions": 6,
+              "maxInkOverlapPixels": 78,
+              "peakOffset": 52,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 88,
+              "overlapPositions": 6,
+              "maxInkOverlapPixels": 89,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 92,
+              "overlapPositions": 6,
+              "maxInkOverlapPixels": 67,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 96,
+              "overlapPositions": 6,
+              "maxInkOverlapPixels": 40,
+              "peakOffset": 56,
+              "maxPlainOverlapPixels": 0
+            },
+            {
+              "leading": 100,
+              "overlapPositions": 0,
+              "maxInkOverlapPixels": 0,
+              "peakOffset": -64,
+              "maxPlainOverlapPixels": 0
+            }
+          ]
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -32,6 +501,20 @@
       "accessed": "2026-12-10",
       "medium": "directly inspected studio type specimen and credits",
       "notes": "Specimen motivates the original stress test; it does not document the studio’s workflow."
+    },
+    {
+      "id": "S2",
+      "url": "https://studio-drama.com/projects/vogue-brasil",
+      "accessed": "2026-12-11",
+      "medium": "commissioned type studio project page",
+      "notes": "Motivates separating approved typographic alternate glyphs from positional compensation in motion."
+    },
+    {
+      "id": "S3",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-11",
+      "medium": "official Pillow documentation",
+      "notes": "Text draw options used to create controlled exact-baseline masks."
     }
   ],
   "observations": [
@@ -46,6 +529,13 @@
       "classification": "proposed_interpretation",
       "claim": "Native review should be required for a read-dependent line even when visual comparison passes.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 76 px baseline spacing neither Portuguese marked pair overlapped over 33 sampled offsets; the Vietnamese marked pair overlapped at 27 offsets and its unmarked control at none. At 88 px the Vietnamese pair still overlapped at six offsets; by 100 px none in this fixture.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
@@ -53,16 +543,17 @@
     "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
     "TEC-GLYPH-COUNTER-TRANSITION-READABLE-ENDS",
     "RES-MAORI-MACRON-RASTER-HEADROOM-QA",
-    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK"
+    "REF-WHAKAATA-MAORI-MASTERBRAND-AND-LEGIBLE-WORDMARK",
+    "REF-VOGUE-BRASIL-CAP-HEIGHT-DIACRITIC-ALTERNATES"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use the current typography editor; keep plain copy editable, work in a separate effects group, and export a visual diff sheet between static reference and three time samples.",
   "limitations": [
-    "Original proposed QA, not an observed studio method; no accented text rendered or native-reader test run."
+    "The 1,716 synthetic combinations cover only these text samples, font, thresholds and relative shifts; there was no native reader test, target animation/export or claimed measurement of the proprietary faces."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }
