@@ -1,0 +1,85 @@
+{
+  "id": "TEC-SPOT-INTERFACE-SOUND-AS-PERFORMANCE-NOT-UI-LOG",
+  "recordType": "technique",
+  "title": "Spot interface sound as human performance, not a UI event log",
+  "summary": "Split system status cues, physical input and environment into separate tracks; let timing and selection imply intent without assuming every visible interaction needs a sound.",
+  "categories": [
+    "sound",
+    "motion design",
+    "editorial"
+  ],
+  "dimensions": [
+    "UI cue hierarchy",
+    "Foley performance",
+    "reading windows"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Name the story-critical state transition first: arrival, send, erase, missed reply, or still waiting. Give it one stable visual marker and a clearly scoped system cue when sound helps.",
+      "Keep physical input cues (keys, click pressure, scrolling, pauses) independent of server or application state cues; when a physical sound occurs, it must still align to a plausible visible or nearby action.",
+      "Hold one neutral room/device tone to preserve perspective. Use gesture choice and density to communicate changes of intent, rather than increasing volume everywhere.",
+      "Preserve one protected reading interval for key wording, with or without sound. Do not rely on audio alone for state comprehension, or exaggerate typing that did not occur on screen."
+    ],
+    "variants": "Mix literal full Foley, selected intent Foley, and all audio off while holding graphics and shot speed. Ask independently for exact semantic state, emotional interpretation and remembered action. Compare one cue timing change before replacing the entire sound set.",
+    "caseContrast": "Missing and Searching establish spectator framing and cursor behavior in earlier records. This procedure specifically isolates physical gesture, software meaning and ambient place so the same pointer path can support different performances."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/sundance-2024-capturing-the-dynamic-sound-of-youth-for-didi-with-andy-hay/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand sound editor and mixer interview",
+      "notes": "Distinguishes foreground input gesture from operating system transitions and ambient bed."
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.frame.io/2024/07/25/didi-editing-the-millenial-tearjerker-that-took-over-sundance/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand edit team discussion",
+      "notes": "Separately authored graphics and layout context."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sagindie.org/interviews/sean-wang-didi/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Visual period research and character-driven interface variability."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Spend one strong system cue at a story-relevant status change; select taps or scroll bursts as expressive events rather than treating the edit like an event log.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Confirm both the typed content and the interpreted emotion; success on one axis does not establish success on the other.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE",
+    "TEC-SCREEN-CAMERA-AND-CURSOR-SPLIT",
+    "TEC-POINT-OF-AUDITION",
+    "REF-MISSING-CURSOR-PERFORMANCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Record original safe desktop Foley and use an authored fake chat. Spot four meaningful actions, then reduce or separate the sound layer from the visual input density. Review on phone, mono and sound-off while holding the same edit. Include text/state labels when essential.",
+  "limitations": [
+    "No actual audience test, source film listening or exact sound effect assets used.",
+    "Do not build replicas of real login, identity or payment surfaces, or pass dramatization as proof of communication."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

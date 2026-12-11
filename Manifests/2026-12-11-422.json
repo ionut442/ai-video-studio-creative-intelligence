@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-422",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE",
+      "type": "reference",
+      "path": "References/REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SPOT-INTERFACE-SOUND-AS-PERFORMANCE-NOT-UI-LOG",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SPOT-INTERFACE-SOUND-AS-PERFORMANCE-NOT-UI-LOG.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-422.json",
+  "schema": "Schemas/record.schema.json"
+}

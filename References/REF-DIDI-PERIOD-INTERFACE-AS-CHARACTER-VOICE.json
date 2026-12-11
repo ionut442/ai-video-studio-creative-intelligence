@@ -1,0 +1,85 @@
+{
+  "id": "REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE",
+  "recordType": "reference",
+  "title": "Dìdi: make a period interface behave like a character, not an archive exhibit",
+  "summary": "Sean Wang and the editorial/sound teams describe recreating late-2000s interface behavior as specific to a teenager’s social world, including Foley that varied with his intent.",
+  "categories": [
+    "editing",
+    "motion design",
+    "sound"
+  ],
+  "dimensions": [
+    "period interface design",
+    "offscreen performance",
+    "character-specific input timing"
+  ],
+  "knowledge": {
+    "documentedPractice": "Wang describes gathering period references then asking designers to make original recreated pages deliberately low-fi, shaped to each fictional user's interests. Zakowski describes rebuilding the computer world and animating it separately. Mixer/sound editor Andy Hay describes device ambience, software events and distinct typed/scrolling physical performances as different layers. His account credits Foley Walkers for providing alternatives to keyboard and mouse performances.",
+    "transfer": "Design fictional action and evidence first; then use period operating conventions and period artifacts only when they help explain a choice. Preserve one stable region for crucial writing. Record small physical input moves to give the typed beat personality, and do not treat every interaction as an equal event."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sagindie.org/interviews/sean-wang-didi/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Period reference collection and character-specific authored design decisions."
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.frame.io/2024/07/25/didi-editing-the-millenial-tearjerker-that-took-over-sundance/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand editor and assistant editor interview",
+      "notes": "Editorial recreation and faux screen animation."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.asoundeffect.com/sundance-2024-capturing-the-dynamic-sound-of-youth-for-didi-with-andy-hay/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand sound supervisor/re-recording mixer interview",
+      "notes": "Different online sonic world, input gestures, Foley team credit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Wang says low-fi reconstruction was intentional and character-specific; the editor describes rebuilding the screens as graphics and animation rather than relying solely on screen recording.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Hay describes keyboard, mouse and wheel variation tracking excitement, hesitation and withdrawal, with different sound layers for device and interface state.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Period cues and physical performance cues do different narrative work and can be toned down independently.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SPOT-INTERFACE-SOUND-AS-PERFORMANCE-NOT-UI-LOG",
+    "REF-MISSING-CURSOR-PERFORMANCE",
+    "REF-SEARCHING-NESTED-SCREEN-CAMERA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original scene using a fictitious communication tool built from scratch, with only one exact wording cue and one visible peer status change. Use no external accounts or private messages. Compare dated visual affordances with and without a separate performed input track.",
+  "limitations": [
+    "Primary written interviews only; scenes and final mix were not directly viewed or heard.",
+    "Recreate function with original elements, not trademarked UI artwork, proprietary sounds, or real personal content."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

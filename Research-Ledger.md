@@ -2543,3 +2543,9 @@
 - Added 3 candidates and improved 0. Library total: 737 unique records.
 - Compared maker and archive accounts of two Iranian features, with a consent-based stationary exercise proposed; no source playback claimed.
 - [Batch manifest](Manifests/2026-12-11-421.json) · [Local validation queue](Research-Queue/2026-12-11-421.json)
+
+## CI-20261211-422 · 2026-12-11 · Use interface sound as a performance, not a device log
+
+- Added 2 candidates and improved 0. Library total: 739 unique records.
+- Added a primary-source period screen-design case and a separate procedure for system sounds and gesture Foley; no recreated app or feature media used.
+- [Batch manifest](Manifests/2026-12-11-422.json) · [Local validation queue](Research-Queue/2026-12-11-422.json)

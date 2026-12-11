@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-422",
+  "queue": [
+    {
+      "id": "Q-20261211-422-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE"
+      ],
+      "reason": "Check authorized release and log one device gesture, one UI state and changing emotional interpretation separately.",
+      "completionEvidence": "Version, visible exact cue and audible note only if actually heard."
+    },
+    {
+      "id": "Q-20261211-422-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SPOT-INTERFACE-SOUND-AS-PERFORMANCE-NOT-UI-LOG"
+      ],
+      "reason": "Produce three original mixes, then assess independent recall for cue and emotional subtext.",
+      "completionEvidence": "Original fictional UI evidence, timing chart and unprimed answers."
+    }
+  ]
+}
