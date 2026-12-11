@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-403",
+  "queue": [
+    {
+      "id": "Q-20261211-403-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+      ],
+      "reason": "Check authored and delivered seams with spatial, audio and real occlusion, including approach and reveal.",
+      "completionEvidence": "Two consecutive loops, verified anchor path and noted seam direction and sound."
+    }
+  ]
+}

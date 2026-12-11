@@ -2429,3 +2429,9 @@
 - Added 1 candidate and improved 0. Library total: 701 unique records.
 - Added one directly inspected Elio production-paper reference and Pixar Research Library as a usage-scoped source.
 - [Batch manifest](Manifests/2026-12-11-402.json) · [Local validation queue](Research-Queue/2026-12-11-402.json)
+
+## CI-20261211-403 · 2026-12-11 · Test a loop whose endpoint matches but whose direction reverses
+
+- Added 0 candidates and improved 1. Library total: 701 unique records.
+- Extended a loop technique with a scoped 96-frame numerical proof. The pose-only match hid a reversal in the local velocity at the master seam.
+- [Batch manifest](Manifests/2026-12-11-403.json) · [Local validation queue](Research-Queue/2026-12-11-403.json)

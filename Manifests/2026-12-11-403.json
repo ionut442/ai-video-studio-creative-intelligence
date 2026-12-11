@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-403",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-LOOP-LOCAL-PHASE-AND-MASTER-SEAM"
+  ],
+  "queue": "Research-Queue/2026-12-11-403.json",
+  "schema": "Schemas/record.schema.json"
+}
