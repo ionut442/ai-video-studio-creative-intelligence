@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-413",
+  "queue": [
+    {
+      "id": "Q-20261211-413-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "REF-29LT-IDRIS-SPLIT-EXTENSION-SWASH-KASHIDA",
+        "TEC-ANIMATE-AUTHORED-ARABIC-EXTENSION-NOT-COPY"
+      ],
+      "reason": "Use an already licensed production font with a documented custom axis and retained source text, or validate the shape-preserving fallback.",
+      "completionEvidence": "Renderer version, actual tags, licensed font scope, frame-based joins/crop checks, and fluent readback."
+    }
+  ]
+}

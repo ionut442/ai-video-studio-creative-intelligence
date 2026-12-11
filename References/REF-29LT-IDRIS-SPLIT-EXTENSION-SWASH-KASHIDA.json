@@ -1,0 +1,99 @@
+{
+  "id": "REF-29LT-IDRIS-SPLIT-EXTENSION-SWASH-KASHIDA",
+  "recordType": "reference",
+  "title": "29LT Idris: separate expressive finals, baseline elongation and style selection",
+  "summary": "29LT separates Swash and Kashida controls in selected styles, and kept its Pure and Round styles separate after outline-quality problems in an attempted Round interpolation.",
+  "categories": [
+    "typography",
+    "Arabic script",
+    "motion design"
+  ],
+  "dimensions": [
+    "variation-axis design",
+    "calligraphic continuity",
+    "discrete style choice"
+  ],
+  "knowledge": {
+    "documentedPractice": "Pascal Zoghbi explains that Pure and Round keep contextual alternates, anchors and kerning from the wider Idris system, but use a flat kashida instead of the earlier upward-curved extension and split the earlier Extension control into Swash and Kashida. The team abandoned the proposed single-file Round axis after interpolation introduced outline defects. The original Sharp/Flat account describes a modern Naskh system and the project's archival study in Lebanon.",
+    "directSpecimens": "Two editorial specimen compositions demonstrate families of visible forms rather than installed-axis tests: blue Arabic and black Latin forms in the three-band printed arrangement differ in terminal shape; the red-ground arrangement combines staggered blue curves, bright offsets and black calligraphic marks. Neither picture reveals a real-time mapping or text layout behavior.",
+    "transfer": "Translate one motion purpose rather than copying ornamental movement across scripts. Preserve intact joins and check intermediate values. Use a held or stepped cut between styles when interpolating is not authored."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.29lt.com/2025/10/09/29lt-idris-multi-style-typography/",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s primary design account",
+      "notes": "Axis section and the near-end specimen images."
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.29lt.com/2024/11/26/29lt-idris/",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s archival and design writeup",
+      "notes": "Source design, contextual alternates and baseline treatment for earlier Idris styles."
+    },
+    {
+      "id": "S3",
+      "url": "https://blog.29lt.com/wp-content/uploads/2025/09/29lt-idris-pureround-17.png",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s directly viewed static specimen",
+      "notes": "Three-band plate with shape and terminal comparisons."
+    },
+    {
+      "id": "S4",
+      "url": "https://blog.29lt.com/wp-content/uploads/2025/09/29lt-idris-pureround-16.png?w=820",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s directly viewed static specimen",
+      "notes": "Red-ground composition with stacked curves and black calligraphic accents."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.29lt.com/info/",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s licensing terms",
+      "notes": "Broadcast/streaming is described separately from desktop and web licensing; confirm exact proposed usage."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "29LT reports separate Swash and Kashida axes in Pure and Round, flat kashida, and abandoning interpolation between the two style terminals after outlines showed defects.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One static plate juxtaposes sharp, square and rounded terminals in stacked strips; another uses layered rounded curve shapes and strong contrast as an expressive poster layout.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Treat a single-family motion toolkit as a set of intentionally supported changes, not permission to interpolate between every style.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ANIMATE-AUTHORED-ARABIC-EXTENSION-NOT-COPY",
+    "REF-MOBIUS-KINETIC-TYPEFACE-MATERIAL-CHANGE-BY-SCRIPT",
+    "TEC-RTL-SHAPED-REVEAL"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Brief one original type experiment around a specific typographic feature and one unchanged word. Compare a font-authored shape change, one fixed-layout motion treatment, and a discrete cut across independently drawn approved styles.",
+  "limitations": [
+    "Two static compositions and primary documentation only; no Idris font, exact axis tags/ranges, shaping or playback was tested.",
+    "Artwork and font assets not reused; verify production rights before acquisition or embedding."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

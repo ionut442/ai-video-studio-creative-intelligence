@@ -2489,3 +2489,9 @@
 - Added 0 candidates and improved 2. Library total: 715 unique records.
 - Compared three paused ARTE player states with two Channel 4 publicity compositions; registered ARTE’s official brandbook and verified reuse restrictions.
 - [Batch manifest](Manifests/2026-12-11-412.json) · [Local validation queue](Research-Queue/2026-12-11-412.json)
+
+## CI-20261211-413 · 2026-12-11 · Keep Arabic copy unchanged while animating authored extension
+
+- Added 2 candidates and improved 0. Library total: 717 unique records.
+- Inspected two static 29LT specimens and tested a code-point insertion control in two existing Noto fonts; authored font continuity remains queued.
+- [Batch manifest](Manifests/2026-12-11-413.json) · [Local validation queue](Research-Queue/2026-12-11-413.json)

@@ -1,0 +1,187 @@
+{
+  "id": "TEC-ANIMATE-AUTHORED-ARABIC-EXTENSION-NOT-COPY",
+  "recordType": "technique",
+  "title": "Animate a font-authored Arabic extension without changing the copy",
+  "summary": "Use a verified font variation control on a complete shaped run, keep display motion separate from text encoding, and fall back to stable shaping when the engine or font does not support the intent.",
+  "categories": [
+    "typography",
+    "motion design",
+    "accessibility"
+  ],
+  "dimensions": [
+    "text semantics",
+    "Arabic joins",
+    "variable-axis capability",
+    "typographic fit"
+  ],
+  "knowledge": {
+    "workflow": "Preserve the approved logical Arabic string and bidi direction. Inspect the licensed font’s actual variation-axis tags and coordinate ranges before animation. Animate only an authored supported control on the complete shaped line. Reshape and remeasure at proposed instances rather than moving character tiles, inserting U+0640 as a convenience, or stretching the entire outline. Where title width changes, reserve measured envelope or pin the reading edge. Persistent copy is unchanged in the editable project and accessibility track.",
+    "fallbacks": [
+      "For a carrier already behaving well, use a mask or transform the complete pre-shaped group when the renderer lacks the custom axis.",
+      "For unsupported interpolation between styles, cut or dissolve between separately proofed static styles rather than matching outlines by point index.",
+      "Never use private axis names from a marketing image or assume another family has compatible axis behavior."
+    ],
+    "qa": [
+      "Check joins, dots and vowel marks, counter openings, safe-area envelope, alignment during the reading hold and the same logical text for captions.",
+      "Ask a fluent reader to review final output at intermediate and extreme frames in delivery context. Optional hand-lettered extensions need explicit typographic review, not algorithmic copy changes."
+    ],
+    "measuredFixture": {
+      "purpose": "Negative control: insertion changes the logical input and affects two static fonts differently; no authored axis proven.",
+      "inputs": {
+        "original": "سَلام",
+        "inside": "سَـلام",
+        "afterAlefNegativeControl": "سَلاـم"
+      },
+      "params": "Pillow RAQM at 72 px, RTL language ar; positive-width counts measured with the same right baseline anchor; both installed fonts lacked fvar.",
+      "metrics": {
+        "NotoNaskhArabic": {
+          "axes": [],
+          "mask": {
+            "original": {
+              "logical_codepoints": 5,
+              "advance_px": 126.5,
+              "ink_bbox_half_open": [
+                277,
+                51,
+                396,
+                123
+              ],
+              "ink_pixels": 1724
+            },
+            "insert_inside": {
+              "logical_codepoints": 6,
+              "advance_px": 141.625,
+              "ink_bbox_half_open": [
+                262,
+                51,
+                396,
+                123
+              ],
+              "ink_pixels": 1814
+            },
+            "insert_after_alef": {
+              "logical_codepoints": 6,
+              "advance_px": 144.4375,
+              "ink_bbox_half_open": [
+                260,
+                51,
+                397,
+                122
+              ],
+              "ink_pixels": 1951
+            }
+          }
+        },
+        "NotoSansArabic": {
+          "axes": [],
+          "mask": {
+            "original": {
+              "logical_codepoints": 5,
+              "advance_px": 134.4219,
+              "ink_bbox_half_open": [
+                267,
+                49,
+                397,
+                129
+              ],
+              "ink_pixels": 2204
+            },
+            "insert_inside": {
+              "logical_codepoints": 6,
+              "advance_px": 153.8594,
+              "ink_bbox_half_open": [
+                247,
+                49,
+                396,
+                129
+              ],
+              "ink_pixels": 2318
+            },
+            "insert_after_alef": {
+              "logical_codepoints": 6,
+              "advance_px": 159.4844,
+              "ink_bbox_half_open": [
+                241,
+                49,
+                397,
+                129
+              ],
+              "ink_pixels": 2468
+            }
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.29lt.com/2025/10/09/29lt-idris-multi-style-typography/",
+      "accessed": "2026-12-11",
+      "medium": "foundry’s authored design documentation",
+      "notes": "Examples of intentional font axes and an abandoned interpolation."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.w3.org/TR/alreq/#h_justification",
+      "accessed": "2026-12-11",
+      "medium": "W3C Arabic and Persian layout requirements",
+      "notes": "Joining, justification and handling of elongation; desktop behavior not guaranteed."
+    },
+    {
+      "id": "S3",
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/fvar",
+      "accessed": "2026-12-11",
+      "medium": "OpenType fvar specification",
+      "notes": "Axis tags, min/default/max and registered versus privately defined axes."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.w3.org/TR/css-fonts-4/#font-variation-settings-def",
+      "accessed": "2026-12-11",
+      "medium": "W3C CSS fonts working draft",
+      "notes": "Low-level variation control, not a particular renderer’s capability proof."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "OpenType variation records define the actual axis tag and supported user-coordinate range; the foundry may not implement a proposed design change as a variable axis.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In two installed static Noto Arabic font fixtures, U+0640 raised string length from five to six code points. The resulting advances depended on insertion position and font; Noto Naskh produced 126.5, 141.625 and 144.4375 px, and Noto Sans Arabic produced 134.4219, 153.8594 and 159.4844 px. This did not test a font-defined axis or justify either insertion.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use a constant logical source with authored-instance proof, intermediate-frame shaping checks, and an independent mask fallback.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-29LT-IDRIS-SPLIT-EXTENSION-SWASH-KASHIDA",
+    "TEC-RTL-SHAPED-REVEAL",
+    "RES-ARABIC-JOINED-TITLE-GROUP-ALPHA-QA"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On the production renderer, explicitly verify the licensed axis through a neutral/extreme/intermediate contact sheet and actual frame export, then compare to a fixed shaped reveal using the same phrase. Measure bbox/advances and preserve a separate approved subtitle string.",
+  "limitations": [
+    "No 29LT files installed, no custom axis validated and no native reader evaluation was performed.",
+    "Geometry proxies do not establish where a designer may place elongation in copy; the after-alef trial is an intentional negative control, not a recommendation."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

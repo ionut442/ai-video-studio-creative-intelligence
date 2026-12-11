@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-413",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-29LT-IDRIS-SPLIT-EXTENSION-SWASH-KASHIDA",
+      "type": "reference",
+      "path": "References/REF-29LT-IDRIS-SPLIT-EXTENSION-SWASH-KASHIDA.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ANIMATE-AUTHORED-ARABIC-EXTENSION-NOT-COPY",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ANIMATE-AUTHORED-ARABIC-EXTENSION-NOT-COPY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-413.json",
+  "schema": "Schemas/record.schema.json"
+}
