@@ -14,7 +14,8 @@
     "material continuity"
   ],
   "knowledge": {
-    "editorialChoices": "Decide whether the edit should foreground a change within the same recurring setup, or register a change of visual context. In the first case, close repetition is an advantage; in the second, preserve only sufficient association and leave a noticeable difference. Cyclone Graphics pursued material continuity between digital work and hand-drawn art even where the story or setting shifts. Treat that as a separate variable: production texture need not jump merely because narrative context does."
+    "editorialChoices": "Decide whether the edit should foreground a change within the same recurring setup, or register a change of visual context. In the first case, close repetition is an advantage; in the second, preserve only sufficient association and leave a noticeable difference. Cyclone Graphics pursued material continuity between digital work and hand-drawn art even where the story or setting shifts. Treat that as a separate variable: production texture need not jump merely because narrative context does.",
+    "visualComparison": "These disjoint images offer two treatments of visual occupation, not a cut analysis. The forest still contrasts clean, bounded flat character tones against mottled foliage, while darker branch shapes break the silhouette and luminous shafts sit behind the torso. The display-case still bends a semi-transparent character drawing across glass and specimen patterns; contour and material share the same warm field. Think of foreground/ground separation versus incorporation into another surface, and choose that behavior before specifying a transition."
   },
   "sources": [
     {
@@ -44,6 +45,20 @@
       "accessed": "2026-12-11",
       "medium": "official distributor credit sheet",
       "notes": "Credits Takeshi Seyama for editing and identifies other production roles."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.cyclone-graphics.com/cycv4/wp-content/uploads/2022/06/03_pap_01.jpg",
+      "accessed": "2026-12-11",
+      "medium": "first published contributing-studio still",
+      "notes": "Image 1 from Cyclone’s project gallery, directly viewed in browser, 900×506."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.cyclone-graphics.com/cycv4/wp-content/uploads/2022/06/03_pap_04.jpg",
+      "accessed": "2026-12-11",
+      "medium": "fourth published contributing-studio still",
+      "notes": "Image 4 from Cyclone’s project gallery, directly viewed in browser, 900×506."
     }
   ],
   "observations": [
@@ -69,6 +84,14 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Cyclone’s first gallery still shows a light, crisply bounded red-haired figure against dark branches and a mottled woodland field, with pale shafts behind. Its fourth gallery still shows a suit-and-tie figure's distorted transparency against a case of butterflies. The figure's apparent edge integrity is much lower in the second image.",
+      "sourceIds": [
+        "S5",
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
@@ -79,12 +102,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Board three versions of one join: closely matched, matched on one anchor only, and deliberately unrelated. Keep compositing treatment the same. Ask reviewers to describe what changed and why B belongs after A; report those as separate results.",
   "limitations": [
-    "Firsthand testimony and credit text, not playback or shot measurements.",
+    "Firsthand testimony, credit text and two isolated public images. Gallery ordering is not film chronology; no cut has been viewed or measured.",
     "No actual film cut timing, specific compositing settings, or audience response has been established."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

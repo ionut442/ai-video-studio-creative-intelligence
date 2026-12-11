@@ -14,7 +14,8 @@
     "recurring action"
   ],
   "knowledge": {
-    "narrativeMechanism": "Kon's archive distinguishes the initial interview frame, listener-as-traveller premise, and the later selection of periods and in-story film episodes with co-writer Sadayuki Murai. His separate interview identifies the protagonist's sustained desire as the continuity underneath the changing period and setting. For an original fictional portrait, try carrying the listener or their question across multiple layers so the scene does not depend on identical framing or explicit date cards at every bend. Protect documentary sourcing with explicit labels; a fiction device is not permission to blur evidence."
+    "narrativeMechanism": "Kon's archive distinguishes the initial interview frame, listener-as-traveller premise, and the later selection of periods and in-story film episodes with co-writer Sadayuki Murai. His separate interview identifies the protagonist's sustained desire as the continuity underneath the changing period and setting. For an original fictional portrait, try carrying the listener or their question across multiple layers so the scene does not depend on identical framing or explicit date cards at every bend. Protect documentary sourcing with explicit labels; a fiction device is not permission to blur evidence.",
+    "visualComparison": "The institution's published collage contains diagonal panels with portraits, period costume, Japanese lettering and a horse in the upper middle. The material uses several distinct image worlds visible together, while keeping faces large enough to anchor them. Use only as a visual analogy for a fictional memory collage; it is not evidence that the interviewer moves into any particular scene or that the film uses this image as a transition."
   },
   "sources": [
     {
@@ -37,6 +38,13 @@
       "accessed": "2026-12-11",
       "medium": "archive screening programme",
       "notes": "La Cinémathèque française synopsis documents life interview, memories and film-scene layers; credit disagreements not adjudicated here."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.cinematheque.fr/storage/file_manager_files/nos/01-films/millennium-actress-satoshi-kon.jpg",
+      "accessed": "2026-12-11",
+      "medium": "institution’s public film illustration",
+      "notes": "Main image attached to La Cinémathèque française screening listing; directly viewed at the published 1200×675 display size, origin within final cut not established."
     }
   ],
   "observations": [
@@ -62,6 +70,13 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The screening page's illustration overlaps multiple tilted poster-like pictures with readable faces at several scales and with varied period costume; Japanese display lettering helps differentiate panels.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
@@ -72,12 +87,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Create a fictional interview, one repeatable action and three clearly indicated contexts. Compare removing the listener, leaving only their voice, and allowing the listener to appear in the remembered scene. Hold the spoken objective fixed to isolate the listener device.",
   "limitations": [
-    "No release-cut timing, scene sample or performance was viewed or measured.",
+    "One institution-published static illustration was viewed. Its placement in the release cut is unknown; no film sequence, edit timing or performance was measured.",
     "The proposal is for original dramatization; it is not a procedure for hiding when or how real evidence was gathered."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

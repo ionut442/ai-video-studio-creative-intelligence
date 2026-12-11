@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-411",
+  "queue": [
+    {
+      "id": "Q-20261211-411-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP",
+        "REF-MILLENNIUM-ACTRESS-INTERVIEW-INSIDE-THE-MEMORY"
+      ],
+      "reason": "Gallery and programme illustrations are not sequences; separately check authorized footage for recurring setup and change of context.",
+      "completionEvidence": "Version, visible exact cue and alternative reading, no images or media reproduced."
+    }
+  ]
+}

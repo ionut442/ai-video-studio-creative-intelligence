@@ -2477,3 +2477,9 @@
 - Added 0 candidates and improved 1. Library total: 715 unique records.
 - Verified 16 original short/nominal H.264 and PCM exports; early glyph-safe dwell, interrupt-to-silence and full-length loop are distinct tests.
 - [Batch manifest](Manifests/2026-12-11-410.json) · [Local validation queue](Research-Queue/2026-12-11-410.json)
+
+## CI-20261211-411 · 2026-12-11 · Compare authored separation and integration in three public animation stills
+
+- Added 0 candidates and improved 2. Library total: 715 unique records.
+- Added direct inspection of three credited static images to two existing Satoshi Kon records, without inferring an intervening cut, chronology, performance or playback.
+- [Batch manifest](Manifests/2026-12-11-411.json) · [Local validation queue](Research-Queue/2026-12-11-411.json)
