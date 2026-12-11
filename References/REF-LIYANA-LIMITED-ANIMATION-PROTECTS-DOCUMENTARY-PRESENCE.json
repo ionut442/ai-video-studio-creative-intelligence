@@ -1,0 +1,62 @@
+{
+  "id": "REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE",
+  "recordType": "reference",
+  "title": "Liyana: limited animation can protect the documentary register",
+  "summary": "Animation artist Shofela Coker describes constraining animated motion so that the live documentary moments retain equal or stronger energy rather than becoming connective exposition.",
+  "categories": [
+    "animation",
+    "documentary editing",
+    "motion design"
+  ],
+  "dimensions": [
+    "motion energy",
+    "fictional register",
+    "live-action authority"
+  ],
+  "knowledge": {
+    "documentedPractice": "In the film's distributor pressbook, Coker describes a hybrid of animated characters and parallax 2D backgrounds with the feel of an illustrated painting. Limiting animated movement helped protect the perceived weight of live sequences. The filmmakers’ statements distinguish the fictional story told by participants from the documentary register; the decision protects agency, not simply visitor attention at a cut.",
+    "transfer": "Set an intended hierarchy before maximizing elaboration. If visual media respond to lived participant testimony, scale movement such that the people do not become explanatory links between spectacular visuals. Label imagined or reconstructed materials; never invent participant actions or private context."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://trigon-film.s3.amazonaws.com/production/media/films/liyana/pressbook.pdf#page=6",
+      "accessed": "2026-12-11",
+      "medium": "distributor’s authorized documentary pressbook, firsthand maker notes",
+      "notes": "Director statements and artist section on selective motion, parallax and original collaborator roles."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Coker says they limited movement so live footage could retain equal or greater energy and describes 3D characters with parallax 2D backgrounds.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Rich visual worlds can still reserve strongest attention for the people speaking.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER",
+    "TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE",
+    "REF-MOREMI-STORY-WITHIN-PERCEPTION-CHANGE",
+    "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "As an original workshop, compare voice-led illustration shown as mostly held tableau, lightly moving depth, and choreography-heavy animation with identical approved words. Ask viewers to identify the real storyteller and the imagined subject separately.",
+  "limitations": [
+    "Pressbook notes only; no source clips, participant private information, exposure steps, rights or audience results assessed.",
+    "Do not treat 'limited animation' as a fixed sampling rate or permission to depict real participants without consent."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

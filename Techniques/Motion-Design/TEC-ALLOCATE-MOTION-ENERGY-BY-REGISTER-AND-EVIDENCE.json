@@ -1,0 +1,84 @@
+{
+  "id": "TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE",
+  "recordType": "technique",
+  "title": "Allocate motion energy by narrative register and evidentiary role",
+  "summary": "Decide which register should carry the viewer’s attention before selecting deformation, parallax, cadence and painted detail.",
+  "categories": [
+    "motion design",
+    "hybrid documentary",
+    "animation"
+  ],
+  "dimensions": [
+    "attention hierarchy",
+    "performance trace",
+    "register separation"
+  ],
+  "knowledge": {
+    "brief": [
+      "Label the source class: real participant recording, scripted performance, illustrated retelling or abstract elaboration.",
+      "List the intended attention carrier for each beat: live observation, audible testimony, a cue in a drawn face, or the handoff from narration to imagination.",
+      "Assign independent motion budgets to performer silhouette, outline behavior, background drift, camera travel and overlays. Avoid making every layer active at once.",
+      "Where a medium begins to overwhelm the intended transition, reduce one independent axis rather than applying an indiscriminate frame-rate reduction.",
+      "Retain clean edited reference and layered originals. Check whether any stylization falsely resembles observed evidence in nonfiction."
+    ],
+    "gate": "Compare near-still, selective movement and all-active treatments with identical event sequence. Ask viewers who is narrating, whether a represented moment is observed or imagined, and what live-action gesture mattered. Record cut boundaries and confusion rather than calling the smoothest version best."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://trigon-film.s3.amazonaws.com/production/media/films/liyana/pressbook.pdf#page=6",
+      "accessed": "2026-12-11",
+      "medium": "maker notes within distributor pressbook",
+      "notes": "Protecting live action authority through selective animated movement."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awn.com/animationworld/groundbreaking-performance-capture-rotoscoping-undone",
+      "accessed": "2026-12-11",
+      "medium": "primary animator testimony",
+      "notes": "Selective expressive line work while retaining performance."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.hiskohulsing.com/animated-films/undone/",
+      "accessed": "2026-12-11",
+      "medium": "project record from series director",
+      "notes": "Layered teams and media."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Budget motion separately per layer and compare reading of the source register, not just motion amplitude.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "If a highly animated register beats the source participant for attention when that is unwanted, first simplify the surrounding motion and retest.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE",
+    "REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER",
+    "PLB-ANIMATED-REGISTER-SWITCH-SOUND-BRIDGE",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Select one owned, consented twelve-second line reading. Produce a static stretch, a lightly animated background-only pass and a deliberate gesture-plus-background pass. On mute and normal listen, ask independent viewers who anchors the narration and what is drawn vs observed.",
+  "limitations": [
+    "No human ranking, motion thresholds, or final archive source validation completed.",
+    "Any directional result is context-specific, not a moral or compositing default."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

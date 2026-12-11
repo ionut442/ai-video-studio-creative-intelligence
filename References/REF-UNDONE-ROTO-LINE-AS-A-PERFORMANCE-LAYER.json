@@ -1,0 +1,70 @@
+{
+  "id": "REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER",
+  "recordType": "reference",
+  "title": "Undone: hand-drawn lines preserve and interpret acting before paint and compositing",
+  "summary": "Minnow Mountain’s contributors describe being responsible for performance-focused line work after live-action edit, including selective drawn blur and micro-expressions before color and painted backgrounds.",
+  "categories": [
+    "animation",
+    "motion design",
+    "editing"
+  ],
+  "dimensions": [
+    "performance transfer",
+    "line and blur behavior",
+    "department acceptance"
+  ],
+  "knowledge": {
+    "documentedPractice": "Hisko Hulsing's production page credits rotoscoping, oil-painted backgrounds and 2D/3D forms in the series. In interviews with Minnow Mountain contributors, they distinguish performance capture by hand-drawn line work from purely technical masks, and describe selectively embracing drawn motion blur, squash/stretch and micro-expressions. Their checks concern intentional outline movement, emotion transfer and handoff to color/compositing.",
+    "transfer": "Do not try to maximize motion similarity everywhere. Preserve specific acted cues such as gaze or lip emphasis, document where line exaggeration is permitted, and measure unrelated line wobble separately. A painterly environment can be more abstract while leaving the right human cue crisp."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.hiskohulsing.com/animated-films/undone/",
+      "accessed": "2026-12-11",
+      "medium": "credited series director and production designer's project record",
+      "notes": "Art families, performing cast and series production context."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.awn.com/animationworld/groundbreaking-performance-capture-rotoscoping-undone",
+      "accessed": "2026-12-11",
+      "medium": "firsthand interviews with rotoscope team",
+      "notes": "Pipeline phase, line-work emotional checks, selective blur use and downstream Amsterdam handoff."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The art team describes drawing interpretive line motion and checking emotional performance before color and compositing with oil-painted setting.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate contact/location truth from line quality and facial expression in performance-trace reviews.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE",
+    "TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE",
+    "TEC-REBLOCK-ROTOSCOPE-HOLD-CONTACT-AND-EYELINE",
+    "TEC-MOTION-BLUR-PHASE-SYNCS-CONTACT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Using original footage of a consenting adult, isolate one hesitation and one gesture; compare over-smoothed tracing, selective drawn accents and full captured plate against a muted narrative check.",
+  "limitations": [
+    "Primary written accounts only. No shots, pose cadence, line jitter metrics, software availability or department deliverable files verified.",
+    "Performance capture in the cited studio sense is not a claim about motion tracking data or automating someone’s likeness."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

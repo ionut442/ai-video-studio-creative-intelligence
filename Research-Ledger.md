@@ -2585,3 +2585,9 @@
 - Added 2 candidates and improved 1. Library total: 752 unique records.
 - Added distinct camera-operator and audio perspectives, plus a synthetic bus-order measurement; no equipment response or reference soundtrack claimed.
 - [Batch manifest](Manifests/2026-12-11-428.json) · [Local validation queue](Research-Queue/2026-12-11-428.json)
+
+## CI-20261211-429 · 2026-12-11 · Budget animation energy around who carries the story
+
+- Added 3 candidates and improved 0. Library total: 755 unique records.
+- Compared firsthand accounts of documentary-linked illustration and performance-led rotoscoping, with a separate motion-register proof plan.
+- [Batch manifest](Manifests/2026-12-11-429.json) · [Local validation queue](Research-Queue/2026-12-11-429.json)

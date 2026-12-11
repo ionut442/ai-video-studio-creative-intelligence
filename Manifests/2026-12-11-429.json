@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-429",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE",
+      "type": "reference",
+      "path": "References/REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER",
+      "type": "reference",
+      "path": "References/REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-429.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-429",
+  "queue": [
+    {
+      "id": "Q-20261211-429-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LIYANA-LIMITED-ANIMATION-PROTECTS-DOCUMENTARY-PRESENCE",
+        "REF-UNDONE-ROTO-LINE-AS-A-PERFORMANCE-LAYER"
+      ],
+      "reason": "Check authorized released examples for observed performance/animation register, with audio only when actually heard.",
+      "completionEvidence": "Version and exact source-evidence types recorded without reproducing material."
+    },
+    {
+      "id": "Q-20261211-429-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ALLOCATE-MOTION-ENERGY-BY-REGISTER-AND-EVIDENCE"
+      ],
+      "reason": "Test with original footage and independent comprehension before determining style hierarchy.",
+      "completionEvidence": "Comparative renders and clear labels for observed and imagined action."
+    }
+  ]
+}
