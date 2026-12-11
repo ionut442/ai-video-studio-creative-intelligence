@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-437",
+  "updated": "2026-12-11",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-FRACTIONAL-TIMECODE-LABEL-IS-NOT-POSE-COUNT",
+      "type": "resource",
+      "path": "Resources/RES-FRACTIONAL-TIMECODE-LABEL-IS-NOT-POSE-COUNT.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+  ],
+  "queue": "Research-Queue/2026-12-11-437.json",
+  "schema": "Schemas/record.schema.json"
+}

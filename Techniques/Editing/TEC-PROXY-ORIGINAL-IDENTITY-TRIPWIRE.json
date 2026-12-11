@@ -25,7 +25,8 @@
       "selected frame range",
       "proxy association"
     ],
-    "transitionTripwire": "Confirm that head/tail media beyond the nominal source range is actually present where transitions or masks will expose it. Treat unavailable/unknown handles separately from identity and do not assume any host's fallback."
+    "transitionTripwire": "Confirm that head/tail media beyond the nominal source range is actually present where transitions or masks will expose it. Treat unavailable/unknown handles separately from identity and do not assume any host's fallback.",
+    "labelMismatch": "For fractional-rate reconform, compare the same depicted sample index separately from display. A mismatched drop-frame field can select the wrong image even when nominal source/time digits look the same. Add intentional negative controls at non-tenth and tenth minute boundaries, and preserve origin and timecode track mode through a round trip."
   },
   "sources": [
     {
@@ -61,7 +62,8 @@
   "relatedIds": [
     "RES-FFPROBE-CONFORM-REPORT",
     "RES-PREMIERE-REFRAME-HANDLE-QA",
-    "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK"
+    "RES-OTIO-TRANSITION-HANDLES-AFTER-PROXY-RELINK",
+    "RES-FRACTIONAL-TIMECODE-LABEL-IS-NOT-POSE-COUNT"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Compare a locked editorial review export with a conformed copy at the high-risk edits. Document intentionally different effects separately.",
@@ -71,6 +73,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

@@ -1,0 +1,230 @@
+{
+  "id": "RES-FRACTIONAL-TIMECODE-LABEL-IS-NOT-POSE-COUNT",
+  "recordType": "resource",
+  "title": "Fractional drop-frame timecode skips labels, not media frames",
+  "summary": "Use exact frame rate, frame indexes, label mode and a defined epoch to avoid changing shot or marker alignment while correcting timecode display.",
+  "categories": [
+    "editing",
+    "media interchange",
+    "post-production"
+  ],
+  "dimensions": [
+    "DF versus NDF",
+    "rational timebase",
+    "origin and boundary validation"
+  ],
+  "knowledge": {
+    "rule": "Treat media sample index, rational timestamp and displayed timecode string as separate fields. On the conventional 30000/1001 and 60000/1001 count, the drop-frame display skips two and four labels respectively at non-tenth minutes, while adjacent actual frame indexes still advance by one. Do not extrapolate conventions to recipient-specific interlaced timecode, tracks, or rates: agree on the actual mode and timecode track grammar. Strict validation should not silently normalize an impossible label or infer rate from punctuation alone.",
+    "handoff": "Document source file ID, clip and timeline origin, precision/timebase and DF/NDF flags. Prove one capture on either side of a skipped-minute boundary and a tenth-minute boundary. Verify a media frame by its known visible or machine ID and compare after export/reimport. For multi-day shoots keep date/epoch externally when a display wraps and never switch between zero-based and clip start silently.",
+    "measuredFixture": {
+      "domain": "Original integer label arithmetic for conventional 30/60 nominal bases at their 1000/1001 sample rates, origin zero; not container, field, PTS, import or rendering validation.",
+      "data": {
+        "30": {
+          "firstMinuteDelta": 1,
+          "tenthMinuteDelta": 1,
+          "oneHourLabelFrameDifference": 108,
+          "actualSecondsAtDropHour": 3599.9964,
+          "actualSecondsAtNonDropHour": 3603.6,
+          "cases": [
+            {
+              "minSecFrame": [
+                0,
+                59,
+                29
+              ],
+              "drop": 1799,
+              "nonDrop": 1799
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                0
+              ],
+              "drop": null,
+              "nonDrop": 1800
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                1
+              ],
+              "drop": null,
+              "nonDrop": 1801
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                2
+              ],
+              "drop": 1800,
+              "nonDrop": 1802
+            },
+            {
+              "minSecFrame": [
+                9,
+                59,
+                29
+              ],
+              "drop": 17981,
+              "nonDrop": 17999
+            },
+            {
+              "minSecFrame": [
+                10,
+                0,
+                0
+              ],
+              "drop": 17982,
+              "nonDrop": 18000
+            },
+            {
+              "minSecFrame": [
+                60,
+                0,
+                0
+              ],
+              "drop": 107892,
+              "nonDrop": 108000
+            }
+          ]
+        },
+        "60": {
+          "firstMinuteDelta": 1,
+          "tenthMinuteDelta": 1,
+          "oneHourLabelFrameDifference": 216,
+          "actualSecondsAtDropHour": 3599.9964,
+          "actualSecondsAtNonDropHour": 3603.6,
+          "cases": [
+            {
+              "minSecFrame": [
+                0,
+                59,
+                59
+              ],
+              "drop": 3599,
+              "nonDrop": 3599
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                0
+              ],
+              "drop": null,
+              "nonDrop": 3600
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                3
+              ],
+              "drop": null,
+              "nonDrop": 3603
+            },
+            {
+              "minSecFrame": [
+                1,
+                0,
+                4
+              ],
+              "drop": 3600,
+              "nonDrop": 3604
+            },
+            {
+              "minSecFrame": [
+                9,
+                59,
+                59
+              ],
+              "drop": 35963,
+              "nonDrop": 35999
+            },
+            {
+              "minSecFrame": [
+                10,
+                0,
+                0
+              ],
+              "drop": 35964,
+              "nonDrop": 36000
+            },
+            {
+              "minSecFrame": [
+                60,
+                0,
+                0
+              ],
+              "drop": 215784,
+              "nonDrop": 216000
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://developer.apple.com/library/archive/technotes/tn2310/_index.html",
+      "accessed": "2026-12-11",
+      "medium": "official Apple AVFoundation timecode documentation",
+      "notes": "Label skip example and timebase/track configuration."
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/main/tests/test_opentime.py",
+      "accessed": "2026-12-11",
+      "medium": "OpenTimelineIO primary unit tests",
+      "notes": "Examples at fractional rates and regular/tenth-minute boundaries. Test file was read as reference, not executed."
+    },
+    {
+      "id": "S3",
+      "url": "https://developer.avid.com/ctms/api/timecodes_in_mcam.html",
+      "accessed": "2026-12-11",
+      "medium": "official Avid timecode reference",
+      "notes": "Different labels and wrap behavior in this specific product."
+    },
+    {
+      "id": "S4",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/apply-labeling/choose-timecode-display-format.html",
+      "accessed": "2026-12-11",
+      "medium": "official Adobe editing documentation",
+      "notes": "Display formats are a separate application control."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The published 29.97 example skips two numerical labels at a non-tenth-minute boundary; the skip is associated with display counting rather than a physical sample removal.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original arithmetic gave one-index advances across first and tenth minute boundaries in both modes tested, with nominal one-hour DF labels 108/216 frames earlier than equally labeled NDF indexes at base 30/60 respectively.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE",
+    "RES-RATIONAL-FRAME-HOLD-INTERVAL-CHECK",
+    "RES-SHARED-AV-CUE-RATIONAL-SAMPLE-ORIGIN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an owned numbered-frame fixture at the actual requested format, test source-start offsets and DF or NDF labeling independently, and round-trip through the chosen timeline adapter and destination player with visible reference frame IDs. Preserve old labels in the conform audit instead of bulk-renaming exports.",
+  "limitations": [
+    "Only zero-origin label math verified locally. No physical frames, VFR samples, cross-day data, interlace, container, NLE or ingest tested here.",
+    "Target platforms may differ in supported count or track configuration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

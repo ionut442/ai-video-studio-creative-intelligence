@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-437",
+  "queue": [
+    {
+      "id": "Q-20261211-437-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-FRACTIONAL-TIMECODE-LABEL-IS-NOT-POSE-COUNT",
+        "TEC-PROXY-ORIGINAL-IDENTITY-TRIPWIRE"
+      ],
+      "reason": "Round-trip original visible frame IDs across a non-tenth and tenth minute in the target NLE/adapter with actual source start tags.",
+      "completionEvidence": "Metadata, expected frame IDs and a checked delivery reimport."
+    }
+  ]
+}

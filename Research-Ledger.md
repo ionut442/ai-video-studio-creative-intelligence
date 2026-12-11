@@ -2633,3 +2633,9 @@
 - Added 0 candidates and improved 1. Library total: 764 unique records.
 - Validated a synthetic 18-slot reconstruction against missing, duplicate, held and inverted-source cases; physical capture and orientation detection remain queued.
 - [Batch manifest](Manifests/2026-12-11-436.json) · [Local validation queue](Research-Queue/2026-12-11-436.json)
+
+## CI-20261211-437 · 2026-12-11 · Verify numbered source frames independently of fractional timecode display
+
+- Added 1 candidate and improved 1. Library total: 765 unique records.
+- Added label-boundary arithmetic controls and a fractional-timecode tripwire for proxy reconform; container and NLE round trips remain queued.
+- [Batch manifest](Manifests/2026-12-11-437.json) · [Local validation queue](Research-Queue/2026-12-11-437.json)
