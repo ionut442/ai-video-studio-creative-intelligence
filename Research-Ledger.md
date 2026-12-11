@@ -2399,3 +2399,9 @@
 - Added 2 candidates and improved 0. Library total: 697 unique records.
 - Added a primary SIGGRAPH reference with directly inspected figures and an original lower-complexity pass-based art direction technique.
 - [Batch manifest](Manifests/2026-12-11-397.json) · [Local validation queue](Research-Queue/2026-12-11-397.json)
+
+## CI-20261211-398 · 2026-12-11 · Measure registered texture during holds and movement
+
+- Added 0 candidates and improved 1. Library total: 697 unique records.
+- Decoded 96 original frames and revised the painterly pass technique with controlled anchor and detail-strength measurements.
+- [Batch manifest](Manifests/2026-12-11-398.json) · [Local validation queue](Research-Queue/2026-12-11-398.json)

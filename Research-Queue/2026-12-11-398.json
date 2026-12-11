@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-398",
+  "queue": [
+    {
+      "id": "Q-20261211-398-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS"
+      ],
+      "reason": "Check rotations, scaling and the approved texture layers in the real renderer and export.",
+      "completionEvidence": "Hero-relative mark drift by pose, visual contrast review and a signed-off detail hierarchy."
+    }
+  ]
+}

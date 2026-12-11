@@ -26,7 +26,87 @@
       "Compare one uniform texture overlay against independently registered marks and explicit scene-detail priority.",
       "Check departure, fastest movement and final hold. For interior marks measure relative drift; for contours check broken-edge continuity, and for far fields compare stable texture scale across depth change."
     ],
-    "failureMode": "Applying the same moving noise or sketch filter to all passes can make hero details detach or put more contrast in the background than the action."
+    "failureMode": "Applying the same moving noise or sketch filter to all passes can make hero details detach or put more contrast in the background than the action.",
+    "originalFixture": {
+      "procedure": "Make three 32-frame animations, 192×112 at 24 fps. Hero is a grayscale disc radius 18 px at y=56, x=28 for frames 0–3, then advancing 4 px/frame until x=124 at frame 27. Pattern is periodic and fixed in hero coordinates in first variant, same functions in screen coordinates in second, or independently seeded ±16 per-frame in third. Compare 12×12 patches centered on the decoded hero, adjacent frames, separately for both holds and translation. Background is code value 130 with alternating 3-pixel checker blocks at amplitude 10 near hero and 2 beyond attention band; check even alignment patches at y=12–29, x=12–47 and x=144–179. Adjacent code-value gradient is not perception or standardized luminance.",
+      "results": {
+        "attached": {
+          "hold": {
+            "identicalAdjacentPatches": 3,
+            "compares": 3,
+            "meanAbsDelta": 0
+          },
+          "translation": {
+            "identicalAdjacentPatches": 24,
+            "compares": 24,
+            "meanAbsDelta": 0
+          },
+          "finalHold": {
+            "identicalAdjacentPatches": 4,
+            "compares": 4,
+            "meanAbsDelta": 0
+          },
+          "far": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 1.257
+          },
+          "near": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 6.286
+          }
+        },
+        "screen": {
+          "hold": {
+            "identicalAdjacentPatches": 3,
+            "compares": 3,
+            "meanAbsDelta": 0
+          },
+          "translation": {
+            "identicalAdjacentPatches": 0,
+            "compares": 24,
+            "meanAbsDelta": 12.354
+          },
+          "finalHold": {
+            "identicalAdjacentPatches": 4,
+            "compares": 4,
+            "meanAbsDelta": 0
+          },
+          "far": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 1.257
+          },
+          "near": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 6.286
+          }
+        },
+        "independentSeed": {
+          "hold": {
+            "identicalAdjacentPatches": 0,
+            "compares": 3,
+            "meanAbsDelta": 15.037
+          },
+          "translation": {
+            "identicalAdjacentPatches": 0,
+            "compares": 24,
+            "meanAbsDelta": 16.25
+          },
+          "finalHold": {
+            "identicalAdjacentPatches": 0,
+            "compares": 4,
+            "meanAbsDelta": 17.333
+          },
+          "far": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 1.257
+          },
+          "near": {
+            "mean": 130,
+            "meanAbsoluteHorizontalStep": 6.286
+          }
+        }
+      }
+    }
   },
   "sources": [
     {
@@ -42,6 +122,13 @@
       "accessed": "2026-12-11",
       "medium": "Pixar-authored SIGGRAPH paper, p. 3 with directly viewed Figure 4",
       "notes": "Composite breakout grid includes paper/color plates, isolated strokes, separate backdrop, central prop and character layers, and final combined view."
+    },
+    {
+      "id": "S3",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#ffv1",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg codec documentation",
+      "notes": "Original fixture stores RGB in FFV1, then decodes and checks exact round-trip."
     }
   ],
   "observations": [
@@ -57,6 +144,20 @@
       "classification": "proposed_interpretation",
       "claim": "This simpler four/five-layer template and QA are original approximations for art direction, not a reconstruction of Nuke or Houdini tools.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Object-relative texture matched on all 31 adjacent decoded patches. The screen-fixed treatment matched all seven hold comparisons but zero of 24 moving comparisons. Independent seed variation changed patches during holds as well as movement.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Both sampled background patches had mean code value 130, while the near patch had about five times the mean absolute horizontal step. The fixture therefore separates fine-detail strength from average brightness.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
@@ -67,11 +168,12 @@
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "In the current motion tool use independent nested groups or 2D/3D layers, shared project working color, and plan where each mark is anchored. Start with one short hero motion; add procedural generation only if transform/parenting cannot deliver the desired stable result.",
   "limitations": [
-    "Proposed exercise, not software instructions for Pixar’s custom proprietary tools. No playback, render or viewer test has been done here."
+    "The original fixture is not a reconstruction of Nuke or Houdini tools. Actual motion-studio integration and visual design review are not claimed.",
+    "Original RGB/FFV1 fixture uses simple translations, not rotation, paper optics, camera-dependent contour production or viewer evidence."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

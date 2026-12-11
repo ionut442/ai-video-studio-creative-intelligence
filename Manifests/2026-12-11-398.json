@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-398",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS"
+  ],
+  "queue": "Research-Queue/2026-12-11-398.json",
+  "schema": "Schemas/record.schema.json"
+}
