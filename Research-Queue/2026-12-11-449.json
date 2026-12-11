@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-449",
+  "queue": [
+    {
+      "id": "Q-20261211-449-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE",
+        "REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN"
+      ],
+      "reason": "Use authorized editions to compare one tight and one context-rich composition for each beyond the already inspected stills.",
+      "completionEvidence": "Edition, camera/crop uncertainty, verified time locators and visual notes."
+    },
+    {
+      "id": "Q-20261211-449-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-BLOCKING-PERSPECTIVE-AB"
+      ],
+      "reason": "Capture an original matched-subject-height scene with both depth and lateral cues; separately vary camera position and crop.",
+      "completionEvidence": "Owned contact sheets at three ratios, written location cues and actual coverage notes."
+    }
+  ]
+}

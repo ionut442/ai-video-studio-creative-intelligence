@@ -1,0 +1,91 @@
+{
+  "id": "REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE",
+  "recordType": "reference",
+  "title": "Joyland: depth can carry context inside a compact frame",
+  "summary": "Joe Saade discusses a restricted lateral frame as a way to focus attention on faces. The published bridge image demonstrates a different option within that general approach: retain context in converging depth rather than requiring an empty background.",
+  "categories": [
+    "cinematography",
+    "composition",
+    "framing"
+  ],
+  "dimensions": [
+    "narrow-frame",
+    "axial-depth",
+    "subject-perimeter"
+  ],
+  "knowledge": {
+    "work": "Joyland (2022 Cannes selection; festival lists 2021 production)",
+    "credits": "Director Saim Sadiq; cinematography Joe Saade; Cannes credits Sadiq and Jasmin Tenucci for editing.",
+    "documentedIntent": "Saade's first-person interview comments on reduced left/right space when faces are important. This is not a description that applies literally to every frame.",
+    "inspectedExample": "Cannes Images gallery, third photograph (not the poster or director portrait): a tall red figure occupies the same area as the seated rider, while the roadway, cable diagonals and lamps remain legible as depth context.",
+    "transfer": "If a contextual cue is lost when narrowing a frame, first try placing it on the subject’s depth axis, or using a receding surface and one contrasting boundary. Re-evaluate the framing instead of cutting in mechanically."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.festival-cannes.com/en/f/joyland/",
+      "accessed": "2026-12-11",
+      "medium": "official festival programme and gallery interface",
+      "notes": "Film and editing/cinematography credits; third photograph distinguished from promotional poster."
+    },
+    {
+      "id": "S2",
+      "url": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xNDA2NjUtc2NhbGVkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTM2MCwiZml0IjoiY292ZXIifX19",
+      "accessed": "2026-12-11",
+      "medium": "festival gallery still, directly inspected",
+      "notes": "Published bridge image; the rendered gallery layout is not evidence of working gate or release ratio."
+    },
+    {
+      "id": "S3",
+      "url": "https://britishcinematographer.co.uk/joe-saade-joyland/",
+      "accessed": "2026-12-11",
+      "medium": "indexed first-person cinematographer interview",
+      "notes": "Saade discusses frame choice and reduced lateral space for faces; this claim comes from his own interview statement."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Cannes lists Sadiq, Saade and the editing roles.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Saade describes a narrower horizontal field helping focus on the face.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The gallery still keeps the rider and larger red figure together within receding road lights and visible cable lines.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "An important environment cue can be composed along depth rather than requiring extra lateral display width.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN",
+    "PLB-BLOCKING-PERSPECTIVE-AB"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Stage a subject and one safe design cue in a hallway or open area. Compare subject-close narrow framing with the environment cue first on-axis then lateral, while holding the intended subject height fixed.",
+  "limitations": [
+    "No scene timing, motion, exact exhibition ratio, equipment or lit-versus-natural source details measured. Figure construction and movement not inferred from one still."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

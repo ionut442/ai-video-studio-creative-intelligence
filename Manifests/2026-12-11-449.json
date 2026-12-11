@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-449",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE",
+      "type": "reference",
+      "path": "References/REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN",
+      "type": "reference",
+      "path": "References/REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-BLOCKING-PERSPECTIVE-AB",
+      "type": "playbook",
+      "path": "Playbooks/PLB-BLOCKING-PERSPECTIVE-AB.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-BLOCKING-PERSPECTIVE-AB"
+  ],
+  "queue": "Research-Queue/2026-12-11-449.json",
+  "schema": "Schemas/record.schema.json"
+}

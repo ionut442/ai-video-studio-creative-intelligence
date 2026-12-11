@@ -22,7 +22,90 @@
       "Did equipment or an unintended reflection enter?",
       "Does the resulting scene tell the same story?"
     ],
-    "decision": "Choose by story contribution and operational space, not by the most striking still."
+    "decision": "Choose by story contribution and operational space, not by the most striking still.",
+    "aspectIsolation": {
+      "recipe": "Hold capture, subject height and optical position constant for the first crop comparison. Then, separately, shift the cue along depth or lateral projection while preserving intended story meaning. Do not equate wider ratio with wider lens or greater distance.",
+      "measuredFixture": {
+        "model": "15 centered cropping comparisons in normalized heights. Each crop is 1 unit high, horizontal span ratio/2 per side. The same 0.2-unit-wide projected cue shifts between centers; report fraction remaining horizontally inside. No optics or audience test.",
+        "results": [
+          {
+            "ratio": 1.33333,
+            "cueCenterInFrameHeights": -0.9,
+            "visibleShare": 0
+          },
+          {
+            "ratio": 1.33333,
+            "cueCenterInFrameHeights": -0.68,
+            "visibleShare": 0.43
+          },
+          {
+            "ratio": 1.33333,
+            "cueCenterInFrameHeights": 0,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 1.33333,
+            "cueCenterInFrameHeights": 0.68,
+            "visibleShare": 0.43
+          },
+          {
+            "ratio": 1.33333,
+            "cueCenterInFrameHeights": 0.9,
+            "visibleShare": 0
+          },
+          {
+            "ratio": 1.77778,
+            "cueCenterInFrameHeights": -0.9,
+            "visibleShare": 0.44
+          },
+          {
+            "ratio": 1.77778,
+            "cueCenterInFrameHeights": -0.68,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 1.77778,
+            "cueCenterInFrameHeights": 0,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 1.77778,
+            "cueCenterInFrameHeights": 0.68,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 1.77778,
+            "cueCenterInFrameHeights": 0.9,
+            "visibleShare": 0.44
+          },
+          {
+            "ratio": 2.39,
+            "cueCenterInFrameHeights": -0.9,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 2.39,
+            "cueCenterInFrameHeights": -0.68,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 2.39,
+            "cueCenterInFrameHeights": 0,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 2.39,
+            "cueCenterInFrameHeights": 0.68,
+            "visibleShare": 1
+          },
+          {
+            "ratio": 2.39,
+            "cueCenterInFrameHeights": 0.9,
+            "visibleShare": 1
+          }
+        ]
+      }
+    }
   },
   "sources": [
     {
@@ -38,6 +121,20 @@
       "medium": "cinematographer interview",
       "notes": "Robbie Ryan describes wide lenses and their practical consequences on the film.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.festival-cannes.com/en/f/joyland/",
+      "accessed": "2026-12-11",
+      "medium": "official festival film gallery visually inspected",
+      "notes": "Third photograph shows axial roadway cue in a near-center portrait action."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.jomofray.com/all-dirt-roads-taste-of-salt",
+      "accessed": "2026-12-11",
+      "medium": "cinematographer’s portfolio stills visually inspected",
+      "notes": "Hands with landscape, then body contact with a quiet edge; distinct compositions."
     }
   ],
   "observations": [
@@ -53,12 +150,27 @@
       "claim": "Matched head size plus a same-viewpoint control can distinguish a framing problem from a camera-position problem.",
       "classification": "proposed_interpretation",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Compare where the background cue sits in the frame and whether it is part of the story; do not diagnose camera perspective from published gallery dimensions.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In the static crop model, a projected cue at 0.68 frame heights from center retained 43% in 4:3 and 100% in 16:9 and 2.39:1. The centered cue remained intact in all three.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
     "TEC-VIEWPOINT-BEFORE-LENS",
     "REF-THE-FAVOURITE-WIDE-BLOCKING",
-    "PLB-CINEMATOGRAPHY-LOOK-PREPRO"
+    "PLB-CINEMATOGRAPHY-LOOK-PREPRO",
+    "REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN",
+    "REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE"
   ],
   "licensing": "Reference links and original research only; no underlying audio, imagery, fonts or code licensed by inclusion.",
   "implementation": "Use an ordinary interview stand-in and a background landmark. Review story clarity blind, then inspect the camera notes.",
@@ -68,6 +180,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

@@ -1,0 +1,97 @@
+{
+  "id": "REF-ALL-DIRT-ROADS-WIDE-FRAME-CONTACT-AND-TERRAIN",
+  "recordType": "reference",
+  "title": "All Dirt Roads Taste of Salt: use width for gesture and surrounding terrain",
+  "summary": "Jomo Fray describes a wide frame as intrinsic to Raven Jackson’s project. His published stills show how close contact or a small hand gesture can anchor that width without turning it into distant coverage.",
+  "categories": [
+    "cinematography",
+    "composition",
+    "editing"
+  ],
+  "dimensions": [
+    "wide-frame",
+    "gesture-scale",
+    "subject-environment"
+  ],
+  "knowledge": {
+    "work": "All Dirt Roads Taste of Salt (2023)",
+    "credits": "Directed by Raven Jackson; cinematography Jomo Fray.",
+    "documentedIntent": "Fray discusses the wide conception of the film and two-perf capture in the interview.",
+    "comparison": [
+      "In the published striped-shirt image, lit hands and part of the torso occupy a central action zone while field and horizon remain visible at right.",
+      "In the adjacent contact image, cropped bodies and a prominent shoulder take over more of the frame; a soft field remains without becoming a second subject."
+    ],
+    "transfer": "Test the same gesture with right-side environment as a necessary clue and as a purely atmospheric field. A landscape composition can remain close to the gesture; width does not prescribe subject distance."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://moveablefest.com/jomo-fray-all-dirt-roads-taste-of-salt/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer interview",
+      "notes": "Fray discusses original wide-frame preference and two-perf capture."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.jomofray.com/all-dirt-roads-taste-of-salt",
+      "accessed": "2026-12-11",
+      "medium": "cinematographer’s project portfolio and credits",
+      "notes": "Source of the displayed stills. No trailer played."
+    },
+    {
+      "id": "S3",
+      "url": "https://images.squarespace-cdn.com/content/v1/5585c475e4b047f60b421b3c/1699728971749-PZQOIIT5ROXW1O2MRXQY/ADR+Screengrabs.jpg?format=750w",
+      "accessed": "2026-12-11",
+      "medium": "cinematographer portfolio still, directly inspected",
+      "notes": "Striped clothing and close hand action with field and horizon to the right."
+    },
+    {
+      "id": "S4",
+      "url": "https://images.squarespace-cdn.com/content/v1/5585c475e4b047f60b421b3c/1699728944103-PTY8CS5NA825JNH3IXMF/ADR+Screengrabs2.jpg?format=750w",
+      "accessed": "2026-12-11",
+      "medium": "cinematographer portfolio still, directly inspected",
+      "notes": "Cropped figures in contact, shoulder and head overlap in foreground, greenery remains peripheral."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Fray describes the film as wide in conception.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "One portfolio still retains recognizable field/horizon beside the hand action; an adjacent still enlarges contact relative to the background.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Reserve frame breadth for real environment information or tactile margin; do not make a gesture smaller simply to signal the wider ratio.",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-JOYLAND-NARROW-FRAME-PRESERVES-DEPTH-CUE",
+    "PLB-BLOCKING-PERSPECTIVE-AB"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Shoot a brief held hand action and a two-person touch from one matched gesture scale; test a wide context frame and a closer crop without confusing relative perspective and crop.",
+  "limitations": [
+    "Published stills only. No temporal connection between images, camera position, edit timing, sound, grading settings or recorded gate inferred."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

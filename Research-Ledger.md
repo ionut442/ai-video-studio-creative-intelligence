@@ -2705,3 +2705,9 @@
 - Added 1 candidate and improved 0. Library total: 781 unique records.
 - Measured 136 local numeric layout placements across two fonts; variable fractional precision still moved right-aligned tabular figures.
 - [Batch manifest](Manifests/2026-12-11-448.json) · [Local validation queue](Research-Queue/2026-12-11-448.json)
+
+## CI-20261211-449 · 2026-12-11 · Use frame breadth and depth as separate composition choices
+
+- Added 2 candidates and improved 1. Library total: 783 unique records.
+- Compared three published film stills and two practitioners’ accounts, then added a 15-case crop geometry control.
+- [Batch manifest](Manifests/2026-12-11-449.json) · [Local validation queue](Research-Queue/2026-12-11-449.json)
