@@ -1,0 +1,110 @@
+{
+  "id": "REF-JUGGLER-SEQUENTIAL-SCULPTURE-AND-OBJECT-IDENTITY",
+  "recordType": "reference",
+  "title": "Juggler makes changing object identity readable beside repeated body poses",
+  "summary": "Barsamian’s piece uses staged sculptural states that share bodily action while a nearby object changes identity. This contrasts with a character-centered exhibit where keeping a recognizable cast is the stated draw.",
+  "categories": [
+    "motion design",
+    "animation history",
+    "installation"
+  ],
+  "dimensions": [
+    "pose sequence",
+    "identity versus trajectory",
+    "process visibility"
+  ],
+  "knowledge": {
+    "work": "Gregory Barsamian, Juggler (1997), commissioned by ICC in Tokyo",
+    "contrast": "Use one recognizable identity across poses for a character study. For an original metamorph, stabilize the gesture or contact trajectory instead; the object is free to change shape.",
+    "apparatusIntent": "The author said visible means of delivery are part of the work; the installation photo is not evidence that the depicted poses are adjacent in its full loop.",
+    "presentation": "Use a static storyboard or steady-light digital sequence with a hold-to-view/reduced-motion variant for an original exercise. Do not copy the hardware or use flash."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ntticc.or.jp/en/archive/works/juggler/",
+      "accessed": "2026-12-11",
+      "medium": "commissioning institution case and artist statement",
+      "notes": "Documents segmented physical poses, object transformations and Barsamian’s intent to leave the apparatus visible."
+    },
+    {
+      "id": "S2",
+      "url": "https://gregorybarsamian.com/Juggler",
+      "accessed": "2026-12-11",
+      "medium": "artist portfolio project page",
+      "notes": "Confirms commission, 1997 date and gallery photos."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.academymuseum.org/exhibitions/the-pixar-toy-story-3d-zoetrope",
+      "accessed": "2026-12-11",
+      "medium": "museum exhibit page, text only",
+      "notes": "Documents a recognizable cast in a large-scale representational zoetrope; no photo or motion claimed."
+    },
+    {
+      "id": "S4",
+      "url": "https://freight.cargo.site/t/original/i/d89d488a7ee476d8d3a1f3e6155effe057884675d4ba9eb45bc7cf5593c4b2aa/Juggler_2.png",
+      "accessed": "2026-12-11",
+      "medium": "directly inspected artist-published installation still",
+      "notes": "Multiple orange grid-like human figures with visibly distinct arm and torso poses sit around exposed steel members; small blue objects appear near several hands."
+    },
+    {
+      "id": "S5",
+      "url": "https://freight.cargo.site/t/original/i/460c030d4d9a3f36db0ab18cc33a280ce045810c267dac89f3840c34a324e8e0/Juggler_4.png",
+      "accessed": "2026-12-11",
+      "medium": "directly inspected artist-published detail still",
+      "notes": "A pale sculptural object is visibly suspended by several thin connections in close detail."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The ICC describes a series of changing object states and recurring body action, and publishes the artist's discussion of exposed delivery.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Academy Museum’s Pixar description emphasizes a recognizable Toy Story cast in its animated sculpture exhibition.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Multiple orange grid-like human figures with visibly distinct arm and torso poses sit around exposed steel members; small blue objects appear near several hands.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "A pale sculptural object is visibly suspended by several thin connections in close detail.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A non-flashing motion study can compare what stays invariant in two loops: character identity versus object trajectory or contact.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+    "TEC-VERIFY-ROTATION-WITH-ASYMMETRIC-ANCHOR",
+    "TEC-SELECTIVE-POSE-CADENCE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Draw five original physical-looking poses and tag hand/contact height or movement direction. Assemble two steady presentation variants with different object silhouettes, preserving contact for one. Make a nonmoving annotated board available; do not recreate or calibrate installation light effects.",
+  "limitations": [
+    "Two maker photographs directly inspected, not continuous installation playback, flash/accessibility certification, hardware method or verified pose timing. The Academy case comparison uses text only."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

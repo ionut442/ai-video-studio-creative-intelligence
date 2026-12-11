@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-399",
+  "queue": [
+    {
+      "id": "Q-20261211-399-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-JUGGLER-SEQUENTIAL-SCULPTURE-AND-OBJECT-IDENTITY"
+      ],
+      "reason": "Only if a permitted non-flashing or static official documentation variant is available, check pose order and viewpoint. Do not use flashing playback for this exercise.",
+      "completionEvidence": "Approved named source and observed state order distinct from photographs."
+    },
+    {
+      "id": "Q-20261211-399-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+      ],
+      "reason": "Check whether an original handoff retains contact while object identity changes.",
+      "completionEvidence": "Steady presentation or static board and independent readback of action versus object change."
+    }
+  ]
+}

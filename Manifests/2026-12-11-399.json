@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-399",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-JUGGLER-SEQUENTIAL-SCULPTURE-AND-OBJECT-IDENTITY",
+      "type": "reference",
+      "path": "References/REF-JUGGLER-SEQUENTIAL-SCULPTURE-AND-OBJECT-IDENTITY.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "queue": "Research-Queue/2026-12-11-399.json",
+  "schema": "Schemas/record.schema.json"
+}

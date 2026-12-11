@@ -2405,3 +2405,9 @@
 - Added 0 candidates and improved 1. Library total: 697 unique records.
 - Decoded 96 original frames and revised the painterly pass technique with controlled anchor and detail-strength measurements.
 - [Batch manifest](Manifests/2026-12-11-398.json) · [Local validation queue](Research-Queue/2026-12-11-398.json)
+
+## CI-20261211-399 · 2026-12-11 · Separate a morph’s changing object from its repeating gesture
+
+- Added 1 candidate and improved 1. Library total: 698 unique records.
+- Added a documented sculpture reference with two direct maker photographs and a steady-light, original gesture-anchored application.
+- [Batch manifest](Manifests/2026-12-11-399.json) · [Local validation queue](Research-Queue/2026-12-11-399.json)
