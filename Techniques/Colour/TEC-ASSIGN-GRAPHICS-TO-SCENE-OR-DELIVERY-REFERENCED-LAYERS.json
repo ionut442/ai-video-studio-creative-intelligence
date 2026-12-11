@@ -1,0 +1,264 @@
+{
+  "id": "TEC-ASSIGN-GRAPHICS-TO-SCENE-OR-DELIVERY-REFERENCED-LAYERS",
+  "recordType": "technique",
+  "title": "Decide whether each graphic belongs to the scene or the display",
+  "summary": "A projected title, an emissive in-world sign and a read-only programme label have different intentions. Light a graphic with the shot only when it belongs there; map output-facing overlays to the intended delivery reference and review shaped edges independently.",
+  "categories": [
+    "colour",
+    "motion-design",
+    "delivery QC"
+  ],
+  "dimensions": [
+    "graphics-white",
+    "tone-map-order",
+    "alpha-composite"
+  ],
+  "knowledge": {
+    "roleCheck": [
+      "Scene-referred image or in-world sign: compare its exposure and falloff to the photographed or rendered space. Composite within the explicit working pipeline so it shares the story's lighting and output transform.",
+      "Delivery overlay or UI: specify a target white and gamut from the actual receiving spec, use a correctly converted reference for each rendition, and preserve its information hierarchy rather than letting it accidentally participate in scene exposure adjustments.",
+      "Mixed artwork: split the decorative background plate from functional labels in the source timeline and author a clean fallback when the nominally correct overlay fails over uncontrolled highlights."
+    ],
+    "qa": [
+      "Inspect full opacity, fractional matte edges and transparent values over four deliberately different plates. Compare after the intended output and before any receiver tone mapping you cannot control.",
+      "Record whether the timeline’s graphics node operates in scene-linear, display-linear or nonlinear encoded space. An output-facing result still needs consistent compositing; do not directly average gamma-encoded RGB values.",
+      "Reimport actual encoded files where possible; use a characterized monitoring target if judging visible brightness or HDR hierarchy."
+    ],
+    "measuredFixture": {
+      "purpose": "Demonstrates nonlinear order dependence even when the opaque endpoint is equal, not an HDR, colour-space or renderer simulation.",
+      "method": "F(x)=x/(1+x) is a deliberately simplified monotonic mapping. Fill scene value 3, equivalent opaque display value 0.75. Scene route F(alpha*3+(1-alpha)*bg); delivery route alpha*0.75+(1-alpha)*F(bg), blending in illustrative linear output intensities. 25 grayscale cases, background 0.05, 0.25, 1, 4, 16 and alpha 0, 0.25, 0.5, 0.75, 1.",
+      "results": [
+        {
+          "bg": 0.05,
+          "alpha": 0,
+          "before": 0.04762,
+          "after": 0.04762,
+          "diff": 0
+        },
+        {
+          "bg": 0.05,
+          "alpha": 0.25,
+          "before": 0.44056,
+          "after": 0.22321,
+          "diff": 0.21735
+        },
+        {
+          "bg": 0.05,
+          "alpha": 0.5,
+          "before": 0.60396,
+          "after": 0.39881,
+          "diff": 0.20515
+        },
+        {
+          "bg": 0.05,
+          "alpha": 0.75,
+          "before": 0.69349,
+          "after": 0.5744,
+          "diff": 0.11908
+        },
+        {
+          "bg": 0.05,
+          "alpha": 1,
+          "before": 0.75,
+          "after": 0.75,
+          "diff": 0
+        },
+        {
+          "bg": 0.25,
+          "alpha": 0,
+          "before": 0.2,
+          "after": 0.2,
+          "diff": 0
+        },
+        {
+          "bg": 0.25,
+          "alpha": 0.25,
+          "before": 0.48387,
+          "after": 0.3375,
+          "diff": 0.14637
+        },
+        {
+          "bg": 0.25,
+          "alpha": 0.5,
+          "before": 0.61905,
+          "after": 0.475,
+          "diff": 0.14405
+        },
+        {
+          "bg": 0.25,
+          "alpha": 0.75,
+          "before": 0.69811,
+          "after": 0.6125,
+          "diff": 0.08561
+        },
+        {
+          "bg": 0.25,
+          "alpha": 1,
+          "before": 0.75,
+          "after": 0.75,
+          "diff": 0
+        },
+        {
+          "bg": 1,
+          "alpha": 0,
+          "before": 0.5,
+          "after": 0.5,
+          "diff": 0
+        },
+        {
+          "bg": 1,
+          "alpha": 0.25,
+          "before": 0.6,
+          "after": 0.5625,
+          "diff": 0.0375
+        },
+        {
+          "bg": 1,
+          "alpha": 0.5,
+          "before": 0.66667,
+          "after": 0.625,
+          "diff": 0.04167
+        },
+        {
+          "bg": 1,
+          "alpha": 0.75,
+          "before": 0.71429,
+          "after": 0.6875,
+          "diff": 0.02679
+        },
+        {
+          "bg": 1,
+          "alpha": 1,
+          "before": 0.75,
+          "after": 0.75,
+          "diff": 0
+        },
+        {
+          "bg": 4,
+          "alpha": 0,
+          "before": 0.8,
+          "after": 0.8,
+          "diff": 0
+        },
+        {
+          "bg": 4,
+          "alpha": 0.25,
+          "before": 0.78947,
+          "after": 0.7875,
+          "diff": 0.00197
+        },
+        {
+          "bg": 4,
+          "alpha": 0.5,
+          "before": 0.77778,
+          "after": 0.775,
+          "diff": 0.00278
+        },
+        {
+          "bg": 4,
+          "alpha": 0.75,
+          "before": 0.76471,
+          "after": 0.7625,
+          "diff": 0.00221
+        },
+        {
+          "bg": 4,
+          "alpha": 1,
+          "before": 0.75,
+          "after": 0.75,
+          "diff": 0
+        },
+        {
+          "bg": 16,
+          "alpha": 0,
+          "before": 0.94118,
+          "after": 0.94118,
+          "diff": 0
+        },
+        {
+          "bg": 16,
+          "alpha": 0.25,
+          "before": 0.92727,
+          "after": 0.89338,
+          "diff": 0.03389
+        },
+        {
+          "bg": 16,
+          "alpha": 0.5,
+          "before": 0.90476,
+          "after": 0.84559,
+          "diff": 0.05917
+        },
+        {
+          "bg": 16,
+          "alpha": 0.75,
+          "before": 0.86207,
+          "after": 0.79779,
+          "diff": 0.06427
+        },
+        {
+          "bg": 16,
+          "alpha": 1,
+          "before": 0.75,
+          "after": 0.75,
+          "diff": 0
+        }
+      ]
+    },
+    "acceptance": "Neutral opaque output marks hit the receiver target, fractional edges do not invent a halo, and labels remain subordinate to the story only as far as legibility permits."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://docs.acescentral.com/system-components/output-transforms/",
+      "accessed": "2026-12-11",
+      "medium": "official ACES Output Transform documentation",
+      "notes": "Separates scene-to-display rendering and display encoding; local arithmetic is not an ACES transform."
+    },
+    {
+      "id": "S2",
+      "url": "https://tech.ebu.ch/docs/r/r154v2_0.pdf#page=10",
+      "accessed": "2026-12-11",
+      "medium": "EBU R 154 v2.0 programme exchange recommendation",
+      "notes": "For this workflow, describes mapping specified source graphic peak white to the stated HLG HDR Reference White. Do not copy the figure to other recipients."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "ACES distinguishes rendering the scene for output and encoding it for the output display; EBU guidance has a specified HLG reference mapping for graphic white in its own exchange profile.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In the original abstract nonlinear test at background 0.05 and alpha 0.5, both routes matched on the opaque endpoints but returned 0.60396 versus 0.39881 at the midpoint.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Label a layer's narrative and technical role before choosing where in the color pipeline to combine it.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-HDR-SDR-FOCAL-HIERARCHY",
+    "TEC-INPUT-OUTPUT-LOOK-SEPARATION",
+    "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Author an original overlay card with a solid and feathered letter and one in-world equivalent. Use the existing managed render stack and branch specific output mapping for delivery UI, plus tagged image outputs to check transform order. Confirm receiver white through its own requirements.",
+  "limitations": [
+    "Original scalar arithmetic, not an application test, HLG/PQ conversion, encoded output, appearance measurement, target hardware check or prescription for actual graphics brightness."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

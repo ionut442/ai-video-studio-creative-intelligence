@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-451",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-ASSIGN-GRAPHICS-TO-SCENE-OR-DELIVERY-REFERENCED-LAYERS",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-ASSIGN-GRAPHICS-TO-SCENE-OR-DELIVERY-REFERENCED-LAYERS.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-HDR-SDR-FOCAL-HIERARCHY",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-HDR-SDR-FOCAL-HIERARCHY.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-HDR-SDR-FOCAL-HIERARCHY"
+  ],
+  "queue": "Research-Queue/2026-12-11-451.json",
+  "schema": "Schemas/record.schema.json"
+}

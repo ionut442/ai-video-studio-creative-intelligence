@@ -2717,3 +2717,9 @@
 - Added 2 candidates and improved 0. Library total: 785 unique records.
 - Added two Taiwanese maker cases, three discrete FOCASA specimen observations, and two verified discovery-catalogue entries.
 - [Batch manifest](Manifests/2026-12-11-450.json) · [Local validation queue](Research-Queue/2026-12-11-450.json)
+
+## CI-20261211-451 · 2026-12-11 · Separate scene-lit graphics from delivery-facing overlay white
+
+- Added 1 candidate and improved 1. Library total: 786 unique records.
+- Added a standards-linked check for graphics ownership and a 25-case synthetic transform-order demonstration.
+- [Batch manifest](Manifests/2026-12-11-451.json) · [Local validation queue](Research-Queue/2026-12-11-451.json)

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-451",
+  "queue": [
+    {
+      "id": "Q-20261211-451-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ASSIGN-GRAPHICS-TO-SCENE-OR-DELIVERY-REFERENCED-LAYERS",
+        "TEC-HDR-SDR-FOCAL-HIERARCHY"
+      ],
+      "reason": "Render rights-cleared original overlays and their opaque/fractional controls through installed managed SDR and HDR delivery paths; verify target graphics mapping and actual monitoring.",
+      "completionEvidence": "Exact transformations and output spec, encoded reimports and characterized viewing notes."
+    }
+  ]
+}

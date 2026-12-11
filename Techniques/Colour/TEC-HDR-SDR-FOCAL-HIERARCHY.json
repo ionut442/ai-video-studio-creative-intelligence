@@ -22,7 +22,8 @@
       "If the required output supports shot-level trims, adapt the offending zone while preserving the approved master. Keep trim state separate from original intent and log the affected shot."
     ],
     "displayCheck": "Use scopes alongside a suitable characterized monitoring setup; do not infer viewer experience from an unverified display or a tone-mapped screenshot.",
-    "acceptance": "The intended cue remains clear in both deliveries; differences may be visible but should not reverse the scene's priorities."
+    "acceptance": "The intended cue remains clear in both deliveries; differences may be visible but should not reverse the scene's priorities.",
+    "overlayRoleCheck": "Determine whether a label is rendered by the receiver, burned as delivery graphics, or scene-referred artwork. Preserve independent label and image controls so changing highlight style does not accidentally change text legibility."
   },
   "sources": [
     {
@@ -38,6 +39,13 @@
       "medium": "Dolby professional mastering documentation",
       "notes": "Documents HDR master, automatic shot analysis and adjustable artistic trims to a lesser target for its workflow.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://tech.ebu.ch/docs/r/r154v2_0.pdf#page=10",
+      "accessed": "2026-12-11",
+      "medium": "programme exchange recommendation",
+      "notes": "EBU R154 v2.0 distinguishes appropriate HDR graphics white mapping in its HLG reference flow."
     }
   ],
   "observations": [
@@ -53,12 +61,20 @@
       "classification": "proposed_interpretation",
       "claim": "Use focal hierarchy and the ease of following adjacent shots as quality gates before accepting a delivery trim.",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Check graphic overlay and editorial highlight hierarchy as separate things, using the approved destination graphics mapping rather than the scene's brightest peak.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "REF-OASIS-HDR-HIGHLIGHT-INTENT",
     "REF-LION-MIXED-SOURCE-GRADE",
-    "TEC-REFLECTIVE-HERO-SHOT-SWEEP"
+    "TEC-REFLECTIVE-HERO-SHOT-SWEEP",
+    "TEC-ASSIGN-GRAPHICS-TO-SCENE-OR-DELIVERY-REFERENCED-LAYERS"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use original interior and exterior clips with a deliberate bright-to-dark cut. Compare automatic mapping with a locally authored variant and record first-look tests, caption readability and any key edges or reflection changes, under confirmed viewing conditions.",
@@ -68,6 +84,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }
