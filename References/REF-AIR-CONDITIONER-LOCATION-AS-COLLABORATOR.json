@@ -20,7 +20,8 @@
     "editor": "Zeno Monyak",
     "sound": "Oswald Juliana",
     "music": "Aline Frazão",
-    "transfer": "Scout the habits, distances, sound leakage and likely blocking that will remain after the crew arrives. Ask which one can become a scene action instead of fixing all of them as production defects."
+    "transfer": "Scout the habits, distances, sound leakage and likely blocking that will remain after the crew arrives. Ask which one can become a scene action instead of fixing all of them as production defects.",
+    "galleryComparison": "In the overhead frame the unit and its shadow are a compositional neighbor to the people. In the wide corridor the unit is peripheral, while cooler and warmer zones organize depth. In the saturated close-up, a warm plane and cool-lit subject organize separation without the same conspicuous unit."
   },
   "sources": [
     {
@@ -43,6 +44,27 @@
       "accessed": "2026-12-11",
       "medium": "official screening notes and credits",
       "notes": "Confirms photography, editing, original music and sound roles for Air Conditioner."
+    },
+    {
+      "id": "S4",
+      "url": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/fc-img-13705.JPG?fit=fill&w=1920",
+      "accessed": "2026-12-11",
+      "medium": "Batalha Centro de Cinema official gallery still, directly inspected",
+      "notes": "High viewpoint over two reclining figures adjacent to an outdoor unit and its sharply drawn concrete shadow."
+    },
+    {
+      "id": "S5",
+      "url": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/fc-img-13895.JPG?fit=fill&w=1920",
+      "accessed": "2026-12-11",
+      "medium": "Batalha Centro de Cinema official gallery still, directly inspected",
+      "notes": "Wide interior with one profile figure, warm walls, a cooler recess, and a wall-mounted unit small in the upper-right field."
+    },
+    {
+      "id": "S6",
+      "url": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/fc-img-13894.JPG?fit=fill&w=1920",
+      "accessed": "2026-12-11",
+      "medium": "Batalha Centro de Cinema official gallery still, directly inspected",
+      "notes": "Close framing of a face and forearms in strong blue light against a yellow-orange area and blue structural edges."
     }
   ],
   "observations": [
@@ -64,20 +86,52 @@
       "classification": "proposed_interpretation",
       "claim": "Try carrying one place-specific practical detail into the blocking and sound map rather than applying a generic location grade afterward.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "High viewpoint over two reclining figures adjacent to an outdoor unit and its sharply drawn concrete shadow.",
+      "sourceIds": [
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Wide interior with one profile figure, warm walls, a cooler recess, and a wall-mounted unit small in the upper-right field.",
+      "sourceIds": [
+        "S5"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Close framing of a face and forearms in strong blue light against a yellow-orange area and blue structural edges.",
+      "sourceIds": [
+        "S6"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Object prominence can vary radically without making place generic. In the three examples, adjacency, peripheral placement and color separation form different attention routes, not necessarily a shot sequence.",
+      "sourceIds": [
+        "S4",
+        "S5",
+        "S6"
+      ]
     }
   ],
   "relatedIds": [
     "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE",
-    "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION"
+    "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Review authorized sequences in interiors, on thresholds and on the street. Annotate where visible blocking and documented source matter; rehearse independently in an owned or cleared setting.",
   "limitations": [
-    "No aesthetic grade, performance attribution on specific frames, sound moment, or playback timing verified. First-person production accounts do not establish a reusable consent procedure."
+    "First-person production accounts do not establish a reusable consent procedure. Playback and exact lighting/grading settings remain unverified.",
+    "Three separately viewed official stills do not establish sequence, capture light source, calibrated values or grading intent. No audio or motion played."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

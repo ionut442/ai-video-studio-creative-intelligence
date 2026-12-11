@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-383",
+  "queue": [
+    {
+      "id": "Q-20261211-383-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR"
+      ],
+      "reason": "Check scene continuity and which objects or color zones recur on an authorized screen copy.",
+      "completionEvidence": "Versioned still-to-scene notes without inferring the capture setup."
+    },
+    {
+      "id": "Q-20261211-383-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+      ],
+      "reason": "Compare mixed-light background separation for a wide and close setup.",
+      "completionEvidence": "Owned frames with neutral targets, matching monitor transform and pre/post zone comparison."
+    }
+  ]
+}

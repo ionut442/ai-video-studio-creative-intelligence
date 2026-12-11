@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-383",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+      "type": "reference",
+      "path": "References/REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR.json",
+      "version": 2,
+      "previousVersion": 1
+    },
+    {
+      "id": "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+    "TEC-KEY-ZONE-ANCHOR-MIXED-LIGHT"
+  ],
+  "queue": "Research-Queue/2026-12-11-383.json",
+  "schema": "Schemas/record.schema.json"
+}

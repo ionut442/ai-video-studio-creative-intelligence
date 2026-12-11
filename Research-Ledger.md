@@ -2309,3 +2309,9 @@
 - Added 3 candidates and improved 0. Library total: 680 unique records.
 - Added two Angolan feature references, based on the filmmakers’ own statements, and a production exercise preserving scene function. No audiovisual claims.
 - [Batch manifest](Manifests/2026-12-11-382.json) · [Local validation queue](Research-Queue/2026-12-11-382.json)
+
+## CI-20261211-383 · 2026-12-11 · Read color separation and prop prominence in three Angolan film stills
+
+- Added 0 candidates and improved 2. Library total: 680 unique records.
+- Directly compared three official Batalha stills; revised the reference and mixed-light QA without claiming playback, scene continuity or lighting facts.
+- [Batch manifest](Manifests/2026-12-11-383.json) · [Local validation queue](Research-Queue/2026-12-11-383.json)
