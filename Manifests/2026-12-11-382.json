@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-382",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "playbook": 1
+  },
+  "records": [
+    {
+      "id": "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+      "type": "reference",
+      "path": "References/REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR.json",
+      "version": 1
+    },
+    {
+      "id": "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE",
+      "type": "reference",
+      "path": "References/REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION",
+      "type": "playbook",
+      "path": "Playbooks/PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-382.json",
+  "schema": "Schemas/record.schema.json"
+}

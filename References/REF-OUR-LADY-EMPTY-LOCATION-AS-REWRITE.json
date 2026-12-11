@@ -1,0 +1,66 @@
+{
+  "id": "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE",
+  "recordType": "reference",
+  "title": "Our Lady of the Chinese Shop rewrites an unavailable inhabited location",
+  "summary": "Claver describes substituting a more symbolic screenplay solution when his planned use of a populated bullring could not proceed. Its value lies in changing the scene’s device, not digitally filling the same blocking.",
+  "categories": [
+    "cinematography",
+    "production design",
+    "directing"
+  ],
+  "dimensions": [
+    "dramatic function",
+    "spatial absence",
+    "constraint-led rewrite"
+  ],
+  "knowledge": {
+    "film": "Nossa Senhora da Loja do Chinês / Our Lady of the Chinese Shop (2022)",
+    "director": "Ery Claver",
+    "decision": "The location still held meaning after the original plan involving people in the arena changed. Claver describes the rewrite as symbolic.",
+    "contrast": "Air Conditioner: adapt to a lived location that can participate. Our Lady: rethink what the scene means when planned participation cannot happen."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://africasacountry.com/2023/07/dont-consume-what-you-sell",
+      "accessed": "2026-12-11",
+      "medium": "interview with cinematographer and director Ery Claver",
+      "notes": "Distinguishes rehearsing in a lived building for Air Conditioner from rewriting the planned inhabited bullring for Our Lady."
+    },
+    {
+      "id": "S2",
+      "url": "https://geracao-80.com/our-lady-en",
+      "accessed": "2026-12-11",
+      "medium": "production company official film page",
+      "notes": "Identifies the second project and its producer; not a playback source in this pass."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Claver calls the bullring a personification of Luanda and describes rewriting after he could not include the planned people there.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "For a new project, a deliberate absent condition may communicate an unfulfilled expectation more clearly than a synthetic stand-in for the original arrangement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+    "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Before authorized viewing, note hypotheses separately. During viewing identify what the physical location still communicates and which crew accounts actually connect it to the changed plan.",
+  "limitations": [
+    "No unverified image composition, crowd sizes, shot order, or sonic mechanism assigned to the released film."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

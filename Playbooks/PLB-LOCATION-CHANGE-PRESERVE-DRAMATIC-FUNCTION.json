@@ -1,0 +1,72 @@
+{
+  "id": "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION",
+  "recordType": "playbook",
+  "title": "Rewrite a location loss around the scene’s dramatic job",
+  "summary": "When a site or planned population changes, choose between accommodating what the real space provides and replacing what the original device did.",
+  "categories": [
+    "production",
+    "cinematography",
+    "editing"
+  ],
+  "dimensions": [
+    "production constraints",
+    "location blocking",
+    "coverage redesign"
+  ],
+  "knowledge": {
+    "workflow": [
+      "Name the exact beat the location device performed: orientation, threshold, social scale, emotional inference or action logistics.",
+      "Scout what remains reliably available: the route, architecture, access window, movement and permitted participants. Keep permissions distinct from creative requests.",
+      "Draft a direct variant using present activity and a negative-space variant using an observable trace, absent action or changed spatial emphasis. Do not retain activity only to resemble the first pitch.",
+      "Make three stills for each version, then test with an unbriefed reader before shooting. Ask what is happening and what is missing; check whether the intended dramatic beat survives."
+    ],
+    "acceptance": "The beat remains legible without director explanation; the rewrite does not require unapproved access or unverified production capacity.",
+    "failureMode": "Replacing a crowd with generic wide shots can preserve the landmark but lose the scene’s intended relation between person and place."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://africasacountry.com/2023/07/dont-consume-what-you-sell",
+      "accessed": "2026-12-11",
+      "medium": "interview with cinematographer and director Ery Claver",
+      "notes": "Distinguishes rehearsing in a lived building for Air Conditioner from rewriting the planned inhabited bullring for Our Lady."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.papodecinema.com.br/entrevistas/ar-condicionado-prefiro-ver-o-filme-numa-sala-de-cinema-mas-nao-podemos-impor-dogmas",
+      "accessed": "2026-12-11",
+      "medium": "Portuguese-language interview with director Fradique",
+      "notes": "Describes selecting rather than heavily modifying a real location, the city soundscape, and the score’s development from the script."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The documented productions offer two different responses to place: accommodating existing location dynamics, and rewriting where a planned condition was not available.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The two scout variants and still-board review are independent production planning procedures.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+    "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE",
+    "REF-PERFECT-DAYS-MUSIC-CHOSEN-INSIDE-ROUTINE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Give both variants the same maximum setup count. Mark which sounds come from a permitted recorded real location, which are only planned, and which might need authorized original Foley.",
+  "limitations": [
+    "No population simulation, geography guarantee, permissions determination or original exercise validation performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,83 @@
+{
+  "id": "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+  "recordType": "reference",
+  "title": "Air Conditioner lets a lived building change the staging",
+  "summary": "In the two filmmakers’ accounts, the Luanda building is more than background: available people, existing spaces and location rhythms shape what can be rehearsed and photographed.",
+  "categories": [
+    "cinematography",
+    "location",
+    "production"
+  ],
+  "dimensions": [
+    "location constraints",
+    "performance geography",
+    "real and imagined detail"
+  ],
+  "knowledge": {
+    "film": "Ar Condicionado / Air Conditioner (2020)",
+    "director": "Fradique",
+    "photography": "Ery Claver",
+    "editor": "Zeno Monyak",
+    "sound": "Oswald Juliana",
+    "music": "Aline Frazão",
+    "transfer": "Scout the habits, distances, sound leakage and likely blocking that will remain after the crew arrives. Ask which one can become a scene action instead of fixing all of them as production defects."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://africasacountry.com/2023/07/dont-consume-what-you-sell",
+      "accessed": "2026-12-11",
+      "medium": "interview with cinematographer and director Ery Claver",
+      "notes": "Distinguishes rehearsing in a lived building for Air Conditioner from rewriting the planned inhabited bullring for Our Lady."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.papodecinema.com.br/entrevistas/ar-condicionado-prefiro-ver-o-filme-numa-sala-de-cinema-mas-nao-podemos-impor-dogmas",
+      "accessed": "2026-12-11",
+      "medium": "Portuguese-language interview with director Fradique",
+      "notes": "Describes selecting rather than heavily modifying a real location, the city soundscape, and the score’s development from the script."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.batalhacentrodecinema.pt/en/filme/fc-film-51/",
+      "accessed": "2026-12-11",
+      "medium": "official screening notes and credits",
+      "notes": "Confirms photography, editing, original music and sound roles for Air Conditioner."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Claver describes spending weeks rehearsing in the building with a small unit and participation by people from the building.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Fradique says they selected real locations while changing them relatively little; he describes the soundscape and musical development beginning during scripting.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Try carrying one place-specific practical detail into the blocking and sound map rather than applying a generic location grade afterward.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE",
+    "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Review authorized sequences in interiors, on thresholds and on the street. Annotate where visible blocking and documented source matter; rehearse independently in an owned or cleared setting.",
+  "limitations": [
+    "No aesthetic grade, performance attribution on specific frames, sound moment, or playback timing verified. First-person production accounts do not establish a reusable consent procedure."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

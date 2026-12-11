@@ -2303,3 +2303,9 @@
 - Added 2 candidates and improved 1. Library total: 677 unique records.
 - Added two official motion-system references and revised contrast QA to test motion order with equal holds. Motion and reader behavior remain unverified.
 - [Batch manifest](Manifests/2026-12-11-381.json) · [Local validation queue](Research-Queue/2026-12-11-381.json)
+
+## CI-20261211-382 · 2026-12-11 · Compare inhabited location staging with a symbolic location rewrite
+
+- Added 3 candidates and improved 0. Library total: 680 unique records.
+- Added two Angolan feature references, based on the filmmakers’ own statements, and a production exercise preserving scene function. No audiovisual claims.
+- [Batch manifest](Manifests/2026-12-11-382.json) · [Local validation queue](Research-Queue/2026-12-11-382.json)

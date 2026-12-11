@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-382",
+  "queue": [
+    {
+      "id": "Q-20261211-382-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-AIR-CONDITIONER-LOCATION-AS-COLLABORATOR",
+        "REF-OUR-LADY-EMPTY-LOCATION-AS-REWRITE"
+      ],
+      "reason": "Verify what the final pictures and sound actually do within the described location strategies.",
+      "completionEvidence": "Authorized version locators plus scene-specific notes distinguishing observed from reported."
+    },
+    {
+      "id": "Q-20261211-382-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-LOCATION-CHANGE-PRESERVE-DRAMATIC-FUNCTION"
+      ],
+      "reason": "Test a location adaptation and negative-space rewrite using original assets.",
+      "completionEvidence": "Two three-image boards and reader evidence on the intended beat."
+    }
+  ]
+}
