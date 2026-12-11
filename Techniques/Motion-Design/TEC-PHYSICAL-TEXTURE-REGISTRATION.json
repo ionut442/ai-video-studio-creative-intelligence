@@ -23,7 +23,247 @@
       "Texture motion at intended size",
       "No flicker at the reading hold",
       "Effort per approved frame"
-    ]
+    ],
+    "plateVersusPage": "Use witness marks to stabilize motion common to the whole sheet, then test differences between ink plates independently. At narrow outlined overlaps, trapping deeper can reduce visible paper slivers but amplify exterior colored fringes when a fill moves the other way. A selected production offset must be judged on actual output size and critical text held stable.",
+    "measuredFixture": {
+      "purpose": "Illustrative 35 deterministic one-dimensional edge tests, not press tolerance, ink or anti-aliasing data.",
+      "setup": "Fixed dark outline on interval [0,4]. Nominal fill starts at 4 minus trap; local plate offset ranged from -3 to +3. Gap marks start beyond x=4; exterior fringe marks start below x=0. Values are arbitrary fixture units.",
+      "results": {
+        "shifts": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "rules": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rs": [
+          {
+            "trap": 0,
+            "gaps": 3,
+            "fringes": 0,
+            "clean": 4,
+            "detail": [
+              {
+                "plateOffset": -3,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": -2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": -1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 0,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 1,
+                "gap": 1,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 2,
+                "gap": 2,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 3,
+                "gap": 3,
+                "outsideFringe": 0
+              }
+            ]
+          },
+          {
+            "trap": 1,
+            "gaps": 2,
+            "fringes": 0,
+            "clean": 5,
+            "detail": [
+              {
+                "plateOffset": -3,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": -2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": -1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 0,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 2,
+                "gap": 1,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 3,
+                "gap": 2,
+                "outsideFringe": 0
+              }
+            ]
+          },
+          {
+            "trap": 2,
+            "gaps": 1,
+            "fringes": 1,
+            "clean": 5,
+            "detail": [
+              {
+                "plateOffset": -3,
+                "gap": 0,
+                "outsideFringe": 1
+              },
+              {
+                "plateOffset": -2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": -1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 0,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 3,
+                "gap": 1,
+                "outsideFringe": 0
+              }
+            ]
+          },
+          {
+            "trap": 3,
+            "gaps": 0,
+            "fringes": 2,
+            "clean": 5,
+            "detail": [
+              {
+                "plateOffset": -3,
+                "gap": 0,
+                "outsideFringe": 2
+              },
+              {
+                "plateOffset": -2,
+                "gap": 0,
+                "outsideFringe": 1
+              },
+              {
+                "plateOffset": -1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 0,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 3,
+                "gap": 0,
+                "outsideFringe": 0
+              }
+            ]
+          },
+          {
+            "trap": 4,
+            "gaps": 0,
+            "fringes": 3,
+            "clean": 4,
+            "detail": [
+              {
+                "plateOffset": -3,
+                "gap": 0,
+                "outsideFringe": 3
+              },
+              {
+                "plateOffset": -2,
+                "gap": 0,
+                "outsideFringe": 2
+              },
+              {
+                "plateOffset": -1,
+                "gap": 0,
+                "outsideFringe": 1
+              },
+              {
+                "plateOffset": 0,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 1,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 2,
+                "gap": 0,
+                "outsideFringe": 0
+              },
+              {
+                "plateOffset": 3,
+                "gap": 0,
+                "outsideFringe": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
   },
   "sources": [
     {
@@ -39,6 +279,13 @@
       "medium": "first-person title designer breakdown",
       "notes": "Explains print, hand outline, cutting, scan and stabilization against source performance footage.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://sites.saic.edu/servicebureau/wp-content/uploads/sites/20/2024/11/EverythingRiso_2024.pdf#page=11",
+      "accessed": "2026-12-11",
+      "medium": "educational print service guide",
+      "notes": "Registration/inaccuracy section recommends overlap under line work to avoid blank gaps."
     }
   ],
   "observations": [
@@ -54,12 +301,19 @@
       "classification": "proposed_interpretation",
       "claim": "Keep one stable registration reference to distinguish deliberate tactile variation from capture movement.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "A one-dimensional 35-case edge fixture showed three gaps/no exterior fringes at zero trap and no gaps/two fringes with a three-unit trap across seven offsets. Equal clean counts for several settings hide different failure modes.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
     "REF-ALTRUISTS-ANALOG-PITCH",
     "REF-JUNO-PAPER-ROUNDTRIP",
-    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW",
+    "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+    "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN"
   ],
   "licensing": "Original analysis and public research links only. No source media, code, fonts or artwork licensed or included.",
   "implementation": "Compare untreated, replacement texture, and registered recapture from a short original shot. Track how many frames need manual correction before scaling the treatment.",
@@ -69,6 +323,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

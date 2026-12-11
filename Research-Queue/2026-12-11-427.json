@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-427",
+  "queue": [
+    {
+      "id": "Q-20261211-427-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+        "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN"
+      ],
+      "reason": "Check actual accessible authored sequences for texture envelopes and readability without inferring a printer pass per frame.",
+      "completionEvidence": "Named release, actual observations and credits."
+    },
+    {
+      "id": "Q-20261211-427-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+      ],
+      "reason": "Compare global drift, local plate offset and overlay legibility with original short digital/print samples.",
+      "completionEvidence": "Witness-mark captures, plate-control matrix and size-specific still and motion read."
+    }
+  ]
+}

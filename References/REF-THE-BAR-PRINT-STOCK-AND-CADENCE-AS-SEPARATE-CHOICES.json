@@ -1,0 +1,61 @@
+{
+  "id": "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+  "recordType": "reference",
+  "title": "The Bar: coordinate print stock, frame scale and cadence by story beat",
+  "summary": "The maker describes changing print texture and physical frame size as well as movement cadence, then scanning and recomposing hand-finished Risograph frames.",
+  "categories": [
+    "animation",
+    "motion design",
+    "printmaking"
+  ],
+  "dimensions": [
+    "frame-by-frame recapture",
+    "designated stock changes",
+    "analogue texture versus cadence"
+  ],
+  "knowledge": {
+    "documentedPractice": "Joaquin Jairo describes combining hand-made gel prints and digital shapes, printing animation poses, refining some by hand with colored pencils, then reassembling scans. He discusses varying cadence and physical frame size, with coarser stock in stronger moments, and using his own percussion. These are independently authored controls even when increased together narratively.",
+    "transfer": "Change cadence or material one at a time in rough comparisons, then layer them only when both contribute to the same proposed emotion. If sheet scale changes, check graphic registration against the mastered canvas before interpreting the result as intentional texture."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://joaquinjairo.com/the-bar-2026/",
+      "accessed": "2026-12-11",
+      "medium": "maker’s production case",
+      "notes": "Workflow, cadence, size/paper changes and self-recorded music. No external media collected."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The maker describes distinct cadence, stock/size, pencil and percussion decisions within the round trip.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A rougher paper grain, a jump in capture scale and faster pose cadence should remain separate choices in the editorial test.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "TEC-TEST-EXPOSURE-SPREAD-AND-POSE-HOLD-INDEPENDENTLY"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Build an original four-beat scene. Render clean, variable stock simulation, pose-cadence variant and a combined pass, while keeping a fixed readable region. If producing physical proofs, align to original witness marks before mixing variations.",
+  "limitations": [
+    "Published process only; footage, audio, actual printer, frame counts per cadence, and stock specifications were not verified directly.",
+    "The process is original production context, not an instruction to source unique paper or print a frame count."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

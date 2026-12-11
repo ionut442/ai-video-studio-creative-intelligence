@@ -2573,3 +2573,9 @@
 - Added 3 candidates and improved 0. Library total: 748 unique records.
 - Compared primary Moremi and Mukudzei production accounts and built a source-to-decision workflow, without unverified visuals or cultural asset reuse.
 - [Batch manifest](Manifests/2026-12-11-426.json) · [Local validation queue](Research-Queue/2026-12-11-426.json)
+
+## CI-20261211-427 · 2026-12-11 · Separate page drift, plate drift and print texture in motion
+
+- Added 2 candidates and improved 1. Library total: 750 unique records.
+- Documented two maker workflows and added a 35-case edge calculation to existing registration research; no press settings or reference footage claimed.
+- [Batch manifest](Manifests/2026-12-11-427.json) · [Local validation queue](Research-Queue/2026-12-11-427.json)

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-427",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+      "type": "reference",
+      "path": "References/REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN",
+      "type": "reference",
+      "path": "References/REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-PHYSICAL-TEXTURE-REGISTRATION.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "queue": "Research-Queue/2026-12-11-427.json",
+  "schema": "Schemas/record.schema.json"
+}

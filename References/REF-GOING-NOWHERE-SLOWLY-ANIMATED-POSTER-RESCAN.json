@@ -1,0 +1,69 @@
+{
+  "id": "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN",
+  "recordType": "reference",
+  "title": "Going Nowhere Slowly: preserve a static poster as a source of truth",
+  "summary": "Julia Schimautz’s project page credits an animated poster made with Ines Soutschka from a photographed/scanned printed design and an independently assembled frame sequence.",
+  "categories": [
+    "motion design",
+    "printmaking",
+    "poster"
+  ],
+  "dimensions": [
+    "static-to-motion translation",
+    "scan provenance",
+    "poster hierarchy"
+  ],
+  "knowledge": {
+    "documentedPractice": "The maker’s portfolio identifies a collaboration between Julia Schimautz and Ines Soutschka, an A3 Riso print rescanned, and an assembled sequence of 216 frames. The exact picture timing, whether every individual frame was physically printed, and the animation mechanics are not established by that summary. The ordinal order of surviving materials must be recorded independently.",
+    "transfer": "A static print has its own successful viewing result. In an animated edition, reserve the reading-critical lettering and retain a recognizably equivalent end state, while allowing motion and print character to live elsewhere. Master an unanimated source and a frame-linear animation instead of treating a social export as the only surviving artefact."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://juliaschimautz.com/going-nowhere-slowly",
+      "accessed": "2026-12-11",
+      "medium": "maker’s written portfolio",
+      "notes": "Co-credit, medium, A3 proof and frame arrangement description."
+    },
+    {
+      "id": "S2",
+      "url": "https://sites.saic.edu/servicebureau/wp-content/uploads/sites/20/2024/11/EverythingRiso_2024.pdf#page=11",
+      "accessed": "2026-12-11",
+      "medium": "art school print service handbook",
+      "notes": "Context for registration limits; not a source on the poster's settings."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The portfolio describes rescanning the A3 print and arranging a 216-frame animation, crediting both collaborators.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate a static artwork proof from the motion assembly and verify that important readable regions persist in both.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "REF-ANIMEST21-PRINT-MASCOT-TO-MODULAR-ANIMATIC"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an original abstract poster and its motion translation. Maintain a clean source, a witness-marked process sheet and separate delivered crop. Align the functional wordmark first, then inspect effects around fills and screen evidence.",
+  "limitations": [
+    "No direct playback, print samples, tool settings, registration errors or measured duration observed.",
+    "Mandate neither uniform registration nor intentional misregistration throughout."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
