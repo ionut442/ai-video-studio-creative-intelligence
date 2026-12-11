@@ -2675,3 +2675,9 @@
 - Added 1 candidate and improved 0. Library total: 774 unique records.
 - Added one verified discovery source and a reusable gate that distinguishes released titles, episode montages and portfolio reels.
 - [Batch manifest](Manifests/2026-12-11-443.json) · [Local validation queue](Research-Queue/2026-12-11-443.json)
+
+## CI-20261211-444 · 2026-12-11 · Measure title hold recovery after a detail-heavy transition
+
+- Added 1 candidate and improved 1. Library total: 775 unique records.
+- Decoded 960 original H.264 frames across ten exports; early-card luma error depended on the preceding edit, and forced refresh did not reliably help.
+- [Batch manifest](Manifests/2026-12-11-444.json) · [Local validation queue](Research-Queue/2026-12-11-444.json)

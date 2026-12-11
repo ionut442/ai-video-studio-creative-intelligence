@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-444",
+  "queue": [
+    {
+      "id": "Q-20261211-444-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION",
+        "PLB-DELIVERY-QC-INTENT-FIXTURE"
+      ],
+      "reason": "Repeat with rights-cleared original footage, editorial supers and an approved delivery rendition; compare early and late holds at viewer size.",
+      "completionEvidence": "Time-indexed comparison, actual delivery metadata, format and perceptual notes."
+    }
+  ]
+}

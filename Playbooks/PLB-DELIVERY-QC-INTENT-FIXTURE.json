@@ -23,7 +23,8 @@
       "Log both expected and spurious detections",
       "Reconcile wrapper claims with visibly/audibly inspected output",
       "Retain the intentional segments while correctly marking defects for review"
-    ]
+    ],
+    "intentVersusDeliveredReadability": "A deliberately still information card can be intact in the master and weak immediately after a detailed transition in an encoded derivative. Compare both early and late intervals per rendition, and preserve the declared hold timing when a simpler transition fixes it."
   },
   "sources": [
     {
@@ -54,13 +55,19 @@
       "claim": "Intentional and accidental events with similar signal statistics belong in the same fixture.",
       "classification": "proposed_interpretation",
       "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "The intentional static-card fixture should have two contexts with identical hold pixels and different preceding texture, so QA cannot pass by viewing only the late static frame.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
     "TEC-EXPORT-INTENT-VERSUS-DEFECT",
     "RES-FFMPEG-QC-EVENT-MARKERS",
     "PLB-CAPTION-TWO-DELIVERABLES",
-    "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS"
+    "TEC-DECODE-CHANNEL-IDENTITY-NOT-JUST-SURROUND-TAGS",
+    "TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION"
   ],
   "licensing": "Link and original analysis only. No ownership or reuse rights conveyed for the source materials.",
   "implementation": "Create a 20–30 second original test export and a labeled reference timeline; compare detector events and a manual review without altering the fixture.",
@@ -70,6 +77,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

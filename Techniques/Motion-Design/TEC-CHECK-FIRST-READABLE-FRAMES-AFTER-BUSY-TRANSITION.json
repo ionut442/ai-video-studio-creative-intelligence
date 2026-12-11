@@ -1,0 +1,276 @@
+{
+  "id": "TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION",
+  "recordType": "technique",
+  "title": "Check the first readable title frames, not just the late hold",
+  "summary": "A busy prelude can change the quality of an otherwise identical card in a constrained encode. Match encoding settings, examine the first useful frames, and test simplifying the transition before assuming a keyframe will help.",
+  "categories": [
+    "motion-design",
+    "editing",
+    "delivery QC"
+  ],
+  "dimensions": [
+    "first-readable-state",
+    "compression-history",
+    "encoding-control"
+  ],
+  "knowledge": {
+    "when": "After a particle burst, grain-heavy plate, noisy texture, rapid montage or other high-detail transition, especially when small labels or legal text must read promptly.",
+    "method": [
+      "Copy the exact hold frames to two test sequences. Leave the preceding cut elaborate in one and simplify part of the end of the transition in the other.",
+      "Encode using the approved delivery settings. Decode outputs, align by-frame rather than display time alone, and compare the title’s first readable interval to its late hold.",
+      "If defects are isolated to the early decoded title, try easing back texture before the typography arrives, enlarging critical lines, or confirming an allowed encode change. Keep core content and original baseline constant.",
+      "Test first nominally legible frame, in-motion view, and actual small device/rendition; a still grabbed near the exit is not evidence that the whole reading window works."
+    ],
+    "measuredFixture": {
+      "software": "FFmpeg 7.1.6 with libx264 medium preset, decoded native 8-bit 4:2:0",
+      "raster": "320×180 at 24 fps, native planar yuv420p; 96 frames per export, byte-identical static luminance-led title at 0-based frames 48–95. Neutral 128 chroma; initial flat luma 60 or changing synthetic luma 24–215 generated with Python Random seed 301149. Title is original default rasterized DejaVu Sans 14 px over a low-contrast patterned matte.",
+      "encode": "Maximum GOP 120 and scene cut detection off. Compare CRF 18, bitrate/maximum/buffer each 155k, and that same constrained encode with forced IDR at 2.0 s. These are deliberately tiny diagnostic settings, not delivery recommendations. Repeat constrained encode with 4, 8, 12 and 24 frames of flat lead-in immediately before the untouched card, using the same busy preceding frames.",
+      "metric": "Per-frame mean absolute error in 8-bit Y-code units over 1,586 glyph/line-region pixels (all source Y≥82, plus one-pixel 4-neighbor boundary, inside a fixed 158×35 rectangle). Report first and last 12 held frames. Frame count and exact tail-source equality checked; forced boundary switch confirmed as a keyframe by ffprobe.",
+      "decodedFrames": 960,
+      "baselineRuns": [
+        {
+          "prelude": "flat",
+          "profile": "cq",
+          "bytes": 6247,
+          "keyframes": [
+            0
+          ],
+          "first": [
+            0.917,
+            0.917,
+            0.917,
+            0.917,
+            0.917,
+            0.917
+          ],
+          "first12MAE": 0.917,
+          "last12MAE": 0.917,
+          "earlyPictureTypes": [
+            "P",
+            "B",
+            "B",
+            "B",
+            "P",
+            "B"
+          ]
+        },
+        {
+          "prelude": "flat",
+          "profile": "budget",
+          "bytes": 7782,
+          "keyframes": [
+            0
+          ],
+          "first": [
+            0.006,
+            0.006,
+            0.006,
+            0.006,
+            0.006,
+            0.006
+          ],
+          "first12MAE": 0.006,
+          "last12MAE": 0.006,
+          "earlyPictureTypes": [
+            "P",
+            "B",
+            "B",
+            "B",
+            "P",
+            "B"
+          ]
+        },
+        {
+          "prelude": "flat",
+          "profile": "budget-idr",
+          "bytes": 7351,
+          "keyframes": [
+            0,
+            48
+          ],
+          "first": [
+            0.028,
+            0.026,
+            0.026,
+            0.026,
+            0.026,
+            0.026
+          ],
+          "first12MAE": 0.027,
+          "last12MAE": 0.026,
+          "earlyPictureTypes": [
+            "I",
+            "B",
+            "B",
+            "B",
+            "P",
+            "B"
+          ]
+        },
+        {
+          "prelude": "busy",
+          "profile": "cq",
+          "bytes": 1383625,
+          "keyframes": [
+            0
+          ],
+          "first": [
+            0.897,
+            0.897,
+            0.897,
+            0.897,
+            0.897,
+            0.897
+          ],
+          "first12MAE": 0.897,
+          "last12MAE": 0.897,
+          "earlyPictureTypes": [
+            "B",
+            "B",
+            "B",
+            "P",
+            "B",
+            "B"
+          ]
+        },
+        {
+          "prelude": "busy",
+          "profile": "budget",
+          "bytes": 57383,
+          "keyframes": [
+            0
+          ],
+          "first": [
+            2.938,
+            2.938,
+            2.938,
+            2.938,
+            2.924,
+            2.916
+          ],
+          "first12MAE": 2.805,
+          "last12MAE": 0.787,
+          "earlyPictureTypes": [
+            "B",
+            "B",
+            "B",
+            "P",
+            "B",
+            "B"
+          ]
+        },
+        {
+          "prelude": "busy",
+          "profile": "budget-idr",
+          "bytes": 52526,
+          "keyframes": [
+            0,
+            48
+          ],
+          "first": [
+            3.163,
+            3.163,
+            3.163,
+            3.163,
+            3.163,
+            3.163
+          ],
+          "first12MAE": 3.163,
+          "last12MAE": 1.025,
+          "earlyPictureTypes": [
+            "I",
+            "B",
+            "B",
+            "B",
+            "P",
+            "B"
+          ]
+        }
+      ],
+      "quietLeadInRuns": [
+        {
+          "frames": 4,
+          "first12MAE": 1.934,
+          "last12MAE": 0.902,
+          "fileBytes": 52290
+        },
+        {
+          "frames": 8,
+          "first12MAE": 1.88,
+          "last12MAE": 0.378,
+          "fileBytes": 51649
+        },
+        {
+          "frames": 12,
+          "first12MAE": 2.421,
+          "last12MAE": 0.524,
+          "fileBytes": 43639
+        },
+        {
+          "frames": 24,
+          "first12MAE": 0.969,
+          "last12MAE": 0.095,
+          "fileBytes": 34680
+        }
+      ]
+    },
+    "guardrail": "A forced keyframe or longer simplified tail may change bitrate allocation and is not guaranteed to improve the point you measure. Do not prescribe footage-independent durations or encoder settings.",
+    "acceptance": "The required viewer can read the title immediately at intended size without a visibly rushed entrance, and the early hold does not look materially worse than late hold in the delivered file."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#libx264_002c-libx264rgb",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg libx264 encoder wrapper documentation",
+      "notes": "Documents rate-control and encoder options including bitrate control parameters, with distinctions by mode."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg command-line documentation",
+      "notes": "Documents force_key_frames and output pixel format behavior."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The wrapper supports controlling x264 rate and keyframe placement; those choices need not behave identically.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Across ten 96-frame original exports, identical card input after frame 48 produced first-12-frame luma error 2.805 after changing noise versus 0.006 after flat lead-in in the matched bitrate-limited pair. The late card errors were 0.787 and 0.006 respectively.",
+      "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The forced keyframe at frame 48 in the busy constrained test was verified; first-window error rose to 3.163. Quiet lead-in variants improved on the unsimplified busy test, but were not monotonic: 4, 8, 12 and 24 frames gave 1.934, 1.880, 2.421 and 0.969.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Review the earliest reading frames and prefer testing a simpler approach to the hold before routinely forcing an extra keyframe.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "PLB-DELIVERY-QC-INTENT-FIXTURE",
+    "TEC-TYPE-CHROMA-SUBSAMPLING-CHECK",
+    "REF-API-EVENTS-SPEAKER-AND-SPONSOR-SLOT-ADAPTATION"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Mark card readability onset in editorial, export a short A/B with identical hold frames through the intended encode, then compare the first and late regions on hardware. Reproduce the baseline with direct 4:2:0 synthetic input to avoid confusing chroma downsampling with history effects.",
+  "limitations": [
+    "One encoder, one very small synthetic raster, no playback judgment, no uploader or bitrate restriction inferred. Independent noise is deliberately harsher than typical production footage; luma error is not equivalent to viewer legibility."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

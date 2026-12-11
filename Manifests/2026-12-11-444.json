@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-444",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CHECK-FIRST-READABLE-FRAMES-AFTER-BUSY-TRANSITION.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DELIVERY-QC-INTENT-FIXTURE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DELIVERY-QC-INTENT-FIXTURE.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "PLB-DELIVERY-QC-INTENT-FIXTURE"
+  ],
+  "queue": "Research-Queue/2026-12-11-444.json",
+  "schema": "Schemas/record.schema.json"
+}
