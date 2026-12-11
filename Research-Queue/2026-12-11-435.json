@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-435",
+  "queue": [
+    {
+      "id": "Q-20261211-435-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-WHEREABOUTS-PRINT-SHEET-AS-ANIMATION-SOURCE"
+      ],
+      "reason": "Review an author-authorized version, verifying exactly what survives from imposition and actual finished behavior.",
+      "completionEvidence": "Observation with version metadata and no source asset reuse."
+    },
+    {
+      "id": "Q-20261211-435-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS"
+      ],
+      "reason": "Use original short indexed material to compare authored repeat, missing cell and orientation failure.",
+      "completionEvidence": "Sheet, ID mapping and independent reassembly test."
+    }
+  ]
+}

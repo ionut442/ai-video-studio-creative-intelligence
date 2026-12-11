@@ -1,0 +1,62 @@
+{
+  "id": "REF-WHEREABOUTS-PRINT-SHEET-AS-ANIMATION-SOURCE",
+  "recordType": "reference",
+  "title": "Whereabouts: keep the printed sheet as a companion artifact",
+  "summary": "Suejee Lee’s first-person residency account describes organizing an animated short into sheets of printed frames while retaining the texture and emotional function of the resulting print object.",
+  "categories": [
+    "animation",
+    "motion design",
+    "printmaking"
+  ],
+  "dimensions": [
+    "sheet imposition",
+    "material trace",
+    "quiet everyday rhythm"
+  ],
+  "knowledge": {
+    "documentedPractice": "Lee writes that the work is intended to reflect ordinary movement and intimacy, and that limited separations, grain and registration differences serve this quality. She reports 1,260 frames across 63 pages using three inks. The arithmetic mean is 20 frames per page, not independently audited proof that each page followed an identical imposition.",
+    "transfer": "Treat the printed sheet and reassembled animation as related outputs, not raw footage to destroy after grading. Assign a durable sheet/cell index, an approved display frame position, and sparse human checkpoints for orientation or drift; preserve either clean type or deliberate texture according to role."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://risolab.sva.edu/artist-residency/",
+      "accessed": "2026-12-11",
+      "medium": "artist’s first-person production statement hosted by residency institution",
+      "notes": "Suejee Lee / Whereabouts entry, frame/page counts and narrative rationale. Only text was studied."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lee describes a printed film built from three inks with 1,260 reported frames on 63 pages.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Printed results can be a reproducible provenance asset in their own right, not disposable intermediate frames.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "REF-THE-BAR-PRINT-STOCK-AND-CADENCE-AS-SEPARATE-CHOICES",
+    "REF-GOING-NOWHERE-SLOWLY-ANIMATED-POSTER-RESCAN"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an owned fixture, assign sheet order, cell numbers, orientation and source frame IDs before creating a few approval proofs. Reconstruct the sequence with explicit placeholders when a cell is missing rather than shifting all later alignment.",
+  "limitations": [
+    "Text-only research; no public or private scan, release picture, paper measurement, music or actual revision workflow inspected.",
+    "Reported counts may include printed held variants or trials; no inference of cadence or total duration."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

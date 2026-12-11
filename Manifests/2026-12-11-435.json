@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-435",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-WHEREABOUTS-PRINT-SHEET-AS-ANIMATION-SOURCE",
+      "type": "reference",
+      "path": "References/REF-WHEREABOUTS-PRINT-SHEET-AS-ANIMATION-SOURCE.json",
+      "version": 1
+    },
+    {
+      "id": "RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS",
+      "type": "resource",
+      "path": "Resources/RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-435.json",
+  "schema": "Schemas/record.schema.json"
+}

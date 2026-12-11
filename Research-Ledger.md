@@ -2621,3 +2621,9 @@
 - Added 0 candidates and improved 1. Library total: 762 unique records.
 - Verified the BFI interview speaker and attributed the optical-versus-track comparison to filmmaker Bernard Rose.
 - [Batch manifest](Manifests/2026-12-11-434.json) · [Local validation queue](Research-Queue/2026-12-11-434.json)
+
+## CI-20261211-435 · 2026-12-11 · Preserve indexed print sheets alongside the assembled animation
+
+- Added 2 candidates and improved 0. Library total: 764 unique records.
+- Documented a first-person sheet-based production and registered SVA RisoLAB as a public discovery source without reusing artwork or invoking paid access.
+- [Batch manifest](Manifests/2026-12-11-435.json) · [Local validation queue](Research-Queue/2026-12-11-435.json)

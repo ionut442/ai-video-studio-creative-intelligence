@@ -1,0 +1,79 @@
+{
+  "id": "RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS",
+  "recordType": "resource",
+  "title": "Use credited print archives to build an indexed round-trip proof",
+  "summary": "SVA RisoLAB’s residency and gallery expose useful artist-documented process examples; use them to plan a reversible sheet-to-timeline proof, not to obtain proof plates or copying rights.",
+  "categories": [
+    "motion design",
+    "workflow",
+    "printmaking"
+  ],
+  "dimensions": [
+    "artist research",
+    "frame provenance",
+    "scan indexing"
+  ],
+  "knowledge": {
+    "research": "Start with first-person process accounts in the residency and credited public gallery. For comparative workflow, separate project printed layout, extent of hand finishing, reassembly and documented source permissions. Never count cropped web thumbnails as complete plates.",
+    "proof": "For original work, issue a stable identity for each source pose, a sheet and cell locator, physical orientation, generic ink role, and target playback index. Store original frame-to-sheet table before scanning. Include orientation witnesses and proof of the first and last cell on each sheet. Keep blank crop space and removable non-display markers. Review a mismatched orientation, missing cell and same-held-pose scenario separately; authored repeats do not mean duplicate scans.",
+    "scope": "The lab’s public archive is a research source. Courses, residency and physical lab access are separate arrangements; do not assume approval, printing supplies, or a reuse license."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://risolab.sva.edu/artist-residency/",
+      "accessed": "2026-12-11",
+      "medium": "public educational residency archive",
+      "notes": "Artist credits and Whereabouts process evidence."
+    },
+    {
+      "id": "S2",
+      "url": "https://risolab.sva.edu/gallery/",
+      "accessed": "2026-12-11",
+      "medium": "official public gallery",
+      "notes": "Selected archive studies, separate from use of physical lab."
+    },
+    {
+      "id": "S3",
+      "url": "https://risolab.sva.edu/about/",
+      "accessed": "2026-12-11",
+      "medium": "official lab overview",
+      "notes": "Documents paid-access educational facilities; no purchase made."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The institution publishes credited print studies and resident process statements separately from its physical access programme.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Stable sheet/cell and timeline IDs make it easier to distinguish a hold, missed scan and inappropriate reordered correspondence.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-WHEREABOUTS-PRINT-SHEET-AS-ANIMATION-SOURCE",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION",
+    "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "As an original tabletop proof, chart eight unique pose IDs on two low-resolution sheets. Duplicate a held cue, invert one cell and omit another in a control set. Reconstruct only against explicit IDs, then verify orientation and named collisions, not a presumed sequential file name pattern.",
+  "limitations": [
+    "No artist works reused, and no live paid access or permission obtained.",
+    "Practical stock choice, color handling and reconstructed sequence still need local proof."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

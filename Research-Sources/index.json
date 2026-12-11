@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 66,
+  "total": 67,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2379,6 +2379,42 @@
         "https://guides.loc.gov/music-for-silent-film/scores",
         "https://www.loc.gov/apis/json-and-yaml/requests/endpoints/",
         "https://www.loc.gov/collections/silent-film-scores-and-arrangements/about-this-collection/rights-and-access/"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "sva-risolab-print-residency-archive",
+      "name": "SVA RisoLAB: print archive and residency accounts",
+      "url": "https://risolab.sva.edu/artist-residency/",
+      "groups": [
+        "craft",
+        "techniques"
+      ],
+      "disciplines": [
+        "Risograph animation",
+        "print-to-motion workflows",
+        "ink separation",
+        "process provenance"
+      ],
+      "contentCategories": "Resident project statements, credited gallery examples and public facility descriptions. Content spans print publishing and some animation.",
+      "searchAndFilters": "Browse residency entries by artist and project; check gallery for credit and distinguish print stills from clip references. No verified automated search needed.",
+      "productionCredits": "Residency pages identify which artists wrote or made the work; film crew and collaborators should be checked against individual project credits.",
+      "writtenEvidence": "Read artist accounts, gallery introduction and Lab overview.",
+      "visualEvidence": "Gallery images were indexed, not visually compared in this pass.",
+      "audiovisualEvidence": "No referenced film was played or heard.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Targeted site search did not establish an official public API."
+      },
+      "access": "Cited descriptions accessible as public text. Courses, tool access, workshops or residency resources have separate conditions and are not authorized for spending.",
+      "licensing": "Website copyright notice and artist credits are visible; no asset reuse permission verified. Link and write original analysis only.",
+      "researchValue": "Locate original artist explanations and distinguish physical registration/capture from digital sequencing and presentation.",
+      "limitations": "Public documentation does not prove frame-level details, exact plate tolerances, automatic rights, or physical kit availability.",
+      "evidenceUrls": [
+        "https://risolab.sva.edu/artist-residency/",
+        "https://risolab.sva.edu/gallery/",
+        "https://risolab.sva.edu/about/"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"
