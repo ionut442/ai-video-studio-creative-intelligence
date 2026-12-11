@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-447",
+  "queue": [
+    {
+      "id": "Q-20261211-447-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TRINH-REASSEMBLAGE-NARRATIVE-DISTANCE-AND-TRANSLATION",
+        "REF-THE-ARBOR-AUDIO-FIRST-PICTURE-SECOND"
+      ],
+      "reason": "Use authorized editions to verify one relevant source-role shift in each without publishing media, inferred timing or identity claims.",
+      "completionEvidence": "Edition, exact time if visible, and qualified visual/auditory notes."
+    },
+    {
+      "id": "Q-20261211-447-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ASSERT-SOURCE-OF-VOICE-AND-BODY-SEPARATELY"
+      ],
+      "reason": "Test four fully owned variants and the intentionally mislabeled controls with peers unfamiliar with the cut.",
+      "completionEvidence": "Role map, captions and disclosure examples, reviewer classification with remaining uncertainty."
+    }
+  ]
+}

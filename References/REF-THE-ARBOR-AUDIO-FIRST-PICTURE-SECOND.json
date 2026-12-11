@@ -1,0 +1,79 @@
+{
+  "id": "REF-THE-ARBOR-AUDIO-FIRST-PICTURE-SECOND",
+  "recordType": "reference",
+  "title": "The Arbor: preserve the prior audio edit as a separate version",
+  "summary": "Clio Barnard describes cutting recorded interviews into an audio screenplay before staging actors to it; picture edit changed story order without turning the acted images into recorded interview footage.",
+  "categories": [
+    "documentary",
+    "editing",
+    "performance",
+    "sound"
+  ],
+  "dimensions": [
+    "audio-first-editing",
+    "role-provenance",
+    "reconstruction"
+  ],
+  "knowledge": {
+    "work": "The Arbor (Clio Barnard, 2010)",
+    "practitioners": "Barnard credits Daniel Goddard for the initial audio editing collaboration, Nick Fenton for the later picture editing stage and Tim Barker for audio production and performance playback.",
+    "documentedChange": "The director says the audio-first structure was more circular, and the final picture edit more linear. She frames lip-synching as a means of making mediation noticeable.",
+    "transfer": "Keep the approved audio-based source map and later picture edit distinct. Scene spans, speakers, witness recordings and the picture representation each need independent traceable origins.",
+    "control": "A cut was not an original on-camera interview simply because its gestures and speech match."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bafta.org/stories/clio-barnard-interview/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview from BAFTA",
+      "notes": "Interviews were recorded without camera, two editorial stages differed structurally, and actors performed with earphone playback."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bfi.org.uk/film/7b0b0351-d2f3-5b2e-b8f7-e29558b45823/the-arbor",
+      "accessed": "2026-12-11",
+      "medium": "national film institute catalogue text",
+      "notes": "Identifies the film and distinguishes actual interviews from the lip-synched performing body."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Barnard describes a separate audio cut before staging picture and credits the respective editors.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "BFI identifies actors lip-synching recorded interviews rather than an original visible testimony recording.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Archive audio cut and later edit map separately so a picture revision cannot silently change what a source label means.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TRINH-REASSEMBLAGE-NARRATIVE-DISTANCE-AND-TRANSLATION",
+    "TEC-ASSERT-SOURCE-OF-VOICE-AND-BODY-SEPARATELY",
+    "REF-FLEE-MEMORY-VOICE-AND-ARCHIVE"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Use one fully consented original short spoken segment to draft an audio cut, then make an explicit staged or illustrative picture version. Keep speaker, recording permission, performer and label attached.",
+  "limitations": [
+    "No listening, frame-synchrony inspection, consent record or visual scene described from playback."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

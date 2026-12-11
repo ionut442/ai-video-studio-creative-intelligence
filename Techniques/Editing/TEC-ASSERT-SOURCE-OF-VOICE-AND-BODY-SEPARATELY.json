@@ -1,0 +1,80 @@
+{
+  "id": "TEC-ASSERT-SOURCE-OF-VOICE-AND-BODY-SEPARATELY",
+  "recordType": "technique",
+  "title": "Track original voice and visible performance as separate evidence fields",
+  "summary": "A synchronized voice may be an authentic recording matched to a staged body. A historically accurate shot may be paired to newly authored narration. Do not let link state or lip movement stand in for source attribution.",
+  "categories": [
+    "documentary",
+    "editing",
+    "production workflow"
+  ],
+  "dimensions": [
+    "testimony-provenance",
+    "representation-mode",
+    "caption-integrity"
+  ],
+  "knowledge": {
+    "recordPerSegment": [
+      "Audio source kind: original interview, session reading, translation, commentary, other, or unknown.",
+      "Picture source kind: synchronous original, separately photographed performer, staged illustration, archival footage, abstract graphic, other, or unknown.",
+      "Speaker of record, visible performer if any, translator if appropriate, rights and consent reference, source timespan, disclosure strategy and review decision."
+    ],
+    "workflow": [
+      "Start with a source-audio version and preserve its cut history. During picture editing, regenerate the interval map and flag every change to audio mode, performer or source.",
+      "Review the first encounter and each switch for what an uninformed viewer is likely to assume. Use unambiguous end credits, on-screen or editorial disclosure at the moment needed; keep author/subject identities accurate and audience-accessible.",
+      "Check sidecar transcript separately: use the actual speaker identification where appropriate and audio-specific cues; add contextual disclosure in the designed layer and available accessible alternatives rather than inventing the actor as a speaker.",
+      "A deliberate ambiguity about meaning is not permission to hide a consequential claim about whose testimony or material it is."
+    ],
+    "fixture": "Create four owned/original combinations: synchronous interview, real audio over authorized still, literal words read by performer, and distinct scripted narration. Swap two labels without changing sync, then have the reviewer identify the two forms and flag uncertainty."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.frieze.com/article/there-no-such-thing-documentary-interview-trinh-t-minh-ha",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interview",
+      "notes": "On preserving distance between voice and subject of film."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bafta.org/stories/clio-barnard-interview/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Separates original voice, staged lip-synch and the final structural edit."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The two accounts describe different relationships between authored image and recorded or narrator voice.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Lock neither picture identity nor source classification to the existence of synchronized media; record both origins independently.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-TRINH-REASSEMBLAGE-NARRATIVE-DISTANCE-AND-TRANSLATION",
+    "REF-THE-ARBOR-AUDIO-FIRST-PICTURE-SECOND",
+    "REF-DAHOMEY-OBSERVATION-AND-AUTHORED-OBJECT-VOICE",
+    "TEC-INTERVIEW-PAUSE-MEANING-CHECK"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Use role-local timeline markers and a separate source map exported with the edit. Preserve consent/rights references in the private project rather than publishing records of real contributors.",
+  "limitations": [
+    "Original technique and proposed QA, not an ethical compliance standard or completed audience test. No real voice, identity or participant material used."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

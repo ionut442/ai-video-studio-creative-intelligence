@@ -2693,3 +2693,9 @@
 - Added 1 candidate and improved 0. Library total: 777 unique records.
 - Decoded 384,000 original PCM samples; gain and power curves were compared with coherent, delayed and phase-shifted controls without claiming an audible review.
 - [Batch manifest](Manifests/2026-12-11-446.json) · [Local validation queue](Research-Queue/2026-12-11-446.json)
+
+## CI-20261211-447 · 2026-12-11 · Separate a documentary's spoken source from the visible performer
+
+- Added 3 candidates and improved 0. Library total: 780 unique records.
+- Compared two directors’ firsthand accounts and added a provenance and disclosure check tied to editorial and caption handoffs.
+- [Batch manifest](Manifests/2026-12-11-447.json) · [Local validation queue](Research-Queue/2026-12-11-447.json)
