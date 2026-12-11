@@ -2639,3 +2639,9 @@
 - Added 1 candidate and improved 1. Library total: 765 unique records.
 - Added label-boundary arithmetic controls and a fractional-timecode tripwire for proxy reconform; container and NLE round trips remain queued.
 - [Batch manifest](Manifests/2026-12-11-437.json) · [Local validation queue](Research-Queue/2026-12-11-437.json)
+
+## CI-20261211-438 · 2026-12-11 · Separate physical surface hatching from a screen-locked print layer
+
+- Added 2 candidates and improved 0. Library total: 767 unique records.
+- Added museum-backed production analysis and measured surface-versus-screen texture movement in a synthetic translation fixture.
+- [Batch manifest](Manifests/2026-12-11-438.json) · [Local validation queue](Research-Queue/2026-12-11-438.json)

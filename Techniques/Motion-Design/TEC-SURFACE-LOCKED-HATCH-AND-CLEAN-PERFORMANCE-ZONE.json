@@ -1,0 +1,103 @@
+{
+  "id": "TEC-SURFACE-LOCKED-HATCH-AND-CLEAN-PERFORMANCE-ZONE",
+  "recordType": "technique",
+  "title": "Choose where hatching lives before compositing an illustration-led scene",
+  "summary": "Bind material marks to surfaces; keep screen-locked marks only when a global print or editorial layer is intended. Protect faces and contact poses instead of flattening everything with one overlay.",
+  "categories": [
+    "motion-design",
+    "compositing",
+    "production-design"
+  ],
+  "dimensions": [
+    "surface-pattern",
+    "coordinate-ownership",
+    "performance-legibility"
+  ],
+  "knowledge": {
+    "setup": [
+      "Create a three-value monochrome blocking sketch before detailing texture. Reserve the clearest local contrast for face and active hand.",
+      "Give held prop and performer separate mattes. Attach drawn texture to their local coordinates or physical surface. Let a screen-fixed paper pass be a separately switchable treatment.",
+      "Inspect motion across the frame and the point where a hand meets a prop. Toggle texture to isolate slippage, aliasing and unnecessary contrast.",
+      "Render both a textured hero version and a texture-reduced mobile version without altering eye trace or action."
+    ],
+    "variants": [
+      "Surface hatching follows a wardrobe crease or prop orientation.",
+      "A purposely static print layer sits above the whole image and should read as paper, not material.",
+      "Open face and gesture windows use broad values and fewer marks; reduce density before raising contrast."
+    ],
+    "measuredFixture": {
+      "method": "Original integer coordinates. The tested prop sample is always two pixels right of object origin; use 12 increasing origins, compare phase modulo pattern period for a global and co-moving lookup. Count phase changes over 11 consecutive pairs per period.",
+      "results": [
+        {
+          "period": 4,
+          "frames": 12,
+          "screenLockedPhaseChanges": 8,
+          "objectLockedPhaseChanges": 0
+        },
+        {
+          "period": 6,
+          "frames": 12,
+          "screenLockedPhaseChanges": 9,
+          "objectLockedPhaseChanges": 0
+        },
+        {
+          "period": 9,
+          "frames": 12,
+          "screenLockedPhaseChanges": 10,
+          "objectLockedPhaseChanges": 0
+        }
+      ]
+    },
+    "failureModes": [
+      "Pattern crawls across moving prop when coordinates are wrong.",
+      "Contrast noise overwhelms contact or expression.",
+      "Compression turns thin marks into blotches; at final raster size simplify mark families rather than sharpening."
+    ],
+    "acceptance": "Blind-view A/B at delivery size: a viewer can identify contact and the active gesture unaided; texture behavior is intentional in frame stepping and at speed; no destructive sharpening hides a failure."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kviff.com/en/programme/film/33/15699-invention-for-destruction",
+      "accessed": "2026-12-11",
+      "medium": "official festival programme text",
+      "notes": "Physical hatching across elements is a production precedent, not a measured recipe."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "KVIFF describes physical stripe-making for scenic and costume surfaces.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "4px period: 8 global versus 0 surface-locked changes; 6px period: 9 global versus 0 surface-locked changes; 9px period: 10 global versus 0 surface-locked changes in an original translation-only lookup.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A texture-off control and alternate mobile density help isolate a legibility failure from a bad track.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-ZEMAN-INVENTION-ILLUSTRATION-SURFACE-GRAMMAR",
+    "REF-POOR-THINGS-FIXED-HORIZON-UNCANNY-SKY",
+    "PLB-INSERT-PRACTICAL-REFERENCE-AND-CONTACT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "In the existing compositor, animate a simple original textured matte in local coordinates; compare it to world/comp coordinates using the same motion and downscaled deliverable. Stage one controlled rotation separately before adding perspective.",
+  "limitations": [
+    "Integer translation fixture only; no NLE, codec, optical rig, tracking, reference playback or repeated human perception test."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-438",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-ZEMAN-INVENTION-ILLUSTRATION-SURFACE-GRAMMAR",
+      "type": "reference",
+      "path": "References/REF-ZEMAN-INVENTION-ILLUSTRATION-SURFACE-GRAMMAR.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SURFACE-LOCKED-HATCH-AND-CLEAN-PERFORMANCE-ZONE",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-SURFACE-LOCKED-HATCH-AND-CLEAN-PERFORMANCE-ZONE.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-438.json",
+  "schema": "Schemas/record.schema.json"
+}

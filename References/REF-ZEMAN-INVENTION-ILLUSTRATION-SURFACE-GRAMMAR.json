@@ -1,0 +1,97 @@
+{
+  "id": "REF-ZEMAN-INVENTION-ILLUSTRATION-SURFACE-GRAMMAR",
+  "recordType": "reference",
+  "title": "Karel Zeman: use the same illustration grammar across physical surfaces",
+  "summary": "Invention for Destruction takes engraved illustrations as an art-direction brief, not merely a finishing texture. A festival account describes applying striped hatching to both sets and wardrobe.",
+  "categories": [
+    "motion-design",
+    "production-design",
+    "cinematography"
+  ],
+  "dimensions": [
+    "surface-pattern",
+    "mixed-media",
+    "value-hierarchy"
+  ],
+  "knowledge": {
+    "work": "Invention for Destruction (Vynález zkázy, 1958)",
+    "credit": {
+      "director": "Karel Zeman",
+      "cinematography": "Jiří Tarantík",
+      "music": "Zdeněk Liška"
+    },
+    "transfer": "Share one set of rules for drawing form across wardrobe, foreground props and graphic scenery. Give each layer its own mark density; consistency is not uniformity.",
+    "compareWith": "Poor Things is documented separately as an arrangement of fixed scenic horizons, independently moving atmosphere and physical pieces. Different problem: scenic continuity versus surface identity.",
+    "versionNote": "Text from restoration and exhibition materials; a restored edition can differ from other copies. Record edition before collecting shot-level evidence."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://s3.eu-central-1.amazonaws.com/czechcentres.cz/new-york/downloads/invention-for-destruction_presskit-eng.pdf",
+      "accessed": "2026-12-11",
+      "medium": "museum restoration press kit text",
+      "notes": "PDF page index 1 lists credits, year and restored deliverables; page index 2 describes engraving-led art direction."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.kviff.com/en/programme/film/33/15699-invention-for-destruction",
+      "accessed": "2026-12-11",
+      "medium": "official festival programme text",
+      "notes": "Exhibition programme describes the grooved roller used for stripes on set and costume surfaces."
+    },
+    {
+      "id": "S3",
+      "url": "https://mande.net/btl/awards/poor-things-james-price-shona-heath-interview/",
+      "accessed": "2026-12-11",
+      "medium": "credited production designers interview text",
+      "notes": "Shona Heath distinguishes miniature and full-scale deck arrangements using LED content."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The museum press kit names the engraving influence and credits director, cinematographer and composer.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The KVIFF programme describes a physically applied striped treatment on scenery and costume.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Heath describes using LED screens around miniatures as well as around the full-scale ship deck.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use surface rhythm to unify layers when they should look drawn; stabilize a shared scenic horizon when layers instead need to feel built in one place.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SURFACE-LOCKED-HATCH-AND-CLEAN-PERFORMANCE-ZONE",
+    "REF-POOR-THINGS-FIXED-HORIZON-UNCANNY-SKY",
+    "REF-ONCE-WITHIN-A-TIME-MINIATURE-DEPTH"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Test a performer moving against a simple original backdrop and one near prop. Compare a shared mark grammar with a uniform final-frame overlay. Hold blocking and lighting constant.",
+  "limitations": [
+    "No timing, sound, angle-by-angle production method or reference lighting measurement established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-438",
+  "queue": [
+    {
+      "id": "Q-20261211-438-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-ZEMAN-INVENTION-ILLUSTRATION-SURFACE-GRAMMAR"
+      ],
+      "reason": "Check a lawful restored version for two close/wide examples and how pose or framing governs the marks.",
+      "completionEvidence": "Edition and shot locators; distinguish actual screen observations from reported practical techniques."
+    },
+    {
+      "id": "Q-20261211-438-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SURFACE-LOCKED-HATCH-AND-CLEAN-PERFORMANCE-ZONE"
+      ],
+      "reason": "Render original moving, rotating and contacting surfaces through full-size and mobile outputs.",
+      "completionEvidence": "Matched variants, edge/gesture readability and stepped versus real-time comparison."
+    }
+  ]
+}
