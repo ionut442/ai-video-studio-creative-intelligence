@@ -2735,3 +2735,9 @@
 - Added 0 candidates and improved 1. Library total: 788 unique records.
 - Preserved the paused visual observations and explicitly marked the player's mute setting and sound unverified.
 - [Batch manifest](Manifests/2026-12-11-453.json) · [Local validation queue](Research-Queue/2026-12-11-453.json)
+
+## CI-20261211-454 · 2026-12-11 · Separate a restoration scan source from its look comparisons
+
+- Added 1 candidate and improved 1. Library total: 789 unique records.
+- Added a primary restoration account and comparison of three qualified archival specimens, then extended the element control checklist.
+- [Batch manifest](Manifests/2026-12-11-454.json) · [Local validation queue](Research-Queue/2026-12-11-454.json)

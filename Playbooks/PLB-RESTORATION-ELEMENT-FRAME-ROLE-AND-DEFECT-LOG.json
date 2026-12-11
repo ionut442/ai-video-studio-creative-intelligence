@@ -29,7 +29,12 @@
         "gradeReferenceAsPicture": 0,
         "bytesMatch": true
       }
-    }
+    },
+    "viewingReferenceWorkflow": [
+      "Log print identity, facility and role, including whether the project actually used it to judge the grade or it was consulted afterward as a public comparator.",
+      "Match identifiable objects before arguing about retained wardrobe, face or painted-scene separation. Only compare where the shared framing is established; distinguish visible film-edge inclusion from a creative crop.",
+      "Track archival repairs, grade targets and display delivery in distinct columns. Do not copy the apparent colour of online reproductions as numeric targets."
+    ]
   },
   "sources": [
     {
@@ -66,6 +71,20 @@
       "accessed": "2026-12-11",
       "medium": "official FFmpeg codec documentation",
       "notes": "Original fixture employed lossless FFV1 picture encoding and raw RGB decoding."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.film-foundation.org/the-red-shoes-premiere",
+      "accessed": "2026-12-11",
+      "medium": "firsthand restoration account via partner institution",
+      "notes": "Gitt names distinct capture elements and reference comparisons."
+    },
+    {
+      "id": "S7",
+      "url": "https://filmcolors.org/galleries/the-red-shoes-1948/",
+      "accessed": "2026-12-11",
+      "medium": "curated archive comparison, three related specimens visually inspected",
+      "notes": "Shoemaker images 2861 through 2863 separately label before, after and another institution's print."
     }
   ],
   "observations": [
@@ -89,13 +108,28 @@
       "sourceIds": [
         "S5"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Red Shoes restoration credits negative scans as input and separate print examples for the look comparison.",
+      "sourceIds": [
+        "S6"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The related public shoemaker specimens are visibly differentiated by shelf/detail rendering and scan-border inclusion, reinforcing their separately labeled roles.",
+      "sourceIds": [
+        "S7"
+      ]
     }
   ],
   "relatedIds": [
     "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
     "RES-OTIO-IMAGE-SEQUENCE-CADENCE-VERSUS-MISSING-FRAME",
     "PLB-PROVENANCE-SURVIVES-THE-CUTDOWN",
-    "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT"
+    "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT",
+    "REF-THE-RED-SHOES-DYE-PRINT-REFERENCE-AND-RESTORED-DETAIL"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Make a harmless synthetic two-source example. Replace a visibly broken interval with a legitimate matched export and save a separate color reference; verify exact frame IDs and that source authorship survives cutdown.",
@@ -107,5 +141,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
   "updated": "2026-12-11",
-  "version": 2
+  "version": 3
 }

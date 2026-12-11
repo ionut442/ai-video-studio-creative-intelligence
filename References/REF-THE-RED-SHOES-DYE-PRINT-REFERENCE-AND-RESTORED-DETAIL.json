@@ -1,0 +1,118 @@
+{
+  "id": "REF-THE-RED-SHOES-DYE-PRINT-REFERENCE-AND-RESTORED-DETAIL",
+  "recordType": "reference",
+  "title": "The Red Shoes: don't confuse a print reference with the scan source",
+  "summary": "The 2009 restoration started from three-strip camera negatives but compared its colour and tonal rendering against other positive references. Three published views of a shoemaker tableau are useful for distinguishing restored visibility from changes among archival presentations.",
+  "categories": [
+    "colour",
+    "cinematography",
+    "restoration"
+  ],
+  "dimensions": [
+    "reference-print-versus-scan",
+    "version-provenance",
+    "local-visual-hierarchy"
+  ],
+  "knowledge": {
+    "work": "The Red Shoes (1948), Michael Powell and Emeric Pressburger",
+    "restoration": "UCLA Film & Television Archive and The Film Foundation with associated partners, 2009 version. Robert Gitt distinguishes starting negatives from visual references and provides historical context on separation defects.",
+    "inspection": [
+      {
+        "catalogue": "2861",
+        "role": "pre-restoration still credited by gallery to ITV",
+        "content": "Warm hanging cloth and shelves are comparatively dim, with isolated bright coloured specks in some midground areas."
+      },
+      {
+        "catalogue": "2862",
+        "role": "2009 restored still credited by gallery to The Film Foundation with ITV courtesy",
+        "content": "Shoes and trim across the shelves, jacket and drape are more individually legible in the displayed reproduction. The theatrical light pool and dark outer border remain separate."
+      },
+      {
+        "catalogue": "2863",
+        "role": "independent Finnish dye-transfer print shown by the gallery",
+        "content": "Image includes the visible physical/scan border, comparable stage arrangement and darker shelving than the restored specimen; it is not the reference print Gitt is known to have used."
+      }
+    ],
+    "invariant": "Performer's pose, stage arch, drape and red shoe accents identify the comparison. Use the matched composition to reason about relative clarity, not to recover original stock or source colour numbers.",
+    "implementationTransfer": "Scope raster and print/reference separately, compare some matched objects across monitor views and preserve a separate provenance note for the aesthetic target."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.film-foundation.org/the-red-shoes-premiere",
+      "accessed": "2026-12-11",
+      "medium": "restoration partner statement quoting archivist Robert Gitt",
+      "notes": "Starting negatives and visual comparisons described by the restoration team."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.film-foundation.org/hfpa-red-shoes",
+      "accessed": "2026-12-11",
+      "medium": "partner account with primary restoration detail",
+      "notes": "Describes separation shrinkage, chromatic fringe, dust and other defects in production elements."
+    },
+    {
+      "id": "S3",
+      "url": "https://filmcolors.org/galleries/the-red-shoes-1948/#/image/2861",
+      "accessed": "2026-12-11",
+      "medium": "colour archive pre-restoration specimen directly inspected",
+      "notes": "Shoemaker tableau; by courtesy of ITV Studios Global Entertainment."
+    },
+    {
+      "id": "S4",
+      "url": "https://filmcolors.org/galleries/the-red-shoes-1948/#/image/2862",
+      "accessed": "2026-12-11",
+      "medium": "colour archive 2009 restoration specimen directly inspected",
+      "notes": "Shoemaker tableau credited to The Film Foundation with ITV courtesy."
+    },
+    {
+      "id": "S5",
+      "url": "https://filmcolors.org/galleries/the-red-shoes-1948/#/image/2863",
+      "accessed": "2026-12-11",
+      "medium": "colour archive independent Finnish dye-print specimen directly inspected",
+      "notes": "National Audiovisual Archive of Finland source, with ITV courtesy; used here as a separate comparator."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The team scanned extant camera negatives and looked to a vintage Technicolor print and a newly made Eastman test print as reference comparators.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "The three public specimens share the shoemaker tableau; the restored reproduction shows more separated shelf detail and the Finnish sample contains the physical scan border.",
+      "sourceIds": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Label a different archive's photographed print as an external comparator, not as the restoration team's exact look reference.",
+      "sourceIds": [
+        "S1",
+        "S5"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+    "REF-BROCKA-RESTORATIONS-REFERENCE-PRINT-VERSUS-REPLACEMENT",
+    "REF-MAMBETY-RESTORATION-INTERNEGATIVE-INPUT-VERSUS-OUTPUT"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Apply the reasoning to original or authorized work: keep approved look reference, scan/replacement element and rendered review file as distinct roles, then compare visible details in matching regions and retain an untreated control.",
+  "limitations": [
+    "Three stills only. Screen rendering, photographic reproduction and film presentation are not calibrated together. No timings, reconstruction of dye transfer, pixel-sampling or archive rights assumed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

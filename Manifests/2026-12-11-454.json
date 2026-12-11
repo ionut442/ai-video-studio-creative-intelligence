@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-454",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-RED-SHOES-DYE-PRINT-REFERENCE-AND-RESTORED-DETAIL",
+      "type": "reference",
+      "path": "References/REF-THE-RED-SHOES-DYE-PRINT-REFERENCE-AND-RESTORED-DETAIL.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG",
+      "type": "playbook",
+      "path": "Playbooks/PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG"
+  ],
+  "queue": "Research-Queue/2026-12-11-454.json",
+  "schema": "Schemas/record.schema.json"
+}

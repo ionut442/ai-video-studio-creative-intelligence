@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-454",
+  "queue": [
+    {
+      "id": "Q-20261211-454-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-RED-SHOES-DYE-PRINT-REFERENCE-AND-RESTORED-DETAIL"
+      ],
+      "reason": "Verify additional image pairs and available version metadata; do not assume public specimen timecodes or color calibration.",
+      "completionEvidence": "Same-artifact references, edition and visible local detail only."
+    },
+    {
+      "id": "Q-20261211-454-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "PLB-RESTORATION-ELEMENT-FRAME-ROLE-AND-DEFECT-LOG"
+      ],
+      "reason": "Compare an approved and modified review of an original test plate with an independently labeled look target and a replacement shot.",
+      "completionEvidence": "Proof of source-role continuity, paired frame register and explicit monitoring notes."
+    }
+  ]
+}
