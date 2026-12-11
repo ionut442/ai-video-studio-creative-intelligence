@@ -1,0 +1,84 @@
+{
+  "id": "REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES",
+  "recordType": "reference",
+  "title": "Felice Varini: author the coherent viewpoint and the intervening fragments",
+  "summary": "Varini describes selecting a place where dispersed marks cohere, while treating the other viewing positions as part of the work rather than defective copies of the privileged one.",
+  "categories": [
+    "installation",
+    "spatial design",
+    "motion design"
+  ],
+  "dimensions": [
+    "calibrated perspective",
+    "off-axis abstraction",
+    "viewer route"
+  ],
+  "knowledge": {
+    "documentedPractice": "Varini says the project develops from a precise place in the site, preferably along a natural route such as a doorway or landing, but is not complete solely at that point. Centre Pompidou’s record of 360° rouge n° 2 describes a constant-height red band when a viewer pivots from the designated point. Xippas describes applying the premise to a stairwell and connecting its geometric forms to existing architectural features.",
+    "transfer": "Treat one coherence pose and the route into it as different creative states. Use controlled geometry to prove the former. Use designed rhythm, density or environmental discovery in the fragments for the latter; don't label them as fixed start/end-frame glitches if they are the experience."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://varini.org/a-propos-de-felice-varini/",
+      "accessed": "2026-12-11",
+      "medium": "artist’s bilingual statement",
+      "notes": "Vantage point, usual doorway/landing placement, and authorship of multiple perspectives."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c7Gy9ax",
+      "accessed": "2026-12-11",
+      "medium": "holding museum installation documentation",
+      "notes": "Detailed record for 360° rouge n° 2, only text used."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.xippas.com/exhibitions/felice-varini-rectangle-ellipse-disques/",
+      "accessed": "2026-12-11",
+      "medium": "commissioning gallery exhibition notes with artist statement",
+      "notes": "Stairwell geometry, passage and off-axis relationship; no direct image use."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Varini describes coherence from a selected vantage point and treats the spatial diversity beyond it as part of the work.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Centre Pompidou documents a continuous uniform-width strip resulting when a viewer turns from its defined position.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A camera placement that repeats the calibrated path can hold an aligned state; lateral displacement instead makes depth differences explicit.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES",
+    "TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an owned stage or 3D mockup, project a simple non-branded mark over several surfaces. Capture an approach and the read pose from measured views. Keep the off-axis pass as a separate graphic mode, not a crop defect, if it is useful and viewers know where to search.",
+  "limitations": [
+    "No installation visited or matched images viewed; quoted viewpoint claims are maker/museum documentation only.",
+    "No claims about practical projector calibration or motion paths within the artist's individual shows."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

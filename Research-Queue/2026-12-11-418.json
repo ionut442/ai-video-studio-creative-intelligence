@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-418",
+  "queue": [
+    {
+      "id": "Q-20261211-418-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES",
+        "REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES"
+      ],
+      "reason": "Inspect accessible published multi-view specimens if available; do not infer mechanics or angle values from text.",
+      "completionEvidence": "Verified available source, no restrictions bypassed, and identified ends/midpoint observations."
+    },
+    {
+      "id": "Q-20261211-418-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES"
+      ],
+      "reason": "Build or render a self-authored spatial type exercise with fixed/nearby views and native reader test.",
+      "completionEvidence": "Output geometry, pose exposures and viewer responses without licensed artwork."
+    }
+  ]
+}

@@ -2519,3 +2519,9 @@
 - Added 3 candidates and improved 0. Library total: 726 unique records.
 - Compared two maker-documented source transitions and reproduced three level/correlation controls using original sine inputs.
 - [Batch manifest](Manifests/2026-12-11-417.json) · [Local validation queue](Research-Queue/2026-12-11-417.json)
+
+## CI-20261211-418 · 2026-12-11 · Separate a spatial title's reading pose from its travel
+
+- Added 3 candidates and improved 0. Library total: 729 unique records.
+- Compared documented one- and two-axis spatial reading treatments and calculated alignment tolerance in fifteen original pinhole cases; source visuals remain unverified.
+- [Batch manifest](Manifests/2026-12-11-418.json) · [Local validation queue](Research-Queue/2026-12-11-418.json)

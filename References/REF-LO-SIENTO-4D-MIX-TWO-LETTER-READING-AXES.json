@@ -1,0 +1,61 @@
+{
+  "id": "REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES",
+  "recordType": "reference",
+  "title": "Lo Siento 4D Mix: use two authored readings for the same object",
+  "summary": "The Barcelona studio describes two letters sharing one volumetric paper sculpture, with one letter read from each pair of opposing sides.",
+  "categories": [
+    "typography",
+    "spatial design",
+    "motion design"
+  ],
+  "dimensions": [
+    "dual reading poses",
+    "physical typography",
+    "sculptural negative space"
+  ],
+  "knowledge": {
+    "documentedPractice": "The 4D Mix case describes a handmade cardboard sculpture constructed to carry two letter readings, rather than a flat mark shown in multiple perspectives. The two valid poses are designed into the object; intermediate states are not promised to read as either letter.",
+    "transfer": "Write which word or glyph is supposed to read at each endpoint when motion travels through a volume. Treat the turn as optional impression, not sustained identity information. Dual signatures can make a compelling reveal, but a body of text or a time-critical title needs a separate stable carrier."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://losiento.studio/work/4d-mix",
+      "accessed": "2026-12-11",
+      "medium": "makers’ own project page",
+      "notes": "Project rationale, site credits, material and two-letter/four-side description. Standalone gallery media not visually accessed."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Lo Siento describes turning pairs of letters into a single sculptural volume with different readings on opposing pairs of sides.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Two required reads should have separate silhouette checks; legibility at one camera angle does not validate the intervening move.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES",
+    "TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES",
+    "TEC-MATERIAL-MORPH-PROTECTS-ONE-ANCHOR"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original pair of geometric marks, block two orthogonal projected read poses and a midpoint. Expose both end silhouettes at the intended crop and duration; use original lettering and do not copy the work.",
+  "limitations": [
+    "No project photos, motion or physical installation personally observed in this pass.",
+    "No optimum turn rate, volume-construction algorithm or letter-pair constraints verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

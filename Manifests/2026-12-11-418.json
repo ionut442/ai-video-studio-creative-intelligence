@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-418",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES",
+      "type": "reference",
+      "path": "References/REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES.json",
+      "version": 1
+    },
+    {
+      "id": "REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES",
+      "type": "reference",
+      "path": "References/REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-418.json",
+  "schema": "Schemas/record.schema.json"
+}

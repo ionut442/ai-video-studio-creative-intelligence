@@ -1,0 +1,131 @@
+{
+  "id": "TEC-DESIGN-SPATIAL-LETTERING-BY-REQUIRED-READING-POSES",
+  "recordType": "technique",
+  "title": "Design spatial lettering by required reading poses, not by turntable smoothness",
+  "summary": "Build each required silhouette into the camera contract and test its tolerance to displacement; reserve unrelated viewpoints for visually intentional abstraction.",
+  "categories": [
+    "motion design",
+    "typography",
+    "cinematography"
+  ],
+  "dimensions": [
+    "perspective tolerance",
+    "parallax",
+    "read pose duration"
+  ],
+  "knowledge": {
+    "setup": "Choose one calibrated pose for anamorphic assembly over depth or two valid poses for a shared-letter object. Set the required overlay crop, projection type and hold period before modeling; define whether intermediate states should be readable or fragmentary. Add one recognizability check at the pose, one technical registration check around it and one fallback flat carrier for small or unavoidable arbitrary views.",
+    "geometry": "For parallel front-facing planes with features initially aligned, a lateral shift without camera re-aim gives projected relative landmark error f×|dx|×|1/z1−1/z2|. This measures a simplified local seam, not perceived reading width or a tolerance for different lenses.",
+    "measuredFixture": {
+      "model": "15 deterministic pinhole offset conditions, arbitrary scene units, focal length 640 output pixels, forward depth fixed, no distortion/yaw or occlusion. Zero error at calibration. Authoring gate is 4 px in this fixture only.",
+      "focalPixels": 640,
+      "distances": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "cameraOffsets": [
+        0,
+        0.02,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "tolerancePx": 4,
+      "gaps": [
+        [
+          0,
+          1.7067,
+          4.2667,
+          8.5333,
+          17.0667
+        ],
+        [
+          0,
+          1.6,
+          4,
+          8,
+          16
+        ],
+        [
+          0,
+          0.3048,
+          0.7619,
+          1.5238,
+          3.0476
+        ]
+      ],
+      "maxOffsets": [
+        0.04688,
+        0.05,
+        0.2625
+      ]
+    },
+    "workflow": "Keep a wide of the model with witness geometry, a locked read check, and one off-axis proof. Where replacing a physical install with editorial motion, make approach and hold deterministic. If a necessary title disappears during the move, don't enlarge the entire object before checking separate depth registration or split the visual spectacle from the words."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://losiento.studio/work/4d-mix",
+      "accessed": "2026-12-11",
+      "medium": "contributing studio’s written case",
+      "notes": "Two differentiated reading axes in one letterform sculpture."
+    },
+    {
+      "id": "S2",
+      "url": "https://varini.org/a-propos-de-felice-varini/",
+      "accessed": "2026-12-11",
+      "medium": "artist’s theory of practice",
+      "notes": "Coherence at one pose, separate expressive views around it."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c7Gy9ax",
+      "accessed": "2026-12-11",
+      "medium": "museum collection descriptions",
+      "notes": "Formal evidence on one viewed-alignment action."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Separate the reading pose, tolerance zone and expressive traversal when choosing position and hold length.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In an original two-plane pinhole fixture a 0.10-unit lateral offset separated aligned fragments by 8 px at depths 4 and 8, but about 1.52 px at depths 6 and 7. A four-pixel illustrative gate permitted offsets of 0.05 and 0.2625 units respectively.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-LO-SIENTO-4D-MIX-TWO-LETTER-READING-AXES",
+    "REF-FELICE-VARINI-READING-POINT-AND-OFF-AXIS-STATES",
+    "PLB-IDENTITY-CARRIER-APERTURE-VS-BADGE",
+    "TEC-SILHOUETTE-POSE-NEGATIVE-SPACE-FIRST"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In an original 3D scene, print seam residuals during camera blocking and compare at least three scales and two aspect ratios. Then collect unguided reads at fixed endpoints, at nearby offsets, and for the full travel. Confirm orthographic/perspective camera modes separately; do not compare numerical tolerances across different synthetic models.",
+  "limitations": [
+    "Numeric model is paraxial, fixed direction and two-plane only. Human letter recognition, blend, anti-aliasing, yaw effects and complex occlusion not tested.",
+    "Must be re-tested after actual font/object choice, camera/framing change and layout crop."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
