@@ -1,0 +1,77 @@
+{
+  "id": "REF-SWEETPEA-WINDOW-LINE-TEST-BEFORE-VOLUME-SHOOT",
+  "recordType": "reference",
+  "title": "Sweetpea: test window sightlines before committing to a volume",
+  "summary": "MARS Volume and the production describe previsualizing a physically large bus to check shots; wide, low window sightlines would have exposed the studio floor without adjustment.",
+  "categories": [
+    "cinematography",
+    "production",
+    "virtual production"
+  ],
+  "dimensions": [
+    "window coverage",
+    "camera travel",
+    "geometry feasibility"
+  ],
+  "knowledge": {
+    "documentedPractice": "MARS says the team imported a digital model of the practical bus for previsualization, checked shot feasibility and fit before booking the space, and used external scenery cues in the physical set. The cited first-person production account describes moving the camera relative to the vehicle for one transition. This is not just a screen-color approval: the largest opening and the lowest view bore the risk of revealing the stage.",
+    "transfer": "Block physical shell and every exposed aperture before environment polish. Make a matrix by coverage view, subject position and visible boundaries. Distinguish geometry, reflection, lighting and timing problems since extending a background in post does not replace missed performance cues or changing reflected geography."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://marsvolume.com/case-studies/sweetpea/",
+      "accessed": "2026-12-11",
+      "medium": "stage operator’s case with production testimony",
+      "notes": "Fit, sightline and controlled bus filming; do not duplicate the historical rig."
+    },
+    {
+      "id": "S2",
+      "url": "https://pro.sony/ue_US/insight/cinematography-tips/virtual-production-faq",
+      "accessed": "2026-12-11",
+      "medium": "camera maker’s official technical overview",
+      "notes": "Background, light and camera tracking roles."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/",
+      "accessed": "2026-12-11",
+      "medium": "stage producer's first-hand project write-up",
+      "notes": "Contrasting use of large-scale visible LED scenery plus lighting."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The stage operator says a bus model was used to assess creative and practical feasibility; production testimony identifies the floor showing through the windows as a constraint.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A test for one interior angle does not certify a transition or a lower, wider window view.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-LED-VOLUME-COLOUR-CHART-IS-NOT-A-REFLECTANCE-HOLDOUT",
+    "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE",
+    "TEC-WINDOW-REFLECTION-AS-CONTENT-LAYER"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original safe tabletop or synthetic mockup of a room window, test low and wide looks, a changed viewpoint, and reflection alignment. Emit only a coarse background if it is for lighting rather than a visible plate. Do not adapt the production's staging or lifting operations.",
+  "limitations": [
+    "Maker documentation rather than footage inspection or stage measurements.",
+    "No rigging, installation, electrical, motion-control or equipment purchase advice."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

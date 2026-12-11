@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-425",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "REF-SWEETPEA-WINDOW-LINE-TEST-BEFORE-VOLUME-SHOOT",
+      "type": "reference",
+      "path": "References/REF-SWEETPEA-WINDOW-LINE-TEST-BEFORE-VOLUME-SHOOT.json",
+      "version": 1
+    },
+    {
+      "id": "RES-LED-VOLUME-COLOUR-CHART-IS-NOT-A-REFLECTANCE-HOLDOUT",
+      "type": "resource",
+      "path": "Resources/RES-LED-VOLUME-COLOUR-CHART-IS-NOT-A-REFLECTANCE-HOLDOUT.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE",
+      "type": "playbook",
+      "path": "Playbooks/PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE"
+  ],
+  "queue": "Research-Queue/2026-12-11-425.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-425",
+  "queue": [
+    {
+      "id": "Q-20261211-425-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-SWEETPEA-WINDOW-LINE-TEST-BEFORE-VOLUME-SHOOT"
+      ],
+      "reason": "View authorized publicity or release excerpts to verify window boundaries and editorial framing when possible.",
+      "completionEvidence": "Version and directly observed points, no stage geometry guessed from final footage."
+    },
+    {
+      "id": "Q-20261211-425-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-LED-VOLUME-COLOUR-CHART-IS-NOT-A-REFLECTANCE-HOLDOUT",
+        "PLB-DISPLAY-IMAGE-REFLECTION-AND-PERFORMER-CUE"
+      ],
+      "reason": "Run a chart plus holdout capture against one authored display fixture with camera and output transform recorded.",
+      "completionEvidence": "Direct display/reflectance tests and qualified operator review."
+    }
+  ]
+}

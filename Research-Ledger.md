@@ -2561,3 +2561,9 @@
 - Added 2 candidates and improved 0. Library total: 743 unique records.
 - Added edition-specific sound research and registered the Library of Congress accompaniment guide, documenting metadata API evidence without claiming live collection access.
 - [Batch manifest](Manifests/2026-12-11-424.json) · [Local validation queue](Research-Queue/2026-12-11-424.json)
+
+## CI-20261211-425 · 2026-12-11 · Check the window envelope and reflected color separately on virtual sets
+
+- Added 2 candidates and improved 1. Library total: 745 unique records.
+- Verified two first-party production approaches and a primary imaging paper; added a five-bin toy calculation to explain a real-material holdout.
+- [Batch manifest](Manifests/2026-12-11-425.json) · [Local validation queue](Research-Queue/2026-12-11-425.json)

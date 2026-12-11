@@ -29,7 +29,8 @@
       }
     ],
     "countertest": "Create on-set cue but hold the image look static, then show a version with correct exterior but mismatched simulated reflected light. This makes failure source explicit to the creative team.",
-    "fallback": "Use printed or abstract cue card plus separate light in a prototype, or a separately authored layer in compositing. Do not assume sync or HDR/color compatibility from manufacturer's general feature list."
+    "fallback": "Use printed or abstract cue card plus separate light in a prototype, or a separately authored layer in compositing. Do not assume sync or HDR/color compatibility from manufacturer's general feature list.",
+    "twoColourProofs": "Record distinct measurements for (1) direct display pixels as photographed and (2) real subject, clothing or props illuminated by the display. Keep a holdout material or two not used for calibration. Two surfaces that encode identically under sparse-spectrum light cannot be separated by a shared grade alone. Confirm test results with the production camera and qualified stage team rather than generalizing from a schematic."
   },
   "sources": [
     {
@@ -59,6 +60,13 @@
       "accessed": "2026-12-10",
       "medium": "professional guild article with participant account",
       "notes": "Corroborates use of display-based scenic imagery for interactive lighting and in-camera exterior plates."
+    },
+    {
+      "id": "S5",
+      "url": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/cic/30/1/21#page=1",
+      "accessed": "2026-12-11",
+      "medium": "primary imaging-science paper",
+      "notes": "Separate display calibration and correction for colors of scene objects lit by the wall."
     }
   ],
   "observations": [
@@ -79,12 +87,21 @@
         "S1",
         "S3"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Display color reproduction and scene-object color rendering under the LED spectrum require separate validation because the latter depends on object reflectance.",
+      "sourceIds": [
+        "S5"
+      ]
     }
   ],
   "relatedIds": [
     "REF-OBLIVION-AND-FIRST-MAN-BACKGROUND-AS-SCENE-INPUT",
     "RES-CAMERA-SCREEN-FLICKER-ROW-AND-FRAME-QA",
-    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE"
+    "PLB-DIEGETIC-SCREEN-ACTOR-AND-AUDIENCE-CUE",
+    "REF-SWEETPEA-WINDOW-LINE-TEST-BEFORE-VOLUME-SHOOT",
+    "RES-LED-VOLUME-COLOUR-CHART-IS-NOT-A-REFLECTANCE-HOLDOUT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Make a safe original proof with static graphic layers and, optionally, non-flashing soft lighting from approved ordinary equipment. Track the direction of the same bright shape from source to reflection, and the separate arrival of a performer cue. Compare against a background replacement-only version.",
@@ -95,6 +112,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }
