@@ -34,7 +34,70 @@
       "Compare subject–background boundaries and important props in cut order; a prettier standalone still can break the sequence. Review matching outputs at identical format and viewing brightness where possible.",
       "Log the approved recipe by shot grouping and keep a clean fallback. Keep a fictional period look separate from readability fixes."
     ],
-    "portraitProof": "Use consenting subjects and owned locations; compare front, side and edge separation at a constant base tonal mapping. Judge eyes or intended expressive detail, silhouette and clothing in delivery context. Preserve intentional darkness while avoiding loss of required information."
+    "portraitProof": "Use consenting subjects and owned locations; compare front, side and edge separation at a constant base tonal mapping. Judge eyes or intended expressive detail, silhouette and clothing in delivery context. Preserve intentional darkness while avoiding loss of required information.",
+    "measuredFixture": {
+      "domain": "Linear unitless test RGB, not camera channels, optical filter response, skin tone or a scene waveform",
+      "swatches": {
+        "brick": [
+          0.6,
+          0.18,
+          0.1
+        ],
+        "mint": [
+          0.12,
+          0.315,
+          0.16
+        ],
+        "gray": [
+          0.2635,
+          0.2635,
+          0.2635
+        ],
+        "slate": [
+          0.12,
+          0.245,
+          0.44
+        ]
+      },
+      "weights": {
+        "neutral": [
+          0.2126,
+          0.7152,
+          0.0722
+        ],
+        "testRed": [
+          0.45,
+          0.48,
+          0.07
+        ],
+        "testBlue": [
+          0.07,
+          0.58,
+          0.35
+        ]
+      },
+      "values": {
+        "neutral": {
+          "brick": 0.263516,
+          "mint": 0.262352,
+          "gray": 0.2635,
+          "slate": 0.232504
+        },
+        "testRed": {
+          "brick": 0.3634,
+          "mint": 0.2164,
+          "gray": 0.2635,
+          "slate": 0.2024
+        },
+        "testBlue": {
+          "brick": 0.1814,
+          "mint": 0.2471,
+          "gray": 0.2635,
+          "slate": 0.3045
+        }
+      },
+      "warning": "Weights are stress tests, not presets. Identical encoded gray has no source hue remaining; a spatial mask or lighting/wardrobe change is a different intervention."
+    }
   },
   "sources": [
     {
@@ -78,6 +141,20 @@
       "accessed": "2026-12-10",
       "medium": "firsthand cinematographer interview",
       "notes": "Documented emphasis on volume, skin, texture and silhouette; no numeric exposure recipe."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.kodak.com/en/motion/blog-post/robert-eggers-the-lighthouse/",
+      "accessed": "2026-12-11",
+      "medium": "manufacturer interview with cinematographer",
+      "notes": "Comparison of monochrome negative and color-source approaches; not a source for the simulation."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.postmagazine.com/press-center/studios/2022/netflixs-passing-i-shot-in-color-and-delivered.aspx",
+      "accessed": "2026-12-11",
+      "medium": "firsthand finishing interview",
+      "notes": "Hue keys from retained color for monochrome finishing; not a source for the simulation."
     }
   ],
   "observations": [
@@ -104,6 +181,19 @@
       "sourceIds": [
         "S6"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "In an original linear RGB arithmetic fixture, a near-matched brick/mint pair had a neutral difference of 0.001164. A red-emphasized mix widened the difference to 0.147 and a blue-emphasized mix reversed its ordering with a signed brick-minus-mint difference of -0.0657. The equal-channel gray held at 0.2635 across all unit-sum mixtures.",
+      "sourceIds": []
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Decide between irreversible spectral capture and preserving color-coded material information under a monochrome preview by testing actual subject-boundary relationships, not by comparing mood stills alone.",
+      "sourceIds": [
+        "S7",
+        "S8"
+      ]
     }
   ],
   "relatedIds": [
@@ -112,7 +202,9 @@
     "TEC-SUBJECT-BACKGROUND-PALETTE-LADDER",
     "TEC-GRAIN-MASTER-ENCODE-PAIR",
     "REF-PARASITE-BW-RELEASE-REINTERPRETATION",
-    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME"
+    "REF-MAMI-WATA-SUBJECT-VOLUME-IN-MONOCHROME",
+    "REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME",
+    "REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Shoot an original scene where a prop nearly merges with wardrobe in grayscale. Compare reblocking/relighting and grading-only approaches using matched outputs.",
@@ -122,6 +214,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 3
+  "updated": "2026-12-11",
+  "version": 4
 }

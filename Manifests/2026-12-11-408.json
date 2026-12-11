@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-408",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME",
+      "type": "reference",
+      "path": "References/REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME.json",
+      "version": 1
+    },
+    {
+      "id": "REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW",
+      "type": "reference",
+      "path": "References/REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+      "type": "technique",
+      "path": "Techniques/Colour/TEC-MONOCHROME-SEPARATION-BEFORE-DESAT.json",
+      "version": 4,
+      "previousVersion": 3
+    }
+  ],
+  "improved": [
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+  ],
+  "queue": "Research-Queue/2026-12-11-408.json",
+  "schema": "Schemas/record.schema.json"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME",
+  "recordType": "reference",
+  "title": "The Lighthouse: commit to spectral response before the negative",
+  "summary": "Jarin Blaschke compared desaturated color paths with black-and-white negative, then used a custom optical filter to build a narrower tonal response at exposure.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "film capture"
+  ],
+  "dimensions": [
+    "spectral response",
+    "native monochrome",
+    "capture commitment"
+  ],
+  "knowledge": {
+    "documentedPractice": "Blaschke wanted period-era tonal response, not simply neutral grayscale. Tests compared desaturated digital and color negative paths with Kodak Eastman Double-X 5222. Production on Double-X used filtration to emulate an older short-wavelength-weighted response. That is a capture intervention; its influence depends on light spectrum, material reflectance, filter transmission and stock sensitivity together.",
+    "transfer": "Test the range of actual fabrics, paint, makeup, sky and practical lights in prep under representative illumination. If spectral response is locked at exposure, lighting and material decisions become part of the grade. A digital RGB approximation can study relative tonal relationships but is not a reconstruction of a film-plus-filter response."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.kodak.com/en/motion/blog-post/robert-eggers-the-lighthouse/",
+      "accessed": "2026-12-11",
+      "medium": "manufacturer interview with credited cinematographer",
+      "notes": "Prep comparison and custom filtration discussion; quotes from Jarin Blaschke."
+    },
+    {
+      "id": "S2",
+      "url": "https://staging.ascmag.com/articles/stormy-isle-the-lighthouse",
+      "accessed": "2026-12-11",
+      "medium": "American Society of Cinematographers account with Jarin Blaschke",
+      "notes": "Opening credit/gear and custom filtration sections; no imagery used as evidence."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Blaschke describes digital and color-film tests rendered without color alongside Double-X, and production filtration to evoke orthochromatic rendition.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "An RGB correction in post cannot recover independent hue directions that were never separately encoded on a monochrome negative.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW",
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+    "REF-MANK-MONOCHROME-CAPTURE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On original tests, hold framing and subject action, and record separate grey/colored swatches under daylight and the actual interior lighting. Compare the intended monochrome preview with an unfiltered baseline; note whichever important subject–background relationship flips. Verify exposure and focus separately.",
+  "limitations": [
+    "No camera/filter transmission curve, measured scene levels, or film playback used.",
+    "No recommendation to copy a film stock, obtain a custom filter, or infer exposure corrections from this case."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

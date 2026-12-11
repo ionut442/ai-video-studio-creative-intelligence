@@ -2459,3 +2459,9 @@
 - Added 3 candidates and improved 0. Library total: 710 unique records.
 - Contrasted picture-driven effects spotting with a retained guide melody, and tested frame marker reconciliation for rigid versus retimed actions.
 - [Batch manifest](Manifests/2026-12-11-407.json) · [Local validation queue](Research-Queue/2026-12-11-407.json)
+
+## CI-20261211-408 · 2026-12-11 · Choose what monochrome commits at capture versus in the grade
+
+- Added 2 candidates and improved 1. Library total: 712 unique records.
+- Added two cinematography references and augmented monochrome separation with an original linear-channel fixture; actual footage and look validation are queued.
+- [Batch manifest](Manifests/2026-12-11-408.json) · [Local validation queue](Research-Queue/2026-12-11-408.json)

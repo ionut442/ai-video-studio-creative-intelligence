@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-408",
+  "queue": [
+    {
+      "id": "Q-20261211-408-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME",
+        "REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW"
+      ],
+      "reason": "Compare authorized release frames for edge/detail relationships across such different approaches; do not infer settings from brightness.",
+      "completionEvidence": "Version, actual frame locators and scope readings only if measured."
+    },
+    {
+      "id": "Q-20261211-408-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT"
+      ],
+      "reason": "Test neutral and selective versions with owned fabrics under at least two real light spectra and revisit subject separation after actual encoding.",
+      "completionEvidence": "Record setup, rendered versions, channel/noise comparison and one contrast decision in cut order."
+    }
+  ]
+}

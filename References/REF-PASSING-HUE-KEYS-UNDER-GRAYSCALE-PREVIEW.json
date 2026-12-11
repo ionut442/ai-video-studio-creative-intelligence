@@ -1,0 +1,83 @@
+{
+  "id": "REF-PASSING-HUE-KEYS-UNDER-GRAYSCALE-PREVIEW",
+  "recordType": "reference",
+  "title": "Passing: preview grayscale but retain color as a grading control",
+  "summary": "Edu Grau worked from monochrome monitors while recording color; colorist Roman Hankewycz used isolated color-derived selections to control grayscale areas.",
+  "categories": [
+    "cinematography",
+    "colour",
+    "grading"
+  ],
+  "dimensions": [
+    "grayscale monitoring",
+    "source chroma",
+    "selective tonal control"
+  ],
+  "knowledge": {
+    "documentedPractice": "Grau describes monochrome monitoring, and adjustments where source color contrast did not carry over to final brightness contrast. Hankewycz describes using chroma differences in the source to isolate distinct parts of the frame during the final monochrome grade, along with regional exposure shaping. Passing's specific use of brightness and complexion serves its story about colorism and social perception; the transferable technique is retention of source separation, not a complexion prescription.",
+    "transfer": "Use source-colour tracking and keys before the monochrome output transform. Preserve the saturation-free look at review while retaining handles in the grade. If useful separation cannot be kept stable under movement, return to masks or better lighting rather than forcing noisy keys."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.motionpictures.org/2021/11/dp-edu-grau-on-using-light-shadow-to-play-with-skin-tone-in-passing/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand cinematographer Q&A",
+      "notes": "Grau on color capture, desaturated monitoring, luminance collisions and story intent."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.postmagazine.com/press-center/studios/2022/netflixs-passing-i-shot-in-color-and-delivered.aspx",
+      "accessed": "2026-12-11",
+      "medium": "firsthand statement from credited finishing colorist",
+      "notes": "Hankewycz records color keys, localized exposure and selective finishing in Resolve."
+    },
+    {
+      "id": "S3",
+      "url": "https://harborpicturecompany.com/entertainment/artists/colorists/roman-hankewycz/",
+      "accessed": "2026-12-11",
+      "medium": "credited colorist’s official company portfolio",
+      "notes": "Company profile and Passing credit context."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Grau says the production used a color camera while monitoring monochrome, and notes that hue differences alone can fail to separate objects by brightness.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Hankewycz says that recording color and selecting sets with bold colors made it possible to target specific areas of the grayscale grade using keys.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A color capture pathway can still be conceived and approved as exclusively black and white.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-LIGHTHOUSE-BAKED-SPECTRAL-MONOCHROME",
+    "TEC-MONOCHROME-SEPARATION-BEFORE-DESAT",
+    "REF-EL-CONDE-MONOCHROME-COMMITMENT-VERSUS-FALLBACK"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Photograph an original interior with a background prop and garment deliberately close in neutral grayscale, but different in source hue. Carry a preview-only monochrome look and compare a modest qualified correction to re-lighting. Test shadows, motion and boundary stability at delivery size.",
+  "limitations": [
+    "Claims are based on practitioner testimony, not sampled finishing frames.",
+    "No show LUT, node order, filter curves, or creative exposure values are known."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
