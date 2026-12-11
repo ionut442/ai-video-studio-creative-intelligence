@@ -2393,3 +2393,9 @@
 - Added 1 candidate and improved 0. Library total: 695 unique records.
 - Decoded 240 generated frames, comparing nearest repeated-spoke phase with a distinct marker, cadence and controlled blur.
 - [Batch manifest](Manifests/2026-12-11-396.json) · [Local validation queue](Research-Queue/2026-12-11-396.json)
+
+## CI-20261211-397 · 2026-12-11 · Separate a pastel animation’s attached marks, contours and depth passes
+
+- Added 2 candidates and improved 0. Library total: 697 unique records.
+- Added a primary SIGGRAPH reference with directly inspected figures and an original lower-complexity pass-based art direction technique.
+- [Batch manifest](Manifests/2026-12-11-397.json) · [Local validation queue](Research-Queue/2026-12-11-397.json)

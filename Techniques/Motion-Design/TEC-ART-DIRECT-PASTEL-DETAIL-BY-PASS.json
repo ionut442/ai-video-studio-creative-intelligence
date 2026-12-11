@@ -1,0 +1,77 @@
+{
+  "id": "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS",
+  "recordType": "technique",
+  "title": "Art-direct painterly detail by pass rather than applying one texture to everything",
+  "summary": "Give each pass an explicit coordinate system and permissible detail level. Keep narrative read and surface stability separate from the graphic style.",
+  "categories": [
+    "motion design",
+    "animation",
+    "compositing"
+  ],
+  "dimensions": [
+    "texture registration",
+    "attention hierarchy",
+    "surface continuity"
+  ],
+  "knowledge": {
+    "minimalStack": [
+      "Paper/field: low-frequency and broadly stable in frame.",
+      "World/environment: individual layers with depth motion and simplified edges.",
+      "Hero: clean pose and face or icon; attach interior marks to the corresponding layer or geometry.",
+      "Contour: optional edge stroke with stable seed and bounded breakup; separate from visual identity or facial readability.",
+      "Focal weighting: mix detailed and simpler versions rather than necessarily lowering their exposure."
+    ],
+    "test": [
+      "Build a rigid hero on an original transform, a separate backdrop, and a composition hold.",
+      "Compare one uniform texture overlay against independently registered marks and explicit scene-detail priority.",
+      "Check departure, fastest movement and final hold. For interior marks measure relative drift; for contours check broken-edge continuity, and for far fields compare stable texture scale across depth change."
+    ],
+    "failureMode": "Applying the same moving noise or sketch filter to all passes can make hero details detach or put more contrast in the background than the action."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf#page=2",
+      "accessed": "2026-12-11",
+      "medium": "Pixar-authored SIGGRAPH paper, p. 2 with directly viewed Figures 2 and 3",
+      "notes": "Environment methods and attached vs silhouette-dependent linework. Visible technical character edge pass is discontinuous on a dark field; gazebo comparison includes both neutral and colored forms."
+    },
+    {
+      "id": "S2",
+      "url": "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf#page=3",
+      "accessed": "2026-12-11",
+      "medium": "Pixar-authored SIGGRAPH paper, p. 3 with directly viewed Figure 4",
+      "notes": "Composite breakout grid includes paper/color plates, isolated strokes, separate backdrop, central prop and character layers, and final combined view."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The case describes separately treated surface marks, contour, depth scaling and compositing controls, not one global effect.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "This simpler four/five-layer template and QA are original approximations for art direction, not a reconstruction of Nuke or Houdini tools.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-TOY-STORY-5-STYLIZED-PASTEL-PASS-RESPONSIBILITIES",
+    "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE",
+    "TEC-PHYSICAL-TEXTURE-REGISTRATION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In the current motion tool use independent nested groups or 2D/3D layers, shared project working color, and plan where each mark is anchored. Start with one short hero motion; add procedural generation only if transform/parenting cannot deliver the desired stable result.",
+  "limitations": [
+    "Proposed exercise, not software instructions for Pixar’s custom proprietary tools. No playback, render or viewer test has been done here."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

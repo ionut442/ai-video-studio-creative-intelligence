@@ -1,0 +1,93 @@
+{
+  "id": "REF-TOY-STORY-5-STYLIZED-PASTEL-PASS-RESPONSIBILITIES",
+  "recordType": "reference",
+  "title": "Toy Story 5’s Playtime pastel look gives detail and edge passes distinct jobs",
+  "summary": "Pixar’s authors describe separate approaches for environment, props, faces and contour work, supported by a composite policy that can shift from definition to abstraction without rendering the entire look as one effect.",
+  "categories": [
+    "animation",
+    "compositing",
+    "motion design"
+  ],
+  "dimensions": [
+    "painterly styling",
+    "local detail priority",
+    "line attachment and outline"
+  ],
+  "knowledge": {
+    "paper": "Skeen et al., SIGGRAPH Talks 2026, DOI 10.1145/3799818.3812090",
+    "documentedLayers": [
+      "Paper and low-definition background",
+      "Lit, texture-derived environment marks and more-defined interacting props",
+      "Rig-attached interior lines and camera-/pose-dependent contours",
+      "Defined figures and compositor-controlled focal transition"
+    ],
+    "distinction": "Keeping lines attached to the character surface and recomputing outline from the silhouette solve different motion problems. Do not equate painterly appearance with a universal blur or outline filter.",
+    "transfer": "Use a separate paper plane, far forms, prop edges and a cast-readable character pass even in a simple 2D stack."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf#page=1",
+      "accessed": "2026-12-11",
+      "medium": "Pixar-authored SIGGRAPH paper, p. 1 with directly viewed Figure 1",
+      "notes": "Finished wide composition places colorful defined characters and a central gazebo against a diffuse surrounding background."
+    },
+    {
+      "id": "S2",
+      "url": "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf#page=2",
+      "accessed": "2026-12-11",
+      "medium": "Pixar-authored SIGGRAPH paper, p. 2 with directly viewed Figures 2 and 3",
+      "notes": "Environment methods and attached vs silhouette-dependent linework. Visible technical character edge pass is discontinuous on a dark field; gazebo comparison includes both neutral and colored forms."
+    },
+    {
+      "id": "S3",
+      "url": "https://research.pixar.com/docs/2026.SiggraphTalks.SDW.pdf#page=3",
+      "accessed": "2026-12-11",
+      "medium": "Pixar-authored SIGGRAPH paper, p. 3 with directly viewed Figure 4",
+      "notes": "Composite breakout grid includes paper/color plates, isolated strokes, separate backdrop, central prop and character layers, and final combined view."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The authors describe procedural environment work, separate character styling and a layered composite with changing local definition.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The paper explicitly distinguishes attached internal lines and per-frame contour breakup, with separate compositing controls for apparent depth and focus.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_visually_observed",
+      "claim": "Approved technical figures show distinguishable views: the finished centered scene, a mostly isolated fragmented contour against black, and a multi-pass picture grid.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS",
+    "REF-TOY-STORY-2-COLORSCRIPT-PASTEL-PANELS",
+    "TEC-TEXTURE-PASS-DOES-NOT-REWRITE-SILHOUETTE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Start with a published approach rather than its figures or code: separate layout, camera-independent character marks, camera-dependent contour and detail weighting. Build only those passes an original shot actually needs.",
+  "limitations": [
+    "PDF figures and authors’ methodology only; not film playback or republished frame assets. No inference about exact shot cadence, live use, GPU cost, or documentation license extending to the movie."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-397",
+  "queue": [
+    {
+      "id": "Q-20261211-397-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-TOY-STORY-5-STYLIZED-PASTEL-PASS-RESPONSIBILITIES"
+      ],
+      "reason": "Check permitted animation against figure-scoped documentation if available.",
+      "completionEvidence": "Named source version; observe contour, internal marks and background independently."
+    },
+    {
+      "id": "Q-20261211-397-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS"
+      ],
+      "reason": "Test local texture registration, contour stability and focal detail in original material.",
+      "completionEvidence": "Before/after 2D proof with direction change and explicit per-pass drift checks."
+    }
+  ]
+}

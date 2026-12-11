@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-397",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-TOY-STORY-5-STYLIZED-PASTEL-PASS-RESPONSIBILITIES",
+      "type": "reference",
+      "path": "References/REF-TOY-STORY-5-STYLIZED-PASTEL-PASS-RESPONSIBILITIES.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ART-DIRECT-PASTEL-DETAIL-BY-PASS.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-397.json",
+  "schema": "Schemas/record.schema.json"
+}
