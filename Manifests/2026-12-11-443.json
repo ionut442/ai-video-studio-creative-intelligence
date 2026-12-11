@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-443",
+  "updated": "2026-12-11",
+  "counts": {
+    "resource": 1
+  },
+  "records": [
+    {
+      "id": "RES-TITLE-REEL-VERSUS-RELEASE-EDITION-CREDIT-QA",
+      "type": "resource",
+      "path": "Resources/RES-TITLE-REEL-VERSUS-RELEASE-EDITION-CREDIT-QA.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-443.json",
+  "schema": "Schemas/record.schema.json"
+}

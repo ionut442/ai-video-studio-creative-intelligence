@@ -2669,3 +2669,9 @@
 - Added 2 candidates and improved 0. Library total: 773 unique records.
 - Added maker-documented cases from New Zealand and South Africa with distinct format-transfer tests; playback remains queued.
 - [Batch manifest](Manifests/2026-12-11-442.json) · [Local validation queue](Research-Queue/2026-12-11-442.json)
+
+## CI-20261211-443 · 2026-12-11 · Register a Korean title-design catalogue with artifact-level credit safeguards
+
+- Added 1 candidate and improved 0. Library total: 774 unique records.
+- Added one verified discovery source and a reusable gate that distinguishes released titles, episode montages and portfolio reels.
+- [Batch manifest](Manifests/2026-12-11-443.json) · [Local validation queue](Research-Queue/2026-12-11-443.json)

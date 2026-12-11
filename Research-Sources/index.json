@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "updated": "2026-12-11",
-  "total": 67,
+  "total": 68,
   "groups": {
     "curated": "Curated professional video",
     "techniques": "Technique and shot discovery",
@@ -2415,6 +2415,42 @@
         "https://risolab.sva.edu/artist-residency/",
         "https://risolab.sva.edu/gallery/",
         "https://risolab.sva.edu/about/"
+      ],
+      "verifiedOn": "2026-12-11",
+      "verification": "public_page_inspected"
+    },
+    {
+      "id": "undesigned-museum-seoul-title-and-montage-catalogue",
+      "name": "Undesigned Museum: Seoul titles, montage and production reels",
+      "url": "https://undznd.com/works",
+      "groups": [
+        "curated",
+        "craft"
+      ],
+      "disciplines": [
+        "Korean title sequences",
+        "broadcast and streaming graphics",
+        "montage",
+        "motion VFX provenance"
+      ],
+      "contentCategories": "Creator portfolio spans opening and ending titles, episode montages, styleframes, graphic-effects reels and selected earlier credited projects.",
+      "searchAndFilters": "Browse works and use title, role and qualifier together. Start with one project that has multiple deliverable entries; follow the chosen project page or authorized platform rather than treating the cover image as the final item.",
+      "productionCredits": "The catalog distinguishes studio-delivered work from some projects credited to other teams. Transcribe the artifact-level role and qualifier, then cross-check production credits before claiming series-wide authorship.",
+      "writtenEvidence": "Read About, Works and Showreel descriptions; inspected headings for Seoul Busters and The 8 Show, including episode-specific montages and differently labeled reels.",
+      "visualEvidence": "No thumbnail, styleframe, or published clip used for visual claims in this check.",
+      "audiovisualEvidence": "No reel or release edition played in this check.",
+      "officialApi": {
+        "status": "not_verified",
+        "notes": "Public search for a creator-documented integration did not establish an official API; manual citation and project-page review only."
+      },
+      "access": "About and catalogue descriptions were public. Individual clip embedding and release availability were not tested; named release editions may have separate access controls.",
+      "licensing": "Portfolio inclusion does not license assets. No reuse grant verified; link to creator and do not copy stills, footage, type or music.",
+      "researchValue": "Find creator-reported artifact labels before comparing motion language across an opening, episode insert and case-study reel for the same series.",
+      "limitations": "Treat credits as maker portfolio descriptions unless cross-checked. A collage excerpt, breakdown reel, showreel and released opening differ in scope and may differ in audio and timing.",
+      "evidenceUrls": [
+        "https://undznd.com/works",
+        "https://undznd.com/about",
+        "https://undznd.com/reel"
       ],
       "verifiedOn": "2026-12-11",
       "verification": "public_page_inspected"

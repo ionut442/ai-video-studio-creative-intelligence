@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-443",
+  "queue": [
+    {
+      "id": "Q-20261211-443-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "RES-TITLE-REEL-VERSUS-RELEASE-EDITION-CREDIT-QA"
+      ],
+      "reason": "Check artifact-specific locators for one title and compare any free, authorized portfolio and release presentations without reusing assets.",
+      "completionEvidence": "Exact URLs, media inspected, verified edition status or unknown, and project-level versus artifact-level credits."
+    }
+  ]
+}

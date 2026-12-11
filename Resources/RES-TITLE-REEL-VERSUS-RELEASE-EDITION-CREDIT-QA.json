@@ -1,0 +1,103 @@
+{
+  "id": "RES-TITLE-REEL-VERSUS-RELEASE-EDITION-CREDIT-QA",
+  "recordType": "resource",
+  "title": "Separate reel, episode montage and released title before comparing motion",
+  "summary": "Undesigned Museum’s catalogue names multiple output types under the same title. Record artifact identity and timing scope before borrowing a sequence description or credit.",
+  "categories": [
+    "motion-design",
+    "reference methodology",
+    "title-design"
+  ],
+  "dimensions": [
+    "edition-provenance",
+    "credit-scope",
+    "research-qc"
+  ],
+  "knowledge": {
+    "workedExamples": [
+      {
+        "series": "The 8 Show",
+        "distinctArtifacts": [
+          "opening collage reel",
+          "motion graphics VFX reel",
+          "episode 4 montage"
+        ],
+        "why": "The project family name is not a unique asset selector. Distinct excerpts cannot be used interchangeably to back full-sequence timing or editing claims."
+      },
+      {
+        "series": "Seoul Busters",
+        "distinctArtifacts": [
+          "opening sequence",
+          "episode 4 montage",
+          "episode 9 montage"
+        ],
+        "why": "A repeated graphic language can serve different narrative functions. Track which artifact actually supports each observation."
+      }
+    ],
+    "selector": [
+      "project title and original-language title where available",
+      "artifact type",
+      "episode or output placement",
+      "publisher and exact link",
+      "portfolio, released, alternately edited, or unconfirmed",
+      "credit scope",
+      "media inspected and smallest verified time extent"
+    ],
+    "qa": "Collect distinct locators for an original opening, episode insert and breakdown for one appropriately licensed source. Reject a mixed or ambiguous locator before taking measurements; never merge timing assertions from different sources."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://undznd.com/works",
+      "accessed": "2026-12-11",
+      "medium": "credited studio work directory text",
+      "notes": "Entries distinguish series, episode-level montage, opening and differently qualified reels."
+    },
+    {
+      "id": "S2",
+      "url": "https://undznd.com/about",
+      "accessed": "2026-12-11",
+      "medium": "first-party company overview text",
+      "notes": "Studio scope includes titles, end credits, narrative graphics and montage."
+    },
+    {
+      "id": "S3",
+      "url": "https://undznd.com/reel",
+      "accessed": "2026-12-11",
+      "medium": "first-party showreel listing text",
+      "notes": "The reel is separately labeled; listing does not establish its shot list or audio."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The studio lists different artifacts under a single series name, including The 8 Show and Seoul Busters.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Require a role-specific selector before planning any comparison; leave release status unverified if only the producer's presentation is known.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-SEVERANCE-TITLE-SYSTEM",
+    "REF-DESIGN-TALKS-PLUS-TITLE-VERSION"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Represent `artefactType` and `releaseStatus` separately in research notes. Cite the published owner of the source; retain an explicit unknown when actual cut or original audio is not established.",
+  "limitations": [
+    "No visual or audiovisual title comparison. No distribution or reproduction right is implied."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
