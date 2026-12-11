@@ -28,7 +28,8 @@
       "Reviewer repeats the key phrase with no missing words.",
       "A short dramatic accent remains audible without masking speech.",
       "Delivery measurements meet the selected receiver’s current specification."
-    ]
+    ],
+    "releaseTailControl": "Audit both a short speech gap and the first protected act after speech. If long release fills one window but hides the next act, try separate authored phrase boundaries or key and test the actual mixed delivery."
   },
   "sources": [
     {
@@ -74,7 +75,8 @@
   "relatedIds": [
     "REF-WHEN-THEY-SEE-US-DIALOGUE-TRANSLATION",
     "RES-EBU-SHORT-FORM-LOUDNESS-CHECK",
-    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS"
+    "TEC-MUSIC-CUE-ROLE-AND-ANCHORS",
+    "TEC-DUCK-WITH-PHRASE-KEY-NOT-JUST-SLOWER-RELEASE"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Create a short original narration and music demo with one speech pause and one necessary sound cue. Compare automated and manually shaped variants with matched monitoring; report listening and metric outcomes separately.",
@@ -84,6 +86,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

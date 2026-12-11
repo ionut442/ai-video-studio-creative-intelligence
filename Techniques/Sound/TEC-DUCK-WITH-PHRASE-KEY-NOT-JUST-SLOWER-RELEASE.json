@@ -1,0 +1,164 @@
+{
+  "id": "TEC-DUCK-WITH-PHRASE-KEY-NOT-JUST-SLOWER-RELEASE",
+  "recordType": "technique",
+  "title": "Use a separate phrase key when a release tail ducks the next edit",
+  "summary": "Holding gain through a short dialogue pause and returning before a music cue are separate requirements. Create an editorially controlled detector or gain envelope when slowing release solves one at the expense of the other.",
+  "categories": [
+    "sound",
+    "editing",
+    "mix QA"
+  ],
+  "dimensions": [
+    "sidechain",
+    "gain envelope",
+    "phrase grouping"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "FFmpeg 7.1.6 run three times, equal results. Original 98,304 sample mono bed and generated detector, 48 kHz PCM. Interleave them as stereo, then split to synchronized bed and key inside the graph; only the processed bed is output.",
+      "settings": "Bed: 1 kHz sine, amplitude 0.20. Key: 300 Hz sine, amplitude 0.65. Real-event proxy keys active 0.35–0.68 s and 0.84–1.20 s; original control key active 0.30–1.20 s. sidechaincompress threshold 0.1, ratio 4, knee 1, attack 20 ms, RMS detection. Compare 30 ms release with proxy, 250 ms release with proxy, 30 ms with control key. Gain per window is 10 log10(processed energy/dry energy).",
+      "measurements": {
+        "rates": {
+          "fast": {
+            "before": 0,
+            "firstOnset": -8.07,
+            "firstBody": -10.33,
+            "gapEarly": 0,
+            "gapLate": 0,
+            "secondOnset": -8.07,
+            "after": 0,
+            "late": 0
+          },
+          "slower": {
+            "before": 0,
+            "firstOnset": -8.33,
+            "firstBody": -11.6,
+            "gapEarly": -9.51,
+            "gapLate": -4.82,
+            "secondOnset": -9.16,
+            "after": -5.86,
+            "late": 0
+          },
+          "phraseKey": {
+            "before": 0,
+            "firstOnset": -10.33,
+            "firstBody": -10.33,
+            "gapEarly": -10.33,
+            "gapLate": -10.33,
+            "secondOnset": -10.33,
+            "after": 0,
+            "late": 0
+          }
+        },
+        "windows": [
+          [
+            "before",
+            0.27,
+            0.29
+          ],
+          [
+            "firstOnset",
+            0.35,
+            0.37
+          ],
+          [
+            "firstBody",
+            0.5,
+            0.52
+          ],
+          [
+            "gapEarly",
+            0.71,
+            0.73
+          ],
+          [
+            "gapLate",
+            0.8,
+            0.82
+          ],
+          [
+            "secondOnset",
+            0.84,
+            0.86
+          ],
+          [
+            "after",
+            1.3,
+            1.32
+          ],
+          [
+            "late",
+            1.7,
+            1.72
+          ]
+        ]
+      }
+    },
+    "workflow": [
+      "Mark the protected speech interval, the gap or breath that should not lift the bed, and the next music or sound accent that needs its original level.",
+      "Compare trigger-driven pass with longer release and an independent tightly shaped phrase ride or detector. Treat the key as control data, not a listenable stem.",
+      "Measure gain during decision windows and audition the real mix at matched level; preserving bed gain at a cue is not itself proof of audibility."
+    ],
+    "failureMode": "Setting one long release to avoid pumping can also hold down music after the last word."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.ffmpeg.org/ffmpeg-filters.html#sidechaincompress",
+      "accessed": "2026-12-11",
+      "medium": "official FFmpeg filter documentation",
+      "notes": "Defines compressing a main stream in response to a separate sidechain."
+    },
+    {
+      "id": "S2",
+      "url": "https://ffmpeg.org/doxygen/trunk/af__sidechaincompress_8c.html",
+      "accessed": "2026-12-11",
+      "medium": "FFmpeg option reference",
+      "notes": "Documents attack, release and RMS detection controls; version tested is 7.1.6."
+    },
+    {
+      "id": "S3",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html",
+      "accessed": "2026-12-11",
+      "medium": "Adobe Premiere vendor documentation",
+      "notes": "An alternative workflow generates ducking keyframes; the original fixture does not test Premiere."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Fast detector returned to 0 dB gain change inside the simulated phrase gap. Slow release showed −4.82 dB late in the gap and −5.86 dB in the selected post-phrase window.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The independent phrase key showed −10.33 dB in both gap windows and 0 dB in the post-phrase window, in the scoped synthetic settings.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Where automatically generated volume data is editable, an authored ride can be tested for the same boundaries; no vendor workflow equivalence is asserted.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+    "TEC-PLAN-ROUTINE-SOUND-SOURCE-AND-EXCEPTION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Extend the fixture with owned real speech and an accent. Route the control source only to the detector or implement explicitly authored gain. Protect final consonants and test what happens when the edit shifts the next cue; preview the trigger and emitted bed separately.",
+  "limitations": [
+    "Waves were measured but not auditioned. Synthetic attenuation values are not presets or speech intelligibility judgments, and no DAW or Premiere behavior was tested."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

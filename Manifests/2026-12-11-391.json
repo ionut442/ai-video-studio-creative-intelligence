@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-391",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-DUCK-WITH-PHRASE-KEY-NOT-JUST-SLOWER-RELEASE",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-DUCK-WITH-PHRASE-KEY-NOT-JUST-SLOWER-RELEASE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-VOICE-MUSIC-PHRASE-DUCK-CHECK"
+  ],
+  "queue": "Research-Queue/2026-12-11-391.json",
+  "schema": "Schemas/record.schema.json"
+}

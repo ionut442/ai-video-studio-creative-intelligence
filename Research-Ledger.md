@@ -2357,3 +2357,9 @@
 - Added 1 candidate and improved 1. Library total: 689 unique records.
 - Added a comparative reference with three directly viewed official assets, improved the capture playbook, and documented Pixelatl as a rights-limited discovery source.
 - [Batch manifest](Manifests/2026-12-11-390.json) · [Local validation queue](Research-Queue/2026-12-11-390.json)
+
+## CI-20261211-391 · 2026-12-11 · Measure when slower ducking release hides the next music cue
+
+- Added 1 candidate and improved 1. Library total: 690 unique records.
+- Three repeated synthetic FFmpeg runs quantified intra-phrase rebound and residual tail vs independent phrase-key timing. Updated the linked voice/music review.
+- [Batch manifest](Manifests/2026-12-11-391.json) · [Local validation queue](Research-Queue/2026-12-11-391.json)
