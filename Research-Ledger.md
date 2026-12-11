@@ -2615,3 +2615,9 @@
 - Added 3 candidates and improved 0. Library total: 762 unique records.
 - Added two cinematographer-documented shooting approaches and a simple near-size-matched projection fixture.
 - [Batch manifest](Manifests/2026-12-11-433.json) · [Local validation queue](Research-Queue/2026-12-11-433.json)
+
+## CI-20261211-434 · 2026-12-11 · Correct the attribution for the camera-movement comparison
+
+- Added 0 candidates and improved 1. Library total: 762 unique records.
+- Verified the BFI interview speaker and attributed the optical-versus-track comparison to filmmaker Bernard Rose.
+- [Batch manifest](Manifests/2026-12-11-434.json) · [Local validation queue](Research-Queue/2026-12-11-434.json)

@@ -14,8 +14,9 @@
     "information disclosure"
   ],
   "knowledge": {
-    "documentedPractice": "John Alcott describes use of zoom lenses for selected passages, in addition to genuine tracking work elsewhere. The ASC’s production record identifies a deliberate pullback in the closing river sequence and Ed DiGiulio’s lens work; it does not imply camera travel in every shot that widens. In a separate interview, cinematographer Anthony Dod Mantle comments on the emphatic use of zooms, contrasting it with track perspective. Treat the aesthetic comparison as practitioner interpretation, not as measured camera geometry on this source.",
-    "transfer": "To end on a tableau rather than a new physical viewpoint, design what enters the frame around the anchored subject. Write start and end compositional duties; if geometry or parallax is part of the meaning, use a genuinely translated view instead of deriving the whole move from a crop."
+    "documentedPractice": "John Alcott describes use of zoom lenses for selected passages, in addition to genuine tracking work elsewhere. The ASC’s production record identifies a deliberate pullback in the closing river sequence and Ed DiGiulio’s lens work; it does not imply camera travel in every shot that widens. In a separate interview, filmmaker Bernard Rose comments on the emphatic use of zooms, contrasting it with track perspective. Treat the aesthetic comparison as practitioner interpretation, not as measured camera geometry on this source.",
+    "transfer": "To end on a tableau rather than a new physical viewpoint, design what enters the frame around the anchored subject. Write start and end compositional duties; if geometry or parallax is part of the meaning, use a genuinely translated view instead of deriving the whole move from a crop.",
+    "attribution": "The ASC account is firsthand to Barry Lyndon; Bernard Rose's BFI interview discusses another filmmaker’s style and comparative zoom practice, and is interpretive here."
   },
   "sources": [
     {
@@ -65,5 +66,5 @@
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

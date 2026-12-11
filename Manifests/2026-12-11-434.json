@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-434",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW",
+      "type": "reference",
+      "path": "References/REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW"
+  ],
+  "queue": "Research-Queue/2026-12-11-434.json",
+  "schema": "Schemas/record.schema.json"
+}

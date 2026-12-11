@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-434",
+  "queue": [
+    {
+      "id": "Q-20261211-434-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BARRY-LYNDON-FORMALLY-MOTIVATED-FIELD-OF-VIEW"
+      ],
+      "reason": "Keep original source footage separate from the production account and Rose's comparative interview.",
+      "completionEvidence": "Exact release reference and independently verified shot behavior."
+    }
+  ]
+}
