@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-405",
+  "updated": "2026-12-11",
+  "counts": {},
+  "records": [
+    {
+      "id": "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER"
+  ],
+  "queue": "Research-Queue/2026-12-11-405.json",
+  "schema": "Schemas/record.schema.json"
+}

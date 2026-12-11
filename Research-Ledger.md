@@ -2441,3 +2441,9 @@
 - Added 3 candidates and improved 0. Library total: 704 unique records.
 - Added two Vucko project references rooted in four directly observed portfolio stills and an original role-allocation technique.
 - [Batch manifest](Manifests/2026-12-11-404.json) · [Local validation queue](Research-Queue/2026-12-11-404.json)
+
+## CI-20261211-405 · 2026-12-11 · Measure when an expressive title needs reflow, not just pinning
+
+- Added 0 candidates and improved 1. Library total: 704 unique records.
+- Tested 864 original mask/placement combinations, separating loss during travel, width failure while pinned, and near-invisible crop failure after a planned wrap.
+- [Batch manifest](Manifests/2026-12-11-405.json) · [Local validation queue](Research-Queue/2026-12-11-405.json)

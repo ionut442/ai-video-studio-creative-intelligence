@@ -19,7 +19,204 @@
       "Compare muted abbreviated playback and a static frame from the middle. Preserve a whole readable primary phrase even when optional display words split, turn or crop.",
       "If multiple roles compete, delay attribution or shift the signature to a supporting element rather than shrinking the primary copy."
     ],
-    "test": "Make 6–10-second original 16:9 and 9:16 blocks with uniform spoken text or silence. Ask viewers to restate the intended claim and describe the movement separately."
+    "test": "Make 6–10-second original 16:9 and 9:16 blocks with uniform spoken text or silence. Ask viewers to restate the intended claim and describe the movement separately.",
+    "originalGeometryFixture": {
+      "method": "Pillow 13, DejaVu Sans Bold 52 px, alpha threshold 128. Examine 36 frame-index poses n=24 through 59, no encoded timeline. 960×540 master, centered apertures 960, 540, and 304 px wide. Draw independently on large padded canvas so lost master ink is counted. Test one-line primary moving center x=200+6n (Y baseline 160), centered flat primary, centered known alternate wraps on each width, and width-measured reflow. Reflow checks each planned line against width minus 32 px and breaks at spaces if needed; baseline pitch 60 px. The two fixture phrases are MAKE IT CLEAR and MAKE THE NEXT STEP CLEAR. Candidate wraps MAKE IT / CLEAR and MAKE THE / NEXT STEP / CLEAR. The records store complete poses and worst fraction of source ink retained.",
+      "rows": [
+        {
+          "phrase": "short",
+          "width": 960,
+          "mode": "movingPrimary",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 960,
+          "mode": "pinnedWide",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 960,
+          "mode": "layoutPerFormat",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 960,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 540,
+          "mode": "movingPrimary",
+          "complete": 17,
+          "samples": 36,
+          "minRetained": 0.764
+        },
+        {
+          "phrase": "short",
+          "width": 540,
+          "mode": "pinnedWide",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 540,
+          "mode": "layoutPerFormat",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 540,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 304,
+          "mode": "movingPrimary",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.517
+        },
+        {
+          "phrase": "short",
+          "width": 304,
+          "mode": "pinnedWide",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.619
+        },
+        {
+          "phrase": "short",
+          "width": 304,
+          "mode": "layoutPerFormat",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "short",
+          "width": 304,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 960,
+          "mode": "movingPrimary",
+          "complete": 20,
+          "samples": 36,
+          "minRetained": 0.891
+        },
+        {
+          "phrase": "long",
+          "width": 960,
+          "mode": "pinnedWide",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 960,
+          "mode": "layoutPerFormat",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 960,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 540,
+          "mode": "movingPrimary",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.585
+        },
+        {
+          "phrase": "long",
+          "width": 540,
+          "mode": "pinnedWide",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.592
+        },
+        {
+          "phrase": "long",
+          "width": 540,
+          "mode": "layoutPerFormat",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 540,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        },
+        {
+          "phrase": "long",
+          "width": 304,
+          "mode": "movingPrimary",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.316
+        },
+        {
+          "phrase": "long",
+          "width": 304,
+          "mode": "pinnedWide",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.35
+        },
+        {
+          "phrase": "long",
+          "width": 304,
+          "mode": "layoutPerFormat",
+          "complete": 0,
+          "samples": 36,
+          "minRetained": 0.987
+        },
+        {
+          "phrase": "long",
+          "width": 304,
+          "mode": "measuredReflow",
+          "complete": 36,
+          "samples": 36,
+          "minRetained": 1
+        }
+      ]
+    }
   },
   "sources": [
     {
@@ -35,6 +232,20 @@
       "accessed": "2026-12-11",
       "medium": "motion studio case study",
       "notes": "Vucko describes a sweeping revolving behavior derived from circularity, then documented as modular practice."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/css-images/#the-object-fit",
+      "accessed": "2026-12-11",
+      "medium": "W3C CSS Images specification",
+      "notes": "Documents cover geometry for a comparable crop model; no browser rendering tested."
+    },
+    {
+      "id": "S4",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html",
+      "accessed": "2026-12-11",
+      "medium": "official Pillow documentation",
+      "notes": "Defines drawing anchor and font measure used by the original raster fixture."
     }
   ],
   "observations": [
@@ -50,21 +261,38 @@
       "classification": "proposed_interpretation",
       "claim": "Role separation and controlled versions are independent production exercises.",
       "sourceIds": []
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Square crop captured the shorter primary completely in only 17 of 36 moving poses versus all 36 pinned; the longer primary missed the full ink test in all 36 at square width even when pinned.",
+      "sourceIds": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At 304 px, an authored but unmeasured wrap kept at least 98.7% of the long phrase’s mask but no fully intact pose; width-measured reflow kept all. This was an ink threshold, not tested legibility or a claim that arbitrary line breaks are useful.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "REF-IBM-LETS-CREATE-TYPE-AS-INFORMATION-CARRIER",
     "REF-BACK-MARKET-MOTION-CIRCULARITY-AS-A-SIGNATURE",
-    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS",
+    "PLB-VERTICAL-CROP-REFRAME-RECUT"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use separate timeline groups for primary copy and expressive movement. Protect the text hold and define a simpler motion fallback without changing what the reader receives.",
   "limitations": [
-    "Proposed test, no rendered variants or user readback for this record."
+    "Proposed test, no rendered variants or user readback for this record.",
+    "Original raster fixture only. No viewer, encoded video, platform overlay, translation review or player behavior measured."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

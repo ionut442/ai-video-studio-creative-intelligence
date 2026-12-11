@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-405",
+  "queue": [
+    {
+      "id": "Q-20261211-405-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ASSIGN-THE-MOTION-VERB-TO-THE-RIGHT-LAYER"
+      ],
+      "reason": "Check actual production fonts, contrast, language and all distribution crops during the reading interval.",
+      "completionEvidence": "Rendered wide and vertical variants, ink/crop check, and native readback."
+    }
+  ]
+}
