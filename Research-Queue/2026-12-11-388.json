@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-388",
+  "queue": [
+    {
+      "id": "Q-20261211-388-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-VERIFY-EASE-USING-INTERIOR-TRAVEL-SAMPLES"
+      ],
+      "reason": "Compare original scalar animations on the supported editor and target renderer.",
+      "completionEvidence": "Authored samples, render readback, clamp policy and actual frame/contact comparison."
+    }
+  ]
+}

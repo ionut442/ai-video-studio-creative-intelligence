@@ -1,0 +1,275 @@
+{
+  "id": "TEC-VERIFY-EASE-USING-INTERIOR-TRAVEL-SAMPLES",
+  "recordType": "technique",
+  "title": "Port an ease by matching its interior travel samples",
+  "summary": "Equal endpoints and duration do not establish equal movement. When moving a timing curve between implementations, compare positions inside the stroke and retain overshoot only where the property supports it.",
+  "categories": [
+    "motion design",
+    "animation QA"
+  ],
+  "dimensions": [
+    "temporal interpolation",
+    "easing",
+    "timing portability"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "Original JavaScript, normalized control endpoints (0,0) and (1,1)",
+      "method": "Evaluate the cubic weighted sum with a zero start and one end for each coordinate. Use 50 bisection steps on parameter u to find x(u)=timeline progress, then evaluate y(u). Compare with the incorrect y(progress) shortcut at seven key positions and 1201 uniformly spaced progress values.",
+      "rows": [
+        {
+          "name": "css ease",
+          "control": [
+            0.25,
+            0.1,
+            0.25,
+            1
+          ],
+          "table": [
+            {
+              "t": 0,
+              "correct": 0,
+              "shortcut": 0
+            },
+            {
+              "t": 0.125,
+              "correct": 0.136888,
+              "shortcut": 0.07168
+            },
+            {
+              "t": 0.25,
+              "correct": 0.408511,
+              "shortcut": 0.198437
+            },
+            {
+              "t": 0.5,
+              "correct": 0.802403,
+              "shortcut": 0.5375
+            },
+            {
+              "t": 0.75,
+              "correct": 0.960459,
+              "shortcut": 0.857812
+            },
+            {
+              "t": 0.875,
+              "correct": 0.990969,
+              "shortcut": 0.961133
+            },
+            {
+              "t": 1,
+              "correct": 1,
+              "shortcut": 1
+            }
+          ],
+          "peak": 1,
+          "maxErr": 0.287379
+        },
+        {
+          "name": "neutral template",
+          "control": [
+            0.25,
+            0,
+            0.75,
+            1
+          ],
+          "table": [
+            {
+              "t": 0,
+              "correct": 0,
+              "shortcut": 0
+            },
+            {
+              "t": 0.125,
+              "correct": 0.058579,
+              "shortcut": 0.042969
+            },
+            {
+              "t": 0.25,
+              "correct": 0.182356,
+              "shortcut": 0.15625
+            },
+            {
+              "t": 0.5,
+              "correct": 0.5,
+              "shortcut": 0.5
+            },
+            {
+              "t": 0.75,
+              "correct": 0.817644,
+              "shortcut": 0.84375
+            },
+            {
+              "t": 0.875,
+              "correct": 0.941421,
+              "shortcut": 0.957031
+            },
+            {
+              "t": 1,
+              "correct": 1,
+              "shortcut": 1
+            }
+          ],
+          "peak": 1,
+          "maxErr": 0.026154
+        },
+        {
+          "name": "intentional overshoot",
+          "control": [
+            0.2,
+            0.6,
+            0.35,
+            1.35
+          ],
+          "table": [
+            {
+              "t": 0,
+              "correct": 0,
+              "shortcut": 0
+            },
+            {
+              "t": 0.125,
+              "correct": 0.387828,
+              "shortcut": 0.22959
+            },
+            {
+              "t": 0.25,
+              "correct": 0.709478,
+              "shortcut": 0.458594
+            },
+            {
+              "t": 0.5,
+              "correct": 1.031998,
+              "shortcut": 0.85625
+            },
+            {
+              "t": 0.75,
+              "correct": 1.086349,
+              "shortcut": 1.075781
+            },
+            {
+              "t": 0.875,
+              "correct": 1.056238,
+              "shortcut": 1.082129
+            },
+            {
+              "t": 1,
+              "correct": 1,
+              "shortcut": 1
+            }
+          ],
+          "peak": 1.089396,
+          "maxErr": 0.258645
+        },
+        {
+          "name": "identity controls on diagonal",
+          "control": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "table": [
+            {
+              "t": 0,
+              "correct": 0,
+              "shortcut": 0
+            },
+            {
+              "t": 0.125,
+              "correct": 0.125,
+              "shortcut": 0.042969
+            },
+            {
+              "t": 0.25,
+              "correct": 0.25,
+              "shortcut": 0.15625
+            },
+            {
+              "t": 0.5,
+              "correct": 0.5,
+              "shortcut": 0.5
+            },
+            {
+              "t": 0.75,
+              "correct": 0.75,
+              "shortcut": 0.84375
+            },
+            {
+              "t": 0.875,
+              "correct": 0.875,
+              "shortcut": 0.957031
+            },
+            {
+              "t": 1,
+              "correct": 1,
+              "shortcut": 1
+            }
+          ],
+          "peak": 1,
+          "maxErr": 0.096225
+        }
+      ]
+    },
+    "handoff": [
+      "Record values and time for each scalar segment, endpoint tangents or actual sampled values, and whether overshoot/clamping is intentional.",
+      "Capture fractional travel at 12.5%, 25%, midpoint, 75%, 87.5%, and any intentional contact or overshoot. For symmetrical moves do not rely on only the midpoint.",
+      "For a spatial curve, also compare the path or traveled arc instead of expecting temporal controls to reproduce geometric tangents."
+    ],
+    "failureMode": "Using the easing curve's internal parameter as time silently changes travel and contact alignment, including with curves that appear correct at halfway."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/css-easing-1/#cubic-bezier-easing-functions",
+      "accessed": "2026-12-11",
+      "medium": "W3C CSS Easing specification",
+      "notes": "Defines cubic output progress as the Y associated with the given X input, and includes the ease keyword control points."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+      "accessed": "2026-12-11",
+      "medium": "Adobe After Effects speed docs",
+      "notes": "Identifies speed and influence controls in the desktop Graph Editor; not equivalent to copying CSS points."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "CSS defines progress mapping by solving the curve's X coordinate before reading Y. Adobe documents a separate velocity/influence editing surface.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Original bisection fixture measured CSS ease at 0.802403 travel at 50% elapsed time versus 0.537500 when using timeline progress directly as the internal parameter. Across 1201 samples its maximum error was 0.287379, about 115 px on a 400 px move.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "The symmetric example agreed at 50% yet differed by up to 0.026154 across sampled travel, and the overshoot fixture reached approximately 1.089396 before ending at 1.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "RES-AE-INTERPOLATION-EQUAL-POSITION-QA",
+    "TEC-MOTION-PASS-THROUGH-OR-LAND"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "In a real After Effects or programmatic handoff, export or sample a single scalar position and compare normalized interior values and authored contact frames. Use a distinct test on boundary-clamped properties such as opacity. Keep path fidelity, bezier timing and final output sampling as separate checks.",
+  "limitations": [
+    "Original numeric test only. No After Effects/Browser curve parity, coordinate conversion formula, renderer overshoot behavior or playback result asserted."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

@@ -2339,3 +2339,9 @@
 - Added 2 candidates and improved 0. Library total: 686 unique records.
 - Added Safi Faye’s Fad’jal with three direct Cannes gallery observations and a version-aware oral-history attribution technique.
 - [Batch manifest](Manifests/2026-12-11-387.json) · [Local validation queue](Research-Queue/2026-12-11-387.json)
+
+## CI-20261211-388 · 2026-12-11 · Measure ease transfer errors between matching endpoints
+
+- Added 1 candidate and improved 0. Library total: 687 unique records.
+- Compared four original normalized curves at 1,201 sample times per curve; added an interior-movement handoff check without claiming editor parity.
+- [Batch manifest](Manifests/2026-12-11-388.json) · [Local validation queue](Research-Queue/2026-12-11-388.json)
