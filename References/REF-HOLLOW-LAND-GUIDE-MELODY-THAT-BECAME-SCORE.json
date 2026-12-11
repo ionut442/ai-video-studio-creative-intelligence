@@ -1,0 +1,60 @@
+{
+  "id": "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+  "recordType": "reference",
+  "title": "Hollow Land: preserve a guide melody without freezing a temp mix",
+  "summary": "The director’s original musical sketch proved worth keeping, but Normand Roger orchestrated the compositions for the finished short.",
+  "categories": [
+    "animation",
+    "sound",
+    "music editorial"
+  ],
+  "dimensions": [
+    "temp provenance",
+    "orchestration",
+    "music handoff"
+  ],
+  "knowledge": {
+    "documentedPractice": "In the producing institution's interview, Uri Kranot explains that his guide track went to sound designers Normand Roger and Pierre-Yves Drapeau. Roger proposed keeping the score idea; Kranot credits Roger with orchestration. The interview does not establish that the rough recording itself, all tempos, or exact cue entries survived.",
+    "transfer": "When a guide contains an original musical idea worth protecting, separate compositional authorship and motif approvals from arrangement, recording and mix. Approve an emotional cue function, not a guide-file clone."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blog.nfb.ca/blog/2014/01/06/uri-and-michelle-kranot-hollow-land/",
+      "accessed": "2026-12-11",
+      "medium": "NFB producing institution, interviews with both filmmakers",
+      "notes": "Paragraphs on guide track, Roger's orchestration and the film's structure; text, no clip played."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Uri Kranot describes sending a musical guide and retaining his compositions while Normand Roger orchestrated them.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A music handoff can protect motif, narrative function or cadence independently of the mix and specific instrumentation.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY",
+    "REF-WAY-WAY-BACK-TEMP-TO-SCORE"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original cue, share separate sketch audio, notation or motif map, desired dramatic landing, and flexible parameters. Compare two orchestrations against unscored and guide versions without assuming every edit needs a downbeat.",
+  "limitations": [
+    "Finished soundtrack was not inspected; no instrumentation or cue placement is claimed.",
+    "Recording ownership, replacement, cue mix, exact tempo and rights other than the stated creative roles were not established."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

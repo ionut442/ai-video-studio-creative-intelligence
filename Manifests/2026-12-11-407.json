@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-407",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-PERFECT-BLUE-DIFFERENT-PICTURE-GUIDES-FOR-VOICE-AND-EFFECTS",
+      "type": "reference",
+      "path": "References/REF-PERFECT-BLUE-DIFFERENT-PICTURE-GUIDES-FOR-VOICE-AND-EFFECTS.json",
+      "version": 1
+    },
+    {
+      "id": "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+      "type": "reference",
+      "path": "References/REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-407.json",
+  "schema": "Schemas/record.schema.json"
+}

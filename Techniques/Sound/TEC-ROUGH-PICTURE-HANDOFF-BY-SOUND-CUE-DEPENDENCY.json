@@ -1,0 +1,128 @@
+{
+  "id": "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY",
+  "recordType": "technique",
+  "title": "Handoff rough picture by what each sound cue depends on",
+  "summary": "Separate cue intent from picture readiness, giving sound teams stable anchors without making provisional timing appear final.",
+  "categories": [
+    "sound",
+    "animation",
+    "editorial workflow"
+  ],
+  "dimensions": [
+    "cue dependency",
+    "picture reconform",
+    "placeholder confidence"
+  ],
+  "knowledge": {
+    "procedure": "For each cue, record shot and action IDs, guide-picture version, source and destination timebase, an integer reference frame, cue owner, and lock status. Mark voice phrasing, physical contact, inferred offscreen response, atmosphere, and flexible musical intent separately. Record reusable textures before picture lock if useful, but do not hard-print their sync placement. After a recut, move rigid shot-relative cues with their shot; audition each event that was slipped, retimed, replaced or reframed. Never automatically reinterpret a musical transition as Foley.",
+    "measuredFixture": {
+      "purpose": "Test arithmetic of rigid shot remap, not audible synchronization.",
+      "fps": 24,
+      "baselineFrames": [
+        12,
+        45,
+        63,
+        81,
+        97,
+        129,
+        150,
+        165
+      ],
+      "revisedFrames": [
+        12,
+        45,
+        75,
+        96,
+        109,
+        135,
+        152,
+        171
+      ],
+      "shotOffsetsFrames": [
+        0,
+        12,
+        6
+      ],
+      "retimedCueIds": [
+        "s02-land",
+        "s03-drop"
+      ],
+      "unmappedErrorsFrames": [
+        0,
+        0,
+        -12,
+        -15,
+        -12,
+        -6,
+        -2,
+        -6
+      ],
+      "mappedErrorsFrames": [
+        0,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        4,
+        0
+      ],
+      "interpretation": "In a synthetic eight-cue list, rigid shot offsets fixed four additional cues, raising exact matches from 2/8 to 6/8. The two deliberately retimed cues still require a new action marker."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://konstone.s-kon.net/modules/pb/index.php?content_id=25&page=print",
+      "accessed": "2026-12-11",
+      "medium": "primary written production journal",
+      "notes": "Different incomplete picture requirements for voice and effects."
+    },
+    {
+      "id": "S2",
+      "url": "https://blog.nfb.ca/blog/2014/01/06/uri-and-michelle-kranot-hollow-land/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interviews with producing institution",
+      "notes": "Original musical guide retained at the composition level."
+    },
+    {
+      "id": "S3",
+      "url": "https://disneyanimation.com/process/post-production/",
+      "accessed": "2026-12-11",
+      "medium": "studio process notes",
+      "notes": "Distinguishes dialogue, effects/Foley and final sound mix; not evidence for a specific cue-sheet format."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Deliver separate voice, required action and musical-intent anchors or overlays; treat them as independent confidence channels.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "An original 24 fps integer-frame simulation found 2/8 exact with unmodified global markers and 6/8 after rigid shot remapping; max error fell from 15 to 4 frames, with two deliberately retimed actions remaining.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-PERFECT-BLUE-DIFFERENT-PICTURE-GUIDES-FOR-VOICE-AND-EFFECTS",
+    "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE",
+    "TEC-PRESERVE-FOLEY-SAMPLE-OFFSETS-INSIDE-PICTURE-BEAT"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Export a versioned cue CSV and a disposable burn-in guide. Use the same ID across cut versions; make provisional markers visibly distinct. Re-export a diff after replacing or retiming shots and review changed events against picture before final mixing. Test one shot insertion and two slips, plus a no-change control. Move 48 kHz samples only after source/destination rate and actual import/export are verified.",
+  "limitations": [
+    "Only arithmetic with explicitly authored integer-frame markers was run; no edit application, audio render, A/V latency or subjective sync was evaluated.",
+    "IDs and per-event markers do not replace sample-level checks for tightly timed sounds."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

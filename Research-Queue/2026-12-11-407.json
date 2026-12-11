@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-407",
+  "queue": [
+    {
+      "id": "Q-20261211-407-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-PERFECT-BLUE-DIFFERENT-PICTURE-GUIDES-FOR-VOICE-AND-EFFECTS",
+        "REF-HOLLOW-LAND-GUIDE-MELODY-THAT-BECAME-SCORE"
+      ],
+      "reason": "Inspect authorized versions for credits, intended sound roles and audible examples; no need to obtain private production guides.",
+      "completionEvidence": "Playback provenance, markers and written corroboration; no film uploads."
+    },
+    {
+      "id": "Q-20261211-407-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY"
+      ],
+      "reason": "Test with an original 24 fps asset and actual NLE cue export across a recut.",
+      "completionEvidence": "Cue-sheet diff, updated per-event markers and an audio/picture review."
+    }
+  ]
+}

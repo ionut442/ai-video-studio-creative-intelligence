@@ -2453,3 +2453,9 @@
 - Added 3 candidates and improved 0. Library total: 707 unique records.
 - Compared two director-documented Japanese animation approaches to repetition, and registered the director's public archive. Release viewing and original viewer tests are queued.
 - [Batch manifest](Manifests/2026-12-11-406.json) · [Local validation queue](Research-Queue/2026-12-11-406.json)
+
+## CI-20261211-407 · 2026-12-11 · Separate audio guide timing from final cue placement
+
+- Added 3 candidates and improved 0. Library total: 710 unique records.
+- Contrasted picture-driven effects spotting with a retained guide melody, and tested frame marker reconciliation for rigid versus retimed actions.
+- [Batch manifest](Manifests/2026-12-11-407.json) · [Local validation queue](Research-Queue/2026-12-11-407.json)

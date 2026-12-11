@@ -1,0 +1,67 @@
+{
+  "id": "REF-PERFECT-BLUE-DIFFERENT-PICTURE-GUIDES-FOR-VOICE-AND-EFFECTS",
+  "recordType": "reference",
+  "title": "Perfect Blue: a dialogue guide was not an effects guide",
+  "summary": "On unfinished picture, Satoshi Kon describes a second interim film that exposed action timing beyond what performers needed for voice recording.",
+  "categories": [
+    "animation",
+    "sound",
+    "post-production"
+  ],
+  "dimensions": [
+    "picture-lock risk",
+    "temporary animation",
+    "effects spotting"
+  ],
+  "knowledge": {
+    "documentedPractice": "Kon's production journal distinguishes the voice-recording guide, a more detailed guide for the effects/final sound process, and finished color photography. The later guide had to expose physical actions for sound placement, not merely allow words to be recorded. Completed shots gradually replaced the provisional ones. Japanese dabingu here names sound assembly/mixing; it is not narrowly language dubbing.",
+    "transfer": "An animatic that is adequate for sync dialogue may still be under-specified for footsteps, contact, offscreen events and transitions. Supply a rough proxy with explicit phase markers before polishing, or record palette rather than committing to sync."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://konstone.s-kon.net/modules/pb/index.php?content_id=25&page=print",
+      "accessed": "2026-12-11",
+      "medium": "director’s Japanese production journal",
+      "notes": "Perfect Blue journal part 20, opening paragraphs and provisional-film discussion, not a screening."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Kon describes making a separate interim effects guide demanding more action detail than the guide for recording voices.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "He describes sequential substitution with completed color photography when it became available.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Picture readiness is role-specific: an adequate voice proxy does not certify Foley or sound effects timing.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-ROUGH-PICTURE-HANDOFF-BY-SOUND-CUE-DEPENDENCY",
+    "REF-PAPRIKA-REPRISE-VERSUS-ASSOCIATIVE-JUMP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For a six-shot original animatic, deliver one version with vocal entrances and another exposing contact frames; assign colors for approved versus provisional timing. Ask an effects editor to spot both without hints and compare unresolved events.",
+  "limitations": [
+    "Production journal is not a traceable frame-by-frame record of the final film; no release audio heard.",
+    "The described emergency workflow is historical, not a recommended labor plan."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
