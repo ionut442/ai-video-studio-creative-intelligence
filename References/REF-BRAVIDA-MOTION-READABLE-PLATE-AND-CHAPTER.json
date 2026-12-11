@@ -1,0 +1,83 @@
+{
+  "id": "REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER",
+  "recordType": "reference",
+  "title": "Bravida reserves travel for the plate, not the reading state",
+  "summary": "The official motion guide distinguishes overlay contrast, chapter division and repeated text cards, giving each a different transition job.",
+  "categories": [
+    "motion design",
+    "typography",
+    "brand systems"
+  ],
+  "dimensions": [
+    "reading interval",
+    "chapter state",
+    "entry and exit asymmetry"
+  ],
+  "knowledge": {
+    "sourceEdition": "Full version 250131, motion section printed labels 102–104",
+    "overlay": "A localized backing responds to footage contrast and settles before the text appears.",
+    "chapter": "A full-field treatment puts emphasis on text, then returns directly to footage.",
+    "sequence": "The first card establishes the treatment; successors change the text while keeping the field.",
+    "transfer": "Design natural-language alternatives for maintain-versus-change: move the support then present text; hold the support then edit content; remove both for a genuine chapter boundary."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bravida.se/490245/contentassets/ef22aa785bc64afebc78eae748999a3e/bravida_brand_guidelines_full-version250131-l.pdf#page=101",
+      "accessed": "2026-12-11",
+      "medium": "published brand motion specification, printed label 102",
+      "notes": "Text plate settles before words fade in; separately specifies exit without translation."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bravida.se/490245/contentassets/ef22aa785bc64afebc78eae748999a3e/bravida_brand_guidelines_full-version250131-l.pdf#page=102",
+      "accessed": "2026-12-11",
+      "medium": "published brand motion specification, printed label 103",
+      "notes": "Documents the full-field chapter overlay and immediate return to footage."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bravida.se/490245/contentassets/ef22aa785bc64afebc78eae748999a3e/bravida_brand_guidelines_full-version250131-l.pdf#page=103",
+      "accessed": "2026-12-11",
+      "medium": "published brand motion specification, printed label 104",
+      "notes": "Sequence holds the field while following text states switch without repeated transitions."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The guide separates plate travel, stationary text appearance and a fade-only exit.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The guide distinguishes a chapter into footage from repeated text changes on an already-introduced field.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "This reallocates attention rather than just changing motion intensity: travel finds the region, a stable field supports reading, and a hard cut changes editorial mode.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-OPEN-UNIVERSITY-UTILITY-MOTION-VERSUS-EXPRESSION",
+    "TEC-MOVING-PLATE-TITLE-CONTRAST",
+    "TEC-TITLE-HOOK-AND-CREDIT-WINDOW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Make a brand-neutral demo using localized overlay, full field and successive cards. Hold the same copy and durations across test versions while varying delivery mode. Inspect the render in 16:9 and 9:16.",
+  "limitations": [
+    "Normative text and board descriptions are design documentation, not evidence that a produced clip used exact times or visual values. No playback or reader test performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

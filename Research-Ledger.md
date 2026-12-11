@@ -2297,3 +2297,9 @@
 - Added 1 candidate and improved 1. Library total: 675 unique records.
 - Measured 100 original pixel/progress cases, added an alpha crossfade technique and linked the existing color-versus-alpha QA playbook. Editor/export checks remain queued.
 - [Batch manifest](Manifests/2026-12-11-380.json) · [Local validation queue](Research-Queue/2026-12-11-380.json)
+
+## CI-20261211-381 · 2026-12-11 · Compare brand motion roles at the moment reading begins
+
+- Added 2 candidates and improved 1. Library total: 677 unique records.
+- Added two official motion-system references and revised contrast QA to test motion order with equal holds. Motion and reader behavior remain unverified.
+- [Batch manifest](Manifests/2026-12-11-381.json) · [Local validation queue](Research-Queue/2026-12-11-381.json)

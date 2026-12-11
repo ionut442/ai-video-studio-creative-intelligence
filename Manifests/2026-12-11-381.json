@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-381",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2
+  },
+  "records": [
+    {
+      "id": "REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER",
+      "type": "reference",
+      "path": "References/REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER.json",
+      "version": 1
+    },
+    {
+      "id": "REF-OPEN-UNIVERSITY-UTILITY-MOTION-VERSUS-EXPRESSION",
+      "type": "reference",
+      "path": "References/REF-OPEN-UNIVERSITY-UTILITY-MOTION-VERSUS-EXPRESSION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-MOVING-PLATE-TITLE-CONTRAST",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-MOVING-PLATE-TITLE-CONTRAST.json",
+      "version": 3,
+      "previousVersion": 2
+    }
+  ],
+  "improved": [
+    "TEC-MOVING-PLATE-TITLE-CONTRAST"
+  ],
+  "queue": "Research-Queue/2026-12-11-381.json",
+  "schema": "Schemas/record.schema.json"
+}

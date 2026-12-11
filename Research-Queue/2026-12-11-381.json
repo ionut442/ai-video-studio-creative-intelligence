@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-381",
+  "queue": [
+    {
+      "id": "Q-20261211-381-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER",
+        "REF-OPEN-UNIVERSITY-UTILITY-MOTION-VERSUS-EXPRESSION"
+      ],
+      "reason": "If authorized examples are available, verify the documented mode boundaries without inferring timings from board poses.",
+      "completionEvidence": "Identify the exact authorized example and annotate read-start, holding and transition states."
+    },
+    {
+      "id": "Q-20261211-381-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-MOVING-PLATE-TITLE-CONTRAST"
+      ],
+      "reason": "Compare concurrent title entrance with plate-first timing while preserving final hold.",
+      "completionEvidence": "Render and record correct first reads at fixed start offsets and final frame contrast."
+    }
+  ]
+}

@@ -47,7 +47,8 @@
           "ratioAt60Encoded": 5.74184
         }
       ]
-    }
+    },
+    "motionSequenceControl": "Compare early concurrent text movement with a backing layer that completes its movement before the first readable frame. Keep the final hold equivalent so contrast stabilization and amount of available reading time are not confounded."
   },
   "sources": [
     {
@@ -70,6 +71,13 @@
       "accessed": "2026-12-10",
       "medium": "W3C compositing standard",
       "notes": "Source-over model; fixture deliberately compares two different RGB compositing assumptions."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bravida.se/490245/contentassets/ef22aa785bc64afebc78eae748999a3e/bravida_brand_guidelines_full-version250131-l.pdf#page=101",
+      "accessed": "2026-12-11",
+      "medium": "published brand motion specification, printed label 102",
+      "notes": "One official example explicitly separates plate motion from text visibility."
     }
   ],
   "observations": [
@@ -92,13 +100,21 @@
         "S2",
         "S3"
       ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Bravida's guide explicitly specifies completing contrast-plate travel before introducing overlay text.",
+      "sourceIds": [
+        "S4"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-INFOGRAPHIC-SEMANTIC-BOUNDARY",
     "RES-AE-GLYPH-STROKE-ORDER",
     "TEC-CAPTION-SEMANTIC-GROUPING",
-    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ"
+    "REF-BUKHARA-BIENNIAL-PRINT-TEXTURE-MOTION-READ",
+    "REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use a contrast reference target for the intended output and record separately any contractual requirements. Check representative least-legible moments on the smallest intended output and again after encode; request an unprompted readback. For essential text that must be understood during an animated reveal, include that reveal instead of exempting it.",
@@ -109,6 +125,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 2
+  "updated": "2026-12-11",
+  "version": 3
 }

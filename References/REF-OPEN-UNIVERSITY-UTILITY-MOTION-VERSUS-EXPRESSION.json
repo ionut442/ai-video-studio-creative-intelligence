@@ -1,0 +1,66 @@
+{
+  "id": "REF-OPEN-UNIVERSITY-UTILITY-MOTION-VERSUS-EXPRESSION",
+  "recordType": "reference",
+  "title": "Open University distinguishes concentration from expressive motion",
+  "summary": "The design guide starts by asking whether content needs attention or sustained concentration; graphic scale and movement density then change with that job.",
+  "categories": [
+    "motion design",
+    "brand systems",
+    "learning"
+  ],
+  "dimensions": [
+    "attention demand",
+    "graphic scale",
+    "utility versus expression"
+  ],
+  "knowledge": {
+    "micro": "Single near shape for masks and transitions.",
+    "meso": "Shapes supporting information within a constrained grid; minimal animation for utility.",
+    "macro": "Smaller shapes moving more freely for narrative; the guide cautions against this in high-concentration spaces.",
+    "transfer": "Before assigning a brand gesture, label the content's immediate task: switch view, understand information or follow a story."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://brand.open.ac.uk/designer-brand-guidelines/bim-motion-principles.php",
+      "accessed": "2026-12-11",
+      "medium": "public brand motion guidelines",
+      "notes": "Describes conditional use of utility and expressive motion, framing scale lenses and protecting concentration."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The guide differentiates more restrained motion for learning contexts and more expressive behavior for attention-led narrative.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Its graphic scales distinguish a transition mask, a utility grid and more fluid narrative use.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "If a chapter contains a high-concentration instruction, preserve the utility state while using expressive motion only between instructions.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-BRAVIDA-MOTION-READABLE-PLATE-AND-CHAPTER",
+    "TEC-PRESERVE-ORIENTATION-THROUGH-SCREEN-TRANSITIONS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create a single family of original shapes and compare near mask, restrained grid and freely moving narrative layouts while preserving the same copy; test recall of the instruction before scoring visual character.",
+  "limitations": [
+    "Guide prose inspected; no playback, reimplementation of brand assets or learning-effect inference."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
