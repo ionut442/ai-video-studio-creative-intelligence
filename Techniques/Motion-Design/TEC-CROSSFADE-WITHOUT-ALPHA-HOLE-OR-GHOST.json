@@ -1,0 +1,367 @@
+{
+  "id": "TEC-CROSSFADE-WITHOUT-ALPHA-HOLE-OR-GHOST",
+  "recordType": "technique",
+  "title": "Test an opaque dissolve for an alpha hole and a graphic dissolve for a ghost",
+  "summary": "Two opposing opacity ramps do not generally implement a true crossfade. A single top-layer ramp works for an opaque incoming plate, but not when an incoming transparent graphic must replace an old one.",
+  "categories": [
+    "motion design",
+    "compositing"
+  ],
+  "dimensions": [
+    "alpha",
+    "layer order",
+    "transition QA"
+  ],
+  "knowledge": {
+    "fixture": {
+      "runtime": "Original JavaScript floating-point samples, not a render",
+      "positions": "25 progress values t=i/24 from 0 to 1, each at four synthetic premultiplied RGBA pixels",
+      "tests": "B at t over A at 1−t; B at t over unchanged A; component-wise (1−t)A+tB; then each midpoint over opaque green.",
+      "rows": [
+        {
+          "id": "opaque",
+          "mid": {
+            "op": [
+              0.25,
+              0,
+              0.5,
+              0.75
+            ],
+            "single": [
+              0.5,
+              0,
+              0.5,
+              1
+            ],
+            "mix": [
+              0.5,
+              0,
+              0.5,
+              1
+            ]
+          },
+          "alphaLimits": {
+            "op": [
+              0.75,
+              1
+            ],
+            "single": [
+              1,
+              1
+            ],
+            "mix": [
+              1,
+              1
+            ]
+          },
+          "endpoints": {
+            "single": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "mix": [
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "greenBackdropMid": {
+            "op": [
+              0.25,
+              0.25,
+              0.5,
+              1
+            ],
+            "single": [
+              0.5,
+              0,
+              0.5,
+              1
+            ],
+            "mix": [
+              0.5,
+              0,
+              0.5,
+              1
+            ]
+          }
+        },
+        {
+          "id": "outgoing-only edge",
+          "mid": {
+            "op": [
+              0.3,
+              0,
+              0,
+              0.3
+            ],
+            "single": [
+              0.6,
+              0,
+              0,
+              0.6
+            ],
+            "mix": [
+              0.3,
+              0,
+              0,
+              0.3
+            ]
+          },
+          "alphaLimits": {
+            "op": [
+              0,
+              0.6
+            ],
+            "single": [
+              0.6,
+              0.6
+            ],
+            "mix": [
+              0,
+              0.6
+            ]
+          },
+          "endpoints": {
+            "single": [
+              0.6,
+              0,
+              0,
+              0.6
+            ],
+            "mix": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "greenBackdropMid": {
+            "op": [
+              0.3,
+              0.7,
+              0,
+              1
+            ],
+            "single": [
+              0.6,
+              0.4,
+              0,
+              1
+            ],
+            "mix": [
+              0.3,
+              0.7,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "id": "incoming-only edge",
+          "mid": {
+            "op": [
+              0,
+              0,
+              0.3,
+              0.3
+            ],
+            "single": [
+              0,
+              0,
+              0.3,
+              0.3
+            ],
+            "mix": [
+              0,
+              0,
+              0.3,
+              0.3
+            ]
+          },
+          "alphaLimits": {
+            "op": [
+              0,
+              0.6
+            ],
+            "single": [
+              0,
+              0.6
+            ],
+            "mix": [
+              0,
+              0.6
+            ]
+          },
+          "endpoints": {
+            "single": [
+              0,
+              0,
+              0.6,
+              0.6
+            ],
+            "mix": [
+              0,
+              0,
+              0.6,
+              0.6
+            ]
+          },
+          "greenBackdropMid": {
+            "op": [
+              0,
+              0.7,
+              0.3,
+              1
+            ],
+            "single": [
+              0,
+              0.7,
+              0.3,
+              1
+            ],
+            "mix": [
+              0,
+              0.7,
+              0.3,
+              1
+            ]
+          }
+        },
+        {
+          "id": "overlap edges",
+          "mid": {
+            "op": [
+              0.21,
+              0,
+              0.3,
+              0.51
+            ],
+            "single": [
+              0.42,
+              0,
+              0.3,
+              0.72
+            ],
+            "mix": [
+              0.3,
+              0,
+              0.3,
+              0.6
+            ]
+          },
+          "alphaLimits": {
+            "op": [
+              0.51,
+              0.6
+            ],
+            "single": [
+              0.6,
+              0.84
+            ],
+            "mix": [
+              0.5999999999999999,
+              0.6
+            ]
+          },
+          "endpoints": {
+            "single": [
+              0.24,
+              0,
+              0.6,
+              0.84
+            ],
+            "mix": [
+              0,
+              0,
+              0.6,
+              0.6
+            ]
+          },
+          "greenBackdropMid": {
+            "op": [
+              0.21,
+              0.49,
+              0.3,
+              1
+            ],
+            "single": [
+              0.42,
+              0.28,
+              0.3,
+              1
+            ],
+            "mix": [
+              0.3,
+              0.4,
+              0.3,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "workflow": [
+      "For full-frame opaque plates, leave the lower outgoing plate opaque and fade the upper incoming plate in.",
+      "For transparent overlays with independent silhouettes, first blend the two premultiplied color-and-alpha pairs into one isolated layer, then composite that result over the background. Treat linear-light versus display-space mixing separately.",
+      "Check the first, midpoint and last frame on a flat contrasting background; include a pixel covered only by outgoing and a pixel covered by both, not just an opaque center."
+    ],
+    "acceptance": "No unplanned background visibility in fully opaque transitions; outgoing-only graphic pixels reach alpha zero when the destination pixel is transparent."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.w3.org/TR/compositing-1/#porterduffcompositingoperators_srcover",
+      "accessed": "2026-12-11",
+      "medium": "W3C compositing specification",
+      "notes": "Source-over equations used by the original numerical fixture; published examples independently illustrate the opaque and double-alpha outcomes."
+    },
+    {
+      "id": "S2",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/channel-effects.html",
+      "accessed": "2026-12-11",
+      "medium": "Adobe After Effects channel effects manual",
+      "notes": "Distinguishes opaque-top-layer opacity and the Blend effect's Crossfade mode for transparent artwork; not exercised locally."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "directly_measured",
+      "claim": "Original 25-sample arithmetic per fixture pixel found minimum alpha 0.75 for dual ramps on opaque plates, against 1 for the top-only ramp and premultiplied mix. The green background contributed 0.25 at the dual-ramp midpoint.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "At the final sample, the outgoing-only graphic pixel retained 0.60 alpha with top-only fade and zero with premultiplied mix. Over shared 0.60-alpha edges, the midpoint alpha was 0.51 for dual ramps, 0.72 for top-only and 0.60 for premultiplied mix, within floating-point precision.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Adobe separates the one-layer opacity shortcut from its Crossfade mode when the incoming artwork has transparent regions.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL",
+    "TEC-ALPHA-EDGE-BACKGROUND-SWAP"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For owned RGBA fixtures, compare four midpoint and endpoint pixels in exported alpha and in a composite. Check the actual editor or browser before adopting its operator. Do not copy the flat-green test background into the final isolated graphic.",
+  "limitations": [
+    "Numeric fixture only; editor, browser, color pipeline and encoded output were not run for this record. Values are normalized samples, not perceptual luminance."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

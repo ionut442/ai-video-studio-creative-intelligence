@@ -17,7 +17,8 @@
       "Dark, light and image backgrounds using a fixed working space/pipeline. Store original samples and a correctly rendered reference.",
       "A control with different intended encoding should be generated intentionally and clearly marked. Do not give a deliberately mismarked control to production as if valid."
     ],
-    "acceptance": "Identify whether the difference begins in file interpretation, blending space, working/display transform or mishandled edge. Correct upstream cause and check both preview and exported frames."
+    "acceptance": "Identify whether the difference begins in file interpretation, blending space, working/display transform or mishandled edge. Correct upstream cause and check both preview and exported frames.",
+    "transitionControl": "Before adjusting the alpha interpretation of an otherwise correct file, inspect subframe progress at the transition midpoint and output alpha at outgoing-only edge pixels. An extra source-over operation can cause a transparency defect even when both endpoint assets are interpreted correctly."
   },
   "sources": [
     {
@@ -33,6 +34,13 @@
       "accessed": "2026-12-10",
       "medium": "official Adobe After Effects documentation",
       "notes": "Describes embedded or assigned input profiles, conversion and Preserve RGB for numeric control data."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.w3.org/TR/compositing-1/#porterduffcompositingoperators_srcover",
+      "accessed": "2026-12-11",
+      "medium": "W3C compositing specification",
+      "notes": "Distinguishes unintended transition alpha from a file interpretation issue."
     }
   ],
   "observations": [
@@ -47,12 +55,20 @@
       "classification": "proposed_interpretation",
       "claim": "Comparing opaque and semitransparent regions can prevent the wrong setting from hiding a deeper mismatch.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Source-over weights the lower layer by remaining foreground coverage, so applying two opacity ramps does not simply linearly mix both images.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "RES-PNG-COLOR-SIGNALING-DECODER-PRECEDENCE",
     "TEC-ALPHA-EDGE-BACKGROUND-SWAP",
-    "RES-TRANSPARENT-MOTION-MASTER-VERSUS-PLAYBACK"
+    "RES-TRANSPARENT-MOTION-MASTER-VERSUS-PLAYBACK",
+    "TEC-CROSSFADE-WITHOUT-ALPHA-HOLE-OR-GHOST"
   ],
   "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
   "implementation": "Use a short original template, record chosen working and output settings, and compare the same pixel types after reimport and final export. Capture results on owned assets with no publishing dependency.",
@@ -62,6 +78,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

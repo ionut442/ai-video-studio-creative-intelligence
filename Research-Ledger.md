@@ -2291,3 +2291,9 @@
 - Added 2 candidates and improved 0. Library total: 674 unique records.
 - Added a documented film reference, original sound comparison exercise, and a role-specific sound credits discovery source. No listening verification claimed.
 - [Batch manifest](Manifests/2026-12-11-379.json) · [Local validation queue](Research-Queue/2026-12-11-379.json)
+
+## CI-20261211-380 · 2026-12-11 · Measure when an opacity dissolve leaks background or retains an old edge
+
+- Added 1 candidate and improved 1. Library total: 675 unique records.
+- Measured 100 original pixel/progress cases, added an alpha crossfade technique and linked the existing color-versus-alpha QA playbook. Editor/export checks remain queued.
+- [Batch manifest](Manifests/2026-12-11-380.json) · [Local validation queue](Research-Queue/2026-12-11-380.json)

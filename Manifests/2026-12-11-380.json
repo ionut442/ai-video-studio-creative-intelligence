@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-380",
+  "updated": "2026-12-11",
+  "counts": {
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "TEC-CROSSFADE-WITHOUT-ALPHA-HOLE-OR-GHOST",
+      "type": "technique",
+      "path": "Techniques/Motion-Design/TEC-CROSSFADE-WITHOUT-ALPHA-HOLE-OR-GHOST.json",
+      "version": 1
+    },
+    {
+      "id": "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL",
+      "type": "playbook",
+      "path": "Playbooks/PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL"
+  ],
+  "queue": "Research-Queue/2026-12-11-380.json",
+  "schema": "Schemas/record.schema.json"
+}

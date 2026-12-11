@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-380",
+  "queue": [
+    {
+      "id": "Q-20261211-380-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CROSSFADE-WITHOUT-ALPHA-HOLE-OR-GHOST",
+        "PLB-TRANSPARENT-GRAPHIC-COLOR-VERSUS-ALPHA-CONTROL"
+      ],
+      "reason": "Reproduce midpoint coverage and end ghost tests in the existing editor and exported RGBA asset.",
+      "completionEvidence": "Straight- and premultiplied-pipeline notes plus alpha and contrasting backdrop pixel readback."
+    }
+  ]
+}
