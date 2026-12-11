@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-428",
+  "queue": [
+    {
+      "id": "Q-20261211-428-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE",
+        "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW"
+      ],
+      "reason": "Check authorized scene versions for viewpoint shifts, naming sensory evidence separately.",
+      "completionEvidence": "Direct observations, proper viewing provenance and clear hypothetical microphone choices."
+    },
+    {
+      "id": "Q-20261211-428-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX"
+      ],
+      "reason": "Make a rights-owned capture/playback experiment, check mono and precise timing and ask uninstructed listeners where the sound originates.",
+      "completionEvidence": "Matched mixes, clean source and unprompted readback."
+    }
+  ]
+}

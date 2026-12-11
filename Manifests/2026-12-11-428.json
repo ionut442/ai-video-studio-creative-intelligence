@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-428",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE",
+      "type": "reference",
+      "path": "References/REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX.json",
+      "version": 1
+    },
+    {
+      "id": "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW",
+      "type": "reference",
+      "path": "References/REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW.json",
+      "version": 2,
+      "previousVersion": 1
+    }
+  ],
+  "improved": [
+    "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW"
+  ],
+  "queue": "Research-Queue/2026-12-11-428.json",
+  "schema": "Schemas/record.schema.json"
+}

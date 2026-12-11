@@ -2579,3 +2579,9 @@
 - Added 2 candidates and improved 1. Library total: 750 unique records.
 - Documented two maker workflows and added a 35-case edge calculation to existing registration research; no press settings or reference footage claimed.
 - [Batch manifest](Manifests/2026-12-11-427.json) · [Local validation queue](Research-Queue/2026-12-11-427.json)
+
+## CI-20261211-428 · 2026-12-11 · Preserve the difference between heard-through-a-device and shot-with-a-device
+
+- Added 2 candidates and improved 1. Library total: 752 unique records.
+- Added distinct camera-operator and audio perspectives, plus a synthetic bus-order measurement; no equipment response or reference soundtrack claimed.
+- [Batch manifest](Manifests/2026-12-11-428.json) · [Local validation queue](Research-Queue/2026-12-11-428.json)

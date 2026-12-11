@@ -17,7 +17,8 @@
   "knowledge": {
     "function": "The BFI interview distinguishes the camera’s role as a shared activity between daughter and father from what it later lets the father see about how she watches him.",
     "secondAccount": "Filmmaker quotes Wells on conveying separate points of view within an adult-Sophie frame; the interview discusses a television shot connecting DV and present action.",
-    "transfer": "Track who records, what the recording could realistically show, and who has access to it later. A source change can disclose who is looking before it changes the texture."
+    "transfer": "Track who records, what the recording could realistically show, and who has access to it later. A source change can disclose who is looking before it changes the texture.",
+    "operatorAgency": "In an additional firsthand interview, Wells explains choosing for actors to operate the Mini DV and distinguishes who records whom. Treat this as a visual agency decision, not verification of how the final camera perspective was mixed or which microphone tracks survived."
   },
   "sources": [
     {
@@ -33,6 +34,13 @@
       "medium": "indexed director interview text",
       "notes": "Wells discusses differentiating views and the adult Sophie frame; indexed discussion includes TV/DV device.",
       "accessed": "2026-12-10"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.lwlies.com/interviews/charlotte-wells-aftersun",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Mini DV section on actor-operated camera and which performer appears."
     }
   ],
   "observations": [
@@ -47,11 +55,20 @@
       "classification": "proposed_interpretation",
       "claim": "A different recording medium can mark an attributed view while remaining an incomplete record of the event.",
       "sourceIds": []
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Wells describes actors operating the camera and deliberately limiting the father's appearance in those fictional recordings.",
+      "sourceIds": [
+        "S3"
+      ]
     }
   ],
   "relatedIds": [
     "TEC-IN-STORY-RECORDING-SOURCE-VERSUS-MEMORY",
-    "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE"
+    "REF-ETERNAL-SUNSHINE-MEMORY-DECAY-CUE",
+    "REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE",
+    "TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX"
   ],
   "licensing": "Public references and original analysis only. Media rights remain with their holders.",
   "implementation": "Use the interview as a story-design prompt: create an original event, a partial recording of it by a character, and one later viewing. Keep clear which evidence is captured and what is merely inferred.",
@@ -61,6 +78,6 @@
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-10",
-  "updated": "2026-12-10",
-  "version": 1
+  "updated": "2026-12-11",
+  "version": 2
 }

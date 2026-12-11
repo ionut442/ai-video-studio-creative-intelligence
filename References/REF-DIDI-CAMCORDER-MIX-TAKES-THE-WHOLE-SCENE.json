@@ -1,0 +1,61 @@
+{
+  "id": "REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE",
+  "recordType": "reference",
+  "title": "Dìdi: build a whole plausible camcorder perspective, not a filter on a single skateboard",
+  "summary": "Andy Hay describes assembling production recordings, effects, voices and Foley as a scene heard through a period camcorder, then shaping their combined balance and character.",
+  "categories": [
+    "sound",
+    "editing",
+    "cinematography"
+  ],
+  "dimensions": [
+    "recorded point of audition",
+    "camcorder fiction",
+    "submix perspective"
+  ],
+  "knowledge": {
+    "documentedPractice": "Hay says the skateboarding footage's sound required balance among source recordings, effects, Foley, ADR and groups, with compression, distortion and EQ contributing to the feel of a small recorder from the period. He distinguishes that fictional recording's perspective from other sound worlds of the film. This concerns the captured skate-video scenes, not the computer-input sound studied in a separate record.",
+    "transfer": "Document the in-story operator, microphone position, plausible audible content and intended playback device separately. Keep clean world-side production sound and a captured-device bus distinct; predict bleed or overload for what the microphone could hear rather than assuming a global lo-fi filter gives a story perspective."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/sundance-2024-capturing-the-dynamic-sound-of-youth-for-didi-with-andy-hay/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand sound supervisor/re-recording mixer interview",
+      "notes": "Skateboarding section describes microphone perspective, mix sources and tonal decisions. No playback or proprietary sample use."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Hay describes building the surroundings and the skate sounds within the same intended camcorder perspective, using production and newly made sources.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "A sound coherent with the fictional capture can include reconstructed elements; its source-provenance label still matters in nonfiction.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX",
+    "REF-DIDI-PERIOD-INTERFACE-AS-CHARACTER-VOICE",
+    "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Create an owned desk or street-corner event with a device-side and world-side version. Monitor equivalent narration or dialogue intelligibility without processing the wider mix just because an edit enters recorded-world footage.",
+  "limitations": [
+    "No camcorder model, signal chain or physical response verified by playback here.",
+    "No filmmaker audio sources or proprietary device signatures reproduced."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

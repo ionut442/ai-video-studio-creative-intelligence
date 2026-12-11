@@ -1,0 +1,101 @@
+{
+  "id": "TEC-PROCESS-THE-DIEGETIC-RECORDER-AS-ITS-OWN-MIX",
+  "recordType": "technique",
+  "title": "Mix a fictional recorder as one perspective, with a clean parallel bus",
+  "summary": "A recorder's overload or compression may depend on how foreground and surrounding sounds combine, so isolate the scene within the device before simulating that behavior.",
+  "categories": [
+    "sound",
+    "editing",
+    "fiction"
+  ],
+  "dimensions": [
+    "nonlinear bus placement",
+    "device capture",
+    "reversible workflow"
+  ],
+  "knowledge": {
+    "method": "First decide the in-story operator, perspective and plausible audible sources. Build dry reality, source-capture and playback buses separately. For capture behavior that responds to combined input, feed the object, nearby speech and contributing ambience to the same device group; then apply source filtering or nonlinearity to the group. For a later speaker or headphones, keep playback coloration and room listening as another stage, not the same irreversible effect. Preserve a clean parallel version for cut and intelligibility checks.",
+    "control": "For linear processing the placement may be equivalent given identical paths, but thresholds/limiting/saturation and level-dependent dynamics are not. Compare grouping against processing components separately, and test loudness-matched output before calling either realistic.",
+    "measuredFixture": {
+      "purpose": "Simple original hard-clipping control only, not a model of camcorder electronics or hearing.",
+      "parameters": "4800 samples at 48 kHz. Foreground .68 sin(720 Hz)+.11 sin(1460 Hz). Ambience .25 sin(240 Hz)+.07 sin(3020 Hz). Signed ceiling ±.62. Compare clip(group) to sum(two clipped legs).",
+      "result": {
+        "drive": {
+          "rms": 0.520529,
+          "peak": 0.979707,
+          "samplesBeyondModelCeiling": 1520
+        },
+        "group": {
+          "rms": 0.455786,
+          "peak": 0.62,
+          "samplesBeyondModelCeiling": 0
+        },
+        "separateThenSum": {
+          "rms": 0.495991,
+          "peak": 0.857481,
+          "samplesBeyondModelCeiling": 1520
+        },
+        "residual": {
+          "rms": 0.070489,
+          "peak": 0.237481,
+          "samplesBeyondModelCeiling": 0
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.asoundeffect.com/sundance-2024-capturing-the-dynamic-sound-of-youth-for-didi-with-andy-hay/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand sound editing and mix testimony",
+      "notes": "Integrated camcorder sound world distinct from other scene perspectives."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.lwlies.com/interviews/charlotte-wells-aftersun",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview",
+      "notes": "Importance of the recording actor and camera point of view."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/postcard-from-edge-charlotte-wells-aftersun",
+      "accessed": "2026-12-11",
+      "medium": "BFI filmmaker interview and context",
+      "notes": "Recording as participant activity and later viewpoint."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Mock device capture as a parallel listening perspective with separately editable playback and dry room paths.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "An original 4800-sample nonlinear control yielded peak .62 for one clipped group versus .857481 for clipped stems summed later, with difference RMS .070489. This is a signal-path distinction, not an audible judgement.",
+      "sourceIds": []
+    }
+  ],
+  "relatedIds": [
+    "REF-DIDI-CAMCORDER-MIX-TAKES-THE-WHOLE-SCENE",
+    "REF-AFTERSUN-CAMCORDER-AS-POINT-OF-VIEW",
+    "TEC-POINT-OF-AUDITION"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use original neutral Foley and readable dialogue; run a matched-baseline and a single-capture-bus variant, then audition at equal perceived level in mono and on the intended output. Compare responses before adding surface-noise style. For nonfiction, label replacement/reconstruction rather than using treatment to simulate documentary provenance.",
+  "limitations": [
+    "No acoustic setup, clipping onset curve, dynamics, speaker reproduction or audience hearing empirically tested.",
+    "The arithmetic result does not recommend clipping, a threshold or hardware for production."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
