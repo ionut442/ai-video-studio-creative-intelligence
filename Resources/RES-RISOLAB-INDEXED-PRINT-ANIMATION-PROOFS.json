@@ -16,7 +16,129 @@
   "knowledge": {
     "research": "Start with first-person process accounts in the residency and credited public gallery. For comparative workflow, separate project printed layout, extent of hand finishing, reassembly and documented source permissions. Never count cropped web thumbnails as complete plates.",
     "proof": "For original work, issue a stable identity for each source pose, a sheet and cell locator, physical orientation, generic ink role, and target playback index. Store original frame-to-sheet table before scanning. Include orientation witnesses and proof of the first and last cell on each sheet. Keep blank crop space and removable non-display markers. Review a mismatched orientation, missing cell and same-held-pose scenario separately; authored repeats do not mean duplicate scans.",
-    "scope": "The lab’s public archive is a research source. Courses, residency and physical lab access are separate arrangements; do not assume approval, printing supplies, or a reuse license."
+    "scope": "The lab’s public archive is a research source. Courses, residency and physical lab access are separate arrangements; do not assume approval, printing supplies, or a reuse license.",
+    "measuredFixture": {
+      "domain": "Original digital manifest simulation only; no scanning, optical recognition, image rotation or source plates involved.",
+      "design": "16 unique authored pose IDs produce 18 target display positions through two repeated holds. Incoming synthetic rows omit pose 05, double pose 12, and say pose 09 is inverted. Compare sorted-position assignment to keyed validation; ambiguity is surfaced, never auto-guessed.",
+      "result": {
+        "poses": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "plan": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "incoming": [
+          {
+            "id": "p01",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p02",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p03",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p04",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p06",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p07",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p08",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p09",
+            "orientation": "180deg"
+          },
+          {
+            "id": "p10",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p11",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p12",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p12",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p13",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p14",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p15",
+            "orientation": "0deg"
+          },
+          {
+            "id": "p16",
+            "orientation": "0deg"
+          }
+        ],
+        "matchesNaive": 4,
+        "auditedResolved": 15,
+        "auditedMissing": [
+          "p05"
+        ],
+        "auditedAmbiguous": [
+          "p12",
+          "p12"
+        ],
+        "orientationFixes": 1,
+        "sourceScans": 16,
+        "destSlots": 18
+      }
+    }
   },
   "sources": [
     {
@@ -58,6 +180,11 @@
         "S1",
         "S2"
       ]
+    },
+    {
+      "classification": "directly_measured",
+      "claim": "Naive sorted-position assignment mapped 4 of 18 planned positions exactly. ID-aware simulation safely resolved 15 positions, flagged one missing position, raised ambiguity for two held positions sharing a duplicated source ID, and identified one orientation correction from authored metadata.",
+      "sourceIds": []
     }
   ],
   "relatedIds": [
@@ -69,11 +196,12 @@
   "implementation": "As an original tabletop proof, chart eight unique pose IDs on two low-resolution sheets. Duplicate a held cue, invert one cell and omit another in a control set. Reconstruct only against explicit IDs, then verify orientation and named collisions, not a presumed sequential file name pattern.",
   "limitations": [
     "No artist works reused, and no live paid access or permission obtained.",
-    "Practical stock choice, color handling and reconstructed sequence still need local proof."
+    "Practical stock choice, color handling and reconstructed sequence still need local proof.",
+    "This checks manifest logic; orientation labels are synthetic, not detected from raster marks. It does not establish correction of rotations, crop or actual scans."
   ],
   "researchStatus": "candidate",
   "validationStatus": "awaiting_local_validation",
   "created": "2026-12-11",
   "updated": "2026-12-11",
-  "version": 1
+  "version": 2
 }

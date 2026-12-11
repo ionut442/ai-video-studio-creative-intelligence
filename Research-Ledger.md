@@ -2627,3 +2627,9 @@
 - Added 2 candidates and improved 0. Library total: 764 unique records.
 - Documented a first-person sheet-based production and registered SVA RisoLAB as a public discovery source without reusing artwork or invoking paid access.
 - [Batch manifest](Manifests/2026-12-11-435.json) · [Local validation queue](Research-Queue/2026-12-11-435.json)
+
+## CI-20261211-436 · 2026-12-11 · Test that a missing print cell does not shift later animation poses
+
+- Added 0 candidates and improved 1. Library total: 764 unique records.
+- Validated a synthetic 18-slot reconstruction against missing, duplicate, held and inverted-source cases; physical capture and orientation detection remain queued.
+- [Batch manifest](Manifests/2026-12-11-436.json) · [Local validation queue](Research-Queue/2026-12-11-436.json)

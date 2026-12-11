@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-436",
+  "queue": [
+    {
+      "id": "Q-20261211-436-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "RES-RISOLAB-INDEXED-PRINT-ANIMATION-PROOFS"
+      ],
+      "reason": "Run physical scan order and orientation proof on an original small batch and compare source identification against the digital manifest control.",
+      "completionEvidence": "Actual removable witness marks, known raster orientation correction and an audit of held versus missing."
+    }
+  ]
+}
