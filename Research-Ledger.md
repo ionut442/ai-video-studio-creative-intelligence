@@ -2537,3 +2537,9 @@
 - Added 2 candidates and improved 1. Library total: 734 unique records.
 - Compared documented step printing with authored animation poses and verified four original lossless encode/decode controls, 80 frames total.
 - [Batch manifest](Manifests/2026-12-11-420.json) · [Local validation queue](Research-Queue/2026-12-11-420.json)
+
+## CI-20261211-421 · 2026-12-11 · Choose whether the people or the space repeats in conversation edits
+
+- Added 3 candidates and improved 0. Library total: 737 unique records.
+- Compared maker and archive accounts of two Iranian features, with a consent-based stationary exercise proposed; no source playback claimed.
+- [Batch manifest](Manifests/2026-12-11-421.json) · [Local validation queue](Research-Queue/2026-12-11-421.json)

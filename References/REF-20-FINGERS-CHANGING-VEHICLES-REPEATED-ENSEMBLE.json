@@ -1,0 +1,85 @@
+{
+  "id": "REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE",
+  "recordType": "reference",
+  "title": "20 Fingers: fix the performers and change the moving environment",
+  "summary": "Mania Akbari and Bijan Daneshmand recur across intimate vignettes while vehicles or movement outside the characters change the frame around their discussions.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "fiction"
+  ],
+  "dimensions": [
+    "recurring ensemble",
+    "moving backdrop",
+    "episodic continuity"
+  ],
+  "knowledge": {
+    "documentedPractice": "The archive credits Akbari and describes a recurring pair in seven vignettes without necessarily establishing that they play a single continuous couple. In a first-person interview, Akbari explains the contrast between rapid change around people and resistance to change in their inward patterns. Her hosted press material documents car, motorcycle and train settings as examples of motion around the discussions.",
+    "transfer": "Keep the recognizability of performers or relationship roles while changing enclosure, movement and occlusion. Establish whether the recurring pair is one fictional couple or different incarnations using explicit narrative cues if that distinction changes comprehension. Background action is a counterpoint, not gratuitous coverage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://asianfilmarchive.org/event-calendar/20-fingers-2004/",
+      "accessed": "2026-12-11",
+      "medium": "archive screening documentation",
+      "notes": "Title, director, recurring performers and vignettes."
+    },
+    {
+      "id": "S2",
+      "url": "https://brightlightsfilm.com/what-is-love-mania-akbari-talks-about-life-love-and-20-angosht-20-fingers/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker Q&A",
+      "notes": "Answer on the relationship between outside movement and interior habits."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.maniaakbari.com/_files/ugd/02727b_2712664f60554edea37ea5cdb7250d90.pdf",
+      "accessed": "2026-12-11",
+      "medium": "creator-hosted film dossier",
+      "notes": "Descriptions of recurring transport and backdrop types; no reused examples."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Akbari describes external movement as contrasting with persistent personal and social habits; screenings document the repeated performers and vignette form.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Film materials describe vehicle changes and motion outside a stationary discussion setting.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Preserve stable relational roles even when the edited geography changes, unless novel relationships are part of the concept.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER",
+    "TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION",
+    "REF-DRIVE-MY-CAR-MOVING-BACKGROUND"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "For an original small narrative, block the same consenting duo in two safe stationary arrangements with discontinuous background movement. Compare whether performance or the outer context appears to drive the scene. Do not mount equipment or shoot from a moving vehicle for this exercise.",
+  "limitations": [
+    "Written sources only; no source visuals, route, chronology, duration, or soundtrack inspected.",
+    "Do not assume the same actors inhabit one continuous set of characters across all vignettes."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

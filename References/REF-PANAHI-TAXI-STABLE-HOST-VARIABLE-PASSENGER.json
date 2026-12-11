@@ -1,0 +1,76 @@
+{
+  "id": "REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER",
+  "recordType": "reference",
+  "title": "Taxi: fix the host and conversation enclosure while guests change",
+  "summary": "Berlinale documents Panahi as both the recurring driver and conversation participant, with the film's successive riders changing what the space contains.",
+  "categories": [
+    "editing",
+    "fiction",
+    "cinematography"
+  ],
+  "dimensions": [
+    "fixed host",
+    "rotating participant",
+    "documentary-like fiction"
+  ],
+  "knowledge": {
+    "documentedPractice": "The festival describes Panahi playing the driver, a dashboard view, and diverse passengers. In reprinted participant testimony, Nasrin Sotoudeh describes being invited into a role and treating the performance as herself. A documentary-like camera position does not itself tell the viewer which material is constructed or confirm a general unscripted process.",
+    "transfer": "A recurring host or side of the frame can orient a work with variable participants. Introduce a new voice and spatial relation deliberately when the visual background stays familiar. Treat all real recording as consent-based and clarify dramatizations where provenance matters."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.berlinale.de/en/2015/programme/201511112.html",
+      "accessed": "2026-12-11",
+      "medium": "Berlinale official film guide and filmmaker statement",
+      "notes": "Role of camera enclosure and successive riders."
+    },
+    {
+      "id": "S2",
+      "url": "https://www2.newwavefilms.co.uk/assets/1112/Taxi_Tehran_pressbook_with_cert.pdf#page=8",
+      "accessed": "2026-12-11",
+      "medium": "official distributor press kit reprinting participant Q&A",
+      "notes": "Interviewer asks Nasrin Sotoudeh about playing a role and participant describes the invitation to appear."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Panahi plays the recurring taxi driver and the setup brings in a succession of interview/conversation partners.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "A named participant describes accepting a role with room to perform as herself.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "inferred",
+      "claim": "Stable viewpoint is an orientation tool, not proof of unrehearsed documentary status.",
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE",
+    "TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION",
+    "REF-DRIVE-MY-CAR-MOVING-BACKGROUND"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "On a safe stationary set, stage two consented guest exchanges with one host. Reset posture or entry audio at the transition and check whether an independent viewer can identify who is speaking, who listens and whether these are continuous or separate episodes.",
+  "limitations": [
+    "No playback inspected, no lengths or camera behavior for individual conversations adjudicated.",
+    "No advice on concealed recording, circumvention of filming restrictions, or using actual bystanders."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

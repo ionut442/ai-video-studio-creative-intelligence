@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-421",
+  "queue": [
+    {
+      "id": "Q-20261211-421-1",
+      "priority": 2,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE",
+        "REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER"
+      ],
+      "reason": "Check changes of sound space and role on authorized versions if available.",
+      "completionEvidence": "Version, visible or audible observations separated by direct access level; no reposts."
+    },
+    {
+      "id": "Q-20261211-421-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION"
+      ],
+      "reason": "Test fixed container versus fixed pairing on a stationary original setup.",
+      "completionEvidence": "Approved source documentation and one round of unprimed scene-entry comprehension."
+    }
+  ]
+}

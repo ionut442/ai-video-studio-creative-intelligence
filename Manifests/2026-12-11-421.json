@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-421",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 2,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE",
+      "type": "reference",
+      "path": "References/REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE.json",
+      "version": 1
+    },
+    {
+      "id": "REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER",
+      "type": "reference",
+      "path": "References/REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION",
+      "type": "technique",
+      "path": "Techniques/Editing/TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-421.json",
+  "schema": "Schemas/record.schema.json"
+}

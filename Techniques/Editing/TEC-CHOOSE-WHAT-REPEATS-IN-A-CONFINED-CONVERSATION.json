@@ -1,0 +1,83 @@
+{
+  "id": "TEC-CHOOSE-WHAT-REPEATS-IN-A-CONFINED-CONVERSATION",
+  "recordType": "technique",
+  "title": "Choose what repeats in a confined conversation series",
+  "summary": "Keep either host/enclosure or participant pairing stable, then use an entry or background cue to explain what changed.",
+  "categories": [
+    "editing",
+    "cinematography",
+    "sound"
+  ],
+  "dimensions": [
+    "scene invariant",
+    "episodic handoff",
+    "offscreen orientation"
+  ],
+  "knowledge": {
+    "patterns": [
+      "Fixed container and host; change guest, agenda or role. Protect the entry cue and shift eyeline/audio orientation if viewers cannot tell that the guest changed.",
+      "Fixed pairing; change enclosure, passing environment or story phase. Keep dialogue roles recognizable without depending on an identical reverse angle.",
+      "Stable backdrop and stable participants; to convey interior change, shift interruption rate, a listening angle or sound hierarchy instead of swapping the entire world."
+    ],
+    "proof": "Draw a shot-entry graph with named constant and variable axes. Show each cut without identifying captions and ask who is speaking, where they are and whether a role changed. For interviews and documentary subjects, label reenactment and recording provenance; only publish cuts from consented footage."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://asianfilmarchive.org/event-calendar/20-fingers-2004/",
+      "accessed": "2026-12-11",
+      "medium": "film archive programme notes",
+      "notes": "Same performers in a sequence of vignettes."
+    },
+    {
+      "id": "S2",
+      "url": "https://brightlightsfilm.com/what-is-love-mania-akbari-talks-about-life-love-and-20-angosht-20-fingers/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand filmmaker interview",
+      "notes": "Moving outside world contrasted with the repeated relational posture."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.berlinale.de/en/2015/programme/201511112.html",
+      "accessed": "2026-12-11",
+      "medium": "festival programme with filmmaker statement",
+      "notes": "Recurring taxi host and changing participants."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use repeating people or repeating space, choosing which is the scene anchor before varying the other.",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Use separate cues for a turn-taking change, a scene change and a change of time.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-20-FINGERS-CHANGING-VEHICLES-REPEATED-ENSEMBLE",
+    "REF-PANAHI-TAXI-STABLE-HOST-VARIABLE-PASSENGER",
+    "REF-DRIVE-MY-CAR-MOVING-BACKGROUND",
+    "TEC-REHEARSE-SUBJECT-FOCUS-CHANGES-WITHOUT-EDIT-CUTS"
+  ],
+  "licensing": "Public references and original analysis only. Use owned or authorized assets; linked work is not licensed by inclusion.",
+  "implementation": "Use a static two-seat set and owned plates/audio. Compare fixed-host, fixed-pair, and frequent coverage controls with matched duration and quoted dialogue. Flag whether any unprimed participant misattributes a line, location or contributor. Preserve the audio or narrative reset where necessary.",
+  "limitations": [
+    "Qualitative procedure awaiting original capture and listener/reader validation.",
+    "No legal or production instructions for moving or covert vehicles."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}
