@@ -2651,3 +2651,9 @@
 - Added 0 candidates and improved 1. Library total: 767 unique records.
 - Added group-ruby versus mono-ruby distinctions and a 27-case abstract width check against base-only fitting.
 - [Batch manifest](Manifests/2026-12-11-439.json) · [Local validation queue](Research-Queue/2026-12-11-439.json)
+
+## CI-20261211-440 · 2026-12-11 · Separate a performance trigger from the final sound asset
+
+- Added 2 candidates and improved 0. Library total: 769 unique records.
+- Compared firsthand accounts of cue timing and offscreen location construction, then derived a sound handoff and listening test.
+- [Batch manifest](Manifests/2026-12-11-440.json) · [Local validation queue](Research-Queue/2026-12-11-440.json)

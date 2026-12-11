@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-440",
+  "queue": [
+    {
+      "id": "Q-20261211-440-1",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "reference_playback",
+      "recordIds": [
+        "REF-THE-GUILTY-PERFORMANCE-CUES-AND-UNSEEN-LOCATION"
+      ],
+      "reason": "Review an authorized edition and annotate two listening reactions against what the soundtrack reveals, maintaining edition and dialogue context.",
+      "completionEvidence": "Edition and directly observed separately marked auditory and visual landmarks."
+    },
+    {
+      "id": "Q-20261211-440-2",
+      "priority": 1,
+      "status": "queued",
+      "taskType": "local_validation",
+      "recordIds": [
+        "TEC-SOUND-CUE-IS-NOT-THE-FINAL-SOUND-ASSET"
+      ],
+      "reason": "Create an original fixed-picture trigger with two assets using different lead-ins and independent environment beds.",
+      "completionEvidence": "Matched-level outputs, listening feedback and deliberate bad-alignment control."
+    }
+  ]
+}

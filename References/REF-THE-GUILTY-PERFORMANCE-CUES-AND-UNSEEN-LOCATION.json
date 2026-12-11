@@ -1,0 +1,92 @@
+{
+  "id": "REF-THE-GUILTY-PERFORMANCE-CUES-AND-UNSEEN-LOCATION",
+  "recordType": "reference",
+  "title": "The Guilty: rehearse the event timing before selecting the painted sound",
+  "summary": "For Gustav Möller’s 2018 Danish feature, story-critical listening behaviors were deliberately cued during production, while the acoustics of unseen environments could be built and auditioned later.",
+  "categories": [
+    "sound",
+    "editing",
+    "performance"
+  ],
+  "dimensions": [
+    "offscreen-world",
+    "reactive-timing",
+    "sound-provenance"
+  ],
+  "knowledge": {
+    "work": "The Guilty (Den skyldige, 2018; Danish original, not the American remake)",
+    "creditedSoundDesign": "Oskar Skriver (European Film Academy credit)",
+    "productionMethod": "Director describes phone performers providing cues for some specific effects, the script supervisor tracking allotted stretches, and working with multiple environment sources in post.",
+    "comparison": "Paterson provides an independent case of environmental punctuation that need not trigger a listener’s reaction; do not make every offscreen sound a locked performance sync point.",
+    "editorialTransfer": "Preserve a distinct event axis (what changed, what action it motivates, and when the performer receives it), even when the replacement asset improves realism or atmosphere."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.europeanfilmawards.eu/efa-movie/the-guilty/",
+      "accessed": "2026-12-11",
+      "medium": "official European Film Academy credits",
+      "notes": "Title, director and sound design credit."
+    },
+    {
+      "id": "S2",
+      "url": "https://seventh-row.com/2018/10/19/gustav-moller-jakob-cedergren-the-guilty/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director/actor interview text",
+      "notes": "Sections on offscreen phone activity and building unseen places. Describes both on-set cueing and post experimentation."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.screendaily.com/features/gustav-m%C3%B6ller-talks-sundance-prize-winner-the-guilty/5125973.article",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director interview text",
+      "notes": "Additional account of location sound used for phone material."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "The Academy lists Gustav Möller as director and Oskar Skriver for sound design.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "Möller distinguishes reaction-critical events and tracked waits from environment construction and audition in post.",
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "classification": "credibly_documented",
+      "claim": "The Screen interview notes that some sounds in the calls originated from location recording.",
+      "sourceIds": [
+        "S3"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Do not treat performance cues and chosen final material as a single immutable event asset.",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "TEC-SOUND-CUE-IS-NOT-THE-FINAL-SOUND-ASSET",
+    "TEC-POINT-OF-AUDITION",
+    "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "Plan a rights-cleared original listening scene. Put playback triggers and wait periods on a reference track before filming, then choose alternate materials while holding reaction anchors in editorial.",
+  "limitations": [
+    "Interview text only. No finished sound mix, clip offset or on-screen reaction delay verified."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

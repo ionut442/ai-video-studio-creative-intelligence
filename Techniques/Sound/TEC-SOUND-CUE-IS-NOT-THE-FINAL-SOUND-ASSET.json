@@ -1,0 +1,79 @@
+{
+  "id": "TEC-SOUND-CUE-IS-NOT-THE-FINAL-SOUND-ASSET",
+  "recordType": "technique",
+  "title": "Write down the listening trigger separately from the sound asset",
+  "summary": "The event a performer reacts to is not necessarily the start, highest peak, or file boundary of the eventual sound. Preserve the story trigger but leave environment paint editable.",
+  "categories": [
+    "sound",
+    "editing",
+    "production methodology"
+  ],
+  "dimensions": [
+    "sound-to-reaction",
+    "event-marker",
+    "offscreen-inference"
+  ],
+  "knowledge": {
+    "handoffFields": [
+      "scene/take",
+      "listener and intended information",
+      "sent cue marker",
+      "frame of first observed response or no response",
+      "chosen sound's first uniquely identifying moment",
+      "context layers allowed to move independently",
+      "what the audience should not yet know"
+    ],
+    "workflow": [
+      "Split on- and off-camera states; classify as trigger, continuous ambience or optional punctuation. Lock only triggers to performance.",
+      "Mark the earliest point the replacement sound tells the intended story. Preview against the cut with the same environment bed and substitute a second asset with a different lead-in.",
+      "Compare full effect, short cue and mute. If reading the geography fails when a specific detail is muted but the reaction still reads, keep that detail on an independent space track.",
+      "Use matched output level for the different test exports and listen on mono small speakers, not headphones alone."
+    ],
+    "failureModes": [
+      "Aligning file start puts the recognizable event too late under a held frame.",
+      "A new background event becomes easier to recognize than the intended trigger.",
+      "A later take is substituted without its original cue timing, and the reaction appears anticipatory."
+    ],
+    "acceptance": "Independent listeners distinguish what changed from what they inferred about the unseen place; intentionally withhold anything that only the later story beat should reveal."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://seventh-row.com/2018/10/19/gustav-moller-jakob-cedergren-the-guilty/",
+      "accessed": "2026-12-11",
+      "medium": "firsthand director/actor interview text",
+      "notes": "Practical precedent for separating production reactions from later sound material."
+    }
+  ],
+  "observations": [
+    {
+      "classification": "credibly_documented",
+      "claim": "Parts of the phone action had specific cues or timed stretches during filming.",
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "classification": "proposed_interpretation",
+      "claim": "Keep cue, reaction, identifiable acoustic landmark and environment on separately inspectable layers.",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "relatedIds": [
+    "REF-THE-GUILTY-PERFORMANCE-CUES-AND-UNSEEN-LOCATION",
+    "TEC-POINT-OF-AUDITION",
+    "REF-PATERSON-OFFSCREEN-LOCATION-SOUND-AS-PHRASE"
+  ],
+  "licensing": "Public references are linked for research only; this record includes no redistributed material or reuse clearance.",
+  "implementation": "In the existing NLE use sequence markers plus a muted reference track; include the marker name and intended uncertainty in the sound turnover. Do not equate exact waveform peaks with recognition onset without a listening test.",
+  "limitations": [
+    "Proposed workflow only. No recording, mix, synchronized screening or audience threshold test performed."
+  ],
+  "researchStatus": "candidate",
+  "validationStatus": "awaiting_local_validation",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "version": 1
+}

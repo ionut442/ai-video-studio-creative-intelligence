@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1.0",
+  "batchId": "CI-20261211-440",
+  "updated": "2026-12-11",
+  "counts": {
+    "reference": 1,
+    "technique": 1
+  },
+  "records": [
+    {
+      "id": "REF-THE-GUILTY-PERFORMANCE-CUES-AND-UNSEEN-LOCATION",
+      "type": "reference",
+      "path": "References/REF-THE-GUILTY-PERFORMANCE-CUES-AND-UNSEEN-LOCATION.json",
+      "version": 1
+    },
+    {
+      "id": "TEC-SOUND-CUE-IS-NOT-THE-FINAL-SOUND-ASSET",
+      "type": "technique",
+      "path": "Techniques/Sound/TEC-SOUND-CUE-IS-NOT-THE-FINAL-SOUND-ASSET.json",
+      "version": 1
+    }
+  ],
+  "improved": [],
+  "queue": "Research-Queue/2026-12-11-440.json",
+  "schema": "Schemas/record.schema.json"
+}
